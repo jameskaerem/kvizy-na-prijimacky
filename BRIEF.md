@@ -1,9 +1,29 @@
 # Studijní kvízy
 
-- Cílový web je https://jameskaerem.github.io/kvizy-na-prijimacky/ ze zdrojového repozitáře `jameskaerem/kvizy-na-prijimacky`, větev `main`. Původní adresa https://jameskaerem.github.io/somatologie-otazky/ zůstává během migrace dostupná pro export zálohy.
-- Stav k 22. 11. 2026: 630 původních otázek somatologie, 900 otázek biologie, 683 otázek České Budějovice a 786 modelových otázek LF MU (317 fyzika, 330 chemie, 139 biologie; od ID 770 i úlohy s odpovědí „žádná“) a 1 566 modelových otázek 2. LF UK (600 fyzika, 391 chemie, 575 biologie; od ID 738 formát zkoušky s více správnými odpověďmi; fyzika z celé knihy Amler posouzená celá, další ID 1567). Další dávky dle [mapy LF MU](work/MUNI-POKRYTI.md) a [mapy UK](work/UK-POKRYTI.md).
-- Codex navazuje na banku otázek a audity. Claude upravuje zejména design, drobné funkce nebo provádí revizi obsahu. Pravidla a kontrolní příkazy jsou v [CLAUDE.md](CLAUDE.md).
-- Samostatný HTML vzniká z `work/build.py`, zdrojové šablony, stylů, JS a bank v JSON. Nasazení používá vygenerovaný `index.html`.
-- Úložiště běží v prohlížeči. Záloha ve formátu JSON přenáší chyby, tipy, opakování a rozpracovaná kola všech předmětů i sekcí. Změnu domény plánuj až po zpřístupnění a vyzkoušení exportu na původním webu.
-- Pět původních PDF a 38 souborů v ZIPu mají mapy pokrytí. [Biologický audit](work/COVERAGE_AUDIT.md) popisuje tematické pokrytí učebnice. [Soupis originálů](work/SOURCES.json) eviduje 13 souborů včetně modelových otázek MUNI (Mornstein, Dostál, Slaninová), které kvíz LF MU používá, a tří modelových sbírek 2. LF UK (fyzika jen jako ukázka). Druhý soubor MUNI je podle vlastníka stejná publikace, samostatně se nepokrývá.
-- Originální PDF a ZIP jsou ve složce vlastníka. GitHub nese kód, vlastní otázky a evidenci pokrytí.
+- **Repozitář a web:** `jameskaerem/kvizy-na-prijimacky`, větev `main`, web https://jameskaerem.github.io/kvizy-na-prijimacky/. Původní adresa https://jameskaerem.github.io/somatologie-otazky/ zůstává během migrace dostupná pro export zálohy. Kopie briefu je na stránce projektu „📋 Entrance Test Materials for my 💗“ v Notionu (databáze Projects).
+- **Cíl a styl:** české webové kvízy k přijímačkám pro Markétu. Každá učebnice nebo sbírka je samostatná záložka s tematickými sekcemi. Dávky nejvýše 50 otázek, každá se zdrojem (soubor a strana nebo číslo úlohy), vysvětlením a kontrolou duplicit. Vzhled ve stylu aplikace se zápisky [fyzio-zapisky](https://github.com/jameskaerem/fyzio-zapisky).
+
+## Aktuální stav (2. 12. 2026, v2.93.0)
+
+- Somatologie 630, biologie 900 (uzavřená), České Budějovice 683 (9 sekcí, zmapováno), LF MU 786 (317 fyzika, 330 chemie, 139 biologie; publikace Mornstein posouzená celá, od ID 770 i úlohy s odpovědí „žádná“), 2. LF UK 1 566 (600 fyzika, 391 chemie, 575 biologie; od ID 738 formát s více správnými odpověďmi, další ID 1567).
+- Všechny PR #1–#54 jsou sloučené, žádný není otevřený. Mapy pokrytí: [LF MU](work/MUNI-POKRYTI.md), [UK](work/UK-POKRYTI.md), [biologie](work/COVERAGE_AUDIT.md), [Budějovice](work/BUDEJOVICE.md).
+- Samostatný HTML vzniká z `work/build.py`, šablony, stylů, JS a bank v JSON. Nasazuje se vygenerovaný `index.html`. Pravidla a kontrolní příkazy jsou v [CLAUDE.md](CLAUDE.md).
+- Úložiště běží v prohlížeči. Záloha JSON přenáší chyby, tipy, opakování a rozpracovaná kola všech předmětů i sekcí.
+- [Soupis originálů](work/SOURCES.json) eviduje 13 souborů. Originální PDF a ZIP jsou ve složce vlastníka („Webový Kvíz“ na jeho počítači), GitHub nese jen kód, vlastní otázky a evidenci pokrytí.
+
+## Rozhodnutí (platí)
+
+- UK a LF MU kopírují formát skutečné zkoušky: UK zaškrtávání s více správnými, LF MU pátá možnost E „žádná“. Úlohy s více nebo žádnou správnou se nepřeformulovávají; bez ověřitelného klíče smí chybět nejvýš asi 10 na učebnici.
+- ID otázek, pořadí možností a klíče úložiště (`*-learning-v2`, `market-quiz-subject`, `*-section`, `quiz-theme`) se nemění.
+- Druhé PDF MUNI je stejná publikace a samostatně se nepokrývá. Asi 60 překrývajících se otázek biologie UK zůstává jako varianty.
+- Codex doplňuje otázky a audity, Claude design, drobné funkce a revize. Agent PR otevře i sloučí sám, pokud projdou kontroly.
+
+## Zamítnuto (nezkoušet znovu)
+
+- Obrázky obalů učebnic v záložkách.
+- Převádění úloh s více správnými odpověďmi na jednu správnou.
+
+## Další krok
+
+- Chemie UK: úlohy s více správnými odpověďmi ověřit z PDF s tučným klíčem (na počítači vlastníka) a přidat od ID 1567.
+- Jinak čekat na další učebnici nebo zadání; nová učebnice = nová záložka a vlastní mapa pokrytí.
