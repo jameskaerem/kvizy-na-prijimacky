@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 1,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Systémový přístup v biologii",
+    "bookRef": "Machová · Systémový přístup v biologii · str. 18",
+    "sourcePages": "18",
+    "sourceItem": "str. 18",
+    "question": "Jak učebnice vymezuje pojem systém?",
+    "options": [
+      "Jakýkoli živý nebo neživý objekt tvořený množinou prvků, mezi nimiž existují vztahy",
+      "Pouze živý organismus složený z orgánových soustav",
+      "Soubor organismů jednoho druhu na určitém místě a v určitém čase",
+      "Libovolná skupina buněk bez vzájemných vztahů"
+    ],
+    "answer": 0,
+    "title": "Jakýkoli živý nebo neživý objekt tvořený množinou prvků, mezi nimiž existují vztahy",
+    "paragraphs": [
+      "Systémem může být organismus i stroj nebo technologie. Rozhodující je množina prvků a vztahy mezi nimi."
+    ],
+    "memory": "Systém = prvky + vztahy mezi nimi."
+  },
+  {
+    "id": 2,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Systémový přístup v biologii",
+    "bookRef": "Machová · Systémový přístup v biologii · str. 18",
+    "sourcePages": "18",
+    "sourceItem": "str. 18",
+    "question": "Které vyšší systémové roviny navazují na jedince podle učebnice?",
+    "options": [
+      "Tkáň, orgán, orgánová soustava",
+      "Populace, společenstvo, biosféra",
+      "Biocenóza, organismus, buňka",
+      "Ekosystém, populace, jedinec"
+    ],
+    "answer": 1,
+    "title": "Populace, společenstvo, biosféra",
+    "paragraphs": [
+      "Jedinec je součástí populace jedinců téhož druhu, ta společenstva organismů a nejvyšší rovinou je biosféra."
+    ],
+    "memory": "Jedinec → populace → společenstvo → biosféra."
+  },
+  {
+    "id": 3,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Systémový přístup v biologii",
+    "bookRef": "Machová · Systémový přístup v biologii · str. 18",
+    "sourcePages": "18",
+    "sourceItem": "str. 18",
+    "question": "Proč se živý systém označuje jako systém otevřený?",
+    "options": [
+      "Nemá žádné hranice mezi sebou a prostředím",
+      "Neobsahuje řídicí soustavy",
+      "Aktivně vyměňuje s prostředím látky, energii a informace",
+      "Přijímá z prostředí jen energii, ale ne látky"
+    ],
+    "answer": 2,
+    "title": "Aktivně vyměňuje s prostředím látky, energii a informace",
+    "paragraphs": [
+      "Otevřený systém si s prostředím vyměňuje látky, energii i informace. Podněty přijímá na vstupech a reaguje na výstupech."
+    ],
+    "memory": "Otevřený = výměna látek, energie a informací."
+  },
+  {
+    "id": 4,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Systém a prostředí",
+    "bookRef": "Machová · Systém a prostředí · str. 19",
+    "sourcePages": "19",
+    "sourceItem": "str. 19",
+    "question": "Co udává ekologická valence organismu?",
+    "options": [
+      "Nejvhodnější podmínky pro život organismu",
+      "Počet druhů žijících v ekosystému",
+      "Rychlost metabolismu organismu",
+      "Rozmezí podmínek prostředí, jimž se organismus může přizpůsobit"
+    ],
+    "answer": 3,
+    "title": "Rozmezí podmínek prostředí, jimž se organismus může přizpůsobit",
+    "paragraphs": [
+      "Ekologická přizpůsobivost (valence) je rozmezí mezi minimálními a maximálními podmínkami, za nichž organismus může žít. Optimální podmínky jsou jen nejvhodnější bod uvnitř tohoto rozmezí."
+    ],
+    "memory": "Valence = šíře tolerance od minima po maximum."
+  },
+  {
+    "id": 5,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Systém a prostředí",
+    "bookRef": "Machová · Systém a prostředí · str. 19",
+    "sourcePages": "19",
+    "sourceItem": "str. 19",
+    "question": "Ve kterých obdobích se podle učebnice projevuje u člověka velká citlivost vůči podmínkám prostředí?",
+    "options": [
+      "V nitroděložním vývoji, v dětském věku a ve stáří",
+      "Jen v období dospělosti",
+      "V pubertě a ve středním věku",
+      "Pouze v prvních dnech po narození"
+    ],
+    "answer": 0,
+    "title": "V nitroděložním vývoji, v dětském věku a ve stáří",
+    "paragraphs": [
+      "Hranice ekologické valence závisejí hlavně na věku. Nejcitlivější je člověk v prenatálním období, v dětství a ve stáří."
+    ],
+    "memory": "Nejzranitelnější jsou nejmladší a nejstarší."
+  },
+  {
+    "id": 6,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Základní znaky života",
+    "bookRef": "Machová · Základní znaky života · str. 19",
+    "sourcePages": "19",
+    "sourceItem": "str. 19",
+    "question": "Který výčet odpovídá základním znakům života podle učebnice?",
+    "options": [
+      "Metabolismus, fotosyntéza, pohyb a myšlení",
+      "Metabolismus, růst a vývoj, rozmnožování, proměnlivost a dědičnost, dráždivost a přizpůsobivost",
+      "Buněčné jádro, chlorofyl a schopnost pohybu",
+      "Dýchání kyslíkem, krevní oběh a nervová soustava"
+    ],
+    "answer": 1,
+    "title": "Metabolismus, růst a vývoj, rozmnožování, proměnlivost a dědičnost, dráždivost a přizpůsobivost",
+    "paragraphs": [
+      "Učebnice uvádí šest skupin znaků: metabolismus, růst a vývoj, rozmnožování, proměnlivost a dědičnost, dráždivost a přizpůsobivost."
+    ],
+    "memory": "Žije, kdo mění látky, roste, množí se, dědí, dráždí se a přizpůsobuje."
+  },
+  {
+    "id": 7,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Základy cytologie",
+    "bookRef": "Machová · Základy cytologie · str. 22",
+    "sourcePages": "22",
+    "sourceItem": "str. 22",
+    "question": "Jakou funkci připisuje učebnice Golgiho aparátu?",
+    "options": [
+      "Uplatňuje se při dělení buňky",
+      "Účastní se metabolismu jako zdroj energie",
+      "Shromažďují se v něm některé produkty buňky",
+      "Obsahuje látky určené k vyměšování nebo právě vstřebané"
+    ],
+    "answer": 2,
+    "title": "Shromažďují se v něm některé produkty buňky",
+    "paragraphs": [
+      "Golgiho aparát je systém kanálků kolem jádra, kde se hromadí produkty buňky. Při dělení se uplatňuje centriol, látky k vyměšování obsahují vakuoly."
+    ],
+    "memory": "Golgi = sklad a balírna produktů."
+  },
+  {
+    "id": 8,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Mitóza",
+    "bookRef": "Machová · Mitóza · str. 23",
+    "sourcePages": "23",
+    "sourceItem": "str. 23",
+    "question": "Jak se nazývá období, kdy se buňka nedělí?",
+    "options": [
+      "Profáze",
+      "Telofáze",
+      "Meióza",
+      "Interfáze"
+    ],
+    "answer": 3,
+    "title": "Interfáze",
+    "paragraphs": [
+      "Nově vzniklé buňky se po dobu, kdy se nedělí, nacházejí v interfázi."
+    ],
+    "memory": "Inter = mezi děleními."
+  },
+  {
+    "id": 9,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Meióza",
+    "bookRef": "Machová · Meióza · str. 23",
+    "sourcePages": "23",
+    "sourceItem": "str. 23",
+    "question": "Co se děje v první etapě meiózy podle učebnice?",
+    "options": [
+      "Párové chromozomy se nerozdělené rozcházejí k opačným pólům",
+      "Každý chromozom se podélně rozdělí na dvě chromatidy",
+      "Počet chromozomů se zdvojnásobí",
+      "Proběhne mitotické dělení"
+    ],
+    "answer": 0,
+    "title": "Párové chromozomy se nerozdělené rozcházejí k opačným pólům",
+    "paragraphs": [
+      "V první etapě redukčního dělení se chromozomy podélně nedělí, rozcházejí se celé párové chromozomy, a počet chromozomů se tak sníží na polovinu. Druhá etapa probíhá jako mitóza."
+    ],
+    "memory": "První dělení redukuje, druhé je jako mitóza."
+  },
+  {
+    "id": 10,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň výstelková",
+    "bookRef": "Machová · Tkáň výstelková · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Čím se výstelková tkáň (epitel) liší od pojiv?",
+    "options": [
+      "Má mnoho mezibuněčné hmoty s vlákny",
+      "Je složena výlučně z buněk uložených hustě vedle sebe",
+      "Má tekutou mezibuněčnou hmotu",
+      "Je tvořena mnohojadernými vlákny"
+    ],
+    "answer": 1,
+    "title": "Je složena výlučně z buněk uložených hustě vedle sebe",
+    "paragraphs": [
+      "Epitel tvoří jen hustě uložené buňky. Pro pojiva je naopak typické, že buňky jsou od sebe oddáleny mezibuněčnou hmotou."
+    ],
+    "memory": "Epitel = buňka vedle buňky."
+  },
+  {
+    "id": 11,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň výstelková",
+    "bookRef": "Machová · Tkáň výstelková · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Který epitel podle učebnice pokrývá oční čočku?",
+    "options": [
+      "Jednovrstevný dlaždicový",
+      "Mnohovrstevný přechodný",
+      "Jednovrstevný krychlový",
+      "Mnohovrstevný dlaždicový zrohovatělý"
+    ],
+    "answer": 2,
+    "title": "Jednovrstevný krychlový",
+    "paragraphs": [
+      "Jednovrstevný krychlový epitel pokrývá oční čočku. Jednovrstevný dlaždicový vystýlá pohrudniční a pobřišnicovou dutinu."
+    ],
+    "memory": "Čočka je „krychlová“."
+  },
+  {
+    "id": 12,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň výstelková",
+    "bookRef": "Machová · Tkáň výstelková · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Který epitel vystýlá močové cesty a přizpůsobuje se jejich objemovým změnám?",
+    "options": [
+      "Jednovrstevný válcový",
+      "Mnohovrstevný dlaždicový zrohovatělý",
+      "Jednovrstevný krychlový",
+      "Mnohovrstevný přechodný"
+    ],
+    "answer": 3,
+    "title": "Mnohovrstevný přechodný",
+    "paragraphs": [
+      "Přechodný epitel má vrstvy ze stejně vysokých buněk, které se při rozšíření močových cest přechodně oplošťují."
+    ],
+    "memory": "Močový měchýř se natahuje: přechodný epitel."
+  },
+  {
+    "id": 13,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň výstelková",
+    "bookRef": "Machová · Tkáň výstelková · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Jak se nazývají látky, které vytvářejí žlázy bez vývodu a které přecházejí přímo do krve?",
+    "options": [
+      "Inkrety (hormony)",
+      "Sekrety",
+      "Exkrety",
+      "Enzymy trávicích šťáv"
+    ],
+    "answer": 0,
+    "title": "Inkrety (hormony)",
+    "paragraphs": [
+      "Sekrety (slzy, žaludeční šťáva, maz) a exkrety (pot) odcházejí vývodem. Žlázy bez vývodu tvoří inkrety, tedy hormony, které jdou rovnou do krve."
+    ],
+    "memory": "In-kret = dovnitř do krve."
+  },
+  {
+    "id": 14,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň výstelková",
+    "bookRef": "Machová · Tkáň výstelková · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Do které skupiny látek řadí učebnice pot?",
+    "options": [
+      "Sekrety",
+      "Exkrety",
+      "Inkrety",
+      "Hormony"
+    ],
+    "answer": 1,
+    "title": "Exkrety",
+    "paragraphs": [
+      "Exkrety jsou odpadní nebo škodlivé látky, například pot. Sekrety mají význam pro činnost orgánů, například slzy nebo žaludeční šťáva."
+    ],
+    "memory": "Ex-kret = ven s odpadem."
+  },
+  {
+    "id": 15,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň pojivová",
+    "bookRef": "Machová · Tkáň pojivová · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Z čeho se vyvíjejí všechny druhy pojiv?",
+    "options": [
+      "Z výstelkové tkáně",
+      "Z kostní dřeně",
+      "Z primitivního embryonálního vaziva (mezenchymu)",
+      "Z nervové tkáně"
+    ],
+    "answer": 2,
+    "title": "Z primitivního embryonálního vaziva (mezenchymu)",
+    "paragraphs": [
+      "Základem všech pojiv je mezenchym, síť buněk embryonálního vaziva. Z něj vzniká vazivo, chrupavka a kostní tkáň."
+    ],
+    "memory": "Mezenchym je pramáti pojiv."
+  },
+  {
+    "id": 16,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň pojivová",
+    "bookRef": "Machová · Tkáň pojivová · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Které vazivo vyplňuje mízní uzliny a je základní tkání sleziny a krvetvorné kostní dřeně?",
+    "options": [
+      "Tuhé vazivo",
+      "Elastické vazivo",
+      "Tukové vazivo",
+      "Síťovité vazivo"
+    ],
+    "answer": 3,
+    "title": "Síťovité vazivo",
+    "paragraphs": [
+      "Buňky síťovitého vaziva tvoří prostorovou síť. Toto vazivo vyplňuje mízní uzliny, slezinu a krvetvornou dřeň."
+    ],
+    "memory": "Síť zachytává a nese krvetvorbu."
+  },
+  {
+    "id": 17,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň pojivová",
+    "bookRef": "Machová · Tkáň pojivová · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Jakou schopností přispívají některé buňky řídkého vaziva k obraně organismu?",
+    "options": [
+      "Pohlcují cizorodé částice (fagocytóza)",
+      "Tvoří protilátky",
+      "Vytvářejí kolagenní vlákna",
+      "Vylučují hormony"
+    ],
+    "answer": 0,
+    "title": "Pohlcují cizorodé částice (fagocytóza)",
+    "paragraphs": [
+      "Některé buňky řídkého vaziva se pomalu měňavkovitě pohybují a pohlcují cizorodé částice. Tím jsou důležitou složkou obrany organismu."
+    ],
+    "memory": "Řídké vazivo má své „uklízeče“."
+  },
+  {
+    "id": 18,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň pojivová",
+    "bookRef": "Machová · Tkáň pojivová · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Jakou strukturu má tukové vazivo podle učebnice?",
+    "options": [
+      "Vrstevnatou s lamelami",
+      "Lalůčkovitou",
+      "Síťovitou bez tukových buněk",
+      "Vláknitou s elastickými fibrilami"
+    ],
+    "answer": 1,
+    "title": "Lalůčkovitou",
+    "paragraphs": [
+      "Skupiny tukových buněk jsou spojeny řídkým vazivem v lalůčky, takže tukové vazivo má lalůčkovitou strukturu."
+    ],
+    "memory": "Tuk v lalůčcích."
+  },
+  {
+    "id": 19,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň pojivová",
+    "bookRef": "Machová · Tkáň pojivová · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Ze které chrupavky jsou meziobratlové ploténky a spona stydká?",
+    "options": [
+      "Ze sklovité chrupavky",
+      "Z elastické chrupavky",
+      "Z vazivové chrupavky",
+      "Z tukového vaziva"
+    ],
+    "answer": 2,
+    "title": "Z vazivové chrupavky",
+    "paragraphs": [
+      "Vazivová chrupavka má vláknitou strukturu, je bílá a velmi pevná. Tvoří meziobratlové ploténky a sponu stydkou."
+    ],
+    "memory": "Ploténky a spona musí vydržet tlak: vazivová."
+  },
+  {
+    "id": 20,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň pojivová",
+    "bookRef": "Machová · Tkáň pojivová · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Která chrupavka je podkladem ušního boltce a hrtanové příklopky?",
+    "options": [
+      "Sklovitá chrupavka",
+      "Vazivová chrupavka",
+      "Kostní tkáň",
+      "Elastická chrupavka"
+    ],
+    "answer": 3,
+    "title": "Elastická chrupavka",
+    "paragraphs": [
+      "Elastická chrupavka má elastické fibrily, a je proto velmi pružná. Je podkladem boltce a příklopky hrtanu."
+    ],
+    "memory": "Boltec se ohne a vrátí: elastická."
+  },
+  {
+    "id": 21,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň kostní",
+    "bookRef": "Machová · Tkáň kostní · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Jak se nazývá organická složka mezibuněčné hmoty kosti?",
+    "options": [
+      "Ossein",
+      "Hydroxyapatit",
+      "Myoglobin",
+      "Chondrin"
+    ],
+    "answer": 0,
+    "title": "Ossein",
+    "paragraphs": [
+      "Ossein tvoří kolagenní vlákna spojená tmelem a dodává kosti pružnost. Tvrdost dávají minerální látky."
+    ],
+    "memory": "Ossein = os (kost) + pružnost."
+  },
+  {
+    "id": 22,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň kostní",
+    "bookRef": "Machová · Tkáň kostní · str. 28",
+    "sourcePages": "28",
+    "sourceItem": "str. 28",
+    "question": "Proč jsou kosti starých lidí podle učebnice křehké?",
+    "options": [
+      "S věkem přibývá osseinu",
+      "S věkem přibývá vápenatých solí",
+      "Kostní buňky se přestávají dělit",
+      "Mizí okostice"
+    ],
+    "answer": 1,
+    "title": "S věkem přibývá vápenatých solí",
+    "paragraphs": [
+      "V dětství převažuje ossein a kosti jsou pružné, v dospělosti je poměr vyrovnaný, ve stáří přibývá vápenatých solí a kosti křehnou."
+    ],
+    "memory": "Dítě pružné, stařec křehký."
+  },
+  {
+    "id": 23,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáně svalové",
+    "bookRef": "Machová · Tkáně svalové · str. 29",
+    "sourcePages": "29",
+    "sourceItem": "str. 29",
+    "question": "Kterou látku obsahuje sarkoplazma svalového vlákna?",
+    "options": [
+      "Hemoglobin v červených krvinkách",
+      "Melanin",
+      "Bílkovinný pigment myoglobin",
+      "Ossein"
+    ],
+    "answer": 2,
+    "title": "Bílkovinný pigment myoglobin",
+    "paragraphs": [
+      "Sarkoplazma příčně pruhovaného vlákna obsahuje myoglobin, hrudky glykogenu a kapénky tuků."
+    ],
+    "memory": "Myo-globin = svalový pigment."
+  },
+  {
+    "id": 24,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáně svalové",
+    "bookRef": "Machová · Tkáně svalové · str. 29",
+    "sourcePages": "29",
+    "sourceItem": "str. 29",
+    "question": "Jak se podle učebnice hojí poškozená srdeční svalovina?",
+    "options": [
+      "Dělením svalových buněk bez jizvy",
+      "Přeměnou na hladkou svalovinu",
+      "Kostěním",
+      "Vazivovou jizvou"
+    ],
+    "answer": 3,
+    "title": "Vazivovou jizvou",
+    "paragraphs": [
+      "Regenerační schopnost srdeční svaloviny je malá, poškození se hojí vazivovou jizvou."
+    ],
+    "memory": "Infarkt zanechá jizvu."
+  },
+  {
+    "id": 25,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň nervová",
+    "bookRef": "Machová · Tkáň nervová · str. 29",
+    "sourcePages": "29",
+    "sourceItem": "str. 29",
+    "question": "Co se děje s Nisslovou hmotou v těle neuronu při vyčerpání nervové buňky?",
+    "options": [
+      "Mizí a po zotavení se opět obnovuje",
+      "Mění se v myelin",
+      "Přechází do dendritů",
+      "Trvale se zvětšuje"
+    ],
+    "answer": 0,
+    "title": "Mizí a po zotavení se opět obnovuje",
+    "paragraphs": [
+      "Nisslova hmota tvoří drobné hrudky v těle neuronu. Při vyčerpání buňky mizí, po zotavení se znovu obnoví."
+    ],
+    "memory": "Nissl = ukazatel únavy neuronu."
+  },
+  {
+    "id": 26,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň nervová",
+    "bookRef": "Machová · Tkáň nervová · str. 29",
+    "sourcePages": "29",
+    "sourceItem": "str. 29",
+    "question": "Jak dlouhý může být podle učebnice neurit?",
+    "options": [
+      "Nejvýš 1 mm",
+      "Až 1 m",
+      "Až 10 m",
+      "Nejvýš 100 µm"
+    ],
+    "answer": 1,
+    "title": "Až 1 m",
+    "paragraphs": [
+      "Většina neuronů má jediný neurit, který může být až metr dlouhý a větví se až na konci."
+    ],
+    "memory": "Neurit z míchy až do prstu nohy."
+  },
+  {
+    "id": 27,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň nervová",
+    "bookRef": "Machová · Tkáň nervová · str. 30",
+    "sourcePages": "30",
+    "sourceItem": "str. 30",
+    "question": "Jak se nazývá membrána neuronu, na které leží synaptický knoflík?",
+    "options": [
+      "Presynaptická štěrbina",
+      "Myelinová pochva",
+      "Subsynaptická membrána",
+      "Neurilema"
+    ],
+    "answer": 2,
+    "title": "Subsynaptická membrána",
+    "paragraphs": [
+      "Synapse zahrnuje presynaptické zakončení se synaptickým knoflíkem, synaptickou štěrbinu a subsynaptickou membránu dalšího neuronu."
+    ],
+    "memory": "Sub = pod knoflíkem."
+  },
+  {
+    "id": 28,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň nervová",
+    "bookRef": "Machová · Tkáň nervová · str. 30",
+    "sourcePages": "30",
+    "sourceItem": "str. 30",
+    "question": "Proč propouští synapse vzruchy jen jedním směrem?",
+    "options": [
+      "Subsynaptická membrána je nepropustná pro ionty",
+      "Synaptická štěrbina je vyplněna myelinem",
+      "Dendrity nemají žádné receptory",
+      "Váčky s mediátorem jsou jen v synaptickém knoflíku"
+    ],
+    "answer": 3,
+    "title": "Váčky s mediátorem jsou jen v synaptickém knoflíku",
+    "paragraphs": [
+      "Mediátor se uvolňuje jen z váčků v synaptickém knoflíku a působí na subsynaptickou membránu, proto vzruch jde jen jedním směrem."
+    ],
+    "memory": "Mediátor jen v knoflíku = jednosměrka."
+  },
+  {
+    "id": 29,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň nervová",
+    "bookRef": "Machová · Tkáň nervová · str. 30",
+    "sourcePages": "30",
+    "sourceItem": "str. 30",
+    "question": "Které buňky neuroglie vytvářejí myelinovou pochvu nervových vláken mozku a míchy?",
+    "options": [
+      "Oligodendroglie",
+      "Astrocyty",
+      "Ependym",
+      "Mikroglie"
+    ],
+    "answer": 0,
+    "title": "Oligodendroglie",
+    "paragraphs": [
+      "Oligodendroglie leží podél vláken v CNS a tvoří jejich myelin. V periferních nervech tuto úlohu mají Schwannovy buňky."
+    ],
+    "memory": "CNS oligodendroglie, periferie Schwann."
+  },
+  {
+    "id": 30,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tkáň nervová",
+    "bookRef": "Machová · Tkáň nervová · str. 30",
+    "sourcePages": "30",
+    "sourceItem": "str. 30",
+    "question": "Která neuroglie vystýlá dutiny centrální nervové soustavy?",
+    "options": [
+      "Astrocyty",
+      "Ependym",
+      "Oligodendroglie",
+      "Schwannovy buňky"
+    ],
+    "answer": 1,
+    "title": "Ependym",
+    "paragraphs": [
+      "Ependym je výstelkou dutin CNS. Astrocyty zprostředkují výměnu látek mezi neurony a krví nebo mokem."
+    ],
+    "memory": "Ependym = výstelka komor."
+  },
+  {
+    "id": 31,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Obecná fyziologie svalové a nervové tkáně",
+    "bookRef": "Machová · Obecná fyziologie svalové a nervové tkáně · str. 31",
+    "sourcePages": "31",
+    "sourceItem": "str. 31",
+    "question": "Jak se mění membránový potenciál nervového vlákna během akčního potenciálu podle učebnice?",
+    "options": [
+      "Z +70 mV na −30 mV a zpět",
+      "Z 0 mV na −70 mV",
+      "Z −70 mV až na +30 mV a zpět",
+      "Z −30 mV na −120 mV"
+    ],
+    "answer": 2,
+    "title": "Z −70 mV až na +30 mV a zpět",
+    "paragraphs": [
+      "Během několika milisekund se potenciál změní z klidových −70 mV až na +30 mV a pak se repolarizací vrací."
+    ],
+    "memory": "Z mínus sedmdesáti nahoru na plus třicet."
+  },
+  {
+    "id": 32,
+    "section": "zaklady",
+    "subject": "Systém, buňka a tkáně",
+    "category": "Systém, buňka a tkáně · Tělní tekutiny",
+    "bookRef": "Machová · Tělní tekutiny · str. 32",
+    "sourcePages": "32",
+    "sourceItem": "str. 32",
+    "question": "Které tekutiny řadí učebnice mezi tělní tekutiny?",
+    "options": [
+      "Krev, pot a slzy",
+      "Moč, žluč a sliny",
+      "Mozkomíšní mok, žaludeční šťávu a pot",
+      "Krev, mízu a tkáňový mok"
+    ],
+    "answer": 3,
+    "title": "Krev, mízu a tkáňový mok",
+    "paragraphs": [
+      "Tělní tekutiny jsou krev, míza a tkáňový mok. Považují se za tkáň s tekutou mezibuněčnou hmotou."
+    ],
+    "memory": "Krev, míza, mok."
+  },
+  {
+    "id": 33,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Organismus jako celek",
+    "bookRef": "Machová · Organismus jako celek · str. 34",
+    "sourcePages": "34",
+    "sourceItem": "str. 34",
+    "question": "Kolik orgánových soustav rozlišuje učebnice?",
+    "options": [
+      "Jedenáct",
+      "Sedm",
+      "Devět",
+      "Třináct"
+    ],
+    "answer": 0,
+    "title": "Jedenáct",
+    "paragraphs": [
+      "Učebnice uvádí jedenáct soustav: kosterní, svalovou, oběhovou, dýchací, trávicí, kožní, vylučovací, pohlavní, žláz s vnitřním vyměšováním, nervovou a ústrojí smyslová."
+    ],
+    "memory": "Jedenáct soustav jako fotbalový tým."
+  },
+  {
+    "id": 34,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava kosterní",
+    "bookRef": "Machová · Soustava kosterní · str. 34",
+    "sourcePages": "34",
+    "sourceItem": "str. 34",
+    "question": "Podle čeho lze mimo jiné odlišit kost muže od kosti ženy, například v kriminalistice?",
+    "options": [
+      "Podle počtu Haversových kanálků",
+      "Podle velikosti míst úponů svalů",
+      "Podle barvy kostní dřeně",
+      "Podle tloušťky kloubní chrupavky"
+    ],
+    "answer": 1,
+    "title": "Podle velikosti míst úponů svalů",
+    "paragraphs": [
+      "Muži mají mohutnější svaly, a proto výraznější úponová místa (hrboly, drsnatiny). To je jedno z hledisek rozlišení pohlaví."
+    ],
+    "memory": "Silnější sval = výraznější hrbol."
+  },
+  {
+    "id": 35,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava kosterní",
+    "bookRef": "Machová · Soustava kosterní · str. 35",
+    "sourcePages": "35",
+    "sourceItem": "str. 35",
+    "question": "Jak se nazývá účelné uspořádání trámečků houbovité kosti podle působících tahů a tlaků?",
+    "options": [
+      "Osifikace",
+      "Remodelace chrupavky",
+      "Architektonika kosti",
+      "Lamelace"
+    ],
+    "answer": 2,
+    "title": "Architektonika kosti",
+    "paragraphs": [
+      "Trámečky spongiózy probíhají v obloucích podle působících sil. Tato úprava se nazývá architektonika kosti a mění se se změnou funkce."
+    ],
+    "memory": "Kost staví jako architekt podle zátěže."
+  },
+  {
+    "id": 36,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava kosterní",
+    "bookRef": "Machová · Soustava kosterní · str. 35",
+    "sourcePages": "35",
+    "sourceItem": "str. 35",
+    "question": "Které kosti podle učebnice vznikají z vaziva, nikoli z chrupavky?",
+    "options": [
+      "Obratle a žebra",
+      "Kosti končetin",
+      "Kosti spodiny lební",
+      "Kosti lebeční klenby a část kosti klíční"
+    ],
+    "answer": 3,
+    "title": "Kosti lebeční klenby a část kosti klíční",
+    "paragraphs": [
+      "Většina kostí vzniká z chrupavky. Z vaziva vznikají jen kosti lebeční klenby a část kosti klíční."
+    ],
+    "memory": "Klenba a klíček z vaziva."
+  },
+  {
+    "id": 37,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava kosterní",
+    "bookRef": "Machová · Soustava kosterní · str. 36",
+    "sourcePages": "36",
+    "sourceItem": "str. 36",
+    "question": "Kdy podle učebnice kostnatějí růstové chrupavky?",
+    "options": [
+      "U dívek kolem 16. roku, u chlapců asi v 18 letech",
+      "U obou pohlaví kolem 12. roku",
+      "U dívek ve 20 a u chlapců ve 25 letech",
+      "Hned po narození"
+    ],
+    "answer": 0,
+    "title": "U dívek kolem 16. roku, u chlapců asi v 18 letech",
+    "paragraphs": [
+      "Zkostnatěním růstových chrupavek ustává růst kosti do délky, u dívek kolem 16 a u chlapců asi v 18 letech."
+    ],
+    "memory": "Dívky 16, chlapci 18."
+  },
+  {
+    "id": 38,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava kosterní",
+    "bookRef": "Machová · Soustava kosterní · str. 36",
+    "sourcePages": "36",
+    "sourceItem": "str. 36",
+    "question": "Podle čeho se určuje kostní věk dítěte?",
+    "options": [
+      "Podle délky stehenní kosti",
+      "Podle počtu a velikosti osifikačních jader zápěstních kostí",
+      "Podle počtu zubů",
+      "Podle tloušťky okostice"
+    ],
+    "answer": 1,
+    "title": "Podle počtu a velikosti osifikačních jader zápěstních kostí",
+    "paragraphs": [
+      "Osifikační jádra vznikají v určitém sledu. Sledováním jader zápěstních kostí lze určit kostní věk a posoudit, zda růst neprobíhá opožděně."
+    ],
+    "memory": "Kostní věk se čte z rentgenu zápěstí."
+  },
+  {
+    "id": 39,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava kosterní",
+    "bookRef": "Machová · Soustava kosterní · str. 37",
+    "sourcePages": "37",
+    "sourceItem": "str. 37",
+    "question": "Co je podle učebnice hlavním zdrojem výživy kloubních chrupavek?",
+    "options": [
+      "Krev z cév v chrupavce",
+      "Kostní dřeň",
+      "Kloubní maz",
+      "Okostice"
+    ],
+    "answer": 2,
+    "title": "Kloubní maz",
+    "paragraphs": [
+      "Vnitřní vrstva kloubního pouzdra tvoří maz, který zmírňuje tření, zvyšuje přilnavost a je hlavním zdrojem výživy kloubní chrupavky."
+    ],
+    "memory": "Chrupavka se živí mazem."
+  },
+  {
+    "id": 40,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Páteř",
+    "bookRef": "Machová · Páteř · str. 38",
+    "sourcePages": "38",
+    "sourceItem": "str. 38",
+    "question": "Jak se nazývá sedmý krční obratel s dlouhým nerozděleným trnovým výběžkem?",
+    "options": [
+      "Promontorium",
+      "Atlas",
+      "Axis",
+      "Vertebra prominens"
+    ],
+    "answer": 3,
+    "title": "Vertebra prominens",
+    "paragraphs": [
+      "Sedmý krční obratel má silný, dlouhý trn, dobře viditelný při předklonu hlavy. Nazývá se vertebra prominens."
+    ],
+    "memory": "Prominens = vyčnívající."
+  },
+  {
+    "id": 41,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Páteř",
+    "bookRef": "Machová · Páteř · str. 38",
+    "sourcePages": "38",
+    "sourceItem": "str. 38",
+    "question": "Jak se nazývá výrazná hrana na přechodu posledního bederního obratle v kost křížovou?",
+    "options": [
+      "Předhoří (promontorium)",
+      "Vertebra prominens",
+      "Turecké sedlo",
+      "Zub čepovce"
+    ],
+    "answer": 0,
+    "title": "Předhoří (promontorium)",
+    "paragraphs": [
+      "Tělo posledního bederního obratle tvoří na přechodu ke kosti křížové hranu zvanou předhoří."
+    ],
+    "memory": "Předhoří vyčnívá do pánve."
+  },
+  {
+    "id": 42,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Páteř",
+    "bookRef": "Machová · Páteř · str. 39",
+    "sourcePages": "39",
+    "sourceItem": "str. 39",
+    "question": "Jak se liší kost křížová ženy od kosti křížové muže?",
+    "options": [
+      "Je delší a užší",
+      "Je kratší a širší",
+      "Má více obratlů",
+      "Nemá kanál křížový"
+    ],
+    "answer": 1,
+    "title": "Je kratší a širší",
+    "paragraphs": [
+      "Kost křížová má klínovitý tvar, u žen je kratší a širší než u mužů."
+    ],
+    "memory": "Ženská pánev je širší."
+  },
+  {
+    "id": 43,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Páteř",
+    "bookRef": "Machová · Páteř · str. 39",
+    "sourcePages": "39",
+    "sourceItem": "str. 39",
+    "question": "Které oddíly páteře jsou nejpohyblivější?",
+    "options": [
+      "Hrudní a křížový",
+      "Křížový a kostrční",
+      "Krční a bederní",
+      "Pouze hrudní"
+    ],
+    "answer": 2,
+    "title": "Krční a bederní",
+    "paragraphs": [
+      "Páteř je pevná a pružná zároveň, nejpohyblivější je v krčním a bederním oddílu."
+    ],
+    "memory": "Krk a bedra se nejvíc hýbou."
+  },
+  {
+    "id": 44,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Hrudník",
+    "bookRef": "Machová · Hrudník · str. 39",
+    "sourcePages": "39",
+    "sourceItem": "str. 39",
+    "question": "Která žebra jsou podle učebnice nejdelší?",
+    "options": [
+      "První",
+      "Jedenácté a dvanácté",
+      "Druhé a třetí",
+      "Sedmé a osmé"
+    ],
+    "answer": 3,
+    "title": "Sedmé a osmé",
+    "paragraphs": [
+      "Žebra nejsou stejně dlouhá: první pár je nejkratší, sedmý a osmý nejdelší."
+    ],
+    "memory": "Nejdelší uprostřed hrudníku."
+  },
+  {
+    "id": 45,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Hrudník",
+    "bookRef": "Machová · Hrudník · str. 39",
+    "sourcePages": "39",
+    "sourceItem": "str. 39",
+    "question": "Čím se liší hrudník novorozence od hrudníku dospělého?",
+    "options": [
+      "Ještě není zpředu a zezadu oploštěn",
+      "Má o dva páry žeber více",
+      "Nemá kost hrudní",
+      "Je oploštěn více než u dospělého"
+    ],
+    "answer": 0,
+    "title": "Ještě není zpředu a zezadu oploštěn",
+    "paragraphs": [
+      "Oploštění hrudníku se vyvíjí postupně se vzpřímeným držením těla. Novorozenec a malé dítě ho ještě nemají."
+    ],
+    "memory": "Kulatý hrudník miminka."
+  },
+  {
+    "id": 46,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 40",
+    "sourcePages": "40",
+    "sourceItem": "str. 40",
+    "question": "Které útvary vznikají v zárodečném vývoji ze základů žaberních oblouků?",
+    "options": [
+      "Kosti lebeční klenby",
+      "Sluchové kůstky, jazylka a štítná chrupavka",
+      "Obratle a žebra",
+      "Kost čelní a temenní"
+    ],
+    "answer": 1,
+    "title": "Sluchové kůstky, jazylka a štítná chrupavka",
+    "paragraphs": [
+      "Obličejová část lebky má složitý vývoj. Ze základů žaberních oblouků vznikají sluchové kůstky, jazylka a štítná chrupavka."
+    ],
+    "memory": "Žábry vodních předků → kůstky ucha a hrtan."
+  },
+  {
+    "id": 47,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 41",
+    "sourcePages": "41",
+    "sourceItem": "str. 41",
+    "question": "Proč je kost skalní nejtvrdší kostí lidského těla?",
+    "options": [
+      "Obsahuje nejvíce osseinu",
+      "Je tvořena chrupavkou",
+      "Nemá houbovitou kost (spongiózu)",
+      "Je dutá a vyplněná vzduchem"
+    ],
+    "answer": 2,
+    "title": "Nemá houbovitou kost (spongiózu)",
+    "paragraphs": [
+      "Kost skalní nemá spongiózu, a je proto nejtvrdší. Obsahuje dutinky pro sluchově rovnovážné ústrojí."
+    ],
+    "memory": "Skála = tvrdá, bez houby."
+  },
+  {
+    "id": 48,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 41",
+    "sourcePages": "41",
+    "sourceItem": "str. 41",
+    "question": "Proč se může hnisání při zánětu středního ucha rozšířit do bradavkového výběžku?",
+    "options": [
+      "Je spojen s dutinou nosní",
+      "Neobsahuje kostní tkáň",
+      "Prochází jím zrakový nerv",
+      "Jeho dutinky souvisejí se středoušní dutinou"
+    ],
+    "answer": 3,
+    "title": "Jeho dutinky souvisejí se středoušní dutinou",
+    "paragraphs": [
+      "Bradavkový výběžek je uvnitř vyplněn dutinkami, které souvisejí se středoušní dutinou, proto se tam zánět může šířit."
+    ],
+    "memory": "Mastoiditida = zánět za uchem."
+  },
+  {
+    "id": 49,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 41",
+    "sourcePages": "41",
+    "sourceItem": "str. 41",
+    "question": "Co je metopismus?",
+    "options": [
+      "Zachování švu mezi oběma polovinami kosti čelní v dospělosti",
+      "Srůst nosiče s kostí týlní",
+      "Chybění bradavkového výběžku",
+      "Zdvojení kosti temenní"
+    ],
+    "answer": 0,
+    "title": "Zachování švu mezi oběma polovinami kosti čelní v dospělosti",
+    "paragraphs": [
+      "Šev uprostřed čelní kosti obvykle vymizí do dvou let. Asi u 5–8 % dospělých zůstává zachován, což se nazývá metopismus."
+    ],
+    "memory": "Metopon = čelo."
+  },
+  {
+    "id": 50,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 41",
+    "sourcePages": "41",
+    "sourceItem": "str. 41",
+    "question": "Na který výběžek kosti spánkové je tenkým vazem zavěšena jazylka?",
+    "options": [
+      "Bradavkový výběžek",
+      "Bodcovitý výběžek",
+      "Jařmový výběžek",
+      "Mečovitý výběžek"
+    ],
+    "answer": 1,
+    "title": "Bodcovitý výběžek",
+    "paragraphs": [
+      "Od spodiny kosti spánkové míří tenký bodcovitý výběžek, na němž visí jazylka. Na bradavkový výběžek se upíná zdvihač hlavy."
+    ],
+    "memory": "Jazylka visí na bodci."
+  }
+]

@@ -70,3 +70,26 @@ def build_muni_exam(rows, start, counts, out, n=50):
     for q in bank: assert len(set(q['options']))==4 and '|' not in q['question']
     assert len({q['question'] for q in bank})==n
     Path(__file__).with_name(out).write_text(json.dumps(bank,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+
+# Biologie člověka pro učitele (J. Machová, from machova 1 on): own single-answer questions based on the
+# exposition of the book. Row format:
+# section key|chapter|printed page|prompt|correct|distractor|distractor|distractor|explanation|memory aid
+# The correct answer is rotated to position (id-1) % 4, as in the earlier batches.
+def build_book(rows, start, out, n=50):
+    from machova_integration import SECTIONS
+    names=dict(SECTIONS)
+    bank=[]
+    for i,line in enumerate(rows.strip().splitlines(),start):
+        parts=line.split('|')
+        assert len(parts)==10,(i,line[:60])
+        section,chapter,page,prompt,correct,d1,d2,d3,explanation,memory=[p.strip() for p in parts]
+        assert section in names,(i,section)
+        options=[correct,d1,d2,d3]
+        answer=(i-1)%4
+        options.insert(answer,options.pop(0))
+        ref=f'Machová · {chapter} · str. {page}'
+        bank.append(dict(id=i,section=section,subject=names[section],category=names[section]+' · '+chapter,bookRef=ref,sourcePages=page,sourceItem='str. '+page,question=prompt,options=options,answer=answer,title=correct,paragraphs=[explanation],memory=memory))
+    assert len(bank)==n and bank[-1]['id']==start+n-1,(len(bank),n)
+    for q in bank: assert len(set(q['options']))==4 and q['options'][q['answer']]==q['title'] and q['paragraphs'][0] and q['memory']
+    assert len({q['question'] for q in bank})==n
+    Path(__file__).with_name(out).write_text(json.dumps(bank,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

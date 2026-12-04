@@ -25,6 +25,7 @@ function app(source,storage=new Map(),blocked=false){
  return {run:code=>vm.runInContext(code,context),storage,ids,read:code=>JSON.parse(JSON.stringify(vm.runInContext(code,context))),confirmMessage:()=>confirmMessage};
 }
 const originalQuestions=vm.runInNewContext(script(old).split('const $ =')[0]+';JSON.stringify(QUESTIONS)');
+const SUBJECTS_OLD="(()=>{const b=backupProgress().subjects;const m=b.machova;if(m&&activeSubject!=='machova'&&m.session===null&&!Object.keys(m.progress||{}).length)delete b.machova;return b;})()";
 let a=app(html);
 assert.equal(a.run('JSON.stringify(SOMATOLOGY_QUESTIONS)'),originalQuestions);
 assert.equal(a.run('SOMATOLOGY_QUESTIONS.length'),630);
@@ -289,9 +290,9 @@ const ukApp=app(html);
 assert.deepEqual(ukApp.read('UK_QUESTIONS'),ukBank);
 assert.equal(new Set(ukBank.map(q=>q.question)).size,ukBank.length);
 ukBank.forEach((q,i)=>{assert.equal(q.id,i+1);assert.equal(new Set(q.options).size,4);if(q.answers){assert.ok(Array.isArray(q.answers)&&q.answers.every(x=>x>=0&&x<4)&&new Set(q.answers).size===q.answers.length&&q.answers.join()===[...q.answers].sort().join());}else assert.equal(q.options[q.answer],q.title);assert.ok(q.subject&&q.sourceItem&&q.sourcePages&&q.bookRef&&q.paragraphs[0]&&q.memory);});
-assert.deepEqual(ukApp.read('subjectIds'),['somatologie','biologie','budejovice','muni','uk']);
+assert.deepEqual(ukApp.read('subjectIds'),['somatologie','biologie','budejovice','muni','uk','machova']);
 assert.equal(ukApp.run("SUBJECTS.uk.key"),'uk-learning-v2');
-assert.equal(new Set(ukApp.read('Object.values(SUBJECTS).map(s=>s.key)')).size,5);
+assert.equal(new Set(ukApp.read('Object.values(SUBJECTS).map(s=>s.key)')).size,6);
 const ukTopicData=ukApp.read('UK_TOPICS');
 assert.deepEqual(Object.values(ukTopicData).map(t=>t.ids.length),['Fyzika','Chemie','Biologie'].map(n=>ukBank.filter(q=>q.subject===n).length));
 const pickUk=(a,key)=>{const picker=a.ids.get('ukSection');picker.value=key;picker.events.change();};
@@ -358,12 +359,12 @@ const uk50Backup=uk50.read('backupProgress()');
 const ukUpgraded100=app(html,uk50.storage);
 assert.equal(ukUpgraded100.run('activeSubject'),'uk');
 assert.equal(ukUpgraded100.run('BANK_SIZE'),ukBank.length);
-assert.deepEqual(ukUpgraded100.read('backupProgress().subjects'),uk50Backup.subjects);
+assert.deepEqual(ukUpgraded100.read(SUBJECTS_OLD),uk50Backup.subjects);
 pickUk(ukUpgraded100,'chemistry');
 assert.deepEqual(ukUpgraded100.read('data.session'),uk50Backup.subjects.uk.sections.chemistry);
 const uk50Restored=app(html);
 assert.ok(uk50Restored.run(`restoreProgress(${JSON.stringify(uk50Backup)})`));
-assert.deepEqual(app(html,uk50Restored.storage).read('backupProgress().subjects'),uk50Backup.subjects);
+assert.deepEqual(app(html,uk50Restored.storage).read(SUBJECTS_OLD),uk50Backup.subjects);
 result.ukUpgradeFrom50=true;
 // Upgrade from v2.46.0 (100 UK and 100 LF MU questions): IDs and option order of the first 100 stay, progress, tips and section rounds survive.
 const v246=app(historical('outputs/studijni-kvizy-v2.46.0/index.html','2.46.0'));
@@ -379,7 +380,7 @@ const v246Backup=v246.read('backupProgress()');
 const up246=app(html,v246.storage);
 assert.equal(up246.run('activeSubject'),'muni');
 assert.equal(up246.run('BANK_SIZE'),muniBank.length);
-assert.deepEqual(up246.read('backupProgress().subjects'),v246Backup.subjects);
+assert.deepEqual(up246.read(SUBJECTS_OLD),v246Backup.subjects);
 for(const [id,pick] of [['uk',pickUk],['muni',pickMuni]]){
  up246.run(`switchSubject('${id}')`);pick(up246,'biology');
  assert.deepEqual(up246.read('data.session'),v246Backup.subjects[id].sections.biology);
@@ -388,7 +389,7 @@ for(const [id,pick] of [['uk',pickUk],['muni',pickMuni]]){
 }
 const restored246=app(html);
 assert.ok(restored246.run(`restoreProgress(${JSON.stringify(v246Backup)})`));
-assert.deepEqual(app(html,restored246.storage).read('backupProgress().subjects'),v246Backup.subjects);
+assert.deepEqual(app(html,restored246.storage).read(SUBJECTS_OLD),v246Backup.subjects);
 result.upgradeFrom246=true;
 
 // Answer formats (v2.74.0): LF MU has a fifth option E "none is correct", 2. LF UK lets the student pick
@@ -402,7 +403,7 @@ for(const [id,pick] of [['uk',pickUk],['muni',pickMuni]]){
 }
 const v273Backup=v273.read('backupProgress()');
 const up273=app(html,v273.storage);
-assert.deepEqual(up273.read('backupProgress().subjects'),v273Backup.subjects);
+assert.deepEqual(up273.read(SUBJECTS_OLD),v273Backup.subjects);
 for(const [id,pick] of [['uk',pickUk],['muni',pickMuni]]){
  up273.run(`switchSubject('${id}')`);
  const s=v273Backup.subjects[id].session;
@@ -412,7 +413,7 @@ for(const [id,pick] of [['uk',pickUk],['muni',pickMuni]]){
 }
 const restored273=app(html);
 assert.ok(restored273.run(`restoreProgress(${JSON.stringify(v273Backup)})`));
-assert.deepEqual(app(html,restored273.storage).read('backupProgress().subjects'),v273Backup.subjects);
+assert.deepEqual(app(html,restored273.storage).read(SUBJECTS_OLD),v273Backup.subjects);
 // LF MU: five options, E means none is correct; choosing E on a question with a correct A-D is a valid wrong answer.
 const fmt=app(html);
 fmt.run("switchSubject('muni');start('all')");
@@ -465,6 +466,81 @@ fmt.run("nextQuestion()");
 assert.equal(fmt.read('data.session.attempts[3]').selected,16);assert.equal(fmt.read('data.session.attempts[3]').good,true);
 assert.equal(fmt.run('correctLetters(byId.get(data.session.currentId))'),'žádná z možností');
 result.answerFormatsAndUpgradeFrom273=true;
+
+// Biologie člověka pro učitele (Machová): sixth subject with its own key, chapter sections and backup;
+// v2.93.0 progress, tips, open section rounds and old backups stay intact, the new subject starts empty.
+const machBank=fs.readdirSync('work').filter(f=>/^machova-\d{3}-\d{3}\.json$/.test(f)).sort((a,b)=>parseInt(a.slice(8))-parseInt(b.slice(8))).flatMap(f=>JSON.parse(fs.readFileSync('work/'+f,'utf8')));
+const mach=app(html);
+assert.deepEqual(mach.read('MACHOVA_QUESTIONS'),machBank);
+assert.ok(machBank.length>=50);
+assert.equal(new Set(machBank.map(q=>q.question)).size,machBank.length);
+machBank.forEach((q,i)=>{assert.equal(q.id,i+1);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.ok(q.answer>=0&&q.answer<4);assert.equal(q.options[q.answer],q.title);assert.equal(q.answer,i%4);assert.ok(q.section&&q.sourcePages&&q.bookRef.startsWith('Machová · ')&&q.paragraphs[0]&&q.memory);assert.ok(!q.answers);});
+assert.equal(mach.run("SUBJECTS.machova.key"),'machova-learning-v2');
+const machTopics=mach.read('MACHOVA_TOPICS');
+assert.deepEqual(Object.values(machTopics).flatMap(t=>t.ids).sort((a,b)=>a-b),machBank.map(q=>q.id));
+const machKeys=Object.keys(machTopics);
+assert.ok(machKeys.length>=2);
+const pickMach=(a,key)=>{const picker=a.ids.get('machovaSection');picker.value=key;picker.events.change();};
+mach.run("switchSubject('machova');start('all');choose((byId.get(data.session.currentId).answer+1)%4);nextQuestion();$('guess').checked=true;choose(byId.get(data.session.currentId).answer);nextQuestion()");
+assert.equal(mach.run('BANK_SIZE'),machBank.length);
+assert.equal(mach.run("$('answers').children.length"),4);
+const machAll=mach.read('data.session');
+for(const [key,topic] of Object.entries(machTopics)){
+ pickMach(mach,key);mach.run("start('all')");
+ assert.deepEqual(mach.read('[data.session.currentId,...data.session.queue]').sort((a,b)=>a-b),topic.ids);
+ mach.run('choose(byId.get(data.session.currentId).answer);nextQuestion()');
+}
+const lastKey=machKeys.at(-1);
+assert.equal(mach.storage.get('machova-section'),lastKey);
+const machBackup=mach.read('backupProgress()');
+assert.equal(machBackup.machovaSection,lastKey);
+assert.equal(machBackup.subjects.machova.session.attempts.filter(a=>a.good===false).length,1);
+assert.equal(machBackup.subjects.machova.session.attempts.filter(a=>a.guessed).length,1);
+assert.deepEqual(Object.keys(machBackup.subjects.machova.sections).sort(),[...machKeys].sort());
+const machReload=app(html,mach.storage);
+assert.equal(machReload.run('activeSubject'),'machova');
+assert.equal(machReload.run('machovaSection'),lastKey);
+assert.deepEqual(machReload.read('backupProgress().subjects'),machBackup.subjects);
+pickMach(machReload,'all');
+assert.deepEqual(machReload.read('data.session'),machAll);
+const machRestored=app(html);
+assert.ok(machRestored.run(`restoreProgress(${JSON.stringify(machBackup)})`));
+assert.deepEqual(app(html,machRestored.storage).read('backupProgress().subjects'),machBackup.subjects);
+assert.equal(machRestored.storage.get('machova-section'),lastKey);
+assert.ok(!machRestored.run(`validBackup(${JSON.stringify({...machBackup,machovaSection:'neexistuje'})})`));
+const machOthers=['somatologie-learning-v2','biologie-learning-v2','budejovice-learning-v2','muni-learning-v2','uk-learning-v2'];
+const machOtherBefore=machOthers.map(k=>machReload.storage.get(k));
+machReload.run("$('reset').events.click()");
+assert.deepEqual(machOthers.map(k=>machReload.storage.get(k)),machOtherBefore);
+assert.equal(machReload.read('data.session'),null);
+// Upgrade from v2.93.0 (five subjects): real stored state with errors, tips and open section rounds.
+const v293=app(historical('outputs/studijni-kvizy-v2.93.0/index.html','2.93.0'));
+assert.throws(()=>v293.run('MACHOVA_QUESTIONS'));
+v293.run("switchSubject('somatologie');start('all');choose(0);nextQuestion();$('guess').checked=true;choose(1);nextQuestion();switchSubject('budejovice');start('all');choose((byId.get(data.session.currentId).answer+1)%4);nextQuestion()");
+for(const [id,pick] of [['uk',pickUk],['muni',pickMuni]]){
+ v293.run(`switchSubject('${id}');start('all');choose((byId.get(data.session.currentId).answer+1)%4);nextQuestion();$('guess').checked=true;choose((q=>Array.isArray(q.answers)?16+maskOf(q.answers):q.answer)(byId.get(data.session.currentId)));nextQuestion()`);
+ pick(v293,'chemistry');
+ v293.run("start('all');choose((byId.get(data.session.currentId).answer+1)%4)");
+}
+const v293Backup=v293.read('backupProgress()');
+assert.equal(v293Backup.subjects.machova,undefined);
+const v293Before=new Map(v293.storage);
+const up293=app(html,v293.storage);
+assert.equal(up293.run('activeSubject'),'muni');
+assert.equal(up293.run('muniSection'),'chemistry');
+const up293Backup=up293.read('backupProgress()');
+for(const id of ['somatologie','biologie','budejovice','muni','uk'])assert.deepEqual(up293Backup.subjects[id],v293Backup.subjects[id],id);
+assert.equal(up293Backup.subjects.machova.session,null);assert.deepEqual(up293Backup.subjects.machova.progress,{});
+for(const [key,value] of v293Before)assert.equal(up293.storage.get(key),value,key);
+up293.run("switchSubject('machova')");
+assert.equal(up293.read('data.session'),null);
+up293.run("switchSubject('uk')");pickUk(up293,'chemistry');
+assert.deepEqual(up293.read('data.session'),v293Backup.subjects.uk.sections.chemistry);
+const old293=app(html);
+assert.ok(old293.run(`restoreProgress(${JSON.stringify(v293Backup)})`));
+const old293Restored=app(html,old293.storage).read('backupProgress()');
+for(const id of ['somatologie','biologie','budejovice','muni','uk'])assert.deepEqual(old293Restored.subjects[id],v293Backup.subjects[id],id);
+result.machovaQuestions=machBank.length;result.machovaSectionsBackupAndUpgradeFrom293=true;
 
 fs.mkdirSync('tmp',{recursive:true});
 fs.writeFileSync('tmp/check-results.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));

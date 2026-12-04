@@ -80,5 +80,12 @@
     "sha256": "4dfdb0565ad9f370e0ec95b7ff502d1745b39d26d80412373058ced877628b09",
     "usedForCurrentQuiz": true,
     "note": "Blanický, Pelouch, 2. LF UK, 7. vyd. 2019; otázky nečíslované, správné odpovědi vyznačené tučným písmenem."
+  },
+  {
+    "path": "Biologie-c-love-ka-pro-uc-itele-Jitka-Machova.pdf",
+    "bytes": 42078916,
+    "sha256": "386fa324e69c38c558c545ef7abd9d079178e3973840df1d8244c49b1cf72060",
+    "usedForCurrentQuiz": true,
+    "note": "Machová, Biologie člověka pro učitele, Karolinum; sken 234 stran PDF (tištěné str. 18–256) bez textové vrstvy, dodán do zdrojů projektu 4. 12. 2026; text čten přes OCR (tesseract, čeština)."
   }
 ]
