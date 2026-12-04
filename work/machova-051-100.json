@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 51,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 42",
+    "sourcePages": "42",
+    "sourceItem": "str. 42",
+    "question": "Kterým švem je šupina kosti čelní spojena s oběma kostmi temenními?",
+    "options": [
+      "Švem šípovým",
+      "Švem lambdovým",
+      "Švem věncovým",
+      "Švem metopickým"
+    ],
+    "answer": 2,
+    "title": "Švem věncovým",
+    "paragraphs": [
+      "Kost čelní se s kostmi temenními spojuje švem věncovým, kosti temenní mezi sebou švem šípovým a s kostí týlní švem lambdovým."
+    ],
+    "memory": "Věnec se nosí na čele."
+  },
+  {
+    "id": 52,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 42",
+    "sourcePages": "42",
+    "sourceItem": "str. 42",
+    "question": "Co lze podle učebnice určit z postupující obliterace lebečních švů?",
+    "options": [
+      "Pohlaví novorozence",
+      "Kapacitu lebky",
+      "Krevní skupinu",
+      "Věk člověka podle nálezu lebky"
+    ],
+    "answer": 3,
+    "title": "Věk člověka podle nálezu lebky",
+    "paragraphs": [
+      "Švy kostí temenních v dospělosti postupně zanikají (obliterují). Podle stupně obliterace se odhaduje věk člověka z nálezu lebky."
+    ],
+    "memory": "Čím starší, tím víc zarostlé švy."
+  },
+  {
+    "id": 53,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 42",
+    "sourcePages": "42",
+    "sourceItem": "str. 42",
+    "question": "Který útvar horní čelisti se podle učebnice vyskytuje pouze u sapientního člověka?",
+    "options": [
+      "Krátký nosní trn",
+      "Dásňový výběžek",
+      "Patrový výběžek",
+      "Dutina horní čelisti"
+    ],
+    "answer": 0,
+    "title": "Krátký nosní trn",
+    "paragraphs": [
+      "Na bázi kostěného nosního otvoru vyčnívá krátký nosní trn, který se vyskytuje jen u sapientního člověka."
+    ],
+    "memory": "Trn nosu = znak Homo sapiens."
+  },
+  {
+    "id": 54,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 42",
+    "sourcePages": "42",
+    "sourceItem": "str. 42",
+    "question": "Jaká vrozená vada vzniká, když nesrostou švy oddělující mezičelist od patrových výběžků horní čelisti?",
+    "options": [
+      "Metopismus",
+      "Rozštěp čelisti a patra",
+      "Předčasné uzavření lupínků",
+      "Rozštěp páteře"
+    ],
+    "answer": 1,
+    "title": "Rozštěp čelisti a patra",
+    "paragraphs": [
+      "Mezičelist leží mezi zevním řezákem a špičákem a později srůstá s horní čelistí. Když se švy nespojí, vzniká rozštěp čelisti a patra, který novorozenci znemožňuje sání."
+    ],
+    "memory": "Nesrostlé patro = rozštěp."
+  },
+  {
+    "id": 55,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 43",
+    "sourcePages": "43",
+    "sourceItem": "str. 43",
+    "question": "Jak se mění úhel mezi tělem a větví dolní čelisti od narození do dospělosti podle učebnice?",
+    "options": [
+      "Zvětšuje se z 90° na 150°",
+      "Zůstává stále asi 90°",
+      "Zmenšuje se z asi 150° u novorozence na asi 120° u dospělého",
+      "Zmenšuje se z 180° na 90°"
+    ],
+    "answer": 2,
+    "title": "Zmenšuje se z asi 150° u novorozence na asi 120° u dospělého",
+    "paragraphs": [
+      "Větve dolní čelisti vystupují z těla pod tupým úhlem, který je u novorozence asi 150° a u dospělého asi 120°."
+    ],
+    "memory": "Čelist se s věkem „zalamuje“ ostřeji."
+  },
+  {
+    "id": 56,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 43",
+    "sourcePages": "43",
+    "sourceItem": "str. 43",
+    "question": "Který útvar dolní čelisti je podle učebnice významným znakem sapientního člověka?",
+    "options": [
+      "Dásňový výběžek",
+      "Kloubní výběžek",
+      "Svalový výběžek",
+      "Bradový výběžek"
+    ],
+    "answer": 3,
+    "title": "Bradový výběžek",
+    "paragraphs": [
+      "Bradový výběžek způsobuje, že bradový okraj dolní čelisti vyčnívá vpřed. Pravděpodobně vznikl působením svalů, které se uplatňují při mluvení."
+    ],
+    "memory": "Brada = znak člověka moudrého."
+  },
+  {
+    "id": 57,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 43",
+    "sourcePages": "43",
+    "sourceItem": "str. 43",
+    "question": "Jaká je podle učebnice průměrná kapacita lebky dospělého muže a ženy?",
+    "options": [
+      "Muž asi 1450 cm³, žena asi 1300 cm³",
+      "Muž asi 1000 cm³, žena asi 900 cm³",
+      "Muž asi 2000 cm³, žena asi 1800 cm³",
+      "U obou pohlaví shodně asi 1600 cm³"
+    ],
+    "answer": 0,
+    "title": "Muž asi 1450 cm³, žena asi 1300 cm³",
+    "paragraphs": [
+      "Kapacita lebky souvisí s velikostí mozku. U dospělého muže je průměrně 1450 cm³, u ženy 1300 cm³."
+    ],
+    "memory": "1450 a 1300."
+  },
+  {
+    "id": 58,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 43",
+    "sourcePages": "43",
+    "sourceItem": "str. 43",
+    "question": "Jak se podle učebnice změnila poloha týlního otvoru vlivem vzpřímené chůze?",
+    "options": [
+      "Posunul se dozadu na šupinu kosti týlní",
+      "Posunul se na spodinu lebeční a směrem dolů",
+      "Zmenšil se a uzavřel",
+      "Přesunul se do kosti temenní"
+    ],
+    "answer": 1,
+    "title": "Posunul se na spodinu lebeční a směrem dolů",
+    "paragraphs": [
+      "Vzpřímená chůze změnila statiku lebky, týlní otvor se posunul na spodinu lebeční a směrem dolů."
+    ],
+    "memory": "Vzpřímený člověk má lebku nasazenou shora."
+  },
+  {
+    "id": 59,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 43",
+    "sourcePages": "43",
+    "sourceItem": "str. 43",
+    "question": "Proč má novorozenec relativně malou obličejovou část lebky?",
+    "options": [
+      "Má nadměrně velké očnice",
+      "Jeho kosti obličeje nejsou vůbec osifikované",
+      "Nemá vytvořené dásňové výběžky čelistí, zuby ani vedlejší dutiny nosní",
+      "Má zvětšenou dolní čelist"
+    ],
+    "answer": 2,
+    "title": "Nemá vytvořené dásňové výběžky čelistí, zuby ani vedlejší dutiny nosní",
+    "paragraphs": [
+      "Obličejová část novorozence je malá, hlavně nízká, protože chybějí dásňové výběžky, zuby a vedlejší nosní dutiny."
+    ],
+    "memory": "Bez zubů a dutin je obličej nízký."
+  },
+  {
+    "id": 60,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 44",
+    "sourcePages": "44",
+    "sourceItem": "str. 44",
+    "question": "Jaký obvod hlavy má podle učebnice donošený novorozenec?",
+    "options": [
+      "Asi 24 cm",
+      "Asi 46 cm",
+      "Asi 55 cm",
+      "Asi 34 cm"
+    ],
+    "answer": 3,
+    "title": "Asi 34 cm",
+    "paragraphs": [
+      "Obvod hlavy donošeného dítěte měří 34 cm, v jednom roce asi 46 cm, ve třech letech 49 cm a v dospělosti asi 55 cm."
+    ],
+    "memory": "34 při porodu, 46 v roce."
+  },
+  {
+    "id": 61,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 44",
+    "sourcePages": "44",
+    "sourceItem": "str. 44",
+    "question": "Kdy podle učebnice mizí velký (čelní) lupínek?",
+    "options": [
+      "Asi v 18. měsíci",
+      "Záhy po narození",
+      "Ve třech letech",
+      "V pubertě"
+    ],
+    "answer": 0,
+    "title": "Asi v 18. měsíci",
+    "paragraphs": [
+      "Malý lupínek zaniká záhy po narození. Velký lupínek umožňuje růst mozkové části, zmenšuje se a mizí asi v 18. měsíci."
+    ],
+    "memory": "Velký lupínek do roku a půl."
+  },
+  {
+    "id": 62,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra hlavy",
+    "bookRef": "Machová · Kostra hlavy · str. 44",
+    "sourcePages": "44",
+    "sourceItem": "str. 44",
+    "question": "Proč se kosti klenby lební novorozence mohou při porodu přes sebe posunout?",
+    "options": [
+      "Klenba lební je z chrupavky",
+      "Mezi nimi ještě nejsou švy, ale tenké vazivové pásky",
+      "Kosti klenby ještě nejsou založené",
+      "Novorozenec nemá kost týlní"
+    ],
+    "answer": 1,
+    "title": "Mezi nimi ještě nejsou švy, ale tenké vazivové pásky",
+    "paragraphs": [
+      "Mezi kostmi klenby novorozence zůstávají vazivové pásky. Kosti se mohou posunout přes sebe a hlavička se přizpůsobí porodním cestám."
+    ],
+    "memory": "Měkká hlavička projde porodem."
+  },
+  {
+    "id": 63,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 45",
+    "sourcePages": "45",
+    "sourceItem": "str. 45",
+    "question": "Kterým kloubem je pletenec horní končetiny připojen k trupu?",
+    "options": [
+      "Ramenním kloubem",
+      "Kloubem mezi lopatkou a žebry",
+      "Jediným poměrně slabým kloubem mezi rukojetí kosti hrudní a klíční kostí",
+      "Pevným srůstem lopatky s páteří"
+    ],
+    "answer": 2,
+    "title": "Jediným poměrně slabým kloubem mezi rukojetí kosti hrudní a klíční kostí",
+    "paragraphs": [
+      "Pletenec horní končetiny (klíční kost a lopatka) se k trupu připojuje jen kloubem mezi rukojetí hrudní kosti a klíční kostí, lopatka je držena hlavně svaly."
+    ],
+    "memory": "Rameno visí na klíční kosti a svalech."
+  },
+  {
+    "id": 64,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 45",
+    "sourcePages": "45",
+    "sourceItem": "str. 45",
+    "question": "Kdy začíná osifikovat klíční kost?",
+    "options": [
+      "Až po narození",
+      "V pubertě",
+      "V pátém měsíci nitroděložního života jako poslední",
+      "Jako první kost již ve druhém měsíci nitroděložního života"
+    ],
+    "answer": 3,
+    "title": "Jako první kost již ve druhém měsíci nitroděložního života",
+    "paragraphs": [
+      "Klíční kost je asi 12–16 cm dlouhá a začíná kostnatět jako první ze všech kostí, už ve druhém měsíci nitroděložního vývoje."
+    ],
+    "memory": "Klíček je první."
+  },
+  {
+    "id": 65,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 45",
+    "sourcePages": "45",
+    "sourceItem": "str. 45",
+    "question": "Čeho je pozůstatkem hákovitý výběžek lopatky?",
+    "options": [
+      "Krkavčí kosti, vyvinuté u jiných obratlovců mimo savce",
+      "Druhého pletence ramene",
+      "Zakrnělého žebra",
+      "Ocasního oddílu páteře"
+    ],
+    "answer": 0,
+    "title": "Krkavčí kosti, vyvinuté u jiných obratlovců mimo savce",
+    "paragraphs": [
+      "Hákovitý výběžek lopatky je pozůstatkem krkavčí kosti, která je vyvinutá u obratlovců mimo savce."
+    ],
+    "memory": "Coracoideus = krkavčí."
+  },
+  {
+    "id": 66,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 45",
+    "sourcePages": "45",
+    "sourceItem": "str. 45",
+    "question": "Pod který útvar se přikládá pásová míra při měření obvodu hrudníku?",
+    "options": [
+      "Pod nadpažek",
+      "Pod dolní úhel lopatky",
+      "Pod hřeben kyčelní",
+      "Pod mečovitý výběžek"
+    ],
+    "answer": 1,
+    "title": "Pod dolní úhel lopatky",
+    "paragraphs": [
+      "Dolní úhel lopatky je hmatný i viditelný a těsně pod něj se přikládá pásová míra při měření obvodu hrudníku."
+    ],
+    "memory": "Míra pod lopatky."
+  },
+  {
+    "id": 67,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 45",
+    "sourcePages": "45",
+    "sourceItem": "str. 45",
+    "question": "Proč se krček kosti pažní pod hrbolky nazývá chirurgický?",
+    "options": [
+      "Prochází jím hlavní tepna paže",
+      "Lékaři zde provádějí odběr kostní dřeně",
+      "V tomto místě nejčastěji dochází ke zlomeninám horní části kosti pažní",
+      "Upíná se na něj deltový sval"
+    ],
+    "answer": 2,
+    "title": "V tomto místě nejčastěji dochází ke zlomeninám horní části kosti pažní",
+    "paragraphs": [
+      "Pod anatomickým krčkem je užší chirurgický krček. Název vychází z toho, že se zde kost pažní nejčastěji láme."
+    ],
+    "memory": "Chirurg ho zná ze zlomenin."
+  },
+  {
+    "id": 68,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 46",
+    "sourcePages": "46",
+    "sourceItem": "str. 46",
+    "question": "Co se děje s kostmi předloktí při pronaci?",
+    "options": [
+      "Obě kosti leží rovnoběžně vedle sebe",
+      "Kost loketní se otáčí kolem kosti pažní",
+      "Kosti se od sebe oddálí a mezikostní blána se uvolní",
+      "Kost vřetenní se otáčí kolem kosti loketní a překříží se přes ni"
+    ],
+    "answer": 3,
+    "title": "Kost vřetenní se otáčí kolem kosti loketní a překříží se přes ni",
+    "paragraphs": [
+      "V supinaci (dlaně dopředu) leží kosti rovnoběžně. Při pronaci se kost vřetenní otáčí kolem loketní a překříží ji."
+    ],
+    "memory": "Pronace = kosti se kříží."
+  },
+  {
+    "id": 69,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 47",
+    "sourcePages": "47",
+    "sourceItem": "str. 47",
+    "question": "Co znemožňuje natažení lokte přes 180°?",
+    "options": [
+      "Loketní výběžek zapadající do jámy loketní na zadní straně kosti pažní",
+      "Mezikostní blána předloktí",
+      "Hlavice kosti vřetenní",
+      "Kloubní pouzdro ramenního kloubu"
+    ],
+    "answer": 0,
+    "title": "Loketní výběžek zapadající do jámy loketní na zadní straně kosti pažní",
+    "paragraphs": [
+      "Při natažení zapadá loketní výběžek do hluboké jámy loketní na kosti pažní a tím zabraňuje extenzi nad 180°."
+    ],
+    "memory": "Olecranon jako zarážka."
+  },
+  {
+    "id": 70,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 47",
+    "sourcePages": "47",
+    "sourceItem": "str. 47",
+    "question": "Který kloub umožňuje podle učebnice opozici palce?",
+    "options": [
+      "Kloub mezi kostí vřetenní a loďkovitou",
+      "Kloub mezi kostí trapézovou a záprstní kostí palce",
+      "Kloub mezi články palce",
+      "Kloub mezi kostí hrášovou a trojhrannou"
+    ],
+    "answer": 1,
+    "title": "Kloub mezi kostí trapézovou a záprstní kostí palce",
+    "paragraphs": [
+      "Kloub mezi kostí trapézovou a palcovým metakarpem umožňuje kromě přitažení a odtažení i postavení palce proti ostatním prstům."
+    ],
+    "memory": "Trapéz pro opozici palce."
+  },
+  {
+    "id": 71,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 47",
+    "sourcePages": "47",
+    "sourceItem": "str. 47",
+    "question": "Do kterého věku zůstávají kosti kyčelní, sedací a stydká odděleny chrupavkou?",
+    "options": [
+      "Do konce prvního roku života",
+      "Asi do 25. roku",
+      "Asi do 15.–16. roku",
+      "Po celý život"
+    ],
+    "answer": 2,
+    "title": "Asi do 15.–16. roku",
+    "paragraphs": [
+      "Tři kosti se stýkají v jamce kyčelního kloubu a jsou odděleny chrupavkou asi do 15.–16. roku, pak vzniká celistvá kost pánevní."
+    ],
+    "memory": "Pánev srůstá v patnácti až šestnácti."
+  },
+  {
+    "id": 72,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 48",
+    "sourcePages": "48",
+    "sourceItem": "str. 48",
+    "question": "Čím se liší pánev muže od pánve ženy podle učebnice?",
+    "options": [
+      "Mužská je širší a nižší s delší příčnou osou",
+      "Ženská je vyšší a užší než mužská",
+      "Pohlavní rozdíly se na pánvi neprojevují",
+      "Mužská je vyšší a užší a má delší předozadní osu, ženská je rozložitější s delší příčnou osou"
+    ],
+    "answer": 3,
+    "title": "Mužská je vyšší a užší a má delší předozadní osu, ženská je rozložitější s delší příčnou osou",
+    "paragraphs": [
+      "U mužů je pánev vyšší, užší a předozadní osa je delší než příčná. U žen je rozložitější, otevřenější a příčná osa je delší. Rozměry pánve jsou důležité v porodnictví."
+    ],
+    "memory": "Ženská pánev je široká pro porod."
+  },
+  {
+    "id": 73,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 48",
+    "sourcePages": "48",
+    "sourceItem": "str. 48",
+    "question": "Co tvoří hranici mezi velkou a malou pánví?",
+    "options": [
+      "Rovina proložená předhořím a horním okrajem spony stydké",
+      "Hřebeny kyčelní",
+      "Otvory ucpané",
+      "Sedací hrboly"
+    ],
+    "answer": 0,
+    "title": "Rovina proložená předhořím a horním okrajem spony stydké",
+    "paragraphs": [
+      "Velkou a malou pánev odděluje rovina proložená vzadu předhořím a vpředu horním okrajem spony stydké."
+    ],
+    "memory": "Od promontoria ke sponě."
+  },
+  {
+    "id": 74,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 48",
+    "sourcePages": "48",
+    "sourceItem": "str. 48",
+    "question": "Proč pohyby v kyčelním kloubu nejsou tak rozsáhlé jako v ramenním?",
+    "options": [
+      "Hlavice stehenní kosti je plochá",
+      "Kloubní jamka kyčelního kloubu je hluboká",
+      "Kyčelní kloub nemá kloubní pouzdro",
+      "Kyčelní kloub je kladkový"
+    ],
+    "answer": 1,
+    "title": "Kloubní jamka kyčelního kloubu je hluboká",
+    "paragraphs": [
+      "Kyčelní kloub tvoří hluboká jamka a kulovitá hlavice se silným pouzdrem a vazy. Hluboká jamka omezuje rozsah pohybů ve srovnání s mělkou jamkou ramene."
+    ],
+    "memory": "Hluboká jamka = stabilní, ale méně pohyblivý."
+  },
+  {
+    "id": 75,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 49",
+    "sourcePages": "49",
+    "sourceItem": "str. 49",
+    "question": "Pod jakým úhlem je krček připojen k tělu kosti stehenní?",
+    "options": [
+      "Asi 90°",
+      "Asi 150°",
+      "Asi 125°",
+      "Asi 180°"
+    ],
+    "answer": 2,
+    "title": "Asi 125°",
+    "paragraphs": [
+      "Hlavice kosti stehenní je krčkem připojena k tělu pod tupým úhlem asi 125°."
+    ],
+    "memory": "Krček stehenní 125°."
+  },
+  {
+    "id": 76,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 50",
+    "sourcePages": "50",
+    "sourceItem": "str. 50",
+    "question": "Proč je přední hrana kosti holenní snadno bolestivě zranitelná?",
+    "options": [
+      "Je to nejtenčí kost v těle",
+      "Je z chrupavky",
+      "Prochází jí hlavní nerv bérce",
+      "Není kryta svalovinou"
+    ],
+    "answer": 3,
+    "title": "Není kryta svalovinou",
+    "paragraphs": [
+      "Tělo kosti holenní je trojboké a jeho nejostřejší hrana směřuje dopředu bez krytí svalovinou."
+    ],
+    "memory": "Holeň bez svalu bolí."
+  },
+  {
+    "id": 77,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 50",
+    "sourcePages": "50",
+    "sourceItem": "str. 50",
+    "question": "Které útvary vytvářejí vidlici hlezenního kloubu?",
+    "options": [
+      "Zevní a vnitřní kotník",
+      "Kost patní a krychlová",
+      "Čéška a menisky",
+      "Hlavice kosti lýtkové a drsnatina holenní"
+    ],
+    "answer": 0,
+    "title": "Zevní a vnitřní kotník",
+    "paragraphs": [
+      "Vnitřní kotník kosti holenní a zevní kotník kosti lýtkové tvoří vidlici, do níž se vkládá kost hlezenní."
+    ],
+    "memory": "Kotníky jako vidlička."
+  },
+  {
+    "id": 78,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 51",
+    "sourcePages": "51",
+    "sourceItem": "str. 51",
+    "question": "Která kost je vrcholem klenby nohy?",
+    "options": [
+      "Kost patní",
+      "Kost hlezenní",
+      "Kost krychlová",
+      "První kost nártní"
+    ],
+    "answer": 1,
+    "title": "Kost hlezenní",
+    "paragraphs": [
+      "Kosti nohy tvoří pružný celek klenutý podélně i příčně. Vrcholem klenby je kost hlezenní."
+    ],
+    "memory": "Hlezno nahoře v oblouku."
+  },
+  {
+    "id": 79,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Kostra končetin",
+    "bookRef": "Machová · Kostra končetin · str. 51",
+    "sourcePages": "51",
+    "sourceItem": "str. 51",
+    "question": "Jak se nazývá otisk chodidla, podle něhož se posuzuje klenba nohy?",
+    "options": [
+      "Ergogram",
+      "Dermatogram",
+      "Plantogram",
+      "Kardiogram"
+    ],
+    "answer": 2,
+    "title": "Plantogram",
+    "paragraphs": [
+      "Klenba nohy podmiňuje charakteristický otisk nohy, plantogram."
+    ],
+    "memory": "Planta = chodidlo."
+  },
+  {
+    "id": 80,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 51",
+    "sourcePages": "51",
+    "sourceItem": "str. 51",
+    "question": "Jakým podílem se svaly podle učebnice podílejí na hmotnosti těla a kolik jich je?",
+    "options": [
+      "Asi 10 % hmotnosti, asi 100 svalů",
+      "Asi 60 % hmotnosti, asi 2000 svalů",
+      "Asi 20 % hmotnosti, asi 206 svalů",
+      "Asi 35 % hmotnosti, asi 600 svalů"
+    ],
+    "answer": 3,
+    "title": "Asi 35 % hmotnosti, asi 600 svalů",
+    "paragraphs": [
+      "Svaly tvoří asi 35 % hmotnosti těla a jsou nejobjemnější soustavou. Svalů je asi 600."
+    ],
+    "memory": "600 svalů, třetina váhy."
+  },
+  {
+    "id": 81,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 52",
+    "sourcePages": "52",
+    "sourceItem": "str. 52",
+    "question": "Jaké je podle učebnice chemické složení svalu?",
+    "options": [
+      "75 % vody, 24 % organických a 1 % anorganických látek",
+      "50 % vody, 45 % organických a 5 % anorganických látek",
+      "90 % vody, 9 % organických a 1 % anorganických látek",
+      "60 % vody, 20 % organických a 20 % anorganických látek"
+    ],
+    "answer": 0,
+    "title": "75 % vody, 24 % organických a 1 % anorganických látek",
+    "paragraphs": [
+      "Největší složkou svalu je voda (75 %), organické látky tvoří 24 % a anorganické 1 %."
+    ],
+    "memory": "Sval je ze tří čtvrtin voda."
+  },
+  {
+    "id": 82,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 52",
+    "sourcePages": "52",
+    "sourceItem": "str. 52",
+    "question": "Čím se podle učebnice myoglobin liší od hemoglobinu?",
+    "options": [
+      "Váže oxid uhličitý místo kyslíku",
+      "Má asi dvacetkrát větší schopnost vázat a uvolňovat kyslík a tvoří ve svalu zásobu kyslíku",
+      "Nachází se v krevní plazmě",
+      "Neobsahuje železo"
+    ],
+    "answer": 1,
+    "title": "Má asi dvacetkrát větší schopnost vázat a uvolňovat kyslík a tvoří ve svalu zásobu kyslíku",
+    "paragraphs": [
+      "Myoglobin má podobnou stavbu a funkci jako hemoglobin, ale podle učebnice dvacetkrát větší schopnost vázat kyslík. Vytváří zásobu kyslíku pro chvíle, kdy vázne jeho přívod krví."
+    ],
+    "memory": "Myoglobin = kyslíková spižírna svalu."
+  },
+  {
+    "id": 83,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 52",
+    "sourcePages": "52",
+    "sourceItem": "str. 52",
+    "question": "O kolik se může sval podle učebnice protáhnout, než se přetrhne?",
+    "options": [
+      "Asi o 5 % své klidové délky",
+      "Asi o 100 % své klidové délky",
+      "Asi o 40 % své klidové délky",
+      "Sval se protáhnout nedá"
+    ],
+    "answer": 2,
+    "title": "Asi o 40 % své klidové délky",
+    "paragraphs": [
+      "Sval je pružný a pevný. Při zatížení se protáhne asi o 40 % klidové délky, další natažení vede k přetržení."
+    ],
+    "memory": "Natáhne se o 40 %."
+  },
+  {
+    "id": 84,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 53",
+    "sourcePages": "53",
+    "sourceItem": "str. 53",
+    "question": "Ve kterých svalech jsou podle učebnice motorické jednotky nejmenší?",
+    "options": [
+      "V hýžďových svalech",
+      "Ve svalech zad",
+      "Ve stehenních svalech",
+      "V okohybných svalech"
+    ],
+    "answer": 3,
+    "title": "V okohybných svalech",
+    "paragraphs": [
+      "U přesných pohybů jsou jednotky malé, v okohybných svalech 8–12 vláken. V hýžďových svalech připadá asi 500 vláken na jedno nervové vlákno."
+    ],
+    "memory": "Oko jemně, hýždě hrubě."
+  },
+  {
+    "id": 85,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 54",
+    "sourcePages": "54",
+    "sourceItem": "str. 54",
+    "question": "Jak podle učebnice ovlivňují ionty dráždivost svalu?",
+    "options": [
+      "Zvýšená koncentrace vápníku zvyšuje dráždivost a vyvolá křeče, snížení sodíku dráždivost snižuje",
+      "Vápník dráždivost vždy snižuje",
+      "Draslík nemá na sval žádný vliv",
+      "Snížení sodíku vyvolá svalové křeče"
+    ],
+    "answer": 0,
+    "title": "Zvýšená koncentrace vápníku zvyšuje dráždivost a vyvolá křeče, snížení sodíku dráždivost snižuje",
+    "paragraphs": [
+      "Vznik akčních potenciálů v ploténce ovlivňují ionty: zvýšení vápníku zvýší dráždivost až ke křečím, snížení sodíku dráždivost snižuje."
+    ],
+    "memory": "Moc vápníku = křeče."
+  },
+  {
+    "id": 86,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 54",
+    "sourcePages": "54",
+    "sourceItem": "str. 54",
+    "question": "Jak se nazývá dlouhodobé zkrácení svalu s neschopností ochabnutí?",
+    "options": [
+      "Spasticita",
+      "Kontraktura",
+      "Paréza",
+      "Tremor"
+    ],
+    "answer": 1,
+    "title": "Kontraktura",
+    "paragraphs": [
+      "Kontraktura působí trvale chorobné držení končetin, například u dětské mozkové obrny. Po velké únavě se může objevit přechodně."
+    ],
+    "memory": "Kontraktura = sval zůstane stažený."
+  },
+  {
+    "id": 87,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 54",
+    "sourcePages": "54",
+    "sourceItem": "str. 54",
+    "question": "Co je klidové napětí svalů (svalový tonus)?",
+    "options": [
+      "Maximální síla svalu na začátku stahu",
+      "Úplné uvolnění svalu ve spánku",
+      "Trvalý slabý izometrický stah svalu v klidu, který zabezpečuje držení těla",
+      "Rychlý opakovaný stah při třesu"
+    ],
+    "answer": 2,
+    "title": "Trvalý slabý izometrický stah svalu v klidu, který zabezpečuje držení těla",
+    "paragraphs": [
+      "Každý sval je i v klidu mírně stažený. Tonus udržuje držení těla a spojení kostí v kloubech, nevyvolává únavu a není energeticky náročný."
+    ],
+    "memory": "Tonus = sval stále trochu ve střehu."
+  },
+  {
+    "id": 88,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 55",
+    "sourcePages": "55",
+    "sourceItem": "str. 55",
+    "question": "Jak se nazývá zvýšený svalový tonus vznikající například při poškození pyramidových drah?",
+    "options": [
+      "Hypotonie",
+      "Kontraktura",
+      "Dystrofie",
+      "Spasticita"
+    ],
+    "answer": 3,
+    "title": "Spasticita",
+    "paragraphs": [
+      "Spasticita je zvýšený tonus, pasivně napínaný sval klade stále větší odpor. Hypotonie (snížený tonus) vzniká například při poruchách mozečku."
+    ],
+    "memory": "Spastický = ztuhlý."
+  },
+  {
+    "id": 89,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 55",
+    "sourcePages": "55",
+    "sourceItem": "str. 55",
+    "question": "Kdy podle učebnice dosahuje svalová síla vrcholu?",
+    "options": [
+      "Mezi 25. a 30. rokem",
+      "V 15 letech",
+      "Mezi 40. a 50. rokem",
+      "Ihned po skončení puberty"
+    ],
+    "answer": 0,
+    "title": "Mezi 25. a 30. rokem",
+    "paragraphs": [
+      "Svalová síla se zvětšuje do 25 let, vrchol je mezi 25. a 30. rokem, pak postupně klesá. Ženy mají asi o 30–50 % menší sílu."
+    ],
+    "memory": "Síla vrcholí ve 25–30."
+  },
+  {
+    "id": 90,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 55",
+    "sourcePages": "55",
+    "sourceItem": "str. 55",
+    "question": "Jak se nazývá svalová práce, při níž sval povoluje proti odporu a zadržuje pohyb nebo pád tělesa?",
+    "options": [
+      "Pozitivní práce",
+      "Negativní práce",
+      "Statická práce",
+      "Izotonická práce"
+    ],
+    "answer": 1,
+    "title": "Negativní práce",
+    "paragraphs": [
+      "Pozitivní práce působí proti odporu, statická je výdrž a negativní práce znamená, že sval povoluje a brzdí pohyb."
+    ],
+    "memory": "Negativní = brzdění."
+  },
+  {
+    "id": 91,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 55",
+    "sourcePages": "55",
+    "sourceItem": "str. 55",
+    "question": "Jaký význam má podle učebnice svalová únava?",
+    "options": [
+      "Žádný, je jen následkem poškození svalu",
+      "Zvyšuje výkon svalu",
+      "Ochranný, nastupuje dříve, než se úplně vyčerpají energetické rezervy",
+      "Urychluje tvorbu ATP"
+    ],
+    "answer": 2,
+    "title": "Ochranný, nastupuje dříve, než se úplně vyčerpají energetické rezervy",
+    "paragraphs": [
+      "Únava vzniká vyčerpáním zdrojů energie a hromaděním zplodin. Nastupuje dříve než úplné vyčerpání, a chrání tak organismus."
+    ],
+    "memory": "Únava je pojistka."
+  },
+  {
+    "id": 92,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 55",
+    "sourcePages": "55",
+    "sourceItem": "str. 55",
+    "question": "Jaká část vlásečnic ve svalu je podle učebnice zapojena v klidu?",
+    "options": [
+      "Asi 50 %",
+      "Asi 95 %",
+      "Všechny",
+      "Asi 5 %"
+    ],
+    "answer": 3,
+    "title": "Asi 5 %",
+    "paragraphs": [
+      "V klidu pracuje jen asi 5 % vlásečnic, ostatních 95 % tvoří rezervu pro přechod svalu do činnosti."
+    ],
+    "memory": "V klidu jen pět procent."
+  },
+  {
+    "id": 93,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 55",
+    "sourcePages": "55",
+    "sourceItem": "str. 55",
+    "question": "Jak se mění podíl svalstva na tělesné hmotnosti během růstu?",
+    "options": [
+      "Vzrůstá asi z jedné čtvrtiny na třetinu",
+      "Klesá z poloviny na čtvrtinu",
+      "Zůstává stále asi 10 %",
+      "Vzrůstá z třetiny na dvě třetiny"
+    ],
+    "answer": 0,
+    "title": "Vzrůstá asi z jedné čtvrtiny na třetinu",
+    "paragraphs": [
+      "U novorozence tvoří svaly asi čtvrtinu hmotnosti, během dalšího růstu jejich podíl stoupá asi na třetinu."
+    ],
+    "memory": "Ze čtvrtiny na třetinu."
+  },
+  {
+    "id": 94,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 56",
+    "sourcePages": "56",
+    "sourceItem": "str. 56",
+    "question": "Od kterého věku se podle učebnice začíná vyrovnávat nepoměr ve vývoji velkých a malých svalů, takže lze rozvíjet jemnou motoriku?",
+    "options": [
+      "Od prvního roku",
+      "Od šestého roku",
+      "Od dvanáctého roku",
+      "Až po pubertě"
+    ],
+    "answer": 1,
+    "title": "Od šestého roku",
+    "paragraphs": [
+      "V předškolním věku se vyvíjejí hlavně velké svaly. Od šestého roku se nepoměr vyrovnává a lze začít rozvíjet jemnou motoriku rukou."
+    ],
+    "memory": "Šestiletý začíná psát."
+  },
+  {
+    "id": 95,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 56",
+    "sourcePages": "56",
+    "sourceItem": "str. 56",
+    "question": "Jak se nazývá částečné ochrnutí s částečnou neschopností volního pohybu?",
+    "options": [
+      "Plegie",
+      "Tremor",
+      "Paréza",
+      "Tik"
+    ],
+    "answer": 2,
+    "title": "Paréza",
+    "paragraphs": [
+      "Plegie je úplné ochrnutí, paréza částečné."
+    ],
+    "memory": "Paréza = poloviční."
+  },
+  {
+    "id": 96,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Soustava svalová",
+    "bookRef": "Machová · Soustava svalová · str. 56",
+    "sourcePages": "56",
+    "sourceItem": "str. 56",
+    "question": "Kam řadí učebnice tremor, křeče a tiky?",
+    "options": [
+      "Mezi parézy",
+      "Mezi kontraktury",
+      "Mezi hypotonie",
+      "Mezi hyperkinézy"
+    ],
+    "answer": 3,
+    "title": "Mezi hyperkinézy",
+    "paragraphs": [
+      "Hyperkinézy jsou chorobné mimovolní pohyby, které ruší volní nebo reflexní pohyb: tremor, křeče (spazmy) a tiky."
+    ],
+    "memory": "Hyper-kinéze = pohybu je moc."
+  },
+  {
+    "id": 97,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly hlavy",
+    "bookRef": "Machová · Svaly hlavy · str. 57",
+    "sourcePages": "57",
+    "sourceItem": "str. 57",
+    "question": "Čím se mimické svaly liší od ostatních kosterních svalů?",
+    "options": [
+      "Začínají na kosti a upínají se do kůže obličeje",
+      "Nemají šlachy ani úpony",
+      "Jsou tvořeny hladkou svalovinou",
+      "Nejsou ovládány vůlí"
+    ],
+    "answer": 0,
+    "title": "Začínají na kosti a upínají se do kůže obličeje",
+    "paragraphs": [
+      "Mimické svaly začínají na kosti a upínají se do kůže nebo spojují kožní úseky. Jejich základní funkcí je ovládání otvorů kolem čidel a začátků trávicích a dýchacích cest."
+    ],
+    "memory": "Mimika = kost → kůže."
+  },
+  {
+    "id": 98,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly hlavy",
+    "bookRef": "Machová · Svaly hlavy · str. 57",
+    "sourcePages": "57",
+    "sourceItem": "str. 57",
+    "question": "Který mimický sval je ve stěnách tváří nejmohutnější a přezdívá se sval trubačský?",
+    "options": [
+      "Kruhový sval ústní",
+      "Sval tvářový (buccinator)",
+      "Zevní sval žvýkací",
+      "Sval čelní"
+    ],
+    "answer": 1,
+    "title": "Sval tvářový (buccinator)",
+    "paragraphs": [
+      "Sval tvářový přitlačuje tváře k zubům a oplošťuje nadmuté tváře, proto „trubačský“. Prostupuje jím vývod příušní žlázy."
+    ],
+    "memory": "Trubač nafukuje tváře."
+  },
+  {
+    "id": 99,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly hlavy",
+    "bookRef": "Machová · Svaly hlavy · str. 58",
+    "sourcePages": "58",
+    "sourceItem": "str. 58",
+    "question": "Který žvýkací sval velkou silou přitahuje dolní čelist a uplatňuje se hlavně při rozmělňování potravy stoličkami?",
+    "options": [
+      "Sval spánkový",
+      "Vnitřní sval křídlový",
+      "Zevní sval žvýkací (masseter)",
+      "Sval tvářový"
+    ],
+    "answer": 2,
+    "title": "Zevní sval žvýkací (masseter)",
+    "paragraphs": [
+      "Masseter začíná na jařmovém oblouku a upíná se na úhel dolní čelisti. Velkou silou přitahuje dolní čelist."
+    ],
+    "memory": "Masseter = drtič."
+  },
+  {
+    "id": 100,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly krku",
+    "bookRef": "Machová · Svaly krku · str. 58",
+    "sourcePages": "58",
+    "sourceItem": "str. 58",
+    "question": "Který podkožní sval krku je u člověka redukovaný, ale u kopytníků umožňuje pohybovat kůží?",
+    "options": [
+      "Zdvihač hlavy",
+      "Sval trapézový",
+      "Sval tvářový",
+      "Podkožní sval krku (platysma)"
+    ],
+    "answer": 3,
+    "title": "Podkožní sval krku (platysma)",
+    "paragraphs": [
+      "Platysma je tenký plochý sval pod kůží krku, jeho napětí brání tvoření kožních řas. U některých savců je rozsáhlý a hýbe kůží."
+    ],
+    "memory": "Platysma = plochý sval krku."
+  }
+]
