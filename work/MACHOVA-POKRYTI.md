@@ -40,6 +40,23 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): bioce
 
 Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): kost vřetenní na palcové straně (BIO 46), osm kostí zápěstí (BIO 47), menisky (BIO 50), čéška ve šlaše čtyřhlavého svalu (SOM 135), sedm kostí zánártních (BIO 897, ČB 186), kost patní největší (SOM 106, BIO 898), povázka (BIO 63), synergisté (ČB 334), motorická jednotka (SOM 109, 112), svalová vřeténka a šlachová tělíska (BIO 615, SOM 504), izometrická kontrakce (ČB 319), horní čelist v obličejové části (UK 533). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv uvnitř dávky: úpon deltového svalu, úpon břišních svalů na hřebeni kyčelním, rozsah flexe lokte 140°, lícní kosti a šířka obličeje, nosní přepážka, proporce obličeje v pubertě, pletenec a volná končetina, opěrné body chodidla, vymizení tonu, obsah vody ve svalech dětí, úpony zdvihače hlavy, poloha velkého lupínku, pohlavní rozdíly dětské lebky.
 
+## Dávka ID 101–150 (v2.96.0), tištěné strany 59–78
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Kostra a svaly | Svaly krku, hrudníku, břicha a zad, pánevní dno | 59–62 | 101–109 |
+| Kostra a svaly | Svaly horní končetiny | 62 | 110–111 |
+| Krev, imunita a oběh | Krev: hemoglobin, železo, hematokrit, bílé krvinky, srážení, sedimentace | 66–68 | 112–123 |
+| Krev, imunita a oběh | Imunita | 69 | 124–128 |
+| Krev, imunita a oběh | Krevní skupiny, Rh faktor, transfuze | 70 | 129–132 |
+| Krev, imunita a oběh | Srdce: hmotnost, sportovní srdce, výživa, srdeční revoluce, převodní systém, frekvence, objemy, hrot | 71–75 | 133–142 |
+| Krev, imunita a oběh | Cévy: inervace, baroreceptory, krevní tlak, kapiláry, rychlost proudu | 75–76 | 143–147 |
+| Krev, imunita a oběh | Velký oběh: aorta a její větve | 78 | 148–150 |
+
+Tištěné strany 63–64 ve skenu chybějí (konec svalů končetin), strany 65 a 77 jsou obrazové nebo bez nových poznatků mimo vybrané.
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): vnitřní mezižeberní svaly při výdechu (BIO 222), Janský a krevní skupiny (UK 725), diapedéza (SOM 184), první a druhá ozva (BIO 144), sedimentace a globuliny (SOM 160), brzlík a T-lymfocyty (ČB 271), srdeční centrum v prodloužené míše (BIO 159). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv uvnitř dávky: nejnižší hemoglobin koncem 1. roku, denní potřeba železa, barvení eozinofilů, velikost destiček, prodloužená srážlivost novorozence, frekvence u malých dětí, kapilarizace myokardu, rozměry vlásečnic, tlak u žen a při zátěži, průměr aorty, věnčitý splav, nasávání krve při vdechu, vnitřní tepna kyčelní, nejhlubší břišní sval, hluboký sval pažní, pravidlo svalů končetin. Tvrzení knihy, že supinaci provádí jen sval supinující, se netestuje (významným supinátorem je i dvojhlavý sval pažní).
+
 ## Otevřené případy
 
-- Tištěné strany 59–256 čekají na další dávky (od ID 101).
+- Tištěné strany 79–256 čekají na další dávky (od ID 151): zbytek oběhu a míza, pak dýchání a trávení.
