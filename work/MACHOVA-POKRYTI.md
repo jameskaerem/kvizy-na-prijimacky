@@ -146,6 +146,23 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): šest
 
 Netestováno, protože údaj knihy je zastaralý nebo zjevně poškozený OCR: počet neuronů kůry (10–15 miliard), podíl REM spánku u novorozenců (v OCR 0 %), sympatická zakončení jako směs adrenalinu a noradrenalinu, sluchové centrum vnímá „všechny zvuky kromě řeči“, délky střednědobé paměti.
 
+## Dávka ID 451–500 (v2.103.0), tištěné strany 149–158
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Hormony a nervová soustava | Vývoj CNS po narození, myelinizace | 149 | 451–457 |
+| Smyslové orgány | Smyslová ústrojí a rozdělení receptorů | 149 | 458–461 |
+| Smyslové orgány | Ústrojí zrakové | 150–152 | 462–478 |
+| Smyslové orgány | Přídatné orgány oka | 152–153 | 479–482 |
+| Smyslové orgány | Ústrojí sluchové | 153–156 | 483–491 |
+| Smyslové orgány | Ústrojí rovnovážné | 156 | 492–494 |
+| Smyslové orgány | Kožní čití | 157 | 495–499 |
+| Smyslové orgány | Ústrojí chuťové | 158 | 500 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): propriocepce (BIO 604), astigmatismus (BIO 685), slepá skvrna (BIO 662), sklivec (BIO 659), optická prostředí oka (BIO 660), akomodace a závěsný aparát (BIO 672), presbyopie (BIO 679), čípky za dne (BIO 664), tři druhy čípků (SOM 521), šeroslepost (SOM 332), odtok slz do nosu (BIO 677), rozsah slyšení (BIO 637), elastická chrupavka boltce (Machová 20), Eustachova trubice (BIO 197), třmínek a oválné okénko (BIO 642), perilymfa (BIO 618), Cortiho orgán na bazální membráně (BIO 644), statické čidlo ve váčcích (SOM 516), statokonie (BIO 622), rotace a polokruhové kanálky (BIO 625), chuťové pohárky mimo jazyk (SOM 507), svalová vřeténka a šlachová tělíska (BIO 615), napínací reflex (Machová 373), centrum zornicového reflexu (Machová 387). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: myelinizace třetiny vláken při porodu, dokončení pyramidové dráhy ve 4 letech, místo vzniku vjemu, oční osa, barva bělimy, vzdálenost žluté a slepé skvrny, pigmentová vrstva sítnice, zakřivení čočky, 5 m bez akomodace, rozměry bubínku, závity hlemýždě, plocha čichové sliznice, počet vláken vřeténka, pojmy barvocit a zorné pole (zůstává binokulární vidění), čich při rýmě.
+
+Netestováno, protože údaj knihy je zastaralý: čtyři základní chutě (chybí umami), Krauseho a Ruffiniho tělíska jako chladové a tepelné receptory, Vaterova-Paciniho tělíska jako hmatová, počet neuronů hemisfér (14 miliard).
+
 ## Otevřené případy
 
-- Tištěné strany 149–256 čekají na další dávky (od ID 451): smysly, genetika, ontogeneze a zdraví.
+- Tištěné strany 158–256 čekají na další dávky (od ID 501): čich a propriocepce, genetika, ontogeneze a zdraví.

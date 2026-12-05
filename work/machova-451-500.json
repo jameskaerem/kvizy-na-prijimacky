@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 451,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Vývoj CNS",
+    "bookRef": "Machová · Vývoj CNS · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Ze kterého oddílu mozku jsou podle učebnice řízeny první reflexní projevy novorozence?",
+    "options": [
+      "Z koncového mozku",
+      "Z mozečku",
+      "Z mozkového kmene",
+      "Z mozkové kůry"
+    ],
+    "answer": 2,
+    "title": "Z mozkového kmene",
+    "paragraphs": [
+      "První reflexy novorozence řídí mozkový kmen. Vyšší oddíly se zapojují postupně."
+    ],
+    "memory": "Nejdřív kmen."
+  },
+  {
+    "id": 452,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Vývoj CNS",
+    "bookRef": "Machová · Vývoj CNS · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Proč je podle učebnice čtvrtý den života pro novorozence významný?",
+    "options": [
+      "Začíná mluvit",
+      "Myelinizuje pyramidová dráha",
+      "Mozek zdvojnásobí hmotnost",
+      "Upravují se vegetativní funkce řízené mezimozkem"
+    ],
+    "answer": 3,
+    "title": "Upravují se vegetativní funkce řízené mezimozkem",
+    "paragraphs": [
+      "Po čtyřech dnech se upravují dech, tep, krevní tlak a termoregulace, tedy funkce řízené z mezimozku."
+    ],
+    "memory": "Čtvrtý den mezimozek."
+  },
+  {
+    "id": 453,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Vývoj CNS",
+    "bookRef": "Machová · Vývoj CNS · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Kdy se podle učebnice zdvojnásobí hmotnost mozku dítěte?",
+    "options": [
+      "Asi v desátém měsíci",
+      "Do 14 dnů po porodu",
+      "Ve 3 letech",
+      "V 14 letech"
+    ],
+    "answer": 0,
+    "title": "Asi v desátém měsíci",
+    "paragraphs": [
+      "V prvním roce se hmotnost mozku rychle zvětšuje a už v desátém měsíci se zdvojnásobí."
+    ],
+    "memory": "Deset měsíců dvakrát."
+  },
+  {
+    "id": 454,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Vývoj CNS",
+    "bookRef": "Machová · Vývoj CNS · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Čím se podle učebnice zvětšuje mozek po narození, když neuronů v hemisférách nepřibývá?",
+    "options": [
+      "Dělením neuronů",
+      "Dozráváním struktur, hlavně myelinizací",
+      "Hromaděním tuku",
+      "Zvětšováním komor"
+    ],
+    "answer": 1,
+    "title": "Dozráváním struktur, hlavně myelinizací",
+    "paragraphs": [
+      "Neuronů po narození nepřibývá, mozek roste dozráváním struktur, zejména tvorbou myelinových pochev."
+    ],
+    "memory": "Roste obal, ne počet."
+  },
+  {
+    "id": 455,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Vývoj CNS",
+    "bookRef": "Machová · Vývoj CNS · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Co je podle učebnice ukazatelem dozrávání vnitřní struktury mozku?",
+    "options": [
+      "Počet neuronů",
+      "Velikost lebky",
+      "Myelinizace",
+      "Množství moku"
+    ],
+    "answer": 2,
+    "title": "Myelinizace",
+    "paragraphs": [
+      "Myelinizace je tvorba myelinových pochev na neuritech. Fylogeneticky starší systémy myelinizují dřív."
+    ],
+    "memory": "Myelin = zralost."
+  },
+  {
+    "id": 456,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Vývoj CNS",
+    "bookRef": "Machová · Vývoj CNS · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Který smyslový nerv podle učebnice myelinizuje nejdříve?",
+    "options": [
+      "Nerv zrakový",
+      "Nerv čichový",
+      "Nerv sluchový",
+      "Nerv rovnovážný"
+    ],
+    "answer": 3,
+    "title": "Nerv rovnovážný",
+    "paragraphs": [
+      "Rovnovážný nerv myelinizuje už ve 4. měsíci nitroděložního života, rovnovážné ústrojí je prvním fungujícím receptorem."
+    ],
+    "memory": "Rovnováha první."
+  },
+  {
+    "id": 457,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Vývoj CNS",
+    "bookRef": "Machová · Vývoj CNS · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Které dráhy v míše a kmeni podle učebnice zrají nejdříve?",
+    "options": [
+      "Motorické, pak senzitivní",
+      "Senzitivní, pak motorické",
+      "Asociační",
+      "Zrakové"
+    ],
+    "answer": 0,
+    "title": "Motorické, pak senzitivní",
+    "paragraphs": [
+      "V míše a kmeni zrají nejprve motorické dráhy, potom senzitivní."
+    ],
+    "memory": "Nejdřív pohyb."
+  },
+  {
+    "id": 458,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Smyslová ústrojí",
+    "bookRef": "Machová · Smyslová ústrojí · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Proč se smyslové ústrojí podle reflexní teorie nazývá analyzátor?",
+    "options": [
+      "Tvoří hormony",
+      "Vybírá z podnětů prostředí podněty adekvátní",
+      "Vede jen motorické vzruchy",
+      "Ukládá paměť"
+    ],
+    "answer": 1,
+    "title": "Vybírá z podnětů prostředí podněty adekvátní",
+    "paragraphs": [
+      "Analyzátor vybírá z podnětů ty, na které je stavěný, například zrak na světlo a sluch na zvuk."
+    ],
+    "memory": "Analyzátor vybírá."
+  },
+  {
+    "id": 459,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Smyslová ústrojí",
+    "bookRef": "Machová · Smyslová ústrojí · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Ze kterých tří částí se skládá každé smyslové ústrojí?",
+    "options": [
+      "Receptor, efektor, sval",
+      "Neuron, synapse, hormon",
+      "Receptor, dostředivá dráha, korové projekční centrum",
+      "Oko, ucho, nos"
+    ],
+    "answer": 2,
+    "title": "Receptor, dostředivá dráha, korové projekční centrum",
+    "paragraphs": [
+      "Receptor přijímá podnět, dostředivá dráha vede vzruch a v korovém analyzátoru vzniká počitek a vjem."
+    ],
+    "memory": "Čidlo, kabel, kůra."
+  },
+  {
+    "id": 460,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Smyslová ústrojí",
+    "bookRef": "Machová · Smyslová ústrojí · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Jak se nazývají receptory, které přijímají podněty ze vzdáleného zdroje?",
+    "options": [
+      "Interoreceptory",
+      "Proprioreceptory",
+      "Nociceptory",
+      "Telereceptory"
+    ],
+    "answer": 3,
+    "title": "Telereceptory",
+    "paragraphs": [
+      "Telereceptory jsou zrakový, sluchový a čichový receptor."
+    ],
+    "memory": "Tele = daleko."
+  },
+  {
+    "id": 461,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Smyslová ústrojí",
+    "bookRef": "Machová · Smyslová ústrojí · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Kde jsou podle učebnice uloženy interoreceptory?",
+    "options": [
+      "Na začátku aorty, v rozvětvení krkavic a v útrobách",
+      "Jen v kůži",
+      "Ve svalech a šlachách",
+      "Jen v oku"
+    ],
+    "answer": 0,
+    "title": "Na začátku aorty, v rozvětvení krkavic a v útrobách",
+    "paragraphs": [
+      "Interoreceptory zachycují změny vnitřního prostředí, například pH, kyslíku, oxidu uhličitého nebo osmotického tlaku."
+    ],
+    "memory": "Intero = uvnitř."
+  },
+  {
+    "id": 462,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Jak vznikají oči v embryonálním období?",
+    "options": [
+      "Z mezodermu obličeje",
+      "Jako váčkovité vychlípeniny mezimozku",
+      "Z entodermu hltanu",
+      "Z kosti čelní"
+    ],
+    "answer": 1,
+    "title": "Jako váčkovité vychlípeniny mezimozku",
+    "paragraphs": [
+      "Oční váčky vyrůstají z mezimozku a po dotyku s ektodermem se mění v oční pohárky. Ektoderm vytvoří základ čočky."
+    ],
+    "memory": "Oko roste z mozku."
+  },
+  {
+    "id": 463,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Z čeho vzniká při vývoji oka základ čočky?",
+    "options": [
+      "Z mezimozku",
+      "Ze sítnice",
+      "Z povrchového ektodermu v místě dotyku očního váčku",
+      "Ze sklivce"
+    ],
+    "answer": 2,
+    "title": "Z povrchového ektodermu v místě dotyku očního váčku",
+    "paragraphs": [
+      "Když se oční váček dotkne povrchového ektodermu, ektoderm v tom místě vytvoří základ čočky."
+    ],
+    "memory": "Čočka z povrchu."
+  },
+  {
+    "id": 464,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Kolik povrchu oční koule zaujímá podle učebnice bělima?",
+    "options": [
+      "Asi 1/5",
+      "Asi polovinu",
+      "Asi 1/10",
+      "Asi 4/5"
+    ],
+    "answer": 3,
+    "title": "Asi 4/5",
+    "paragraphs": [
+      "Bělima kryje asi čtyři pětiny povrchu, zbylou pětinu tvoří průhledná rohovka."
+    ],
+    "memory": "Bělima 4/5, rohovka 1/5."
+  },
+  {
+    "id": 465,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Jaký reflex se vybaví při dotyku rohovky?",
+    "options": [
+      "Sevření víček (rohovkový reflex)",
+      "Rozšíření zornice",
+      "Slzení bez mrknutí",
+      "Pohyb očí nahoru"
+    ],
+    "answer": 0,
+    "title": "Sevření víček (rohovkový reflex)",
+    "paragraphs": [
+      "Dotyk rohovky vyvolá nepodmíněný rohovkový reflex sevření víček."
+    ],
+    "memory": "Dotkneš se, mrkne."
+  },
+  {
+    "id": 466,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Proč má cévnatka hnědočervenou barvu?",
+    "options": [
+      "Obsahuje krystalky vápníku",
+      "Obsahuje mnoho cév a pigmentových buněk",
+      "Je tvořena hladkým svalem",
+      "Obsahuje rodopsin"
+    ],
+    "answer": 1,
+    "title": "Obsahuje mnoho cév a pigmentových buněk",
+    "paragraphs": [
+      "Cévnatka je bohatá na cévy a pigment. Pigment pohlcuje světlo a brání jeho zpětnému odrazu."
+    ],
+    "memory": "Cévy a pigment."
+  },
+  {
+    "id": 467,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Kde se podle učebnice tvoří komorový mok?",
+    "options": [
+      "V slzné žláze",
+      "V sítnici",
+      "Z krve protékající vlásečnicemi řasnatého tělíska",
+      "Ve sklivci"
+    ],
+    "answer": 2,
+    "title": "Z krve protékající vlásečnicemi řasnatého tělíska",
+    "paragraphs": [
+      "Komorový mok vzniká z krve ve vlásečnicích řasnatého tělíska a vyplňuje oční komory."
+    ],
+    "memory": "Řasnaté tělísko dělá mok."
+  },
+  {
+    "id": 468,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Proč je duhovka modrá až šedá?",
+    "options": [
+      "Pigmentu je hodně ve svrchní vrstvě",
+      "Pigment chybí úplně",
+      "Prosvítá cévnatka",
+      "Pigmentu je málo a je uložen hlouběji"
+    ],
+    "answer": 3,
+    "title": "Pigmentu je málo a je uložen hlouběji",
+    "paragraphs": [
+      "Barvu duhovky určuje množství a hloubka pigmentu. Málo hlouběji uloženého pigmentu dává modrou až šedou."
+    ],
+    "memory": "Málo pigmentu = modrá."
+  },
+  {
+    "id": 469,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Proč je duhovka při albinismu červená?",
+    "options": [
+      "Chybí pigment a prosvítá červená barva cév",
+      "Duhovka obsahuje rodopsin",
+      "Je zanícená",
+      "Má nadbytek pigmentu"
+    ],
+    "answer": 0,
+    "title": "Chybí pigment a prosvítá červená barva cév",
+    "paragraphs": [
+      "Při albinismu pigment chybí úplně a duhovkou prosvítá cévnatka."
+    ],
+    "memory": "Bez pigmentu prosvítá krev."
+  },
+  {
+    "id": 470,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 151",
+    "sourcePages": "151",
+    "sourceItem": "str. 151",
+    "question": "Mezi kterými útvary leží zadní oční komora?",
+    "options": [
+      "Mezi rohovkou a duhovkou",
+      "Mezi duhovkou a čočkou",
+      "Mezi čočkou a sítnicí",
+      "Mezi sítnicí a cévnatkou"
+    ],
+    "answer": 1,
+    "title": "Mezi duhovkou a čočkou",
+    "paragraphs": [
+      "Přední komora je mezi rohovkou a duhovkou, zadní mezi duhovkou a čočkou. Obě vyplňuje komorový mok."
+    ],
+    "memory": "Zadní je za duhovkou."
+  },
+  {
+    "id": 471,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 151",
+    "sourcePages": "151",
+    "sourceItem": "str. 151",
+    "question": "Jak se nazývá nejbližší bod, který oko při největší akomodaci ještě vidí ostře?",
+    "options": [
+      "Slepá skvrna",
+      "Ohnisko",
+      "Blízký bod (punctum proximum)",
+      "Oční osa"
+    ],
+    "answer": 2,
+    "title": "Blízký bod (punctum proximum)",
+    "paragraphs": [
+      "Blízký bod je v dětství asi 8 cm od oka a s věkem se vzdaluje."
+    ],
+    "memory": "Blízký bod se stářím vzdaluje."
+  },
+  {
+    "id": 472,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 151",
+    "sourcePages": "151",
+    "sourceItem": "str. 151",
+    "question": "Jak daleko je podle učebnice blízký bod v 60 letech?",
+    "options": [
+      "Asi 8 cm",
+      "Asi 20 cm",
+      "Asi 5 m",
+      "Asi 80 cm"
+    ],
+    "answer": 3,
+    "title": "Asi 80 cm",
+    "paragraphs": [
+      "Čočka s věkem ztrácí pružnost. V 60 letech je blízký bod asi 80 cm od oka."
+    ],
+    "memory": "Šedesát let, osmdesát centimetrů."
+  },
+  {
+    "id": 473,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Co je podle učebnice nejčastější příčinou krátkozrakosti a dalekozrakosti?",
+    "options": [
+      "Příliš dlouhá nebo příliš krátká oční osa",
+      "Zakalená čočka",
+      "Nedostatek čípků",
+      "Poškozený zrakový nerv"
+    ],
+    "answer": 0,
+    "title": "Příliš dlouhá nebo příliš krátká oční osa",
+    "paragraphs": [
+      "Refrakční vady vznikají nejčastěji nepoměrem délky oční osy a lomivosti oka."
+    ],
+    "memory": "Dlouhé oko krátkozraké."
+  },
+  {
+    "id": 474,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Kde na sítnici nejsou vůbec tyčinky?",
+    "options": [
+      "Na okraji sítnice",
+      "Ve žluté skvrně",
+      "V celé sítnici jsou rovnoměrně",
+      "Jen v horní části"
+    ],
+    "answer": 1,
+    "title": "Ve žluté skvrně",
+    "paragraphs": [
+      "Tyčinky leží v okrajových částech sítnice, ve žluté skvrně jsou jen čípky."
+    ],
+    "memory": "Žlutá skvrna patří čípkům."
+  },
+  {
+    "id": 475,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Proč jsou tyčinky ve dne vyřazeny z funkce?",
+    "options": [
+      "Přehřejí se",
+      "Překryje je duhovka",
+      "Světlo rozloží jejich rodopsin",
+      "Jsou utlumeny mozkem"
+    ],
+    "answer": 2,
+    "title": "Světlo rozloží jejich rodopsin",
+    "paragraphs": [
+      "Rodopsin se světlem rozkládá a obnovuje se jen ve tmě. Bez něj tyčinky na světlo nereagují."
+    ],
+    "memory": "Den vybělí rodopsin."
+  },
+  {
+    "id": 476,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Proč chvíli nevidíme při přechodu ze světla do tmy?",
+    "options": [
+      "Zornice se zúží",
+      "Čočka se zakalí",
+      "Tyčinky se vypnou",
+      "Obnova rodopsinu je pomalejší než jeho štěpení"
+    ],
+    "answer": 3,
+    "title": "Obnova rodopsinu je pomalejší než jeho štěpení",
+    "paragraphs": [
+      "Rodopsin se v tyčinkách musí nejdřív obnovit. Pak se sítnice přizpůsobí, nastane adaptace."
+    ],
+    "memory": "Rodopsin se dobíjí pomalu."
+  },
+  {
+    "id": 477,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Jak se nazývá část prostředí, kterou vidíme bez pohybu očí a hlavy?",
+    "options": [
+      "Zorné pole",
+      "Blízký bod",
+      "Oční osa",
+      "Barvocit"
+    ],
+    "answer": 0,
+    "title": "Zorné pole",
+    "paragraphs": [
+      "Zorné pole je vnitřně omezeno nosem a nahoře stropem očnice."
+    ],
+    "memory": "Pole pohledu."
+  },
+  {
+    "id": 478,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí zrakové",
+    "bookRef": "Machová · Ústrojí zrakové · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Proč vidíme předmět oběma očima jako jeden a prostorově?",
+    "options": [
+      "Jedno oko je vždy vypnuté",
+      "Vnitřní části zorných polí obou očí se překrývají",
+      "Zrakové nervy splynou v jeden",
+      "Mozeček obraz smaže"
+    ],
+    "answer": 1,
+    "title": "Vnitřní části zorných polí obou očí se překrývají",
+    "paragraphs": [
+      "Překryv zorných polí umožňuje binokulární, prostorové vidění."
+    ],
+    "memory": "Dvě oči, jeden 3D obraz."
+  },
+  {
+    "id": 479,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Přídatné orgány oka",
+    "bookRef": "Machová · Přídatné orgány oka · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Kolik okohybných svalů má každé oko?",
+    "options": [
+      "Dva přímé",
+      "Tři přímé a tři šikmé",
+      "Čtyři přímé a dva šikmé",
+      "Jeden kruhový"
+    ],
+    "answer": 2,
+    "title": "Čtyři přímé a dva šikmé",
+    "paragraphs": [
+      "Okohybné svaly jsou čtyři přímé (horní, dolní, zevní, vnitřní) a dva šikmé."
+    ],
+    "memory": "4 + 2 = 6."
+  },
+  {
+    "id": 480,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Přídatné orgány oka",
+    "bookRef": "Machová · Přídatné orgány oka · str. 153",
+    "sourcePages": "153",
+    "sourceItem": "str. 153",
+    "question": "Co se objeví při poruše koordinace okohybných svalů?",
+    "options": [
+      "Ječné zrno",
+      "Šeroslepost",
+      "Zánět spojivek",
+      "Šilhání (strabismus)"
+    ],
+    "answer": 3,
+    "title": "Šilhání (strabismus)",
+    "paragraphs": [
+      "Okohybné svaly mají nastavit obě oči tak, aby obraz dopadal do žlutých skvrn. Při poruše se objeví šilhání."
+    ],
+    "memory": "Strabismus = šilhání."
+  },
+  {
+    "id": 481,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Přídatné orgány oka",
+    "bookRef": "Machová · Přídatné orgány oka · str. 153",
+    "sourcePages": "153",
+    "sourceItem": "str. 153",
+    "question": "Jak se nazývá bolestivý zánět mazových žláz na okraji víček?",
+    "options": [
+      "Ječné zrno (hordeolum)",
+      "Konjunktivitida",
+      "Strabismus",
+      "Astigmatismus"
+    ],
+    "answer": 0,
+    "title": "Ječné zrno (hordeolum)",
+    "paragraphs": [
+      "Do pochvy řas ústí mazové žlázy, jejich zánět je ječné zrno."
+    ],
+    "memory": "Ječné zrno na víčku."
+  },
+  {
+    "id": 482,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Přídatné orgány oka",
+    "bookRef": "Machová · Přídatné orgány oka · str. 153",
+    "sourcePages": "153",
+    "sourceItem": "str. 153",
+    "question": "Kde je uložena slzná žláza?",
+    "options": [
+      "U vnitřního očního koutku",
+      "Při horním zevním okraji očnice",
+      "Pod dolním víčkem",
+      "V dutině nosní"
+    ],
+    "answer": 1,
+    "title": "Při horním zevním okraji očnice",
+    "paragraphs": [
+      "Slzná žláza leží nahoře zevně. Slzy se roztírají víčky k vnitřnímu koutku."
+    ],
+    "memory": "Slzy shora zvenku."
+  },
+  {
+    "id": 483,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí sluchové",
+    "bookRef": "Machová · Ústrojí sluchové · str. 153",
+    "sourcePages": "153",
+    "sourceItem": "str. 153",
+    "question": "Proč se podle učebnice dítě, které od narození neslyší, samo nenaučí mluvit?",
+    "options": [
+      "Nemá hlasivky",
+      "Nemá Brocovo centrum",
+      "Řeč se vytvořila jako sluchový reflex",
+      "Je mentálně postižené"
+    ],
+    "answer": 2,
+    "title": "Řeč se vytvořila jako sluchový reflex",
+    "paragraphs": [
+      "Řeč vzniká na podkladě sluchu, bez něj se nevyvine spontánně."
+    ],
+    "memory": "Bez sluchu není řeč."
+  },
+  {
+    "id": 484,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí sluchové",
+    "bookRef": "Machová · Ústrojí sluchové · str. 153",
+    "sourcePages": "153",
+    "sourceItem": "str. 153",
+    "question": "Jak se nazývá stařecká nedoslýchavost?",
+    "options": [
+      "Presbyopie",
+      "Hemeralopie",
+      "Strabismus",
+      "Presbyacusis"
+    ],
+    "answer": 3,
+    "title": "Presbyacusis",
+    "paragraphs": [
+      "S věkem klesá horní hranice slyšitelnosti, v 65 letech asi na 5 000 kmitů za sekundu."
+    ],
+    "memory": "Presby = stařecký."
+  },
+  {
+    "id": 485,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí sluchové",
+    "bookRef": "Machová · Ústrojí sluchové · str. 154",
+    "sourcePages": "154",
+    "sourceItem": "str. 154",
+    "question": "Proč se u dětí snadno zanese infekce z nosohltanu do středního ucha?",
+    "options": [
+      "Přes Eustachovu trubici",
+      "Přes zevní zvukovod",
+      "Krví z mandlí",
+      "Přes slzné cesty"
+    ],
+    "answer": 0,
+    "title": "Přes Eustachovu trubici",
+    "paragraphs": [
+      "Zánět nosohltanu se Eustachovou trubicí šíří do středouší. Zduřelá sliznice může trubici i uzavřít."
+    ],
+    "memory": "Nos a ucho spojuje trubice."
+  },
+  {
+    "id": 486,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí sluchové",
+    "bookRef": "Machová · Ústrojí sluchové · str. 154",
+    "sourcePages": "154",
+    "sourceItem": "str. 154",
+    "question": "Proč při uzavření Eustachovy trubice nastane dočasná nedoslýchavost?",
+    "options": [
+      "Do ucha nateče mok",
+      "Vzduch ze středouší se vstřebá a bubínek se vtlačí dovnitř",
+      "Zničí se vláskové buňky",
+      "Ztuhnou sluchové kůstky"
+    ],
+    "answer": 1,
+    "title": "Vzduch ze středouší se vstřebá a bubínek se vtlačí dovnitř",
+    "paragraphs": [
+      "Bez přívodu vzduchu se vzduch ve středouší vstřebá do krve, bubínek se vtlačí a nemůže volně kmitat."
+    ],
+    "memory": "Podtlak drží bubínek."
+  },
+  {
+    "id": 487,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí sluchové",
+    "bookRef": "Machová · Ústrojí sluchové · str. 154",
+    "sourcePages": "154",
+    "sourceItem": "str. 154",
+    "question": "Jak sluchové kůstky mění zvukové vlny?",
+    "options": [
+      "Zvětšují amplitudu a snižují energii",
+      "Mění frekvenci",
+      "Zmenšují amplitudu a zvětšují jejich energii",
+      "Zvuk tlumí úplně"
+    ],
+    "answer": 2,
+    "title": "Zmenšují amplitudu a zvětšují jejich energii",
+    "paragraphs": [
+      "Malá energie by nerozkmitala tekutinu vnitřního ucha, proto kůstky zmenšují amplitudu a zvyšují energii."
+    ],
+    "memory": "Páka zesiluje tlak."
+  },
+  {
+    "id": 488,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí sluchové",
+    "bookRef": "Machová · Ústrojí sluchové · str. 155",
+    "sourcePages": "155",
+    "sourceItem": "str. 155",
+    "question": "Které tóny se hůř slyší při poruše převodního ústrojí?",
+    "options": [
+      "Vysoké tóny",
+      "Všechny stejně",
+      "Žádné",
+      "Hluboké tóny"
+    ],
+    "answer": 3,
+    "title": "Hluboké tóny",
+    "paragraphs": [
+      "Vysoké tóny se mohou převést i kostí spánkovou. Porucha převodu se proto projeví hlavně u hlubokých tónů."
+    ],
+    "memory": "Převod nese basy."
+  },
+  {
+    "id": 489,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí sluchové",
+    "bookRef": "Machová · Ústrojí sluchové · str. 155",
+    "sourcePages": "155",
+    "sourceItem": "str. 155",
+    "question": "Ze kterých částí se skládá kostěný labyrint?",
+    "options": [
+      "Předsíň, tři polokruhové kanálky a hlemýžď",
+      "Bubínek a kůstky",
+      "Boltec a zvukovod",
+      "Eustachova trubice a nosohltan"
+    ],
+    "answer": 0,
+    "title": "Předsíň, tři polokruhové kanálky a hlemýžď",
+    "paragraphs": [
+      "Kostěný labyrint v kosti skalní tvoří předsíň, polokruhové kanálky a hlemýžď."
+    ],
+    "memory": "Předsíň, kanálky, šnek."
+  },
+  {
+    "id": 490,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí sluchové",
+    "bookRef": "Machová · Ústrojí sluchové · str. 155",
+    "sourcePages": "155",
+    "sourceItem": "str. 155",
+    "question": "Kde v hlemýždi se zachycují vysoké tóny?",
+    "options": [
+      "Ve vrcholu, kde jsou nejdelší vlákna",
+      "Na začátku, kde jsou nejkratší vlákna bazální membrány",
+      "V polokruhových kanálcích",
+      "Ve vejčitém váčku"
+    ],
+    "answer": 1,
+    "title": "Na začátku, kde jsou nejkratší vlákna bazální membrány",
+    "paragraphs": [
+      "Krátká vlákna u báze kmitají při vysokých tónech, dlouhá vlákna u vrcholu při hlubokých."
+    ],
+    "memory": "Krátká struna, vysoký tón."
+  },
+  {
+    "id": 491,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí sluchové",
+    "bookRef": "Machová · Ústrojí sluchové · str. 156",
+    "sourcePages": "156",
+    "sourceItem": "str. 156",
+    "question": "Jak se podráždí buňky Cortiho orgánu?",
+    "options": [
+      "Dopadem světla",
+      "Posunem statokonií",
+      "Svými vlásky narážejí na krycí membránu",
+      "Rotací endolymfy v ampulách"
+    ],
+    "answer": 2,
+    "title": "Svými vlásky narážejí na krycí membránu",
+    "paragraphs": [
+      "Chvění bazální membrány způsobí, že vlásky buněk narážejí na krycí membránu a vznikne vzruch."
+    ],
+    "memory": "Vlásky o strop."
+  },
+  {
+    "id": 492,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí rovnovážné",
+    "bookRef": "Machová · Ústrojí rovnovážné · str. 156",
+    "sourcePages": "156",
+    "sourceItem": "str. 156",
+    "question": "Kde je uloženo kinetické čidlo pro vnímání pohybu?",
+    "options": [
+      "Ve vejčitém váčku",
+      "V Cortiho orgánu",
+      "V Eustachově trubici",
+      "V ampulách polokruhových trubiček"
+    ],
+    "answer": 3,
+    "title": "V ampulách polokruhových trubiček",
+    "paragraphs": [
+      "Rotační pohyb hlavy rozpohybuje endolymfu v trubičkách a ta vychýlí vlásky smyslových buněk v ampulách."
+    ],
+    "memory": "Otáčení v kanálcích."
+  },
+  {
+    "id": 493,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí rovnovážné",
+    "bookRef": "Machová · Ústrojí rovnovážné · str. 156",
+    "sourcePages": "156",
+    "sourceItem": "str. 156",
+    "question": "Co vzniká při silném dráždění statokinetického čidla?",
+    "options": [
+      "Pocit nevolnosti",
+      "Hluchota",
+      "Slepota",
+      "Bolest zubů"
+    ],
+    "answer": 0,
+    "title": "Pocit nevolnosti",
+    "paragraphs": [
+      "Silné dráždění, například na kolotoči nebo lodi, vyvolá nevolnost."
+    ],
+    "memory": "Kolotoč a nevolnost."
+  },
+  {
+    "id": 494,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí rovnovážné",
+    "bookRef": "Machová · Ústrojí rovnovážné · str. 156",
+    "sourcePages": "156",
+    "sourceItem": "str. 156",
+    "question": "Kam vedou vzruchy statického nervu?",
+    "options": [
+      "Do týlního laloku",
+      "K vestibulárním jádrům na spodině IV. komory a zčásti do mozečku",
+      "Do čichového kyje",
+      "Do mezimozku jen"
+    ],
+    "answer": 1,
+    "title": "K vestibulárním jádrům na spodině IV. komory a zčásti do mozečku",
+    "paragraphs": [
+      "Vestibulární jádra jsou spojena s míchou a jádry okohybných nervů, část vláken jde přímo do mozečku."
+    ],
+    "memory": "Rovnováha a mozeček."
+  },
+  {
+    "id": 495,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Kožní čití",
+    "bookRef": "Machová · Kožní čití · str. 157",
+    "sourcePages": "157",
+    "sourceItem": "str. 157",
+    "question": "Kterých kožních receptorů je víc, chladových, nebo tepelných?",
+    "options": [
+      "Tepelných, asi dvacetkrát víc",
+      "Je jich stejně",
+      "Chladových, asi dvacetkrát víc",
+      "Tepelné receptory v kůži nejsou"
+    ],
+    "answer": 2,
+    "title": "Chladových, asi dvacetkrát víc",
+    "paragraphs": [
+      "Chladových receptorů je asi 250 tisíc. Tepelných je asi dvacetkrát méně a leží hlouběji."
+    ],
+    "memory": "Chladu víc a mělčeji."
+  },
+  {
+    "id": 496,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Kožní čití",
+    "bookRef": "Machová · Kožní čití · str. 157",
+    "sourcePages": "157",
+    "sourceItem": "str. 157",
+    "question": "Kde jsou hmatová tělíska nejhojnější?",
+    "options": [
+      "Na zádech",
+      "Na stehnech",
+      "Na břiše",
+      "V bříškách prstů, ve dlani a v plosce nohy"
+    ],
+    "answer": 3,
+    "title": "V bříškách prstů, ve dlani a v plosce nohy",
+    "paragraphs": [
+      "Hmatová tělíska leží v papilách škáry a nejvíc jich je na prstech, dlani a chodidle."
+    ],
+    "memory": "Prsty hmatají."
+  },
+  {
+    "id": 497,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Kožní čití",
+    "bookRef": "Machová · Kožní čití · str. 157",
+    "sourcePages": "157",
+    "sourceItem": "str. 157",
+    "question": "Čím jsou tvořeny receptory bolesti?",
+    "options": [
+      "Volnými nervovými zakončeními",
+      "Hmatovými tělísky",
+      "Statokoniemi",
+      "Svalovými vřeténky"
+    ],
+    "answer": 0,
+    "title": "Volnými nervovými zakončeními",
+    "paragraphs": [
+      "Receptory bolesti jsou volná nervová zakončení téměř ve všech tkáních."
+    ],
+    "memory": "Bolest = volné konce."
+  },
+  {
+    "id": 498,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Kožní čití",
+    "bookRef": "Machová · Kožní čití · str. 157",
+    "sourcePages": "157",
+    "sourceItem": "str. 157",
+    "question": "Přizpůsobí se receptory bolesti při déletrvajícím dráždění?",
+    "options": [
+      "Ano, bolest rychle zmizí",
+      "Ne, bolest trvá po celou dobu dráždění",
+      "Ano, do jedné minuty",
+      "Jen u dětí"
+    ],
+    "answer": 1,
+    "title": "Ne, bolest trvá po celou dobu dráždění",
+    "paragraphs": [
+      "Receptory bolesti neadaptují, bolest tedy chrání organismus po celou dobu působení podnětu."
+    ],
+    "memory": "Bolest nepoleví."
+  },
+  {
+    "id": 499,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Kožní čití",
+    "bookRef": "Machová · Kožní čití · str. 157",
+    "sourcePages": "157",
+    "sourceItem": "str. 157",
+    "question": "Čím se podle učebnice liší hluboká bolest z vnitřních orgánů od povrchové?",
+    "options": [
+      "Je vždy slabší",
+      "Lze ji přesně ukázat prstem",
+      "Nepřesnou lokalizací a nevolností, pocením a změnami tlaku",
+      "Nemá vegetativní projevy"
+    ],
+    "answer": 2,
+    "title": "Nepřesnou lokalizací a nevolností, pocením a změnami tlaku",
+    "paragraphs": [
+      "Útrobní bolest je špatně lokalizovaná a provázená vegetativními projevy."
+    ],
+    "memory": "Útroby bolí neurčitě."
+  },
+  {
+    "id": 500,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí chuťové",
+    "bookRef": "Machová · Ústrojí chuťové · str. 158",
+    "sourcePages": "158",
+    "sourceItem": "str. 158",
+    "question": "Ve kterém laloku je centrální část chuťového analyzátoru?",
+    "options": [
+      "V týlním laloku",
+      "V čelním laloku",
+      "Ve spánkovém laloku",
+      "V temenním laloku"
+    ],
+    "answer": 3,
+    "title": "V temenním laloku",
+    "paragraphs": [
+      "Chuťová dráha jde přes prodlouženou míchu a talamus do kůry temenního laloku."
+    ],
+    "memory": "Chuť v temeni."
+  }
+]
