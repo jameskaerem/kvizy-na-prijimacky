@@ -163,6 +163,25 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): propr
 
 Netestováno, protože údaj knihy je zastaralý: čtyři základní chutě (chybí umami), Krauseho a Ruffiniho tělíska jako chladové a tepelné receptory, Vaterova-Paciniho tělíska jako hmatová, počet neuronů hemisfér (14 miliard).
 
+## Dávka ID 501–550 (v2.104.0), tištěné strany 158–173
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Smyslové orgány | Ústrojí čichové | 158 | 501 |
+| Genetika | Mendel a pravidla dědičnosti | 160 | 502–505 |
+| Genetika | Vztahy alel, krevní skupiny AB0 | 162 | 506–510 |
+| Genetika | Monofaktoriální dědičnost, pleiotropie, expresivita | 163 | 511–517 |
+| Genetika | Rh faktor a hemolytická nemoc, chromozomy, sex-chromatin | 163–164 | 518–521 |
+| Genetika | Dědičnost pohlaví, cytogenetika, chromozomální aberace | 165–167 | 522–527 |
+| Genetika | Downův syndrom, mutace | 167–168 | 528–535 |
+| Genetika | Metody lidské genetiky, dvojčata | 168–169 | 536–538 |
+| Genetika | Typy dědičnosti, pohlavně vázaná dědičnost | 170–172 | 539–549 |
+| Genetika | Genetika populací | 173 | 550 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): svalová vřeténka a šlachová tělíska (SOM 504), proměnlivost (SOM 527), štěpný poměr 1 : 2 : 1 (UK 148), poměr 9 : 3 : 3 : 1 (ČB 118), fenotyp a prostředí (BIO 706), kodominance AB (LF MU 143), skupina 0 u dětí rodičů A (ČB 114, 637), dieta u fenylketonurie (UK 295), pleiotropie (UK 237), polygenní dědičnost (UK 914), Rh inkompatibilita (SOM 199), autozomy (BIO 701), replikace DNA (UK 98), Turnerův syndrom (UK 296), Klinefelterův syndrom (UK 245), trizomie 21 (BIO 837), jednovaječná dvojčata (UK 239), proband (ČB 568), riziko 25 % u autozomálně recesivní choroby, dominantní dědičnost vázaná na X u otce (UK 287), dcery hemofilika jako přenašečky (SOM 41), panmixie (UK 192), příbuzenské křížení (UK 289, 924). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: proprioreceptory, pojmy heredita, recesivita a syndrom, přenos genů místo znaků, dvě alely u jedince, léčba hemolytické nemoci, sada chromozomů, sedm skupin karyotypu, 1 % aberací u novorozenců, delece, počet generací v rodokmenu, četnost dominantních chorob vázaných na X u žen.
+
+Netestováno, protože údaj knihy je zastaralý nebo sporný: asi 100 000 genetických informací v genotypu, 500 až 5000 alel na chromozom, Rh jako polyfaktoriální znak, melanin jako konečný produkt štěpení fenylalaninu, levorukost jako autozomálně recesivní znak, podíl fragilního X mezi mentálně retardovanými.
+
 ## Otevřené případy
 
-- Tištěné strany 158–256 čekají na další dávky (od ID 501): čich a propriocepce, genetika, ontogeneze a zdraví.
+- Tištěné strany 173–256 čekají na další dávky (od ID 551): zbytek genetiky populací a genetické poradenství, ontogeneze a zdraví.
