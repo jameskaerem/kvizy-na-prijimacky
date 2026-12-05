@@ -57,6 +57,21 @@ Tištěné strany 63–64 ve skenu chybějí (konec svalů končetin), strany 65
 
 Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): vnitřní mezižeberní svaly při výdechu (BIO 222), Janský a krevní skupiny (UK 725), diapedéza (SOM 184), první a druhá ozva (BIO 144), sedimentace a globuliny (SOM 160), brzlík a T-lymfocyty (ČB 271), srdeční centrum v prodloužené míše (BIO 159). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv uvnitř dávky: nejnižší hemoglobin koncem 1. roku, denní potřeba železa, barvení eozinofilů, velikost destiček, prodloužená srážlivost novorozence, frekvence u malých dětí, kapilarizace myokardu, rozměry vlásečnic, tlak u žen a při zátěži, průměr aorty, věnčitý splav, nasávání krve při vdechu, vnitřní tepna kyčelní, nejhlubší břišní sval, hluboký sval pažní, pravidlo svalů končetin. Tvrzení knihy, že supinaci provádí jen sval supinující, se netestuje (významným supinátorem je i dvojhlavý sval pažní).
 
+## Dávka ID 151–200 (v2.97.0), tištěné strany 79–90
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Krev, imunita a oběh | Vrátnicový oběh, krvácení, malý oběh, krevní zásobárny, prokrvení orgánů | 79 | 151–156 |
+| Krev, imunita a oběh | Slezina | 80 | 157–160 |
+| Krev, imunita a oběh | Soustava mízní, mízní kmeny | 80–81 | 161–166 |
+| Dýchání a trávení | Funkce dýchání, horní cesty dýchací, dýchání nosem a ústy | 82–84 | 167–177 |
+| Dýchání a trávení | Hrtan, hlas, mutace, průdušnice | 84–85 | 178–187 |
+| Dýchání a trávení | Plíce, dýchací pohyby, řízení dýchání | 86–87 | 188–194 |
+| Dýchání a trávení | Ventilace, objemy plic | 88 | 195–198 |
+| Dýchání a trávení | Hypoxie a anoxie | 90 | 199–200 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): štítná chrupavka a ohryzek (ČB 20), závěs hrtanu na jazylce (BIO 43), laloky plic (BIO 201, ČB 399), odkud vede krev vrátnicová žíla (BIO 128, ČB 284), ústí hrudního mízovodu (BIO 185, ČB 462), podtlak v pohrudniční štěrbině (SOM 258), dýchací centrum v prodloužené míše (SOM 266), dechový objem 500 ml (SOM 261, BIO 223), vitální kapacita (SOM 263, BIO 225), cyanóza (UK 645). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: větvení plicnicového kmene, vznik žil hlavopažních, slezinné sinusy, odstranění sleziny, chlopně mízních cév, velikost a filtrační funkce uzlin, nosní přepážka (SOM 98), křižovatka cest v hltanu, tvar chrupavek průdušnice, plicní branka, ubývání chrupavky v průduškách, pomocné výdechové svaly, dechová frekvence dětí, alveolární vzduch, vitální kapacita při léčbě.
+
 ## Otevřené případy
 
-- Tištěné strany 79–256 čekají na další dávky (od ID 151): zbytek oběhu a míza, pak dýchání a trávení.
+- Tištěné strany 91–256 čekají na další dávky (od ID 201): soustava trávicí, pak kůže a vylučování.

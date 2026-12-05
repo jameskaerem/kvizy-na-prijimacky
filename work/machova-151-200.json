@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 151,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Velký oběh",
+    "bookRef": "Machová · Velký oběh · str. 79",
+    "sourcePages": "79",
+    "sourceItem": "str. 79",
+    "question": "Čím je zvláštní vrátnicový oběh?",
+    "options": [
+      "Vede okysličenou krev z plic",
+      "Nemá žádné vlásečnice",
+      "Začíná i končí kapilární sítí",
+      "Obchází játra"
+    ],
+    "answer": 2,
+    "title": "Začíná i končí kapilární sítí",
+    "paragraphs": [
+      "Vrátnicová žíla leží mezi dvěma kapilárními sítěmi: ve stěnách trávicích orgánů a v jaterních lalůčcích."
+    ],
+    "memory": "Dvě kapilární sítě za sebou."
+  },
+  {
+    "id": 152,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Velký oběh",
+    "bookRef": "Machová · Velký oběh · str. 79",
+    "sourcePages": "79",
+    "sourceItem": "str. 79",
+    "question": "Jak vypadá krvácení z poraněné tepny velkého oběhu?",
+    "options": [
+      "Temně červená krev plynule vytéká",
+      "Krev pomalu prosakuje po kapkách",
+      "Vytéká bezbarvá tekutina",
+      "Jasně červená krev přerušovaně vystřikuje"
+    ],
+    "answer": 3,
+    "title": "Jasně červená krev přerušovaně vystřikuje",
+    "paragraphs": [
+      "Tepnami velkého oběhu proudí okysličená krev pod vysokým tlakem, proto jasně červená krev vystřikuje v rytmu tepu. Z žíly plynule vytéká temně červená krev."
+    ],
+    "memory": "Tepna stříká v rytmu srdce."
+  },
+  {
+    "id": 153,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Malý oběh",
+    "bookRef": "Machová · Malý oběh · str. 79",
+    "sourcePages": "79",
+    "sourceItem": "str. 79",
+    "question": "Kolik plicních žil vede okysličenou krev do levé síně?",
+    "options": [
+      "Čtyři",
+      "Dvě",
+      "Jedna",
+      "Šest"
+    ],
+    "answer": 0,
+    "title": "Čtyři",
+    "paragraphs": [
+      "Žilní část malého oběhu tvoří čtyři plicní žíly, které vedou krev nasycenou kyslíkem do levé síně."
+    ],
+    "memory": "Čtyři plicní žíly."
+  },
+  {
+    "id": 154,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krevní zásobárny",
+    "bookRef": "Machová · Krevní zásobárny · str. 79",
+    "sourcePages": "79",
+    "sourceItem": "str. 79",
+    "question": "Který orgán je podle učebnice největší krevní zásobárnou?",
+    "options": [
+      "Slezina, asi 3 l krve",
+      "Játra, zadrží až 3/4 l krve",
+      "Kostní dřeň",
+      "Srdce"
+    ],
+    "answer": 1,
+    "title": "Játra, zadrží až 3/4 l krve",
+    "paragraphs": [
+      "Největší zásobárnou jsou játra (až 3/4 l), dále slezina (asi 1/2 l) a podkožní cévní pleteně (asi 1/2 l). Při zvýšené potřebě se z nich krev vyplavuje."
+    ],
+    "memory": "Játra drží nejvíc."
+  },
+  {
+    "id": 155,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krevní zásobárny",
+    "bookRef": "Machová · Krevní zásobárny · str. 79",
+    "sourcePages": "79",
+    "sourceItem": "str. 79",
+    "question": "Kterým orgánům musí být podle učebnice stále zajištěn dostatečný průtok krve?",
+    "options": [
+      "Kosterním svalům a kůži",
+      "Žaludku a střevům",
+      "Mozku, srdci, plicím a ledvinám",
+      "Slezině a játrům"
+    ],
+    "answer": 2,
+    "title": "Mozku, srdci, plicím a ledvinám",
+    "paragraphs": [
+      "Do pracujících svalů nebo trávicích orgánů se krev přesouvá podle potřeby. Mozek, srdce, plíce a ledviny musí mít průtok stále dostatečný."
+    ],
+    "memory": "Životní čtyřka: mozek, srdce, plíce, ledviny."
+  },
+  {
+    "id": 156,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krevní zásobárny",
+    "bookRef": "Machová · Krevní zásobárny · str. 79",
+    "sourcePages": "79",
+    "sourceItem": "str. 79",
+    "question": "Který orgán má podle tabulky v učebnici největší klidové prokrvení na 100 g tkáně?",
+    "options": [
+      "Kosterní sval",
+      "Žaludek",
+      "Slezina",
+      "Štítná žláza"
+    ],
+    "answer": 3,
+    "title": "Štítná žláza",
+    "paragraphs": [
+      "Klidové prokrvení na 100 g tkáně je nejmenší v kosterním svalu (5 ml/min), větší ve střevech, ledvinách a mozku a největší ve štítné žláze (360–560)."
+    ],
+    "memory": "Štítná žláza je nejprokrvenější."
+  },
+  {
+    "id": 157,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Slezina",
+    "bookRef": "Machová · Slezina · str. 80",
+    "sourcePages": "80",
+    "sourceItem": "str. 80",
+    "question": "Jaký tvar a velikost má podle učebnice slezina?",
+    "options": [
+      "Tvar kávového zrna, asi 13 cm dlouhá a 8 cm široká",
+      "Tvar fazole, asi 3 cm dlouhá",
+      "Tvar podkovy, asi 25 cm dlouhá",
+      "Tvar hrušky, asi 5 cm dlouhá"
+    ],
+    "answer": 0,
+    "title": "Tvar kávového zrna, asi 13 cm dlouhá a 8 cm široká",
+    "paragraphs": [
+      "Slezina leží v levé horní části břišní dutiny pod bránicí, má tvar kávového zrna a velikost závisí na náplni krví."
+    ],
+    "memory": "Slezina = velké kávové zrno."
+  },
+  {
+    "id": 158,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Slezina",
+    "bookRef": "Machová · Slezina · str. 80",
+    "sourcePages": "80",
+    "sourceItem": "str. 80",
+    "question": "Proč se slezina při svalové práci zmenšuje?",
+    "options": [
+      "Ztrácí lymfocyty",
+      "Vypuzuje krev potřebnou pro pracující svaly",
+      "Přestává do ní přitékat krev",
+      "Svaly ji stlačují"
+    ],
+    "answer": 1,
+    "title": "Vypuzuje krev potřebnou pro pracující svaly",
+    "paragraphs": [
+      "Slezina je nádrží krve hlavně v klidu. Při práci z ní krev odchází do pracujících svalů, a proto se zmenší."
+    ],
+    "memory": "Slezina pustí rezervu do svalů."
+  },
+  {
+    "id": 159,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Slezina",
+    "bookRef": "Machová · Slezina · str. 80",
+    "sourcePages": "80",
+    "sourceItem": "str. 80",
+    "question": "Co se tvoří ve slezině v plodovém období?",
+    "options": [
+      "Žluč",
+      "Inzulin",
+      "Červené krvinky",
+      "Protilátky matky"
+    ],
+    "answer": 2,
+    "title": "Červené krvinky",
+    "paragraphs": [
+      "V plodovém období vznikají ve slezině červené krvinky. Po narození se v ní tvoří lymfocyty a rozkládají opotřebované červené krvinky."
+    ],
+    "memory": "Plod: slezina dělá erytrocyty."
+  },
+  {
+    "id": 160,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Slezina",
+    "bookRef": "Machová · Slezina · str. 80",
+    "sourcePages": "80",
+    "sourceItem": "str. 80",
+    "question": "Jak se souhrnně nazývají bělavé uzlíčky mízní tkáně roztroušené v červené dřeni sleziny?",
+    "options": [
+      "Žlutá kostní dřeň",
+      "Šedá hmota",
+      "Kůra sleziny",
+      "Bílá dřeň sleziny"
+    ],
+    "answer": 3,
+    "title": "Bílá dřeň sleziny",
+    "paragraphs": [
+      "V červené dřeni jsou roztroušeny bělavé uzlíčky mízní tkáně, souborně bílá dřeň sleziny. Tvoří se v nich lymfocyty."
+    ],
+    "memory": "Bílá dřeň = bílé krvinky."
+  },
+  {
+    "id": 161,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Míza",
+    "bookRef": "Machová · Míza · str. 80",
+    "sourcePages": "80",
+    "sourceItem": "str. 80",
+    "question": "Proč je míza přicházející ze střevních stěn bělavá?",
+    "options": [
+      "Obsahuje emulgované tuky",
+      "Obsahuje mnoho červených krvinek",
+      "Obsahuje žluč",
+      "Obsahuje vápník"
+    ],
+    "answer": 0,
+    "title": "Obsahuje emulgované tuky",
+    "paragraphs": [
+      "Míza je bezbarvá nebo bělavá. Míza ze střev je bělavá, protože odvádí vstřebané emulgované tuky."
+    ],
+    "memory": "Bílá míza = tuk ze střeva."
+  },
+  {
+    "id": 162,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Míza",
+    "bookRef": "Machová · Míza · str. 80",
+    "sourcePages": "80",
+    "sourceItem": "str. 80",
+    "question": "Čím se složení mízy liší od krevní plazmy?",
+    "options": [
+      "Obsahuje více červených krvinek",
+      "Obsahuje méně bílkovin",
+      "Neobsahuje vodu",
+      "Obsahuje více krevních destiček"
+    ],
+    "answer": 1,
+    "title": "Obsahuje méně bílkovin",
+    "paragraphs": [
+      "Míza má podobné složení jako plazma, jen s menším množstvím bílkovin. Z buněk obsahuje lymfocyty."
+    ],
+    "memory": "Míza = chudší plazma."
+  },
+  {
+    "id": 163,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Míza",
+    "bookRef": "Machová · Míza · str. 80",
+    "sourcePages": "80",
+    "sourceItem": "str. 80",
+    "question": "Co podle učebnice hlavně pohání proud mízy?",
+    "options": [
+      "Činnost srdce jako u krve",
+      "Gravitace",
+      "Smršťování mízních cév a stahy svalů, v trupu dýchací pohyby",
+      "Řasinkový epitel mízních cév"
+    ],
+    "answer": 2,
+    "title": "Smršťování mízních cév a stahy svalů, v trupu dýchací pohyby",
+    "paragraphs": [
+      "Míza nemá vlastní pumpu. Pohání ji smršťování mízních cév, kontrakce svalů končetin a v dutině břišní a hrudní dýchací pohyby."
+    ],
+    "memory": "Míza se nechá popostrkovat svaly."
+  },
+  {
+    "id": 164,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Míza",
+    "bookRef": "Machová · Míza · str. 80",
+    "sourcePages": "80",
+    "sourceItem": "str. 80",
+    "question": "Ve kterých tkáních mízní vlásečnice chybějí?",
+    "options": [
+      "V kůži a svalech",
+      "Ve střevní stěně",
+      "V plicích",
+      "V centrálním nervstvu, chrupavce a oční kouli"
+    ],
+    "answer": 3,
+    "title": "V centrálním nervstvu, chrupavce a oční kouli",
+    "paragraphs": [
+      "Mízní vlásečnice začínají slepě a tvoří síť skoro ve všech orgánech kromě centrálního nervstva, chrupavky a oční koule."
+    ],
+    "memory": "Mozek, chrupavka, oko bez mízy."
+  },
+  {
+    "id": 165,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Míza",
+    "bookRef": "Machová · Míza · str. 81",
+    "sourcePages": "81",
+    "sourceItem": "str. 81",
+    "question": "Kde začíná hrudní mízovod?",
+    "options": [
+      "Ve výši druhého bederního obratle spojením střevního a dvou bederních kmenů",
+      "V krku u štítné žlázy",
+      "V pravé síni",
+      "V lebeční dutině"
+    ],
+    "answer": 0,
+    "title": "Ve výši druhého bederního obratle spojením střevního a dvou bederních kmenů",
+    "paragraphs": [
+      "Hrudní mízovod začíná ve výši L2, jde vpravo od aorty, prochází bránicí a ústí do soutoku levé podklíčkové a levé hrdelní žíly."
+    ],
+    "memory": "Mízovod startuje u L2."
+  },
+  {
+    "id": 166,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Míza",
+    "bookRef": "Machová · Míza · str. 81",
+    "sourcePages": "81",
+    "sourceItem": "str. 81",
+    "question": "Odkud sbírá mízu pravostranný mízní kmen?",
+    "options": [
+      "Z obou dolních končetin",
+      "Z pravé poloviny hlavy a pravé horní části těla",
+      "Ze střev",
+      "Z levé horní končetiny"
+    ],
+    "answer": 1,
+    "title": "Z pravé poloviny hlavy a pravé horní části těla",
+    "paragraphs": [
+      "Pravostranný kmen sbírá mízu z hlavy (pravé poloviny) a pravé horní části těla a ústí do soutoku pravé podklíčkové a pravé hrdelní žíly."
+    ],
+    "memory": "Pravý kmen = pravá horní čtvrtina."
+  },
+  {
+    "id": 167,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Funkce dýchání",
+    "bookRef": "Machová · Funkce dýchání · str. 82",
+    "sourcePages": "82",
+    "sourceItem": "str. 82",
+    "question": "Kolik kyslíku přijme a kolik oxidu uhličitého vydá dospělý člověk v klidu za minutu?",
+    "options": [
+      "Asi 2,5 l O₂ a 2 l CO₂",
+      "Asi 25 ml O₂ a 20 ml CO₂",
+      "Asi 250 ml O₂ a 200 ml CO₂",
+      "Asi 500 ml O₂ a 500 ml CO₂"
+    ],
+    "answer": 2,
+    "title": "Asi 250 ml O₂ a 200 ml CO₂",
+    "paragraphs": [
+      "Dospělý za normálních okolností přijme asi 250 ml kyslíku a vydá asi 200 ml oxidu uhličitého za minutu."
+    ],
+    "memory": "250 dovnitř, 200 ven."
+  },
+  {
+    "id": 168,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Funkce dýchání",
+    "bookRef": "Machová · Funkce dýchání · str. 82",
+    "sourcePages": "82",
+    "sourceItem": "str. 82",
+    "question": "Jak se v embryonálním vývoji zakládají plíce a dolní cesty dýchací?",
+    "options": [
+      "Z kůže hrudníku",
+      "Ze základu srdce",
+      "Z nervové trubice",
+      "Jako vakovité vychlípeniny trávicí trubice na rozhraní hltanu a jícnu"
+    ],
+    "answer": 3,
+    "title": "Jako vakovité vychlípeniny trávicí trubice na rozhraní hltanu a jícnu",
+    "paragraphs": [
+      "Plíce vznikají jako vychlípeniny trávicí trubice. Za nitroděložního vývoje se vzduchem nenaplňují, poprvé při prvním křiku."
+    ],
+    "memory": "Plíce vyrostly z trávicí trubice."
+  },
+  {
+    "id": 169,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Horní cesty dýchací",
+    "bookRef": "Machová · Horní cesty dýchací · str. 82",
+    "sourcePages": "82",
+    "sourceItem": "str. 82",
+    "question": "Co vyúsťuje do dolního nosního průchodu?",
+    "options": [
+      "Slzovod",
+      "Eustachova trubice",
+      "Čelní dutina",
+      "Vývod příušní žlázy"
+    ],
+    "answer": 0,
+    "title": "Slzovod",
+    "paragraphs": [
+      "Tři páry skořep dělí nosní dutinu na horní, střední a dolní průchod. Do dolního ústí slzovod, proto při pláči teče z nosu."
+    ],
+    "memory": "Pláč teče do nosu dolním průchodem."
+  },
+  {
+    "id": 170,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Horní cesty dýchací",
+    "bookRef": "Machová · Horní cesty dýchací · str. 83",
+    "sourcePages": "83",
+    "sourceItem": "str. 83",
+    "question": "Ve kterém nosním průchodu je čichový oddíl?",
+    "options": [
+      "V dolním průchodu",
+      "V horním průchodu",
+      "Ve středním průchodu",
+      "V nosohltanu"
+    ],
+    "answer": 1,
+    "title": "V horním průchodu",
+    "paragraphs": [
+      "Sliznice horního průchodu obsahuje čichové buňky. Střední a dolní průchod jsou dýchací oddíly s řasinkovým epitelem."
+    ],
+    "memory": "Čich nahoře."
+  },
+  {
+    "id": 171,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Horní cesty dýchací",
+    "bookRef": "Machová · Horní cesty dýchací · str. 83",
+    "sourcePages": "83",
+    "sourceItem": "str. 83",
+    "question": "V kterých kostech jsou vedlejší dutiny nosní?",
+    "options": [
+      "V kosti týlní a temenní",
+      "V dolní čelisti a jazylce",
+      "V kosti čelní, čichové, klínové a v horních čelistech",
+      "V kosti spánkové a lícní"
+    ],
+    "answer": 2,
+    "title": "V kosti čelní, čichové, klínové a v horních čelistech",
+    "paragraphs": [
+      "Vedlejší dutiny jsou v čelní, čichové a klínové kosti a v horních čelistech. Jsou vyplněny vzduchem a slouží jako rezonátory."
+    ],
+    "memory": "Sinusy obkružují nos."
+  },
+  {
+    "id": 172,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Horní cesty dýchací",
+    "bookRef": "Machová · Horní cesty dýchací · str. 83",
+    "sourcePages": "83",
+    "sourceItem": "str. 83",
+    "question": "Proč bývá zánět vedlejších nosních dutin zdlouhavý?",
+    "options": [
+      "Nemají žádnou sliznici",
+      "Nejsou prokrvené",
+      "Jsou vyplněny tekutinou",
+      "Hnis z nich nesnadno odtéká"
+    ],
+    "answer": 3,
+    "title": "Hnis z nich nesnadno odtéká",
+    "paragraphs": [
+      "Sinusy jsou vystlány tenkou sliznicí a spojeny s nosní dutinou úzkými otvory, takže hnis při zánětu nesnadno odtéká."
+    ],
+    "memory": "Úzký odtok = dlouhá rýma."
+  },
+  {
+    "id": 173,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Horní cesty dýchací",
+    "bookRef": "Machová · Horní cesty dýchací · str. 83",
+    "sourcePages": "83",
+    "sourceItem": "str. 83",
+    "question": "Jak se nazývá nakupení mízní tkáně v klenbě nosohltanu?",
+    "options": [
+      "Hltanová (třetí) mandle, adenoidní vegetace",
+      "Patrová mandle",
+      "Jazyková mandle",
+      "Slezina"
+    ],
+    "answer": 0,
+    "title": "Hltanová (třetí) mandle, adenoidní vegetace",
+    "paragraphs": [
+      "V klenbě nosohltanu je hltanová mandle, také třetí či nosní mandle. U malých dětí bývá silně vytvořená."
+    ],
+    "memory": "Třetí mandle sídlí v nosohltanu."
+  },
+  {
+    "id": 174,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Horní cesty dýchací",
+    "bookRef": "Machová · Horní cesty dýchací · str. 83",
+    "sourcePages": "83",
+    "sourceItem": "str. 83",
+    "question": "Jak se může na řeči projevit zbytnělá třetí mandle?",
+    "options": [
+      "Koktavostí",
+      "Zavřenou huhňavostí",
+      "Šišláním",
+      "Ztrátou hlasu"
+    ],
+    "answer": 1,
+    "title": "Zavřenou huhňavostí",
+    "paragraphs": [
+      "Zbytnělá hltanová mandle zmenší prostor nosohltanu. Dítě dýchá ústy a mluví se zavřenou huhňavostí."
+    ],
+    "memory": "Ucpaný nosohltan = huhňání."
+  },
+  {
+    "id": 175,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Horní cesty dýchací",
+    "bookRef": "Machová · Horní cesty dýchací · str. 83",
+    "sourcePages": "83",
+    "sourceItem": "str. 83",
+    "question": "Co tvoří patrohltanový závěr?",
+    "options": [
+      "Příklopka hrtanová",
+      "Jazyk opřený o zuby",
+      "Měkké patro zdvižené při polykání a mluvení",
+      "Hlasivky"
+    ],
+    "answer": 2,
+    "title": "Měkké patro zdvižené při polykání a mluvení",
+    "paragraphs": [
+      "Měkké patro při dýchání volně visí, při polykání a mluvení se zdvihne a oddělí nosohltan od ústní části hltanu."
+    ],
+    "memory": "Měkké patro zavírá nos."
+  },
+  {
+    "id": 176,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Horní cesty dýchací",
+    "bookRef": "Machová · Horní cesty dýchací · str. 84",
+    "sourcePages": "84",
+    "sourceItem": "str. 84",
+    "question": "Jaký důsledek má podle učebnice dlouhodobé dýchání ústy u dětí se zbytnělou třetí mandlí?",
+    "options": [
+      "Rychlejší růst plic",
+      "Silnější dýchací svaly",
+      "Lepší okysličení mozku",
+      "Mělké dýchání, zploštělý hrudník a horší soustředění"
+    ],
+    "answer": 3,
+    "title": "Mělké dýchání, zploštělý hrudník a horší soustředění",
+    "paragraphs": [
+      "Mělké dýchání brzdí rozvoj hrudníku, svaly ochabují a mozek trpí nedostatkem kyslíku. Dítě je unavené, dráždivé a může být mylně hodnoceno jako nepozorné."
+    ],
+    "memory": "Ústa místo nosu = únava ve škole."
+  },
+  {
+    "id": 177,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Horní cesty dýchací",
+    "bookRef": "Machová · Horní cesty dýchací · str. 84",
+    "sourcePages": "84",
+    "sourceItem": "str. 84",
+    "question": "Proč může dítě s ucpaným nosohltanem nedoslýchat?",
+    "options": [
+      "Chronicky zduří sliznice Eustachovy trubice",
+      "Poškodí se sluchový nerv",
+      "Ucpe se zvukovod mazem",
+      "Zmenší se ušní boltec"
+    ],
+    "answer": 0,
+    "title": "Chronicky zduří sliznice Eustachovy trubice",
+    "paragraphs": [
+      "Ztížené nosní dýchání vede k zduření sliznice Eustachovy trubice, která spojuje nosohltan se středním uchem."
+    ],
+    "memory": "Nos a ucho spojuje Eustachova trubice."
+  },
+  {
+    "id": 178,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dolní cesty dýchací",
+    "bookRef": "Machová · Dolní cesty dýchací · str. 84",
+    "sourcePages": "84",
+    "sourceItem": "str. 84",
+    "question": "Jak dlouhý je podle učebnice hrtan u ženy a u muže?",
+    "options": [
+      "Asi 12 cm u obou",
+      "Asi 5 cm u ženy a 7 cm u muže",
+      "Asi 2 cm u ženy a 3 cm u muže",
+      "Asi 15 cm u ženy a 20 cm u muže"
+    ],
+    "answer": 1,
+    "title": "Asi 5 cm u ženy a 7 cm u muže",
+    "paragraphs": [
+      "Hrtan je dutý trubicovitý orgán v přední části krku, u ženy asi 5 cm a u muže 7 cm dlouhý."
+    ],
+    "memory": "Hrtan pět a sedm centimetrů."
+  },
+  {
+    "id": 179,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Hlas",
+    "bookRef": "Machová · Hlas · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Mají nepravé řasy hlasové význam pro tvoření hlasu?",
+    "options": [
+      "Ano, tvoří základní tón",
+      "Ano, napínají hlasivky",
+      "Ne, pro tvoření hlasu nemají žádný význam",
+      "Ano, uzavírají hlasovou štěrbinu při řeči"
+    ],
+    "answer": 2,
+    "title": "Ne, pro tvoření hlasu nemají žádný význam",
+    "paragraphs": [
+      "Nepravé hlasové řasy jsou nehybné a sytěji červené. Hlas tvoří pravé řasy hlasové (hlasivky) pod nimi."
+    ],
+    "memory": "Nepravé jsou jen na ozdobu."
+  },
+  {
+    "id": 180,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Hlas",
+    "bookRef": "Machová · Hlas · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Jak vzniká základní hlasový tón?",
+    "options": [
+      "Vdechovaný vzduch rozechvěje příklopku",
+      "Chvěním jazyka o patro",
+      "Stahem bránice",
+      "Vydechovaný vzduch rozechvěje napjaté hlasivky v uzavřené štěrbině"
+    ],
+    "answer": 3,
+    "title": "Vydechovaný vzduch rozechvěje napjaté hlasivky v uzavřené štěrbině",
+    "paragraphs": [
+      "Před mluvením se hlasivky napnou a štěrbina se uzavře. Proud vydechovaného vzduchu je rozrazí a rozechvěje a vzniká základní tón."
+    ],
+    "memory": "Výdech rozechvěje hlasivky."
+  },
+  {
+    "id": 181,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Hlas",
+    "bookRef": "Machová · Hlas · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Kde se základní tón zesiluje a zabarvuje na lidský hlas?",
+    "options": [
+      "V rezonančních dutinách hltanu a dutiny ústní",
+      "V průdušnici",
+      "V plicích",
+      "V hlasové štěrbině"
+    ],
+    "answer": 0,
+    "title": "V rezonančních dutinách hltanu a dutiny ústní",
+    "paragraphs": [
+      "Základní tón z hrtanu je slabý a řezavý. Zesílí a zabarví se svrchními harmonickými tóny v rezonančních dutinách."
+    ],
+    "memory": "Rezonátor dělá z tónu hlas."
+  },
+  {
+    "id": 182,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Hlas",
+    "bookRef": "Machová · Hlas · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Pod vlivem kterého hormonu roste v pubertě hrtan chlapců více než u dívek?",
+    "options": [
+      "Estrogenu",
+      "Testosteronu",
+      "Tyroxinu",
+      "Inzulinu"
+    ],
+    "answer": 1,
+    "title": "Testosteronu",
+    "paragraphs": [
+      "Testosteron zrychlí růst hrtanu chlapců, a proto je u nich mutace hlasu nápadná."
+    ],
+    "memory": "Testosteron prohlubuje hlas."
+  },
+  {
+    "id": 183,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Hlas",
+    "bookRef": "Machová · Hlas · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Čím se liší mutace hlasu u dívek od mutace u chlapců?",
+    "options": [
+      "U dívek neprobíhá vůbec",
+      "Je u dívek nápadnější",
+      "Nastupuje dříve, je méně nápadná a kratší",
+      "Nastupuje až po 20. roce"
+    ],
+    "answer": 2,
+    "title": "Nastupuje dříve, je méně nápadná a kratší",
+    "paragraphs": [
+      "Mutace probíhá i u dívek, nastupuje dříve, je méně nápadná a trvá kratší dobu, proto bývá přehlédnuta."
+    ],
+    "memory": "Dívky mutují tišeji."
+  },
+  {
+    "id": 184,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Hlas",
+    "bookRef": "Machová · Hlas · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Asi v kolika letech je podle učebnice ukončen růst hrtanu?",
+    "options": [
+      "Asi ve 12 letech",
+      "Asi v 16 letech",
+      "Asi ve 40 letech",
+      "Asi ve 23 letech"
+    ],
+    "answer": 3,
+    "title": "Asi ve 23 letech",
+    "paragraphs": [
+      "Růst hrtanu končí přibližně ve 23 letech. Ženy mají hrtan menší, a proto vyšší hlas."
+    ],
+    "memory": "Hrtan roste do 23."
+  },
+  {
+    "id": 185,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Hlas",
+    "bookRef": "Machová · Hlas · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Na co má učitel podle učebnice dbát během hlasové mutace žáků?",
+    "options": [
+      "Nepřipustit přepínání hlasu a cvičit hlas v hlubší poloze",
+      "Nutit žáky zpívat co nejvýš",
+      "Zakázat žákům mluvit",
+      "Cvičit hlas jen šepotem"
+    ],
+    "answer": 0,
+    "title": "Nepřipustit přepínání hlasu a cvičit hlas v hlubší poloze",
+    "paragraphs": [
+      "V období mutace je třeba hlasová hygiena: žádné pokřikování a povykování, hlas procvičovat v hlubší oblasti."
+    ],
+    "memory": "Mutace = šetrně a hluboko."
+  },
+  {
+    "id": 186,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dolní cesty dýchací",
+    "bookRef": "Machová · Dolní cesty dýchací · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Jak dlouhá je podle učebnice průdušnice?",
+    "options": [
+      "Asi 2 cm",
+      "Asi 12 cm",
+      "Asi 30 cm",
+      "Asi 50 cm"
+    ],
+    "answer": 1,
+    "title": "Asi 12 cm",
+    "paragraphs": [
+      "Průdušnice je pružná trubice dlouhá 12 cm s průsvitem téměř 2 cm, uložená před jícnem."
+    ],
+    "memory": "Průdušnice dvanáct centimetrů."
+  },
+  {
+    "id": 187,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dolní cesty dýchací",
+    "bookRef": "Machová · Dolní cesty dýchací · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Ve výši kterých obratlů se průdušnice dělí na dvě průdušky?",
+    "options": [
+      "Prvního krčního obratle",
+      "Druhého bederního obratle",
+      "Čtvrtého a pátého hrudního obratle",
+      "Sedmého krčního obratle"
+    ],
+    "answer": 2,
+    "title": "Čtvrtého a pátého hrudního obratle",
+    "paragraphs": [
+      "Průdušnice se ve výši 4. a 5. hrudního obratle rozvětvuje na pravou a levou průdušku."
+    ],
+    "memory": "Bifurkace u Th4–5."
+  },
+  {
+    "id": 188,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Plíce",
+    "bookRef": "Machová · Plíce · str. 86",
+    "sourcePages": "86",
+    "sourceItem": "str. 86",
+    "question": "Jak se nazývá prostor mezi oběma pohrudničními dutinami, kde leží srdce?",
+    "options": [
+      "Plicní branka",
+      "Pohrudniční štěrbina",
+      "Dutina břišní",
+      "Mezihrudní prostor (mediastinum)"
+    ],
+    "answer": 3,
+    "title": "Mezihrudní prostor (mediastinum)",
+    "paragraphs": [
+      "Mezi dutinami pohrudnice je mezihrudní prostor s řídkým tukovým vazivem. Leží v něm srdce, velké cévy, průdušky a jícen."
+    ],
+    "memory": "Mediastinum = střed hrudníku."
+  },
+  {
+    "id": 189,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Plíce",
+    "bookRef": "Machová · Plíce · str. 87",
+    "sourcePages": "87",
+    "sourceItem": "str. 87",
+    "question": "Jakou plochu vytvářejí podle učebnice plicní sklípky?",
+    "options": [
+      "Asi 80 m²",
+      "Asi 8 m²",
+      "Asi 800 m²",
+      "Asi 1 m²"
+    ],
+    "answer": 0,
+    "title": "Asi 80 m²",
+    "paragraphs": [
+      "Povrch sklípků je asi 80 m². Aktivní dýchací plocha je asi o 25 % menší, zbytek je rezerva."
+    ],
+    "memory": "Plíce jako velký byt, 80 m²."
+  },
+  {
+    "id": 190,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dýchací pohyby",
+    "bookRef": "Machová · Dýchací pohyby · str. 87",
+    "sourcePages": "87",
+    "sourceItem": "str. 87",
+    "question": "O kolik se při klidném vdechu zvětší dutina hrudní stahem bránice ve svislém směru?",
+    "options": [
+      "Asi o 10 cm",
+      "Asi o 1 cm",
+      "Asi o 1 mm",
+      "Asi o 5 cm"
+    ],
+    "answer": 1,
+    "title": "Asi o 1 cm",
+    "paragraphs": [
+      "Bránice se při vdechu stahuje, oplošťuje a posouvá dolů, při klidném dýchání asi o 1 cm."
+    ],
+    "memory": "Bránice klesne o centimetr."
+  },
+  {
+    "id": 191,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dýchací pohyby",
+    "bookRef": "Machová · Dýchací pohyby · str. 87",
+    "sourcePages": "87",
+    "sourceItem": "str. 87",
+    "question": "Který typ dýchání podle učebnice převažuje u dětí?",
+    "options": [
+      "Žeberní (kostální)",
+      "Jen dýchání ústy",
+      "Brániční (abdominální)",
+      "Výhradně pomocnými svaly"
+    ],
+    "answer": 2,
+    "title": "Brániční (abdominální)",
+    "paragraphs": [
+      "U dětí převažuje brániční dýchání, u dospělých je nejčastější smíšené, někdy převládá žeberní."
+    ],
+    "memory": "Dítěti se při dechu hýbe bříško."
+  },
+  {
+    "id": 192,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dýchací pohyby",
+    "bookRef": "Machová · Dýchací pohyby · str. 87",
+    "sourcePages": "87",
+    "sourceItem": "str. 87",
+    "question": "Co se uplatňuje při klidném výdechu?",
+    "options": [
+      "Stah bránice",
+      "Stah zevních mezižeberních svalů",
+      "Stah svalů kloněných",
+      "Pružné napětí plic, tlak břišních útrob na bránici a hmotnost hrudníku"
+    ],
+    "answer": 3,
+    "title": "Pružné napětí plic, tlak břišních útrob na bránici a hmotnost hrudníku",
+    "paragraphs": [
+      "Klidný výdech je pasivní. Hrudník se vrací díky pružnosti plic, tlaku útrob na bránici a tíze hrudníku."
+    ],
+    "memory": "Výdech jde sám."
+  },
+  {
+    "id": 193,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Řízení dýchání",
+    "bookRef": "Machová · Řízení dýchání · str. 87",
+    "sourcePages": "87",
+    "sourceItem": "str. 87",
+    "question": "Jak působí zvýšené množství CO₂ v tepenné krvi na dýchání?",
+    "options": [
+      "Dýchání se zrychlí a prohloubí",
+      "Dýchání se zpomalí",
+      "Dýchání se zastaví",
+      "Nemá vliv"
+    ],
+    "answer": 0,
+    "title": "Dýchání se zrychlí a prohloubí",
+    "paragraphs": [
+      "CO₂ dráždí dýchací centrum. Když ho v krvi přibude, dýchání se zrychlí a prohloubí."
+    ],
+    "memory": "Víc CO₂ = víc dechu."
+  },
+  {
+    "id": 194,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Řízení dýchání",
+    "bookRef": "Machová · Řízení dýchání · str. 87",
+    "sourcePages": "87",
+    "sourceItem": "str. 87",
+    "question": "Kterým nervem jdou z plic vzruchy, jež při vdechu tlumí dýchací centrum a vyvolají výdech?",
+    "options": [
+      "Bráničním nervem",
+      "Bloudivým nervem",
+      "Lícním nervem",
+      "Jazykohltanovým nervem"
+    ],
+    "answer": 1,
+    "title": "Bloudivým nervem",
+    "paragraphs": [
+      "Při vdechu se dráždí zakončení bloudivého nervu v plicích a vzruchy v dýchacím centru vyvolají útlum, takže nastane výdech."
+    ],
+    "memory": "Bloudivý nerv hlásí plné plíce."
+  },
+  {
+    "id": 195,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Ventilace",
+    "bookRef": "Machová · Ventilace · str. 88",
+    "sourcePages": "88",
+    "sourceItem": "str. 88",
+    "question": "Kolik dechů za minutu vykoná podle učebnice dospělý v klidu?",
+    "options": [
+      "Asi 6",
+      "Asi 30",
+      "Asi 16",
+      "Asi 60"
+    ],
+    "answer": 2,
+    "title": "Asi 16",
+    "paragraphs": [
+      "Dospělý vykoná asi 16 dechů za minutu. Frekvence je vyšší v dětství, při práci, horku, horečce a emocích."
+    ],
+    "memory": "Šestnáct dechů za minutu."
+  },
+  {
+    "id": 196,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Ventilace",
+    "bookRef": "Machová · Ventilace · str. 88",
+    "sourcePages": "88",
+    "sourceItem": "str. 88",
+    "question": "Jaká je podle tabulky v učebnici dechová frekvence novorozence?",
+    "options": [
+      "Asi 16 dechů za minutu",
+      "Asi 60 dechů za minutu",
+      "Asi 10 dechů za minutu",
+      "Asi 30 dechů za minutu"
+    ],
+    "answer": 3,
+    "title": "Asi 30 dechů za minutu",
+    "paragraphs": [
+      "Tabulka uvádí u dětí do 1 roku asi 30–31 dechů za minutu, hodnota postupně klesá na 17 u dospívajících."
+    ],
+    "memory": "Miminko třicet dechů."
+  },
+  {
+    "id": 197,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Ventilace",
+    "bookRef": "Machová · Ventilace · str. 88",
+    "sourcePages": "88",
+    "sourceItem": "str. 88",
+    "question": "Kolik vzduchu lze podle učebnice ještě vdechnout po klidném vdechu?",
+    "options": [
+      "2–2,5 l (vzduch doplňkový)",
+      "Asi 0,5 l",
+      "Asi 5 l",
+      "Nic"
+    ],
+    "answer": 0,
+    "title": "2–2,5 l (vzduch doplňkový)",
+    "paragraphs": [
+      "Po klidném vdechu lze hlubokým vdechem přijmout ještě 2–2,5 l vzduchu doplňkového. Po klidném výdechu lze vydechnout přes 1 l vzduchu zásobního."
+    ],
+    "memory": "Doplňkový = nádech navíc."
+  },
+  {
+    "id": 198,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Ventilace",
+    "bookRef": "Machová · Ventilace · str. 88",
+    "sourcePages": "88",
+    "sourceItem": "str. 88",
+    "question": "Kolik zbytkového vzduchu zůstává podle učebnice v plicích po maximálním výdechu?",
+    "options": [
+      "Asi 100 ml",
+      "Asi 1–2 l",
+      "Asi 5 l",
+      "Žádný"
+    ],
+    "answer": 1,
+    "title": "Asi 1–2 l",
+    "paragraphs": [
+      "Po hlubokém výdechu zůstává v plicích ještě 1–2 l reziduálního vzduchu, který nelze vydechnout."
+    ],
+    "memory": "Zbytek tam zůstane vždy."
+  },
+  {
+    "id": 199,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Hypoxie",
+    "bookRef": "Machová · Hypoxie · str. 90",
+    "sourcePages": "90",
+    "sourceItem": "str. 90",
+    "question": "Jaký je rozdíl mezi hypoxií a anoxií?",
+    "options": [
+      "Hypoxie je nadbytek kyslíku, anoxie nedostatek",
+      "Obojí znamená přebytek CO₂",
+      "Hypoxie je snížení obsahu kyslíku, anoxie jeho naprostý nedostatek v tkáních",
+      "Hypoxie se týká jen plic, anoxie jen srdce"
+    ],
+    "answer": 2,
+    "title": "Hypoxie je snížení obsahu kyslíku, anoxie jeho naprostý nedostatek v tkáních",
+    "paragraphs": [
+      "Hypoxie je snížení kyslíku nad kritickou hodnotou. Anoxie je naprostý nedostatek kyslíku v tkáních, který způsobuje smrt."
+    ],
+    "memory": "A-noxie = bez kyslíku."
+  },
+  {
+    "id": 200,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Hypoxie",
+    "bookRef": "Machová · Hypoxie · str. 90",
+    "sourcePages": "90",
+    "sourceItem": "str. 90",
+    "question": "Proč je hypoxie v perinatálním období zvlášť nebezpečná?",
+    "options": [
+      "Způsobuje jen přechodné zčervenání",
+      "Ovlivní jen barvu očí",
+      "Poškodí jen mléčné zuby",
+      "Vážně poškozuje centrální nervový systém a další psychomotorický vývoj"
+    ],
+    "answer": 3,
+    "title": "Vážně poškozuje centrální nervový systém a další psychomotorický vývoj",
+    "paragraphs": [
+      "Hypoxie před porodem, při něm nebo po něm poškozuje mozek a narušuje psychomotorický vývoj."
+    ],
+    "memory": "Mozek novorozence potřebuje kyslík."
+  }
+]
