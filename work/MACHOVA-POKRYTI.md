@@ -182,6 +182,23 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): svalo
 
 Netestováno, protože údaj knihy je zastaralý nebo sporný: asi 100 000 genetických informací v genotypu, 500 až 5000 alel na chromozom, Rh jako polyfaktoriální znak, melanin jako konečný produkt štěpení fenylalaninu, levorukost jako autozomálně recesivní znak, podíl fragilního X mezi mentálně retardovanými.
 
+## Dávka ID 551–600 (v2.105.0), tištěné strany 173–186
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Genetika | Genetika populací, genetické poradenství | 173 | 551–552 |
+| Genetika | Prekoncepční, prenatální a postnatální péče | 174–175 | 553–559 |
+| Ontogenetický vývoj | Růst a vývoj, rozdělení ontogeneze | 178–179 | 560–563 |
+| Ontogenetický vývoj | Embryonální období: rýhování, implantace, zárodečné listy, nervová trubice | 180–182 | 564–577 |
+| Ontogenetický vývoj | Vývoj obličeje a rozštěpy | 183 | 578–582 |
+| Ontogenetický vývoj | Končetiny a pohlavní žlázy | 184 | 583–585 |
+| Ontogenetický vývoj | Embryopatie a kritické periody | 184–185 | 586–596 |
+| Ontogenetický vývoj | Plodové období, plodová voda, placenta | 185–186 | 597–600 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): Hardyho-Weinbergův zákon (UK 185), příčiny změn frekvence alel (UK 935), karyotyp z plodové vody (UK 940), cyanóza (UK 645), oplození ve vejcovodu (BIO 718), rýhování (BIO 753), morula (BIO 754), blastocysta (BIO 755), členění prenatálního vývoje (SOM 582, BIO 784), deriváty žaberních oblouků (Machová 46, SOM 96), chorion a placenta (SOM 588, BIO 757). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: příbuznost v populaci, tři období prevence, vitaminy před početím, průměrné výšky, konec růstu v 18 letech, růst jako kvantitativní změna, výška a hmotnost, tři etapy vývoje, matka jako první prostředí, perinatální tým, embryologie, první dělení za 30 hodin, počet žaberních oblouků, délka embrya 8 mm, objem odebrané plodové vody.
+
+Netestováno, protože údaj knihy je sporný: hypospadie jako nejčastější vrozená vada vůbec.
+
 ## Otevřené případy
 
-- Tištěné strany 173–256 čekají na další dávky (od ID 551): zbytek genetiky populací a genetické poradenství, ontogeneze a zdraví.
+- Tištěné strany 187–256 čekají na další dávky (od ID 601): funkce placenty, porod, postnatální období a zdraví.
