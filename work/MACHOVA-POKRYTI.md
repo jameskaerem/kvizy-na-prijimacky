@@ -109,9 +109,9 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): močo
 | Kůže, vylučování a rozmnožování | Diuréza, močové cesty, močení | 114–115 | 301–307 |
 | Kůže, vylučování a rozmnožování | Vývoj pohlavních žláz, mužské pohlavní ústrojí | 115–116 | 308–314 |
 | Kůže, vylučování a rozmnožování | Ženské pohlavní ústrojí, ovariální cyklus | 116–117 | 315–323 |
-| Hormony a nervová soustava | Žlázy s vnitřní sekrecí, hypofýza, šišinka | 118–120 | 324–331 |
-| Hormony a nervová soustava | Štítná žláza, příštítná tělíska, brzlík | 121–122 | 332–339 |
-| Hormony a nervová soustava | Nadledviny, Langerhansovy ostrůvky, pohlavní žlázy | 122–125 | 340–350 |
+| Hormony a nervová soustava | Žlázy s vnitřní sekrecí, hypofýza, šišinka | 118–120 | 324–332 |
+| Hormony a nervová soustava | Štítná žláza, příštítná tělíska, brzlík | 121–122 | 333–340 |
+| Hormony a nervová soustava | Nadledviny, Langerhansovy ostrůvky, pohlavní žlázy | 122–125 | 341–350 |
 
 Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): svěrače močového měchýře (SOM 373), kratší ženská močová trubice (BIO 354), centrum mikce (SOM 369), hypofýza v tureckém sedle (BIO 40), melatonin v noci (BIO 600), kalcitonin (BIO 569), sekreční fáze (BIO 743, SOM 440), proliferační fáze (BIO 742), funkční vrstva při menstruaci (BIO 740), řízení dřeně nadledvin sympatikem (BIO 583), somatomediny (BIO 552), progesteron ze žlutého tělíska (SOM 564), sekret semenných váčků (BIO 729), posun vajíčka vejcovodem (BIO 717). Bez duplicity, ale vynechané pro nízkou studijní hodnotu: Cowperova žláza. Sporná tvrzení knihy se netestují: glukóza a inzulin jako „pozitivní“ zpětná vazba (jde o negativní zpětnou vazbu), zpomalení srdeční frekvence noradrenalinem a odlišení základu varlat už ve 4. týdnu.
 
