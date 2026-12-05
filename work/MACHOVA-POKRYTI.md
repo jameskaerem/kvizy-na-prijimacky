@@ -72,6 +72,22 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): vnit�
 
 Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): štítná chrupavka a ohryzek (ČB 20), závěs hrtanu na jazylce (BIO 43), laloky plic (BIO 201, ČB 399), odkud vede krev vrátnicová žíla (BIO 128, ČB 284), ústí hrudního mízovodu (BIO 185, ČB 462), podtlak v pohrudniční štěrbině (SOM 258), dýchací centrum v prodloužené míše (SOM 266), dechový objem 500 ml (SOM 261, BIO 223), vitální kapacita (SOM 263, BIO 225), cyanóza (UK 645). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: větvení plicnicového kmene, vznik žil hlavopažních, slezinné sinusy, odstranění sleziny, chlopně mízních cév, velikost a filtrační funkce uzlin, nosní přepážka (SOM 98), křižovatka cest v hltanu, tvar chrupavek průdušnice, plicní branka, ubývání chrupavky v průduškách, pomocné výdechové svaly, dechová frekvence dětí, alveolární vzduch, vitální kapacita při léčbě.
 
+## Dávka ID 201–250 (v2.98.0), tištěné strany 91–101
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Dýchání a trávení | Řízení trávicí soustavy, stěna trávicí trubice | 91–92 | 201–203 |
+| Dýchání a trávení | Dutina ústní, patro, mandle, jazyk, klidová poloha | 93–94 | 204–207 |
+| Dýchání a trávení | Zuby, chrup, skus | 94–95 | 208–216 |
+| Dýchání a trávení | Slinné žlázy, polykání, jícen | 95–96 | 217–222 |
+| Dýchání a trávení | Žaludek | 96–97 | 223–232 |
+| Dýchání a trávení | Tenké střevo, žluč, pankreatická a střevní šťáva | 97–98 | 233–239 |
+| Dýchání a trávení | Tlusté střevo, defekace | 99 | 240–243 |
+| Dýchání a trávení | Játra | 99–100 | 244–246 |
+| Dýchání a trávení | Metabolismus, glykogen, glykémie | 101 | 247–250 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): parasympatikus a trávení (BIO 521), sací reflex (BIO 787, SOM 623), ozubice (BIO 259), ptyalin a maltóza (BIO 285), gastrin (SOM 290), bilirubin a biliverdin (ČB 522), trypsin ze slinivky (UK 499), glukagon (BIO 591), cévy jaterní branky (ČB 330), vláknina (BIO 320), výměna mléčného chrupu v 6 letech (SOM 278), příušnice (LF MU 245), mucin (BIO 263). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: tři fáze zpracování potravy, kruhový sval ústní, poloha patrových mandlí, uzdička, povlak jazyka, funkce třenových zubů, klidová poloha dutiny ústní, ortodoncie, kývavé pohyby, rozměry tlustého střeva, následky zvracení, začátek žaludeční peristaltiky. Tvrzení knihy, že bakterie osidlují střevo až několik dní po narození, se netestuje (osidlování začíná už při porodu).
+
 ## Otevřené případy
 
-- Tištěné strany 91–256 čekají na další dávky (od ID 201): soustava trávicí, pak kůže a vylučování.
+- Tištěné strany 102–256 čekají na další dávky (od ID 251): metabolismus tuků a bílkovin, výživa, pak kůže a vylučování.
