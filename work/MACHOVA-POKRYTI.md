@@ -309,6 +309,21 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): oxid 
 
 Netestováno, protože údaj knihy je zastaralý nebo sporný: statistiky kouření, pití a užívání drog z let 1995–1999 (str. 243–246), zákon č. 37/1989 Sb. a věková hranice 16 let pro tabák, které už neplatí (str. 245), přirovnání hodiny pasivního kouření k 15 cigaretám (str. 244), hepatitida C jako téměř vždy chronická (str. 246), zařazení marihuany mezi povzbudivé látky (str. 246).
 
-## Otevřené případy
+## Závěrečná dávka ID 951–981 (v2.113.0), tištěné strany 250–256
 
-- Tištěné strany 250–256 čekají na závěrečnou dávku (od ID 951): životní prostředí a zdraví, zdravotní stav obyvatelstva, programy podpory zdraví, udržitelný rozvoj.
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Člověk a zdraví | Erotický vztah, monogamie, reprodukční zdraví | 250 | 951–953 |
+| Člověk a zdraví | Životní prostředí: ovzduší, olovo, dusičnany, hluk | 251–252 | 954–966 |
+| Člověk a zdraví | Zdravotní stav obyvatelstva | 252–253 | 967–970 |
+| Člověk a zdraví | Programy ochrany a podpory zdraví | 253–255 | 971–979 |
+| Člověk a zdraví | Udržitelný rozvoj | 256 | 980–981 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): definice komunity (ČB 412).
+
+Netestováno, protože údaj knihy je zastaralý: počty ukončených těhotenství dívek v letech 1995–1999 a výsledky výzkumu SZO z roku 1997 (str. 250), podíly alergických dětí (str. 252), statistika úmrtnosti, nárůst nádorů a střední délka života k roku 2000 (str. 252–253), množství olova spadlého na Curych a Prahu (str. 251).
+
+## Stav pokrytí
+
+- Kniha je posouzená celá: tištěné strany 18–256 (konec knihy), 981 otázek v 10 sekcích. Strany 240–241 jsou titulní list kapitoly Člověk a zdraví bez textu. Každý vynechaný poznatek má v mapě důvod (duplicita s jinou záložkou, nízká studijní hodnota, zastaralý nebo nejednotný údaj knihy).
+- Případné další otázky jen jako nové doplňky od ID 982.

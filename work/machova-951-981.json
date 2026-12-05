@@ -1,0 +1,684 @@
+[
+  {
+    "id": 951,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Sexuální chování",
+    "bookRef": "Machová · Sexuální chování · str. 250",
+    "sourcePages": "250",
+    "sourceItem": "str. 250",
+    "question": "Co je podle učebnice erotický vztah?",
+    "options": [
+      "Pouze pohlavní styk",
+      "Přátelství bez citů",
+      "Lidsky zušlechtěný projev pohlavního pudu, emoce vůči potenciálnímu sexuálnímu partnerovi",
+      "Rodičovská láska"
+    ],
+    "answer": 2,
+    "title": "Lidsky zušlechtěný projev pohlavního pudu, emoce vůči potenciálnímu sexuálnímu partnerovi",
+    "paragraphs": [
+      "Erotické období přechází do fáze dotykové, v níž se ustavuje sexuální pár."
+    ],
+    "memory": "Erós = láska."
+  },
+  {
+    "id": 952,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Sexuální chování",
+    "bookRef": "Machová · Sexuální chování · str. 250",
+    "sourcePages": "250",
+    "sourceItem": "str. 250",
+    "question": "Co znamená monogamie?",
+    "options": [
+      "Časté střídání partnerů",
+      "Bezdětnost",
+      "Sňatek mezi příbuznými",
+      "Jen jeden sexuální partner"
+    ],
+    "answer": 3,
+    "title": "Jen jeden sexuální partner",
+    "paragraphs": [
+      "Věrnost a monogamie nejsou podle učebnice dány jen kulturně, ale i biologicky."
+    ],
+    "memory": "Mono = jeden."
+  },
+  {
+    "id": 953,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Sexuální chování",
+    "bookRef": "Machová · Sexuální chování · str. 250",
+    "sourcePages": "250",
+    "sourceItem": "str. 250",
+    "question": "Na co má být podle učebnice zaměřena výchova mládeže pro zlepšení reprodukčního zdraví?",
+    "options": [
+      "Na odsunutí začátku pohlavního života, sebeovládání, plánování rodičovství a antikoncepci",
+      "Na co nejčasnější zahájení pohlavního života",
+      "Jen na biologii rozmnožování",
+      "Na zákaz informací"
+    ],
+    "answer": 0,
+    "title": "Na odsunutí začátku pohlavního života, sebeovládání, plánování rodičovství a antikoncepci",
+    "paragraphs": [
+      "Cílem je i snižování počtu interrupcí a úcta k předávání života."
+    ],
+    "memory": "Počkat, plánovat, chránit se."
+  },
+  {
+    "id": 954,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 251",
+    "sourcePages": "251",
+    "sourceItem": "str. 251",
+    "question": "Jak se podle učebnice mění závislost člověka na přírodním prostředí s vývojem společnosti?",
+    "options": [
+      "Stoupá",
+      "Klesá, protože si člověk vytváří umělé prostředí",
+      "Nemění se",
+      "Zcela zmizela"
+    ],
+    "answer": 1,
+    "title": "Klesá, protože si člověk vytváří umělé prostředí",
+    "paragraphs": [
+      "Naopak roste význam sociálního prostředí a problémem se stává devastace přírody."
+    ],
+    "memory": "Čím vyspělejší, tím méně závislý na přírodě."
+  },
+  {
+    "id": 955,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 251",
+    "sourcePages": "251",
+    "sourceItem": "str. 251",
+    "question": "Které látky učebnice uvádí jako tři základní znečišťující látky ovzduší poškozující zdraví?",
+    "options": [
+      "Kyslík, dusík a argon",
+      "Ozon, vodík a helium",
+      "Polétavý prach, oxid siřičitý a oxidy dusíku",
+      "Metan, vodní pára a CO2"
+    ],
+    "answer": 2,
+    "title": "Polétavý prach, oxid siřičitý a oxidy dusíku",
+    "paragraphs": [
+      "Kvalita ovzduší je podle učebnice nejvážnějším problémem životního prostředí."
+    ],
+    "memory": "Prach, SO2, NOx."
+  },
+  {
+    "id": 956,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 251",
+    "sourcePages": "251",
+    "sourceItem": "str. 251",
+    "question": "Co bylo podle učebnice hlavním zdrojem olova v ovzduší?",
+    "options": [
+      "Kouření",
+      "Pitná voda z plastových trubek",
+      "Sopečná činnost",
+      "Spalování olovnatého benzinu s přísadou tetraetylolova"
+    ],
+    "answer": 3,
+    "title": "Spalování olovnatého benzinu s přísadou tetraetylolova",
+    "paragraphs": [
+      "Ke snížení koncentrace olova bylo zavedeno používání bezolovnatého benzinu."
+    ],
+    "memory": "Olovo z výfuků."
+  },
+  {
+    "id": 957,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 251",
+    "sourcePages": "251",
+    "sourceItem": "str. 251",
+    "question": "Co zvyšuje vstřebávání olova do organismu?",
+    "options": [
+      "Nízké hladiny železa a vápníku v těle",
+      "Vysoký příjem vitaminu C",
+      "Pohyb",
+      "Pití mléka"
+    ],
+    "answer": 0,
+    "title": "Nízké hladiny železa a vápníku v těle",
+    "paragraphs": [
+      "Olovo neplní v organismu žádnou biologickou funkci."
+    ],
+    "memory": "Málo železa a vápníku, víc olova."
+  },
+  {
+    "id": 958,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 251",
+    "sourcePages": "251",
+    "sourceItem": "str. 251",
+    "question": "Jak působí olovo na děti?",
+    "options": [
+      "Urychluje růst",
+      "Může vést k retardaci mentálního vývoje, váže se na červené krvinky a způsobuje anémii",
+      "Zlepšuje paměť",
+      "Nepůsobí"
+    ],
+    "answer": 1,
+    "title": "Může vést k retardaci mentálního vývoje, váže se na červené krvinky a způsobuje anémii",
+    "paragraphs": [
+      "Olovo se usazuje v kostech."
+    ],
+    "memory": "Olovo zpomaluje mozek."
+  },
+  {
+    "id": 959,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 251",
+    "sourcePages": "251",
+    "sourceItem": "str. 251",
+    "question": "Co způsobují emise oxidu siřičitého a oxidů dusíku z elektráren a dopravy kromě poškození zdraví?",
+    "options": [
+      "Ozonovou díru výhradně",
+      "Zemětřesení",
+      "Kyselé deště poškozující lesy a vodní zdroje",
+      "Nic dalšího"
+    ],
+    "answer": 2,
+    "title": "Kyselé deště poškozující lesy a vodní zdroje",
+    "paragraphs": [
+      "Hlavním zdrojem znečištění ovzduší jsou podle učebnice nízké komíny spalující nekvalitní hnědé uhlí."
+    ],
+    "memory": "SO2 + NOx = kyselý déšť."
+  },
+  {
+    "id": 960,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 252",
+    "sourcePages": "252",
+    "sourceItem": "str. 252",
+    "question": "Které děti jsou znečištěným ovzduším postiženy nejvíce?",
+    "options": [
+      "Děti od 15 let",
+      "Jen novorozenci",
+      "Všechny stejně",
+      "Děti do 6 let"
+    ],
+    "answer": 3,
+    "title": "Děti do 6 let",
+    "paragraphs": [
+      "Znečištění je rizikem kojenecké úmrtnosti a respiračních onemocnění."
+    ],
+    "memory": "Nejmenší dýchají nejhůř."
+  },
+  {
+    "id": 961,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 252",
+    "sourcePages": "252",
+    "sourceItem": "str. 252",
+    "question": "Co je nejzávažnější formou alergie podle učebnice?",
+    "options": [
+      "Průduškové (bronchiální) astma",
+      "Senná rýma",
+      "Kopřivka",
+      "Ekzém"
+    ],
+    "answer": 0,
+    "title": "Průduškové (bronchiální) astma",
+    "paragraphs": [
+      "Děti s alergií bydlí častěji ve městech s horší kvalitou ovzduší."
+    ],
+    "memory": "Astma je nejhorší."
+  },
+  {
+    "id": 962,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 252",
+    "sourcePages": "252",
+    "sourceItem": "str. 252",
+    "question": "Jakou nemoc kojenců způsobovala voda s vysokým obsahem dusičnanů?",
+    "options": [
+      "Křivici",
+      "Methemoglobinémii",
+      "Kurdějí",
+      "Žloutenku"
+    ],
+    "answer": 1,
+    "title": "Methemoglobinémii",
+    "paragraphs": [
+      "Hemoglobin se mění na methemoglobin, který nemůže přenášet kyslík, a projevuje se cyanózou."
+    ],
+    "memory": "Dusičnany + kojenec = modré rty."
+  },
+  {
+    "id": 963,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 252",
+    "sourcePages": "252",
+    "sourceItem": "str. 252",
+    "question": "Proč podle učebnice methemoglobinémie kojenců vymizela?",
+    "options": [
+      "Zakázala se hnojiva",
+      "Kojenci dostávají vitamin K",
+      "K přípravě umělé výživy se používá balená stolní voda",
+      "Zavedlo se očkování"
+    ],
+    "answer": 2,
+    "title": "K přípravě umělé výživy se používá balená stolní voda",
+    "paragraphs": [
+      "Dusičnany z hnojiv se dostávaly do studniční vody."
+    ],
+    "memory": "Balená voda místo studny."
+  },
+  {
+    "id": 964,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 252",
+    "sourcePages": "252",
+    "sourceItem": "str. 252",
+    "question": "Jaké účinky má hluk na člověka?",
+    "options": [
+      "Zlepšuje spánek",
+      "Zvyšuje výkon",
+      "Nemá žádné účinky",
+      "Snižuje soustředění a psychický výkon, ruší spánek, zvyšuje krevní tlak"
+    ],
+    "answer": 3,
+    "title": "Snižuje soustředění a psychický výkon, ruší spánek, zvyšuje krevní tlak",
+    "paragraphs": [
+      "Hluk přispívá i ke zvýšení nemocnosti civilizačními chorobami."
+    ],
+    "memory": "Hluk = stres."
+  },
+  {
+    "id": 965,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 252",
+    "sourcePages": "252",
+    "sourceItem": "str. 252",
+    "question": "Jaký hluk vede podle učebnice k okamžitému poškození sluchu?",
+    "options": [
+      "Náhlý intenzivní hluk nad 130 dB",
+      "Hluk kolem 30 dB",
+      "Šepot",
+      "Hluk 50 dB"
+    ],
+    "answer": 0,
+    "title": "Náhlý intenzivní hluk nad 130 dB",
+    "paragraphs": [
+      "Dlouhodobá expozice hluku vede nejdříve ke ztrátě vnímání vyšších tónů."
+    ],
+    "memory": "Sto třicet decibelů."
+  },
+  {
+    "id": 966,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Životní prostředí",
+    "bookRef": "Machová · Životní prostředí · str. 252",
+    "sourcePages": "252",
+    "sourceItem": "str. 252",
+    "question": "Co je největším zdrojem hluku v životním prostředí?",
+    "options": [
+      "Průmysl",
+      "Doprava, hlavně silniční",
+      "Domácí spotřebiče",
+      "Zvířata"
+    ],
+    "answer": 1,
+    "title": "Doprava, hlavně silniční",
+    "paragraphs": [
+      "Doprava způsobuje 85 až 90 % hluku v prostředí."
+    ],
+    "memory": "Auta hlučí nejvíc."
+  },
+  {
+    "id": 967,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Zdravotní stav",
+    "bookRef": "Machová · Zdravotní stav · str. 252",
+    "sourcePages": "252",
+    "sourceItem": "str. 252",
+    "question": "Které ukazatele obvykle charakterizují zdravotní stav obyvatelstva?",
+    "options": [
+      "Počet lékařů a nemocnic",
+      "Spotřeba léků",
+      "Úmrtnost, nemocnost a střední očekávaná délka života",
+      "Výška a hmotnost"
+    ],
+    "answer": 2,
+    "title": "Úmrtnost, nemocnost a střední očekávaná délka života",
+    "paragraphs": [
+      "Česká republika patřila podle učebnice v Evropě mezi státy s poměrně nízkou úrovní zdraví."
+    ],
+    "memory": "Úmrtí, nemoci, délka života."
+  },
+  {
+    "id": 968,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Zdravotní stav",
+    "bookRef": "Machová · Zdravotní stav · str. 252",
+    "sourcePages": "252",
+    "sourceItem": "str. 252",
+    "question": "Co je nejčastější příčinou úmrtí v České republice?",
+    "options": [
+      "Úrazy",
+      "Infekční nemoci",
+      "Nemoci trávicí soustavy",
+      "Nemoci srdce a oběhové soustavy"
+    ],
+    "answer": 3,
+    "title": "Nemoci srdce a oběhové soustavy",
+    "paragraphs": [
+      "Představují více než polovinu všech úmrtí, druhou nejčastější příčinou jsou novotvary."
+    ],
+    "memory": "Srdce a cévy."
+  },
+  {
+    "id": 969,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Zdravotní stav",
+    "bookRef": "Machová · Zdravotní stav · str. 253",
+    "sourcePages": "253",
+    "sourceItem": "str. 253",
+    "question": "Který zhoubný nádor se podle učebnice nejčastěji objevuje u mužů?",
+    "options": [
+      "Nádor průdušnice, průdušek a plic",
+      "Nádor prsu",
+      "Nádor kůže",
+      "Nádor ledvin"
+    ],
+    "answer": 0,
+    "title": "Nádor průdušnice, průdušek a plic",
+    "paragraphs": [
+      "U žen je nejčastější zhoubný novotvar prsu."
+    ],
+    "memory": "Muži plíce, ženy prs."
+  },
+  {
+    "id": 970,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Zdravotní stav",
+    "bookRef": "Machová · Zdravotní stav · str. 253",
+    "sourcePages": "253",
+    "sourceItem": "str. 253",
+    "question": "Co vyjadřuje střední délka života (při narození)?",
+    "options": [
+      "Průměrný věk zemřelých v daném roce",
+      "Naději dožít se určitého věku za předpokladu stejné úmrtnosti",
+      "Nejvyšší dosažený věk",
+      "Věk odchodu do důchodu"
+    ],
+    "answer": 1,
+    "title": "Naději dožít se určitého věku za předpokladu stejné úmrtnosti",
+    "paragraphs": [
+      "Odráží zdravotní stav obyvatelstva a kvalitu životních podmínek."
+    ],
+    "memory": "Kolik let můžu čekat."
+  },
+  {
+    "id": 971,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Programy zdraví",
+    "bookRef": "Machová · Programy zdraví · str. 253",
+    "sourcePages": "253",
+    "sourceItem": "str. 253",
+    "question": "Jaký program vyhlásila Světová zdravotnická organizace v roce 1977?",
+    "options": [
+      "Zdraví 21",
+      "Zdravá škola",
+      "Zdraví pro všechny do roku 2000",
+      "Národní program obnovy a podpory zdraví"
+    ],
+    "answer": 2,
+    "title": "Zdraví pro všechny do roku 2000",
+    "paragraphs": [
+      "Zdraví je v něm chápáno jako prostředek k sociálně a ekonomicky produktivnímu životu."
+    ],
+    "memory": "1977 → rok 2000."
+  },
+  {
+    "id": 972,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Programy zdraví",
+    "bookRef": "Machová · Programy zdraví · str. 253",
+    "sourcePages": "253",
+    "sourceItem": "str. 253",
+    "question": "Jak chápe zdraví program Zdraví pro všechny do roku 2000?",
+    "options": [
+      "Jako konečný cíl",
+      "Jako nepřítomnost nemoci",
+      "Jako úkol pouze lékařů",
+      "Jako prostředek, který umožní vést sociálně a ekonomicky produktivní život"
+    ],
+    "answer": 3,
+    "title": "Jako prostředek, který umožní vést sociálně a ekonomicky produktivní život",
+    "paragraphs": [
+      "Velký díl odpovědnosti za zdraví se přenáší na každého jedince."
+    ],
+    "memory": "Zdraví je prostředek."
+  },
+  {
+    "id": 973,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Programy zdraví",
+    "bookRef": "Machová · Programy zdraví · str. 254",
+    "sourcePages": "254",
+    "sourceItem": "str. 254",
+    "question": "Jak se jmenuje česká varianta strategie SZO Zdraví pro všechny do roku 2000?",
+    "options": [
+      "Národní program obnovy a podpory zdraví",
+      "Zdraví 21",
+      "Zdravé město",
+      "Akční plán zdraví a životního prostředí"
+    ],
+    "answer": 0,
+    "title": "Národní program obnovy a podpory zdraví",
+    "paragraphs": [
+      "Jeho prioritou v oblasti podpory zdraví je změna životního stylu."
+    ],
+    "memory": "Národní program."
+  },
+  {
+    "id": 974,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Programy zdraví",
+    "bookRef": "Machová · Programy zdraví · str. 254",
+    "sourcePages": "254",
+    "sourceItem": "str. 254",
+    "question": "Na co je zaměřen projekt Zdravá rodina?",
+    "options": [
+      "Na stravování v jídelnách",
+      "Na ozdravění rodinných vztahů, odpovědnost vůči rodině a mezigenerační pomoc",
+      "Na bezpečnost práce",
+      "Na dopravu ve městě"
+    ],
+    "answer": 1,
+    "title": "Na ozdravění rodinných vztahů, odpovědnost vůči rodině a mezigenerační pomoc",
+    "paragraphs": [
+      "Cílem je přispět ke stabilitě rodiny."
+    ],
+    "memory": "Zdravá rodina = vztahy."
+  },
+  {
+    "id": 975,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Programy zdraví",
+    "bookRef": "Machová · Programy zdraví · str. 254",
+    "sourcePages": "254",
+    "sourceItem": "str. 254",
+    "question": "Čím se Zdravá škola liší od běžné výuky o zdraví?",
+    "options": [
+      "Má jen hodinu tělocviku navíc",
+      "Učí jen biologii",
+      "Podpora zdraví prolíná celým životem školy a týká se žáků, učitelů i rodičů",
+      "Je jen pro nemocné děti"
+    ],
+    "answer": 2,
+    "title": "Podpora zdraví prolíná celým životem školy a týká se žáků, učitelů i rodičů",
+    "paragraphs": [
+      "Důležitá je podnětná a přátelská atmosféra školy."
+    ],
+    "memory": "Zdraví v celé škole."
+  },
+  {
+    "id": 976,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Programy zdraví",
+    "bookRef": "Machová · Programy zdraví · str. 254",
+    "sourcePages": "254",
+    "sourceItem": "str. 254",
+    "question": "Který projekt podpory zdraví je podle učebnice pouze český?",
+    "options": [
+      "Zdravé město",
+      "Zdravý podnik",
+      "Zdraví 21",
+      "Zdravá mateřská škola"
+    ],
+    "answer": 3,
+    "title": "Zdravá mateřská škola",
+    "paragraphs": [
+      "Je zaměřen na předškolní věk, rozhodující pro získávání základů životního stylu."
+    ],
+    "memory": "Školka je česká specialita."
+  },
+  {
+    "id": 977,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Programy zdraví",
+    "bookRef": "Machová · Programy zdraví · str. 255",
+    "sourcePages": "255",
+    "sourceItem": "str. 255",
+    "question": "Na které dvě základní oblasti se zaměřuje projekt Zdravý podnik?",
+    "options": [
+      "Na životní styl zaměstnanců a na hygienu a bezpečnost práce",
+      "Na zisk a reklamu",
+      "Na dopravu a bydlení",
+      "Na sport a kulturu"
+    ],
+    "answer": 0,
+    "title": "Na životní styl zaměstnanců a na hygienu a bezpečnost práce",
+    "paragraphs": [
+      "Úspěch projektu závisí na aktivní podpoře všech zaměstnanců."
+    ],
+    "memory": "Styl a bezpečnost."
+  },
+  {
+    "id": 978,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Programy zdraví",
+    "bookRef": "Machová · Programy zdraví · str. 255",
+    "sourcePages": "255",
+    "sourceItem": "str. 255",
+    "question": "Čím se projekt Zdravé město liší od běžného plánování rozvoje města?",
+    "options": [
+      "Větším rozpočtem",
+      "Aktivizací občanů a využíváním jejich iniciativy a účasti",
+      "Stavbou dálnic",
+      "Tím, že ho řídí jen lékaři"
+    ],
+    "answer": 1,
+    "title": "Aktivizací občanů a využíváním jejich iniciativy a účasti",
+    "paragraphs": [
+      "Projekty Zdravá rodina, škola, podnik a město se označují jako komunitní."
+    ],
+    "memory": "Město dělají občané."
+  },
+  {
+    "id": 979,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Programy zdraví",
+    "bookRef": "Machová · Programy zdraví · str. 255",
+    "sourcePages": "255",
+    "sourceItem": "str. 255",
+    "question": "Jak se jmenuje program SZO pro začátek 3. tisíciletí?",
+    "options": [
+      "Zdraví pro všechny do roku 2000",
+      "Zdravé město",
+      "Zdraví 21 – zdraví pro všechny pro 21. století",
+      "Agenda 2000"
+    ],
+    "answer": 2,
+    "title": "Zdraví 21 – zdraví pro všechny pro 21. století",
+    "paragraphs": [
+      "Hlavní cíle jsou rozpracovány do 21 dílčích úkolů."
+    ],
+    "memory": "Zdraví 21."
+  },
+  {
+    "id": 980,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Udržitelný rozvoj",
+    "bookRef": "Machová · Udržitelný rozvoj · str. 256",
+    "sourcePages": "256",
+    "sourceItem": "str. 256",
+    "question": "Co je udržitelný rozvoj?",
+    "options": [
+      "Neomezený hospodářský růst",
+      "Jen ochrana přírody",
+      "Zastavení technického pokroku",
+      "Rozvoj, který uspokojí potřeby současných generací, aniž by ohrozil potřeby generací příštích"
+    ],
+    "answer": 3,
+    "title": "Rozvoj, který uspokojí potřeby současných generací, aniž by ohrozil potřeby generací příštích",
+    "paragraphs": [
+      "Zahrnuje i dimenzi ekonomickou, sociální, kulturní, etickou a duchovní."
+    ],
+    "memory": "Žij tak, aby zbylo i dětem."
+  },
+  {
+    "id": 981,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Udržitelný rozvoj",
+    "bookRef": "Machová · Udržitelný rozvoj · str. 256",
+    "sourcePages": "256",
+    "sourceItem": "str. 256",
+    "question": "Co je podle učebnice základní podmínkou udržitelného rozvoje?",
+    "options": [
+      "Zdraví",
+      "Hospodářský růst",
+      "Technika",
+      "Počet obyvatel"
+    ],
+    "answer": 0,
+    "title": "Zdraví",
+    "paragraphs": [
+      "Chránit se musí i biologická a krajinná rozmanitost."
+    ],
+    "memory": "Bez zdraví to nejde."
+  }
+]
