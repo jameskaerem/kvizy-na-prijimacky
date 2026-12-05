@@ -246,6 +246,23 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): délk
 
 Netestováno, protože údaj knihy je nejednotný: zdvojnásobení hmotnosti mozku (str. 210 uvádí sedmý měsíc, dřívější kapitola desátý měsíc, který už testuje Machová 453). Netestováno ani zastaralé číslo výskytu autismu (str. 208, 5 až 15 na 10 000 dětí).
 
+## Dávka ID 751–800 (v2.109.0), tištěné strany 211–220
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Ontogenetický vývoj | Růst mozku, druhá dentice, lateralita, myelinizace | 211 | 751–756 |
+| Ontogenetický vývoj | Psychomotorika předškoláka, první vzdor | 212 | 757–760 |
+| Ontogenetický vývoj | Vývoj řeči, školní zralost, školní věk | 213–214 | 761–766 |
+| Ontogenetický vývoj | Mladší školní věk: adaptace, spánek, růst, bisexuální dětství | 215–216 | 767–773 |
+| Ontogenetický vývoj | Výslovnost a koktavost ve školním věku | 216–217 | 774–776 |
+| Ontogenetický vývoj | Malá mozková postižení, specifické poruchy učení, neobratnost | 217–218 | 777–787 |
+| Ontogenetický vývoj | Vadné držení těla, starší školní věk | 219 | 788–792 |
+| Ontogenetický vývoj | Skolióza, trvalý chrup, psychomotorika staršího školáka | 220 | 793–800 |
+
+Vyřazené kandidáty této dávky: žádný kandidát neopakoval poznatek jiné záložky (skolióza a kyfóza v ČB 171 a 10 se ptají na název deformity, Machová 793 a 794 na výskyt a příčinu v dospívání; první stoličky v Machová 212 na pořadí, Machová 753 na označení „šestky“). Vynechané pro nízkou studijní hodnotu nebo překryv: socioekonomická souvislost I-typu erupce, strukturální zralost mozku po sedmém roce, fantazie čtyřletého dítěte, ústup fantazie u školní zralosti, odklad školní docházky, omezení pohybu a únava po vstupu do školy, prevence adaptačních obtíží, závodní sport do deseti let, snadné učení pohybů, zájmy prvňáka, citová kontrola mladšího školáka, druhé vymezení vad páteře.
+
+Netestováno, protože údaj knihy je zastaralý nebo nejistý: podíl praváků a leváků v pěti letech (str. 211), výskyt LMD a specifických poruch učení (str. 217, 3 až 4 %), výskyt dyspraxie u donošených a nedonošených dětí (str. 218, 40 a 70 %) a výskyt vadného držení těla (str. 219, až 80 %).
+
 ## Otevřené případy
 
-- Tištěné strany 211–256 čekají na další dávky (od ID 751): druhá dentice, lateralita, psychomotorika předškoláka, školní zralost, školní věk, dospívání, stáří a zdraví.
+- Tištěné strany 221–256 čekají na další dávky (od ID 801): spánek a emoce staršího školáka, adolescence, dospělost, stáří a zdraví.

@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 751,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 211",
+    "sourcePages": "211",
+    "sourceItem": "str. 211",
+    "question": "Kdy dosáhne mozek i obvod hlavy 80 % definitivní velikosti?",
+    "options": [
+      "V jednom roce",
+      "V deseti letech",
+      "Mezi čtvrtým a pátým rokem",
+      "V osmnácti letech"
+    ],
+    "answer": 2,
+    "title": "Mezi čtvrtým a pátým rokem",
+    "paragraphs": [
+      "Od tří let je růst mozku i obvodu hlavy již velmi pomalý."
+    ],
+    "memory": "Pět let, osmdesát procent."
+  },
+  {
+    "id": 752,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 211",
+    "sourcePages": "211",
+    "sourceItem": "str. 211",
+    "question": "Co je I-typ erupce trvalého chrupu?",
+    "options": [
+      "Jako první se prořežou první stoličky",
+      "Jako první se prořežou špičáky",
+      "Mléčné zuby nevypadnou",
+      "Jako první se prořežou vnitřní řezáky"
+    ],
+    "answer": 3,
+    "title": "Jako první se prořežou vnitřní řezáky",
+    "paragraphs": [
+      "Druhá dentice začíná zpravidla po pátém roce."
+    ],
+    "memory": "I = incisivi."
+  },
+  {
+    "id": 753,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 211",
+    "sourcePages": "211",
+    "sourceItem": "str. 211",
+    "question": "Jak se ve stomatologii označují první stoličky trvalého chrupu?",
+    "options": [
+      "Šestky",
+      "Osmičky",
+      "Trojky",
+      "Jedničky"
+    ],
+    "answer": 0,
+    "title": "Šestky",
+    "paragraphs": [
+      "Jsou šestým zubem od poloviny čelisti. Pokud se prořežou první, jde o M-typ erupce."
+    ],
+    "memory": "Šestka = první stolička."
+  },
+  {
+    "id": 754,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 211",
+    "sourcePages": "211",
+    "sourceItem": "str. 211",
+    "question": "Na čem závisí začátky projevů laterality rukou?",
+    "options": [
+      "Na síle svalů",
+      "Na vyzrávání CNS a myelinizaci nervových drah",
+      "Na tom, kterou rukou jí matka",
+      "Na prořezávání zubů"
+    ],
+    "answer": 1,
+    "title": "Na vyzrávání CNS a myelinizaci nervových drah",
+    "paragraphs": [
+      "Lateralita se začíná projevovat koncem prvního roku, ale do pěti let kolísá."
+    ],
+    "memory": "Lateralita zraje s mozkem."
+  },
+  {
+    "id": 755,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 211",
+    "sourcePages": "211",
+    "sourceItem": "str. 211",
+    "question": "Jak se nazývá střídavé používání obou rukou?",
+    "options": [
+      "Lateralita",
+      "Dyslálie",
+      "Ambidextrie",
+      "Ataxie"
+    ],
+    "answer": 2,
+    "title": "Ambidextrie",
+    "paragraphs": [
+      "Obourukost později zpravidla přejde v pravorukost vlivem pravorukého prostředí."
+    ],
+    "memory": "Ambi = obě."
+  },
+  {
+    "id": 756,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 211",
+    "sourcePages": "211",
+    "sourceItem": "str. 211",
+    "question": "Kdy končí myelinizace nervových drah v mozku?",
+    "options": [
+      "V jednom roce",
+      "V deseti letech",
+      "Při narození",
+      "Ve čtyřech a půl letech"
+    ],
+    "answer": 3,
+    "title": "Ve čtyřech a půl letech",
+    "paragraphs": [
+      "Stratifikace mozkové kůry vrcholí koncem pátého roku."
+    ],
+    "memory": "Čtyři a půl, myelin."
+  },
+  {
+    "id": 757,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 212",
+    "sourcePages": "212",
+    "sourceItem": "str. 212",
+    "question": "Co dovede dítě ve čtyřech letech?",
+    "options": [
+      "Přeskakuje nízké překážky a jezdí na tříkolce",
+      "Jezdí na kole bez koleček",
+      "Píše písmena",
+      "Plave"
+    ],
+    "answer": 0,
+    "title": "Přeskakuje nízké překážky a jezdí na tříkolce",
+    "paragraphs": [
+      "Mezi pátým a šestým rokem se obléká a svléká bez pomoci."
+    ],
+    "memory": "Čtyři roky, tříkolka."
+  },
+  {
+    "id": 758,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 212",
+    "sourcePages": "212",
+    "sourceItem": "str. 212",
+    "question": "Od kolika let kreslí dítě člověka i s trupem?",
+    "options": [
+      "Od tří let",
+      "Od pěti let",
+      "Od čtyř let",
+      "Od sedmi let"
+    ],
+    "answer": 1,
+    "title": "Od pěti let",
+    "paragraphs": [
+      "Čtyřleté kreslí hlavu, oči, ruce a nohy, šestileté kreslí podrobněji."
+    ],
+    "memory": "Pět let, trup."
+  },
+  {
+    "id": 759,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 212",
+    "sourcePages": "212",
+    "sourceItem": "str. 212",
+    "question": "Co dovede šestileté dítě?",
+    "options": [
+      "Číst plynule",
+      "Vyjmenovat čtyři barvy poprvé",
+      "Rozlišit pravou a levou stranu",
+      "Kreslit jen hlavonožce"
+    ],
+    "answer": 2,
+    "title": "Rozlišit pravou a levou stranu",
+    "paragraphs": [
+      "Ví také, zda je dopoledne, či odpoledne."
+    ],
+    "memory": "Šest let, pravá a levá."
+  },
+  {
+    "id": 760,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 212",
+    "sourcePages": "212",
+    "sourceItem": "str. 212",
+    "question": "Čím se projevuje období prvního vzdoru?",
+    "options": [
+      "Dítě se stahuje do sebe",
+      "Dítě přestane mluvit",
+      "Dítě se bojí cizích",
+      "Dítě odmítá poslušnost, vzteká se a prosazuje své požadavky"
+    ],
+    "answer": 3,
+    "title": "Dítě odmítá poslušnost, vzteká se a prosazuje své požadavky",
+    "paragraphs": [
+      "Považuje se za projev formující se vlastní vůle a sebevědomí."
+    ],
+    "memory": "Vzdor = moje vůle."
+  },
+  {
+    "id": 761,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 213",
+    "sourcePages": "213",
+    "sourceItem": "str. 213",
+    "question": "Jak se odborně nazývá dětská patlavost?",
+    "options": [
+      "Dyslálie",
+      "Dyslexie",
+      "Ambidextrie",
+      "Afázie"
+    ],
+    "answer": 0,
+    "title": "Dyslálie",
+    "paragraphs": [
+      "V předškolním věku je ještě fyziologická, ale má být napravena před vstupem do školy."
+    ],
+    "memory": "Lalia = mluva."
+  },
+  {
+    "id": 762,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 213",
+    "sourcePages": "213",
+    "sourceItem": "str. 213",
+    "question": "Koho postihuje koktavost častěji?",
+    "options": [
+      "Dívky než chlapce",
+      "Chlapce než dívky v poměru 3 : 1",
+      "Obě pohlaví stejně",
+      "Jen dospělé"
+    ],
+    "answer": 1,
+    "title": "Chlapce než dívky v poměru 3 : 1",
+    "paragraphs": [
+      "Koktavost může vzniknout kolem třetího roku při prudkém rozvoji řeči."
+    ],
+    "memory": "Chlapci třikrát častěji."
+  },
+  {
+    "id": 763,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Školní zralost",
+    "bookRef": "Machová · Školní zralost · str. 213",
+    "sourcePages": "213",
+    "sourceItem": "str. 213",
+    "question": "Co je podle učebnice při hodnocení tělesného vývoje pro školní zralost důležitější než výška a hmotnost?",
+    "options": [
+      "Obvod hlavy",
+      "Počet zubů",
+      "Zda již proběhla první proměna postavy",
+      "Barva vlasů"
+    ],
+    "answer": 2,
+    "title": "Zda již proběhla první proměna postavy",
+    "paragraphs": [
+      "Změny proporcí doprovází lepší koordinace pohybů a změny psychiky."
+    ],
+    "memory": "Proměna postavy = připraven."
+  },
+  {
+    "id": 764,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Školní zralost",
+    "bookRef": "Machová · Školní zralost · str. 214",
+    "sourcePages": "214",
+    "sourceItem": "str. 214",
+    "question": "Proč bývají zrakově postižené děti patlavé?",
+    "options": [
+      "Mají vadu sluchu",
+      "Mají rozštěp patra",
+      "Nemluví s nimi rodiče",
+      "Nemohou odezírat jemné artikulační pohyby mluvidel"
+    ],
+    "answer": 3,
+    "title": "Nemohou odezírat jemné artikulační pohyby mluvidel",
+    "paragraphs": [
+      "Jejich sociální přizpůsobivost je naopak dobře vyvinuta."
+    ],
+    "memory": "Nevidí pusu, špatně vyslovují."
+  },
+  {
+    "id": 765,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Školní věk",
+    "bookRef": "Machová · Školní věk · str. 214",
+    "sourcePages": "214",
+    "sourceItem": "str. 214",
+    "question": "Jak dlouho trvá školní věk podle učebnice?",
+    "options": [
+      "Od začátku sedmého do konce čtrnáctého roku",
+      "Od šesti do deseti let",
+      "Od deseti do patnácti let",
+      "Od tří do šesti let"
+    ],
+    "answer": 0,
+    "title": "Od začátku sedmého do konce čtrnáctého roku",
+    "paragraphs": [
+      "Dělí se na mladší a starší školní věk."
+    ],
+    "memory": "Sedm až čtrnáct."
+  },
+  {
+    "id": 766,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Školní věk",
+    "bookRef": "Machová · Školní věk · str. 214",
+    "sourcePages": "214",
+    "sourceItem": "str. 214",
+    "question": "Čím se fyziologicky projevuje začátek staršího školního věku?",
+    "options": [
+      "Výměnou mléčných zubů",
+      "Prvními známkami vývoje druhotných pohlavních znaků",
+      "Uzávěrem lupínku",
+      "Prvním vzdorem"
+    ],
+    "answer": 1,
+    "title": "Prvními známkami vývoje druhotných pohlavních znaků",
+    "paragraphs": [
+      "Starší školní věk odpovídá začátku puberty."
+    ],
+    "memory": "Starší školák, první pohlavní znaky."
+  },
+  {
+    "id": 767,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 215",
+    "sourcePages": "215",
+    "sourceItem": "str. 215",
+    "question": "Čím se může projevit neurotizace při obtížné adaptaci na školu?",
+    "options": [
+      "Zrychleným růstem",
+      "Lepším prospěchem",
+      "Bolestmi hlavy a břicha, ranním zvracením a poruchami spánku",
+      "Ztrátou mléčných zubů"
+    ],
+    "answer": 2,
+    "title": "Bolestmi hlavy a břicha, ranním zvracením a poruchami spánku",
+    "paragraphs": [
+      "Adaptace trvá některým dětem řadu měsíců a provází ji i vyšší nemocnost."
+    ],
+    "memory": "Bolí bříško před školou."
+  },
+  {
+    "id": 768,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 215",
+    "sourcePages": "215",
+    "sourceItem": "str. 215",
+    "question": "Jak se mění potřeba spánku v mladším školním věku?",
+    "options": [
+      "Stoupá z 8 na 10 hodin",
+      "Je stále 8 hodin",
+      "Klesá z 16 na 14 hodin",
+      "Klesá z 12 hodin v sedmi letech na 10,5 hodiny v deseti letech"
+    ],
+    "answer": 3,
+    "title": "Klesá z 12 hodin v sedmi letech na 10,5 hodiny v deseti letech",
+    "paragraphs": [
+      "Spánek zabezpečuje fyziologickou obnovu dějů v organismu i pracovních schopností CNS."
+    ],
+    "memory": "Sedm let dvanáct hodin."
+  },
+  {
+    "id": 769,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 215",
+    "sourcePages": "215",
+    "sourceItem": "str. 215",
+    "question": "O kolik vyroste a přibere dítě ročně v mladším školním věku?",
+    "options": [
+      "Asi o 5 cm a 3 kg",
+      "Asi o 12 cm a 5 kg",
+      "Asi o 1 cm a 1 kg",
+      "Asi o 10 cm a 1 kg"
+    ],
+    "answer": 0,
+    "title": "Asi o 5 cm a 3 kg",
+    "paragraphs": [
+      "Po skončení první vytáhlosti kolem šesti a půl roku je růstové tempo klidné a pravidelné."
+    ],
+    "memory": "Pět centimetrů, tři kila."
+  },
+  {
+    "id": 770,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 215",
+    "sourcePages": "215",
+    "sourceItem": "str. 215",
+    "question": "Do kolika let jsou chlapci podle učebnice stále větší než dívky?",
+    "options": [
+      "Do šesti let",
+      "Do deseti let",
+      "Do patnácti let",
+      "Do tří let"
+    ],
+    "answer": 1,
+    "title": "Do deseti let",
+    "paragraphs": [
+      "Mezi 10. a 13. rokem mají dívky větší výšku než chlapci."
+    ],
+    "memory": "Do deseti vedou chlapci."
+  },
+  {
+    "id": 771,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 216",
+    "sourcePages": "216",
+    "sourceItem": "str. 216",
+    "question": "Které období vystřídá v mladším školním věku období první vytáhlosti?",
+    "options": [
+      "Období první plnosti",
+      "Období druhé vytáhlosti",
+      "Období druhé plnosti",
+      "Neutrální dětství"
+    ],
+    "answer": 2,
+    "title": "Období druhé plnosti",
+    "paragraphs": [
+      "Klidné růstové tempo přispívá k přibývání podkožního tuku."
+    ],
+    "memory": "Po vytáhlosti zase plnost."
+  },
+  {
+    "id": 772,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 216",
+    "sourcePages": "216",
+    "sourceItem": "str. 216",
+    "question": "Kolik procent definitivní velikosti dosáhne hlava v deseti letech?",
+    "options": [
+      "50 %",
+      "75 %",
+      "100 %",
+      "95 %"
+    ],
+    "answer": 3,
+    "title": "95 %",
+    "paragraphs": [
+      "Hlava roste již jen velmi pomalu a její podíl na výšce se zmenšuje."
+    ],
+    "memory": "Deset let, skoro celá hlava."
+  },
+  {
+    "id": 773,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 216",
+    "sourcePages": "216",
+    "sourceItem": "str. 216",
+    "question": "Proč se mladší školní věk nazývá také bisexuální dětství?",
+    "options": [
+      "Začíná tvarové pohlavní rozlišování kostry a ukládání tuku",
+      "Objevují se plně druhotné pohlavní znaky",
+      "Chlapci a dívky si hrají společně",
+      "Začíná menstruace"
+    ],
+    "answer": 0,
+    "title": "Začíná tvarové pohlavní rozlišování kostry a ukládání tuku",
+    "paragraphs": [
+      "Rozdíly ve tvaru pánve, ramen a lebky jsou zatím jen naznačeny."
+    ],
+    "memory": "Bi = dvě pohlaví se začnou lišit."
+  },
+  {
+    "id": 774,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 216",
+    "sourcePages": "216",
+    "sourceItem": "str. 216",
+    "question": "Do kolika let je výslovnost dítěte neustálená?",
+    "options": [
+      "Do třetího roku",
+      "Do sedmého roku",
+      "Do desátého roku",
+      "Do patnáctého roku"
+    ],
+    "answer": 1,
+    "title": "Do sedmého roku",
+    "paragraphs": [
+      "Do té doby se může upravit pouhým vzorem správné výslovnosti."
+    ],
+    "memory": "Sedm let, výslovnost fixována."
+  },
+  {
+    "id": 775,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Co je nutné k úpravě vadné výslovnosti po sedmém roce?",
+    "options": [
+      "Samo se upraví",
+      "Stačí vzor rodičů",
+      "Logopedická péče",
+      "Operace"
+    ],
+    "answer": 2,
+    "title": "Logopedická péče",
+    "paragraphs": [
+      "Kolem sedmého roku se fixuje správná i nesprávná výslovnost."
+    ],
+    "memory": "Po sedmi letech logoped."
+  },
+  {
+    "id": 776,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mladší školní věk",
+    "bookRef": "Machová · Mladší školní věk · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Které je druhé období v ontogenezi, kdy se objevuje koktavost?",
+    "options": [
+      "Desátý rok",
+      "Patnáctý rok",
+      "První rok",
+      "Sedmý rok"
+    ],
+    "answer": 3,
+    "title": "Sedmý rok",
+    "paragraphs": [
+      "Na neupevněnou řeč školních začátečníků se kladou velké nároky, taková koktavost se upravuje hůře."
+    ],
+    "memory": "Tři a sedm let."
+  },
+  {
+    "id": 777,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Jak se liší malá mozková postižení od dětské mozkové obrny?",
+    "options": [
+      "Mají stejnou etiologii, ale projevují se jen drobnými příznaky bez ochrnutí",
+      "Jsou infekční",
+      "Vznikají až ve stáří",
+      "Ohrožují život"
+    ],
+    "answer": 0,
+    "title": "Mají stejnou etiologii, ale projevují se jen drobnými příznaky bez ochrnutí",
+    "paragraphs": [
+      "Neinvalidizují, ale velmi ovlivňují úspěšnost ve škole."
+    ],
+    "memory": "Malé = bez ochrnutí."
+  },
+  {
+    "id": 778,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Kdy mívají malá mozková postižení původ?",
+    "options": [
+      "V pubertě",
+      "V prenatální nebo perinatální době",
+      "Ve stáří",
+      "Po úrazu ve škole vždy"
+    ],
+    "answer": 1,
+    "title": "V prenatální nebo perinatální době",
+    "paragraphs": [
+      "Příčinou mohou být nemoci matky, nedonošenost, přenošenost, hypoxie nebo genetická dispozice."
+    ],
+    "memory": "Před a kolem porodu."
+  },
+  {
+    "id": 779,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Kdy se lehké mozkové dysfunkce většinou diagnostikují?",
+    "options": [
+      "Při narození",
+      "V adolescenci",
+      "Na začátku školní docházky",
+      "V dospělosti"
+    ],
+    "answer": 2,
+    "title": "Na začátku školní docházky",
+    "paragraphs": [
+      "Nejdříve mohou být poznány ke konci předškolního věku."
+    ],
+    "memory": "Škola je odhalí."
+  },
+  {
+    "id": 780,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Koho postihují poruchy chování na bázi LMD častěji?",
+    "options": [
+      "Dívky než chlapce",
+      "Obě pohlaví stejně",
+      "Jen jedináčky",
+      "Chlapce než dívky"
+    ],
+    "answer": 3,
+    "title": "Chlapce než dívky",
+    "paragraphs": [
+      "V klinickém obraze převládá neklid, nesoustředěnost, hyperaktivita a impulzivita."
+    ],
+    "memory": "Neposedný kluk."
+  },
+  {
+    "id": 781,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Jaká bývá inteligence dětí s LMD?",
+    "options": [
+      "Průměrná, někdy i lehce nadprůměrná",
+      "Vždy výrazně podprůměrná",
+      "Vždy vysoce nadprůměrná",
+      "Nelze měřit"
+    ],
+    "answer": 0,
+    "title": "Průměrná, někdy i lehce nadprůměrná",
+    "paragraphs": [
+      "Neúspěch ve škole způsobuje porucha pozornosti a vnímání, ne nízká inteligence."
+    ],
+    "memory": "LMD není hloupost."
+  },
+  {
+    "id": 782,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Jaké je zásadní pedagogické pravidlo u dítěte s LMD?",
+    "options": [
+      "Přísně ho trestat",
+      "Netrestat ho za projevy, za které nemůže, a uplatňovat individuální přístup",
+      "Přeřadit ho do jiné třídy vždy",
+      "Nevšímat si ho"
+    ],
+    "answer": 1,
+    "title": "Netrestat ho za projevy, za které nemůže, a uplatňovat individuální přístup",
+    "paragraphs": [
+      "Pomáhá klidné prostředí, dávkované úkoly, povzbuzení a pochvala."
+    ],
+    "memory": "Netrestat za nemoc."
+  },
+  {
+    "id": 783,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Co je dyslexie?",
+    "options": [
+      "Porucha počítání",
+      "Porucha výslovnosti",
+      "Specifická porucha čtení u dítěte s přiměřenou inteligencí",
+      "Porucha sluchu"
+    ],
+    "answer": 2,
+    "title": "Specifická porucha čtení u dítěte s přiměřenou inteligencí",
+    "paragraphs": [
+      "Definice vyjadřuje výrazný nepoměr mezi úrovní čtení a inteligencí."
+    ],
+    "memory": "Lexis = slovo, čtení."
+  },
+  {
+    "id": 784,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Jak se nazývá specifická porucha pravopisu?",
+    "options": [
+      "Dysgrafie",
+      "Dyskalkulie",
+      "Dyslálie",
+      "Dysortografie"
+    ],
+    "answer": 3,
+    "title": "Dysortografie",
+    "paragraphs": [
+      "Bývá velmi úzce spojena s dyslexií."
+    ],
+    "memory": "Orto = správně psát."
+  },
+  {
+    "id": 785,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Čím se projevuje dysgrafie?",
+    "options": [
+      "Dítě nedovede napodobit tvary písmen, zaměňuje je a zrcadlově obrací",
+      "Dítě neumí počítat",
+      "Dítě koktá",
+      "Dítě špatně slyší"
+    ],
+    "answer": 0,
+    "title": "Dítě nedovede napodobit tvary písmen, zaměňuje je a zrcadlově obrací",
+    "paragraphs": [
+      "Rukopis je nečitelný a nejistý, bez smyslové vady i bez poruchy inteligence."
+    ],
+    "memory": "Grafo = psát."
+  },
+  {
+    "id": 786,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 218",
+    "sourcePages": "218",
+    "sourceItem": "str. 218",
+    "question": "Jako porucha čeho se projevuje dyskalkulie?",
+    "options": [
+      "Jemné motoriky",
+      "Abstraktního myšlení, dítě nechápe symbolickou povahu čísla",
+      "Sluchu",
+      "Paměti na obličeje"
+    ],
+    "answer": 1,
+    "title": "Abstraktního myšlení, dítě nechápe symbolickou povahu čísla",
+    "paragraphs": [
+      "Dítě ulpívá na konkrétních názorných představách."
+    ],
+    "memory": "Kalkul = počítat."
+  },
+  {
+    "id": 787,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Malá mozková postižení",
+    "bookRef": "Machová · Malá mozková postižení · str. 218",
+    "sourcePages": "218",
+    "sourceItem": "str. 218",
+    "question": "Co se podle dětské neurologie považuje za nejčastější příčinu vrozené neobratnosti?",
+    "options": [
+      "Křivice",
+      "Svalová dystrofie",
+      "Syndrom vývojové dyspraxie a dysgnózie",
+      "Nedostatek vitaminu C"
+    ],
+    "answer": 2,
+    "title": "Syndrom vývojové dyspraxie a dysgnózie",
+    "paragraphs": [
+      "Dítě s dysgnózií předvádí jiný výkon, než měl napodobit, protože jej nepoznalo."
+    ],
+    "memory": "Dy-dy syndrom."
+  },
+  {
+    "id": 788,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vadné držení těla",
+    "bookRef": "Machová · Vadné držení těla · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Čím se vadné držení těla liší od vady páteře?",
+    "options": [
+      "Je vždy vrozené",
+      "Má strukturální změny kostry",
+      "Postihuje jen dospělé",
+      "Dítě ho může ještě vyrovnat volním svalovým úsilím"
+    ],
+    "answer": 3,
+    "title": "Dítě ho může ještě vyrovnat volním svalovým úsilím",
+    "paragraphs": [
+      "Jde o funkční vady bez strukturálních změn na kostře."
+    ],
+    "memory": "Vadné držení se dá srovnat."
+  },
+  {
+    "id": 789,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vadné držení těla",
+    "bookRef": "Machová · Vadné držení těla · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Které odchylky patří podle učebnice k vadnému držení těla?",
+    "options": [
+      "Dětská kulatá záda, odstálé lopatky a skoliotické držení",
+      "Plochonoží a vbočený palec",
+      "Zlomeniny obratlů",
+      "Vrozené vykloubení kyčle"
+    ],
+    "answer": 0,
+    "title": "Dětská kulatá záda, odstálé lopatky a skoliotické držení",
+    "paragraphs": [
+      "Vznikají náhlým omezením pohybu, špatným sezením nebo nošením tašky v jedné ruce."
+    ],
+    "memory": "Kulatá záda, lopatky, mírně do strany."
+  },
+  {
+    "id": 790,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Od kterého roku se obvykle počítá starší školní věk?",
+    "options": [
+      "Od desátého roku",
+      "Od dvanáctého roku",
+      "Od patnáctého roku",
+      "Od osmého roku"
+    ],
+    "answer": 1,
+    "title": "Od dvanáctého roku",
+    "paragraphs": [
+      "Dívky v tomto věku vstupují do puberty, u chlapců začíná prepuberta."
+    ],
+    "memory": "Dvanáct let."
+  },
+  {
+    "id": 791,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Ve kterých letech jsou dívky v průměru vyšší než chlapci?",
+    "options": [
+      "Mezi 5. a 8. rokem",
+      "Mezi 15. a 18. rokem",
+      "Mezi 10. a 13. rokem",
+      "Nikdy"
+    ],
+    "answer": 2,
+    "title": "Mezi 10. a 13. rokem",
+    "paragraphs": [
+      "Větší hmotnost mají dívky mezi 11. a 13. rokem."
+    ],
+    "memory": "Dívky vedou 10 až 13."
+  },
+  {
+    "id": 792,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Jak roste hlava v období prepubertálního urychlení růstu?",
+    "options": [
+      "Roste nejrychleji ze všech částí",
+      "Přestane růst",
+      "Je větší u dívek",
+      "Neúčastní se ho, roste pomalu a plynule a je trvale větší u chlapců"
+    ],
+    "answer": 3,
+    "title": "Neúčastní se ho, roste pomalu a plynule a je trvale větší u chlapců",
+    "paragraphs": [
+      "Hlava se prepubertálního urychlení růstu neúčastní."
+    ],
+    "memory": "Hlava nezrychluje."
+  },
+  {
+    "id": 793,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Koho postihují skoliózy v období dospívání převážně?",
+    "options": [
+      "Dívky",
+      "Chlapce",
+      "Obě pohlaví stejně",
+      "Jen sportovce"
+    ],
+    "answer": 0,
+    "title": "Dívky",
+    "paragraphs": [
+      "U chlapců v tomto věku vznikají spíš kulatá záda (kyfóza dospívajících)."
+    ],
+    "memory": "Skolióza u dívek, kyfóza u chlapců."
+  },
+  {
+    "id": 794,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Co se podle učebnice nepříznivě uplatňuje při vzniku skoliózy?",
+    "options": [
+      "Nedostatek bílkovin",
+      "Prudký růst kostry, který ještě nedoprovází zesilování svalstva",
+      "Infekce",
+      "Plavání"
+    ],
+    "answer": 1,
+    "title": "Prudký růst kostry, který ještě nedoprovází zesilování svalstva",
+    "paragraphs": [
+      "Přímou příčinu skoliózy většinou neznáme."
+    ],
+    "memory": "Kosti rostou, svaly nestíhají."
+  },
+  {
+    "id": 795,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Kdy se dokončuje prořezávání trvalého chrupu (kromě třetích stoliček)?",
+    "options": [
+      "V osmi letech",
+      "V osmnácti letech",
+      "Ve třinácti až patnácti letech",
+      "Ve dvaceti pěti letech"
+    ],
+    "answer": 2,
+    "title": "Ve třinácti až patnácti letech",
+    "paragraphs": [
+      "V patnácti letech je prořezáno celkem 28 zubů."
+    ],
+    "memory": "Patnáct let, 28 zubů."
+  },
+  {
+    "id": 796,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Čím se trvalý chrup liší od dočasného především?",
+    "options": [
+      "Chybějícími špičáky",
+      "Menším počtem řezáků",
+      "Ničím",
+      "Vývojem třenových zubů na místě dočasných stoliček"
+    ],
+    "answer": 3,
+    "title": "Vývojem třenových zubů na místě dočasných stoliček",
+    "paragraphs": [
+      "Stoličky trvalého chrupu se vyvíjejí až za třenovými zuby."
+    ],
+    "memory": "Třenové místo mléčných stoliček."
+  },
+  {
+    "id": 797,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Kdy se nejčastěji prořezávají třetí stoličky?",
+    "options": [
+      "Většinou až po osmnáctém roce",
+      "V šesti letech",
+      "Ve dvanácti letech",
+      "Při narození"
+    ],
+    "answer": 0,
+    "title": "Většinou až po osmnáctém roce",
+    "paragraphs": [
+      "U mnoha jedinců nevyrostou nebo se vůbec nezaloží."
+    ],
+    "memory": "Zuby moudrosti po osmnáctce."
+  },
+  {
+    "id": 798,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "S jakou tendencí souvisí nevývin třetích stoliček u současného člověka?",
+    "options": [
+      "S prodlužováním čelistí",
+      "Se zkracováním čelistí",
+      "S růstem lebky",
+      "S úbytkem řezáků"
+    ],
+    "answer": 1,
+    "title": "Se zkracováním čelistí",
+    "paragraphs": [
+      "Při růstu druhé stoličky po desátém roce může vzniknout tlak na prořezané zuby a je nutný ortodontický zásah."
+    ],
+    "memory": "Krátká čelist, málo místa."
+  },
+  {
+    "id": 799,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Která paměť se ve starším školním věku stává významnější než mechanická?",
+    "options": [
+      "Krátkodobá",
+      "Senzorická",
+      "Logická",
+      "Obrazová"
+    ],
+    "answer": 2,
+    "title": "Logická",
+    "paragraphs": [
+      "Myšlení se v podstatě již neliší od myšlení dospělých."
+    ],
+    "memory": "Logika nad memorováním."
+  },
+  {
+    "id": 800,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Starší školní věk",
+    "bookRef": "Machová · Starší školní věk · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Čím vrcholí vývoj jemné motoriky ve starším školním věku?",
+    "options": [
+      "Prvním úchopem",
+      "Kreslením hlavonožce",
+      "Zavazováním tkaniček",
+      "Automatizací pohybů při psaní a vlastním rukopisem"
+    ],
+    "answer": 3,
+    "title": "Automatizací pohybů při psaní a vlastním rukopisem",
+    "paragraphs": [
+      "Hrubá motorika se obohacuje kolektivními míčovými hrami."
+    ],
+    "memory": "Vlastní rukopis."
+  }
+]
