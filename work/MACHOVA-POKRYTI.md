@@ -213,6 +213,22 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): chori
 
 Netestováno, protože údaj knihy je zastaralý nebo jen právní: lhůty interrupcí podle zákonů z let 1957 až 1986, počty komplikací interrupcí, oxid uhelnatý připsaný nikotinu.
 
+## Dávka ID 651–700 (v2.107.0), tištěné strany 193–201
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Ontogenetický vývoj | Rizikové těhotenství (infekce, krvácení, kouření) | 193 | 651–654 |
+| Ontogenetický vývoj | Porod a doby porodní | 193 | 655–657 |
+| Ontogenetický vývoj | Ohrožení plodu za porodu | 194 | 658–661 |
+| Ontogenetický vývoj | Fyziologický novorozenec | 195 | 662–672 |
+| Ontogenetický vývoj | Rizikový novorozenec, vrozené vývojové vady | 196–198 | 673–682 |
+| Ontogenetický vývoj | Novorozenecká úmrtnost, kojení | 199 | 683–688 |
+| Ontogenetický vývoj | Růst kojence, kostra, kyčle, páteř, lebka | 200–201 | 689–700 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): oxytocin a porodní stahy (SOM 424, 591, 595), délka novorozeneckého období (SOM 622), dechová frekvence novorozence (Machová 196; kniha na str. 195 uvádí 40–50, v tabulce 30, proto se netestuje znovu). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: předčasné porody svobodných matek, délka porodu u prvorodiček, délka dětského věku, první křik, pokles teploty po porodu, výkon ledvin novorozence, podíl hlavy na délce těla, kouření a předčasný porod (kouření už je u ID 654), definice novorozenecké úmrtnosti.
+
+Netestováno, protože údaj knihy je nejednotný: hranice přenošení (str. 190 uvádí 42. týden, str. 198 po 41. týdnu).
+
 ## Otevřené případy
 
-- Tištěné strany 193–256 čekají na další dávky (od ID 651): prenatální péče, porod, postnatální období a zdraví.
+- Tištěné strany 202–256 čekají na další dávky (od ID 701): psychomotorický vývoj kojence, batole, předškolní a školní věk, dospívání, stáří a zdraví.

@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 651,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 193",
+    "sourcePages": "193",
+    "sourceItem": "str. 193",
+    "question": "Jak klesá riziko poškození zárodku zarděnkami v dalších měsících těhotenství?",
+    "options": [
+      "Zůstává stejné",
+      "Zvyšuje se",
+      "V každém dalším měsíci je poloviční než v předchozím",
+      "V druhém měsíci zmizí úplně"
+    ],
+    "answer": 2,
+    "title": "V každém dalším měsíci je poloviční než v předchozím",
+    "paragraphs": [
+      "V prvním měsíci je zárodek postižen ve 40 až 60 %, v dalších měsících riziko vždy klesá na polovinu."
+    ],
+    "memory": "Každý měsíc půlka."
+  },
+  {
+    "id": 652,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 193",
+    "sourcePages": "193",
+    "sourceItem": "str. 193",
+    "question": "Kterými cestami může matka infikovaná HIV nakazit dítě?",
+    "options": [
+      "Jen dotykem",
+      "Jen slinami",
+      "Nemůže",
+      "Placentou, při porodu a kojením"
+    ],
+    "answer": 3,
+    "title": "Placentou, při porodu a kojením",
+    "paragraphs": [
+      "HIV přechází transplacentárně, při porodu i mateřským mlékem."
+    ],
+    "memory": "Placenta, porod, mléko."
+  },
+  {
+    "id": 653,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 193",
+    "sourcePages": "193",
+    "sourceItem": "str. 193",
+    "question": "Jaké jsou dvě hlavní příčiny krvácení ve druhé polovině těhotenství?",
+    "options": [
+      "Předčasné odlučování placenty a vcestné lůžko",
+      "Zarděnky a toxoplazmóza",
+      "Cukrovka a obezita",
+      "Anémie a hypotonie"
+    ],
+    "answer": 0,
+    "title": "Předčasné odlučování placenty a vcestné lůžko",
+    "paragraphs": [
+      "Krvácení ohrožuje plod hypoxií, která zvyšuje riziko poškození mozku."
+    ],
+    "memory": "Placenta se odlučuje nebo leží v cestě."
+  },
+  {
+    "id": 654,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 193",
+    "sourcePages": "193",
+    "sourceItem": "str. 193",
+    "question": "Co podle učebnice zabrání růstové retardaci plodu u kuřačky?",
+    "options": [
+      "Kouření jen venku",
+      "Zanechání kouření na začátku těhotenství",
+      "Přechod na lehčí cigarety",
+      "Vitamin C"
+    ],
+    "answer": 1,
+    "title": "Zanechání kouření na začátku těhotenství",
+    "paragraphs": [
+      "Výzkumy ukázaly, že při zanechání kouření na začátku těhotenství růstová retardace nenastane. Škodí i pasivní kouření."
+    ],
+    "memory": "Přestat hned."
+  },
+  {
+    "id": 655,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Porod",
+    "bookRef": "Machová · Porod · str. 193",
+    "sourcePages": "193",
+    "sourceItem": "str. 193",
+    "question": "Jak se nazývá první doba porodní?",
+    "options": [
+      "Doba vypuzovací",
+      "Doba lůžková",
+      "Doba otevírací",
+      "Doba šestinedělí"
+    ],
+    "answer": 2,
+    "title": "Doba otevírací",
+    "paragraphs": [
+      "Začíná stahy dělohy a končí otevřením děložního hrdla."
+    ],
+    "memory": "Nejdřív se otevře."
+  },
+  {
+    "id": 656,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Porod",
+    "bookRef": "Machová · Porod · str. 193",
+    "sourcePages": "193",
+    "sourceItem": "str. 193",
+    "question": "Čím končí druhá doba porodní (vypuzovací)?",
+    "options": [
+      "Porodem placenty",
+      "Otevřením hrdla",
+      "Prvním kojením",
+      "Vypuzením plodu"
+    ],
+    "answer": 3,
+    "title": "Vypuzením plodu",
+    "paragraphs": [
+      "Ve vypuzovací době se k pravidelným stahům přidává břišní lis a bránice."
+    ],
+    "memory": "Druhá doba = dítě venku."
+  },
+  {
+    "id": 657,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Porod",
+    "bookRef": "Machová · Porod · str. 193",
+    "sourcePages": "193",
+    "sourceItem": "str. 193",
+    "question": "Co se děje ve třetí době porodní (lůžkové)?",
+    "options": [
+      "Porodí se placenta",
+      "Otevírá se hrdlo",
+      "Vypuzuje se plod",
+      "Začíná kojení"
+    ],
+    "answer": 0,
+    "title": "Porodí se placenta",
+    "paragraphs": [
+      "Doba lůžková trvá od vypuzení plodu do porodu placenty. Pak se děloha rychle stahuje."
+    ],
+    "memory": "Lůžko = placenta."
+  },
+  {
+    "id": 658,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Ohrožení za porodu",
+    "bookRef": "Machová · Ohrožení za porodu · str. 194",
+    "sourcePages": "194",
+    "sourceItem": "str. 194",
+    "question": "Co je nejčastější komplikací porodu?",
+    "options": [
+      "Zlomenina klíční kosti",
+      "Nedostatek kyslíku (hypoxie) plodu",
+      "Infekce oka",
+      "Žloutenka"
+    ],
+    "answer": 1,
+    "title": "Nedostatek kyslíku (hypoxie) plodu",
+    "paragraphs": [
+      "Hypoxie bývá pokračováním vleklého nedostatku kyslíku v děloze, ale může vzniknout i akutně."
+    ],
+    "memory": "Hypoxie nejčastěji."
+  },
+  {
+    "id": 659,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Ohrožení za porodu",
+    "bookRef": "Machová · Ohrožení za porodu · str. 194",
+    "sourcePages": "194",
+    "sourceItem": "str. 194",
+    "question": "Jak se navenek projevuje hypoxie plodu za porodu?",
+    "options": [
+      "Zrychlením ozev nad 200 za minutu",
+      "Horečkou",
+      "Poklesem srdečních ozev pod 100 za minutu",
+      "Zvracením"
+    ],
+    "answer": 2,
+    "title": "Poklesem srdečních ozev pod 100 za minutu",
+    "paragraphs": [
+      "Proto se za porodu ozvy plodu kontrolují v krátkých intervalech."
+    ],
+    "memory": "Pod sto je tíseň."
+  },
+  {
+    "id": 660,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Ohrožení za porodu",
+    "bookRef": "Machová · Ohrožení za porodu · str. 194",
+    "sourcePages": "194",
+    "sourceItem": "str. 194",
+    "question": "Co může akutně vyvolat hypoxii plodu za porodu?",
+    "options": [
+      "Poloha hlavičkou",
+      "Krátký porod",
+      "Kojení",
+      "Těsné otočení pupečníku kolem krku nebo protrahovaný porod"
+    ],
+    "answer": 3,
+    "title": "Těsné otočení pupečníku kolem krku nebo protrahovaný porod",
+    "paragraphs": [
+      "Akutní hypoxie vzniká při stisku pupečníku nebo dlouhém porodu."
+    ],
+    "memory": "Pupečník kolem krku."
+  },
+  {
+    "id": 661,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Ohrožení za porodu",
+    "bookRef": "Machová · Ohrožení za porodu · str. 194",
+    "sourcePages": "194",
+    "sourceItem": "str. 194",
+    "question": "Kdy může plod infikovat poševní mikroorganismy ještě před porodem?",
+    "options": [
+      "Po předčasném prasknutí plodového obalu",
+      "Při ultrazvuku",
+      "Při kojení",
+      "Při očkování matky"
+    ],
+    "answer": 0,
+    "title": "Po předčasném prasknutí plodového obalu",
+    "paragraphs": [
+      "Mikroorganismy pak vniknou do amniové dutiny a plod je může vdechnout nebo polknout."
+    ],
+    "memory": "Prasklý vak, otevřené dveře."
+  },
+  {
+    "id": 662,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Do kdy se podle učebnice uzavře tepenná dučej po porodu?",
+    "options": [
+      "Do jedné hodiny",
+      "Do osmi dnů",
+      "Do jednoho roku",
+      "Neuzavře se nikdy"
+    ],
+    "answer": 1,
+    "title": "Do osmi dnů",
+    "paragraphs": [
+      "Oválné okénko se zavírá vzestupem tlaku v levé síni, tepenná dučej se uzavře do osmi dnů."
+    ],
+    "memory": "Týden na dučej."
+  },
+  {
+    "id": 663,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Kolik srdečních ozev má novorozenec asi hodinu po narození?",
+    "options": [
+      "Průměrně 70 za minutu",
+      "Průměrně 200 za minutu",
+      "Průměrně 125 za minutu",
+      "Průměrně 40 za minutu"
+    ],
+    "answer": 2,
+    "title": "Průměrně 125 za minutu",
+    "paragraphs": [
+      "Srdeční frekvence novorozence je výrazně vyšší než u dospělého."
+    ],
+    "memory": "Sto dvacet pět."
+  },
+  {
+    "id": 664,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Proč vzniká u některých novorozenců fyziologická žloutenka?",
+    "options": [
+      "Infekcí jater",
+      "Nedostatkem vitaminu A",
+      "Kvůli Rh inkompatibilitě vždy",
+      "Rozpadem nadbytečných červených krvinek vzniká bilirubin a játra mají malou enzymovou aktivitu"
+    ],
+    "answer": 3,
+    "title": "Rozpadem nadbytečných červených krvinek vzniká bilirubin a játra mají malou enzymovou aktivitu",
+    "paragraphs": [
+      "Vysoký počet červených krvinek plodu (asi 6 milionů v 1 mm3) rychle klesá a bilirubin játra nestačí zpracovat."
+    ],
+    "memory": "Krvinky se rozpadají, játra nestíhají."
+  },
+  {
+    "id": 665,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Proč se novorozenec snadno podchladí nebo přehřeje?",
+    "options": [
+      "Má velký povrch těla vůči malé hmotě a tenkou vrstvu podkožního tuku",
+      "Nemá potní žlázy",
+      "Má příliš mnoho tuku",
+      "Nemá termoregulační centrum"
+    ],
+    "answer": 0,
+    "title": "Má velký povrch těla vůči malé hmotě a tenkou vrstvu podkožního tuku",
+    "paragraphs": [
+      "Tepelné ztráty novorozence jsou 4 až 5krát větší než u dospělého, produkce tepla jen 2,7krát."
+    ],
+    "memory": "Malé tělo, velký povrch."
+  },
+  {
+    "id": 666,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Jak se nazývá první obsah střeva novorozence tmavé barvy?",
+    "options": [
+      "Mlezivo",
+      "Smolka",
+      "Plodový maz",
+      "Lanugo"
+    ],
+    "answer": 1,
+    "title": "Smolka",
+    "paragraphs": [
+      "Prvním vyprázdněním střeva odchází smolka."
+    ],
+    "memory": "Smolka je tmavá."
+  },
+  {
+    "id": 667,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Které smyslové ústrojí je u novorozence nejvíce vyvinuto?",
+    "options": [
+      "Zrakové",
+      "Sluchové",
+      "Polohové a pohybové",
+      "Chuťové"
+    ],
+    "answer": 2,
+    "title": "Polohové a pohybové",
+    "paragraphs": [
+      "Drážděním polohového ústrojí, například podtržením podložky, se vyvolá Moroův reflex."
+    ],
+    "memory": "Rovnováha první."
+  },
+  {
+    "id": 668,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Jak se vyvolá Moroův reflex?",
+    "options": [
+      "Dotykem rohovky",
+      "Poklepem na čéšku",
+      "Dotykem tváře",
+      "Drážděním polohového ústrojí, například podtržením podložky"
+    ],
+    "answer": 3,
+    "title": "Drážděním polohového ústrojí, například podtržením podložky",
+    "paragraphs": [
+      "Moroův reflex patří k nepodmíněným reflexům, které se vyšetřují u novorozence."
+    ],
+    "memory": "Moro = úlek při pádu."
+  },
+  {
+    "id": 669,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Jaký úbytek hmotnosti po porodu je podle učebnice fyziologický?",
+    "options": [
+      "Asi do 7 %",
+      "Asi 30 %",
+      "Žádný",
+      "Asi 50 %"
+    ],
+    "answer": 0,
+    "title": "Asi do 7 %",
+    "paragraphs": [
+      "Přechodný úbytek hmotnosti, pokles teploty a žloutenka patří k fyziologickým zvláštnostem novorozence."
+    ],
+    "memory": "Do sedmi procent."
+  },
+  {
+    "id": 670,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Jaká porodní hmotnost se podle učebnice považuje za nízkou?",
+    "options": [
+      "Pod 3500 g",
+      "Pod 2500 g",
+      "Pod 4000 g",
+      "Pod 1000 g jen"
+    ],
+    "answer": 1,
+    "title": "Pod 2500 g",
+    "paragraphs": [
+      "Donošený novorozenec váží většinou 3000 až 4000 g a měří kolem 50 cm."
+    ],
+    "memory": "Pod dva a půl kila."
+  },
+  {
+    "id": 671,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "O kolik jsou novorozenci chlapci podle učebnice v průměru těžší a delší než dívky?",
+    "options": [
+      "O 1 kg a 5 cm",
+      "O 50 g a 0,5 cm",
+      "O 200 g a 1 cm",
+      "Nejsou"
+    ],
+    "answer": 2,
+    "title": "O 200 g a 1 cm",
+    "paragraphs": [
+      "Chlapci bývají v průměru o 200 g těžší a o 1 cm delší."
+    ],
+    "memory": "Chlapci o kousek větší."
+  },
+  {
+    "id": 672,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenec",
+    "bookRef": "Machová · Novorozenec · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Pro co svědčí obvod hlavy donošeného novorozence menší než 31 cm?",
+    "options": [
+      "Pro hydrocefalii",
+      "Pro normu",
+      "Pro Downův syndrom vždy",
+      "Pro mikrocefalii"
+    ],
+    "answer": 3,
+    "title": "Pro mikrocefalii",
+    "paragraphs": [
+      "Obvod hlavy větší než 38 cm může být příznakem hydrocefalie."
+    ],
+    "memory": "Pod 31 malá hlava."
+  },
+  {
+    "id": 673,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 196",
+    "sourcePages": "196",
+    "sourceItem": "str. 196",
+    "question": "Kolik novorozenců má podle učebnice fyziologický průběh adaptace?",
+    "options": [
+      "Asi 80 %",
+      "Asi 20 %",
+      "Asi 50 %",
+      "Asi 99 %"
+    ],
+    "answer": 0,
+    "title": "Asi 80 %",
+    "paragraphs": [
+      "Menší část novorozenců patří mezi rizikové, ale i z nich se většinou vyvíjejí zdravé děti."
+    ],
+    "memory": "Čtyři z pěti."
+  },
+  {
+    "id": 674,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 196",
+    "sourcePages": "196",
+    "sourceItem": "str. 196",
+    "question": "Po jak dlouhém těhotenství se podle učebnice rodí nedonošený novorozenec?",
+    "options": [
+      "Po 40 týdnech",
+      "Po 37 týdnech a méně",
+      "Po 42 týdnech",
+      "Po 39 týdnech"
+    ],
+    "answer": 1,
+    "title": "Po 37 týdnech a méně",
+    "paragraphs": [
+      "Mezi příčiny předčasného porodu patří poruchy uteroplacentárního oběhu, předčasné kontrakce a inkompetence hrdla."
+    ],
+    "memory": "37 a méně."
+  },
+  {
+    "id": 675,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 197",
+    "sourcePages": "197",
+    "sourceItem": "str. 197",
+    "question": "Co je častou příčinou těžkých poruch dýchání u nedonošeného dítěte?",
+    "options": [
+      "Velký žaludek",
+      "Silná vrstva tuku",
+      "Nezralost plic",
+      "Zralý mozek"
+    ],
+    "answer": 2,
+    "title": "Nezralost plic",
+    "paragraphs": [
+      "Nezralé plíce nezajistí dost kyslíku, hypoxie pak může poškodit mozek."
+    ],
+    "memory": "Nezralé plíce."
+  },
+  {
+    "id": 676,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 197",
+    "sourcePages": "197",
+    "sourceItem": "str. 197",
+    "question": "Jaké jsou zevní znaky nezralosti ušního boltce?",
+    "options": [
+      "Tuhý boltec s dobře hmatnou chrupavkou",
+      "Chybějící boltec",
+      "Vlasatý boltec",
+      "Ohebný boltec bez patrné chrupavky"
+    ],
+    "answer": 3,
+    "title": "Ohebný boltec bez patrné chrupavky",
+    "paragraphs": [
+      "U zralého novorozence je chrupavka boltce dobře hmatná."
+    ],
+    "memory": "Měkké ucho = nezralé."
+  },
+  {
+    "id": 677,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 197",
+    "sourcePages": "197",
+    "sourceItem": "str. 197",
+    "question": "Které děti zpravidla vyžadují ošetřování v inkubátoru?",
+    "options": [
+      "Nedonošení s hmotností pod 1800 g",
+      "Všichni novorozenci",
+      "Jen přenošení",
+      "Děti nad 4000 g"
+    ],
+    "answer": 0,
+    "title": "Nedonošení s hmotností pod 1800 g",
+    "paragraphs": [
+      "Inkubátor zajišťuje teplo a podmínky, které nezralé dítě samo neudrží."
+    ],
+    "memory": "Pod 1800 g do inkubátoru."
+  },
+  {
+    "id": 678,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 197",
+    "sourcePages": "197",
+    "sourceItem": "str. 197",
+    "question": "Jak se nazývá dítě narozené po normální délce těhotenství s porodní hmotností pod 2500 g?",
+    "options": [
+      "Nedonošený novorozenec",
+      "Hypotrofický novorozenec",
+      "Přenošený novorozenec",
+      "Makrosomický novorozenec"
+    ],
+    "answer": 1,
+    "title": "Hypotrofický novorozenec",
+    "paragraphs": [
+      "Hypotrofie vzniká špatnou výživou matky, poruchou placenty, kouřením nebo alkoholem."
+    ],
+    "memory": "Hypo = málo, trofé = výživa."
+  },
+  {
+    "id": 679,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 197",
+    "sourcePages": "197",
+    "sourceItem": "str. 197",
+    "question": "Proč hypotrofický novorozenec většinou netrpí dýchacími obtížemi?",
+    "options": [
+      "Má velké plíce",
+      "Je přenošený",
+      "Je zralý",
+      "Dostává kyslík"
+    ],
+    "answer": 2,
+    "title": "Je zralý",
+    "paragraphs": [
+      "Hypotrofický novorozenec je malý, ale zralý, na rozdíl od nedonošeného."
+    ],
+    "memory": "Malý, ale zralý."
+  },
+  {
+    "id": 680,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 198",
+    "sourcePages": "198",
+    "sourceItem": "str. 198",
+    "question": "Kolik živě narozených dětí má podle učebnice vrozenou vývojovou vadu?",
+    "options": [
+      "Asi 30 %",
+      "Asi 0,03 %",
+      "Asi 13 %",
+      "Asi 3 %"
+    ],
+    "answer": 3,
+    "title": "Asi 3 %",
+    "paragraphs": [
+      "To odpovídalo asi 3000 případům ročně v roce 2000."
+    ],
+    "memory": "Tři procenta."
+  },
+  {
+    "id": 681,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 198",
+    "sourcePages": "198",
+    "sourceItem": "str. 198",
+    "question": "Kdy bývá rozpoznána asi polovina vrozených vývojových vad?",
+    "options": [
+      "Až v průběhu prvního roku života",
+      "Vždy před porodem",
+      "Až ve školním věku",
+      "Až v dospělosti"
+    ],
+    "answer": 0,
+    "title": "Až v průběhu prvního roku života",
+    "paragraphs": [
+      "Zevní vady jsou vidět hned, vady vnitřních orgánů se projeví až poruchou funkce."
+    ],
+    "memory": "Půlka do roka."
+  },
+  {
+    "id": 682,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikový novorozenec",
+    "bookRef": "Machová · Rizikový novorozenec · str. 198",
+    "sourcePages": "198",
+    "sourceItem": "str. 198",
+    "question": "Výskyt kterých vad se díky prenatální diagnostice výrazně snížil?",
+    "options": [
+      "Vad ušního boltce",
+      "Rozštěpových vad CNS, vrozené hydrocefalie a Downova syndromu",
+      "Srdečních vad",
+      "Všech vad stejně"
+    ],
+    "answer": 1,
+    "title": "Rozštěpových vad CNS, vrozené hydrocefalie a Downova syndromu",
+    "paragraphs": [
+      "U jiných vad, například boltce a některých srdečních vad, četnost naopak vzrostla."
+    ],
+    "memory": "Prenatální diagnostika snížila vady CNS."
+  },
+  {
+    "id": 683,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Novorozenecká úmrtnost",
+    "bookRef": "Machová · Novorozenecká úmrtnost · str. 199",
+    "sourcePages": "199",
+    "sourceItem": "str. 199",
+    "question": "Jaká byla podle učebnice novorozenecká úmrtnost v ČR v roce 2000?",
+    "options": [
+      "25 promile",
+      "0,25 promile",
+      "2,5 promile",
+      "15 promile"
+    ],
+    "answer": 2,
+    "title": "2,5 promile",
+    "paragraphs": [
+      "Před 30 lety byla asi šestkrát vyšší, pokles se zrychlil od začátku 90. let."
+    ],
+    "memory": "Dva a půl promile."
+  },
+  {
+    "id": 684,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojení",
+    "bookRef": "Machová · Kojení · str. 199",
+    "sourcePages": "199",
+    "sourceItem": "str. 199",
+    "question": "Jak dlouho by podle učebnice měla matka dítě alespoň kojit?",
+    "options": [
+      "Dva týdny",
+      "Dva roky",
+      "Jeden měsíc",
+      "Čtyři až šest měsíců"
+    ],
+    "answer": 3,
+    "title": "Čtyři až šest měsíců",
+    "paragraphs": [
+      "Mateřské mléko je základní potravou v novorozeneckém a hlavně v první třetině kojeneckého období."
+    ],
+    "memory": "Aspoň půl roku."
+  },
+  {
+    "id": 685,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojení",
+    "bookRef": "Machová · Kojení · str. 199",
+    "sourcePages": "199",
+    "sourceItem": "str. 199",
+    "question": "Jak se nazývá mléko produkované v prvním týdnu po porodu?",
+    "options": [
+      "Mlezivo (kolostrum)",
+      "Přechodné mléko",
+      "Zralé mléko",
+      "Smolka"
+    ],
+    "answer": 0,
+    "title": "Mlezivo (kolostrum)",
+    "paragraphs": [
+      "Ve 2. týdnu je mléko přechodné, od 3. týdne zralé."
+    ],
+    "memory": "Kolostrum první týden."
+  },
+  {
+    "id": 686,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojení",
+    "bookRef": "Machová · Kojení · str. 199",
+    "sourcePages": "199",
+    "sourceItem": "str. 199",
+    "question": "Čím se mateřské mléko liší od kravského?",
+    "options": [
+      "Má více bílkovin a méně cukru",
+      "Má méně bílkovin, tuků a solí, ale více cukru",
+      "Má více soli",
+      "Neobsahuje tuky"
+    ],
+    "answer": 1,
+    "title": "Má méně bílkovin, tuků a solí, ale více cukru",
+    "paragraphs": [
+      "Složení mateřského mléka odpovídá potřebám rostoucího dítěte."
+    ],
+    "memory": "Mateřské je sladší."
+  },
+  {
+    "id": 687,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojení",
+    "bookRef": "Machová · Kojení · str. 199",
+    "sourcePages": "199",
+    "sourceItem": "str. 199",
+    "question": "Která látka v mateřském mléce chrání dítě před střevními nákazami?",
+    "options": [
+      "Laktóza",
+      "Kasein",
+      "Sekretorický imunoglobulin A (IgA)",
+      "Vitamin K"
+    ],
+    "answer": 2,
+    "title": "Sekretorický imunoglobulin A (IgA)",
+    "paragraphs": [
+      "IgA chrání před střevními infekcemi, omezuje celkové infekce a snižuje riziko alergií."
+    ],
+    "memory": "IgA v mléce."
+  },
+  {
+    "id": 688,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojení",
+    "bookRef": "Machová · Kojení · str. 199",
+    "sourcePages": "199",
+    "sourceItem": "str. 199",
+    "question": "Od kterého měsíce mají uměle živené děti v průměru vyšší hmotnost než kojené?",
+    "options": [
+      "Od prvního týdne",
+      "Od druhého roku",
+      "Nikdy",
+      "Od šestého měsíce"
+    ],
+    "answer": 3,
+    "title": "Od šestého měsíce",
+    "paragraphs": [
+      "V prvním půlroce přibývají lépe kojené děti, potom uměle živené, hlavně kvůli tukovým zásobám."
+    ],
+    "memory": "Po půl roce předběhnou."
+  },
+  {
+    "id": 689,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 200",
+    "sourcePages": "200",
+    "sourceItem": "str. 200",
+    "question": "Kdy se podle učebnice zdvojnásobí porodní hmotnost kojence?",
+    "options": [
+      "Do čtvrtého měsíce",
+      "Do prvního měsíce",
+      "Do konce prvního roku",
+      "Do dvou let"
+    ],
+    "answer": 0,
+    "title": "Do čtvrtého měsíce",
+    "paragraphs": [
+      "Do 12. měsíce se porodní hmotnost ztrojnásobí, průměrné dítě váží v roce 10 kg."
+    ],
+    "memory": "Čtyři měsíce dvakrát, rok třikrát."
+  },
+  {
+    "id": 690,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 200",
+    "sourcePages": "200",
+    "sourceItem": "str. 200",
+    "question": "Kolik měří průměrně dítě v jednom roce?",
+    "options": [
+      "Asi 60 cm",
+      "Asi 75 cm",
+      "Asi 90 cm",
+      "Asi 100 cm"
+    ],
+    "answer": 1,
+    "title": "Asi 75 cm",
+    "paragraphs": [
+      "Za první rok vyroste o polovinu porodní délky, tedy asi o 25 cm."
+    ],
+    "memory": "Padesát plus pětadvacet."
+  },
+  {
+    "id": 691,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 200",
+    "sourcePages": "200",
+    "sourceItem": "str. 200",
+    "question": "Které kosti jsou u novorozence ještě zcela chrupavčité?",
+    "options": [
+      "Lebeční kosti",
+      "Žebra",
+      "Kosti zápěstní",
+      "Kost stehenní celá"
+    ],
+    "answer": 2,
+    "title": "Kosti zápěstní",
+    "paragraphs": [
+      "V zápěstí se během prvního roku vytvoří průměrně dvě osifikační jádra."
+    ],
+    "memory": "Zápěstí chrupavka."
+  },
+  {
+    "id": 692,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 200",
+    "sourcePages": "200",
+    "sourceItem": "str. 200",
+    "question": "Od kterého měsíce je v hlavici stehenní kosti patrné osifikační jádro?",
+    "options": [
+      "Od narození",
+      "Od druhého roku",
+      "Od šestého roku",
+      "Od třetího až čtvrtého měsíce"
+    ],
+    "answer": 3,
+    "title": "Od třetího až čtvrtého měsíce",
+    "paragraphs": [
+      "Kloubní jamka je v té době ještě mělká a hlavici nedává pevnou oporu."
+    ],
+    "memory": "Jádro ve čtvrt roce."
+  },
+  {
+    "id": 693,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 200",
+    "sourcePages": "200",
+    "sourceItem": "str. 200",
+    "question": "Kolikrát častěji trpí podle učebnice vrozeným vykloubením kyčle dívky než chlapci?",
+    "options": [
+      "Asi šestkrát",
+      "Stejně často",
+      "Dvakrát méně",
+      "Asi stokrát"
+    ],
+    "answer": 0,
+    "title": "Asi šestkrát",
+    "paragraphs": [
+      "Vrozené vykloubení kyčle má asi 2 % dětí, lehčí stupeň asi 10 %. Vada je dědičně podmíněná."
+    ],
+    "memory": "Dívky šestkrát."
+  },
+  {
+    "id": 694,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 201",
+    "sourcePages": "201",
+    "sourceItem": "str. 201",
+    "question": "Jak se většinou léčí vrozené vykloubení kyčle?",
+    "options": [
+      "Operací v každém případě",
+      "Abdukční polohou dolních končetin, například širokým balením",
+      "Sádrou celého těla na rok",
+      "Neléčí se"
+    ],
+    "answer": 1,
+    "title": "Abdukční polohou dolních končetin, například širokým balením",
+    "paragraphs": [
+      "Abdukce (končetiny od sebe) se dosahuje vložením více plen, jen někdy jsou třeba ortopedické pomůcky."
+    ],
+    "memory": "Nožičky od sebe."
+  },
+  {
+    "id": 695,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 201",
+    "sourcePages": "201",
+    "sourceItem": "str. 201",
+    "question": "Kdy se podle učebnice vytváří krční lordóza?",
+    "options": [
+      "Při narození",
+      "Kolem šestého měsíce při sedu",
+      "Kolem třetího měsíce, když kojenec zvedá hlavu",
+      "Ke konci prvního roku při chůzi"
+    ],
+    "answer": 2,
+    "title": "Kolem třetího měsíce, když kojenec zvedá hlavu",
+    "paragraphs": [
+      "Krční lordóza vzniká, když se kojenec na břiše opírá o předloktí a drží hlavu."
+    ],
+    "memory": "Hlava nahoru = krční lordóza."
+  },
+  {
+    "id": 696,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 201",
+    "sourcePages": "201",
+    "sourceItem": "str. 201",
+    "question": "Kdy se vyvíjí bederní lordóza?",
+    "options": [
+      "Ve třetím měsíci",
+      "Při narození",
+      "V pubertě",
+      "Ke konci kojeneckého období, kdy se dítě učí stát a chodit"
+    ],
+    "answer": 3,
+    "title": "Ke konci kojeneckého období, kdy se dítě učí stát a chodit",
+    "paragraphs": [
+      "Hrudní kyfóza se tvoří kolem šestého měsíce při sedu, bederní lordóza s postojem a chůzí."
+    ],
+    "memory": "Chůze = bederní lordóza."
+  },
+  {
+    "id": 697,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 201",
+    "sourcePages": "201",
+    "sourceItem": "str. 201",
+    "question": "Od kterého měsíce je obvod hrudníku kojence trvale větší než obvod hlavy?",
+    "options": [
+      "Od třetího měsíce",
+      "Od narození vždy",
+      "Od druhého roku",
+      "Od šestého roku"
+    ],
+    "answer": 0,
+    "title": "Od třetího měsíce",
+    "paragraphs": [
+      "Hrudník se intenzivně zvětšuje v prvních dvou měsících."
+    ],
+    "memory": "Po třech měsících hrudník vede."
+  },
+  {
+    "id": 698,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 201",
+    "sourcePages": "201",
+    "sourceItem": "str. 201",
+    "question": "Kde je umístěn přední lupínek?",
+    "options": [
+      "Kde se stýká šev šípový se švem lambdovým",
+      "Kde se stýká šev šípový se švem věncovým",
+      "Na spánkové kosti",
+      "Na čelní kosti uprostřed"
+    ],
+    "answer": 1,
+    "title": "Kde se stýká šev šípový se švem věncovým",
+    "paragraphs": [
+      "Přední lupínek má tvar kosočtverce a u novorozence měří asi 3,5 × 3,5 cm. Zadní lupínek zaniká už v novorozeneckém období."
+    ],
+    "memory": "Přední lupínek nahoře vpředu."
+  },
+  {
+    "id": 699,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 201",
+    "sourcePages": "201",
+    "sourceItem": "str. 201",
+    "question": "Jaký obvod hlavy má dítě ke konci kojeneckého věku?",
+    "options": [
+      "Asi 34 cm",
+      "Asi 56 cm",
+      "Asi 46 cm",
+      "Asi 40 cm"
+    ],
+    "answer": 2,
+    "title": "Asi 46 cm",
+    "paragraphs": [
+      "Obvod hlavy se za první rok zvětší průměrně o 12 cm."
+    ],
+    "memory": "34 + 12 = 46."
+  },
+  {
+    "id": 700,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 201",
+    "sourcePages": "201",
+    "sourceItem": "str. 201",
+    "question": "Jak se nazývají deformity lebky způsobené předčasným srůstem švů?",
+    "options": [
+      "Hydrocefalie",
+      "Mikrocefalie",
+      "Fontanely",
+      "Kraniostenózy"
+    ],
+    "answer": 3,
+    "title": "Kraniostenózy",
+    "paragraphs": [
+      "Kosti rostou kolmo ke švům, předčasný srůst švu omezí růst v daném směru. Včasná operace zabrání poškození mozku."
+    ],
+    "memory": "Stenóza = zúžení."
+  }
+]
