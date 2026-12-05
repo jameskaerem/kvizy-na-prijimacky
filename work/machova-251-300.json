@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 251,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Metabolismus bílkovin",
+    "bookRef": "Machová · Metabolismus bílkovin · str. 102",
+    "sourcePages": "102",
+    "sourceItem": "str. 102",
+    "question": "Proč musí být bílkoviny přijímány každý den?",
+    "options": [
+      "Rychle se mění na tuky",
+      "Jsou hlavním zdrojem energie",
+      "Tělo je neumí ukládat do zásoby ani vytvářet z jiných živin",
+      "Vylučují se plícemi"
+    ],
+    "answer": 2,
+    "title": "Tělo je neumí ukládat do zásoby ani vytvářet z jiných živin",
+    "paragraphs": [
+      "Bílkoviny se nevytvářejí přeměnou ostatních živin a organismus je neumí skladovat, proto je potřebný denní příjem v dostatečném množství i kvalitě."
+    ],
+    "memory": "Bílkoviny se nedají uložit do spíže."
+  },
+  {
+    "id": 252,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Metabolismus tuků",
+    "bookRef": "Machová · Metabolismus tuků · str. 102",
+    "sourcePages": "102",
+    "sourceItem": "str. 102",
+    "question": "Kolik tuku je podle učebnice v 1 litru krve?",
+    "options": [
+      "Asi 60 g",
+      "Asi 0,6 g",
+      "Asi 600 g",
+      "Asi 6 g"
+    ],
+    "answer": 3,
+    "title": "Asi 6 g",
+    "paragraphs": [
+      "V litru krve je asi 6 g tuku, po tučném jídle se toto množství na několik hodin zvýší."
+    ],
+    "memory": "Šest gramů tuku na litr."
+  },
+  {
+    "id": 253,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Metabolismus tuků",
+    "bookRef": "Machová · Metabolismus tuků · str. 102",
+    "sourcePages": "102",
+    "sourceItem": "str. 102",
+    "question": "Který hormon se podle učebnice nejvíce uplatňuje při řízení metabolismu tuků?",
+    "options": [
+      "Tyroxin",
+      "Gastrin",
+      "Antidiuretický hormon",
+      "Oxytocin"
+    ],
+    "answer": 0,
+    "title": "Tyroxin",
+    "paragraphs": [
+      "Tyroxin povzbuzuje oxidační děje, a tím i metabolismus tuků. Uplatňuje se také inzulin a hormony kůry nadledvin."
+    ],
+    "memory": "Tyroxin spaluje."
+  },
+  {
+    "id": 254,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Voda a soli",
+    "bookRef": "Machová · Voda a soli · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Za jak dlouho vede naprostý nedostatek vody podle učebnice k těžkým poruchám a ke smrti?",
+    "options": [
+      "Za hodinu k poruchám, za den ke smrti",
+      "Za dva dny k těžkým poruchám, během týdne ke smrti",
+      "Za měsíc k poruchám",
+      "Nedostatek vody není nebezpečný"
+    ],
+    "answer": 1,
+    "title": "Za dva dny k těžkým poruchám, během týdne ke smrti",
+    "paragraphs": [
+      "Voda je nutná pro vstřebávání, transport i vylučování, proto její naprostý nedostatek škodí velmi rychle."
+    ],
+    "memory": "Bez vody dva dny, bez života týden."
+  },
+  {
+    "id": 255,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Voda a soli",
+    "bookRef": "Machová · Voda a soli · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Jaký podíl tělesné hmotnosti tvoří voda u dítěte a u dospělého?",
+    "options": [
+      "U dítěte 30 %, u dospělého 50 %",
+      "U obou 95 %",
+      "U dítěte asi 80 %, u dospělého asi 60 %",
+      "U dítěte 50 %, u dospělého 80 %"
+    ],
+    "answer": 2,
+    "title": "U dítěte asi 80 %, u dospělého asi 60 %",
+    "paragraphs": [
+      "Voda má největší podíl na tělesné hmotnosti, v dětství relativně více (80 %) než v dospělosti (60 %)."
+    ],
+    "memory": "Dítě je víc mokré."
+  },
+  {
+    "id": 256,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Voda a soli",
+    "bookRef": "Machová · Voda a soli · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Jaká je denní potřeba vody kojence vzhledem k jeho hmotnosti?",
+    "options": [
+      "2 % tělesné hmotnosti",
+      "50 % tělesné hmotnosti",
+      "0,5 % tělesné hmotnosti",
+      "15–20 % tělesné hmotnosti"
+    ],
+    "answer": 3,
+    "title": "15–20 % tělesné hmotnosti",
+    "paragraphs": [
+      "Kojenec potřebuje denně vodu odpovídající 15–20 % hmotnosti, větší dítě 10–15 % a dospělý asi 2 %. Proto je u kojence nebezpečný průjem."
+    ],
+    "memory": "Kojenec pije pětinu své váhy."
+  },
+  {
+    "id": 257,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Voda a soli",
+    "bookRef": "Machová · Voda a soli · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Proč podle učebnice mají žáci mít možnost pít o přestávce?",
+    "options": [
+      "Na nedostatek vody reagují větší únavou a ospalostí",
+      "Voda zvyšuje růst kostí",
+      "Bez pití přestanou trávit",
+      "Pití snižuje tělesnou teplotu na 35 °C"
+    ],
+    "answer": 0,
+    "title": "Na nedostatek vody reagují větší únavou a ospalostí",
+    "paragraphs": [
+      "Děti potřebují relativně hodně vody a při nedostatku jsou unavené a ospalé, proto je chybou nedovolit jim pít."
+    ],
+    "memory": "Žíznivé dítě je ospalé."
+  },
+  {
+    "id": 258,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Voda a soli",
+    "bookRef": "Machová · Voda a soli · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Kde je centrum řízení výměny vody?",
+    "options": [
+      "V prodloužené míše",
+      "V hypotalamu",
+      "V mozečku",
+      "V ledvinách"
+    ],
+    "answer": 1,
+    "title": "V hypotalamu",
+    "paragraphs": [
+      "Výměnu vody řídí hypotalamus v těsném vztahu k hypofýze, odkud se vylučuje antidiuretický hormon."
+    ],
+    "memory": "Hypotalamus hlídá vodu."
+  },
+  {
+    "id": 259,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Voda a soli",
+    "bookRef": "Machová · Voda a soli · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Který kationt je hlavním kationtem mimobuněčných tekutin?",
+    "options": [
+      "Draslík",
+      "Vápník",
+      "Sodík",
+      "Hořčík"
+    ],
+    "answer": 2,
+    "title": "Sodík",
+    "paragraphs": [
+      "Sodík je hlavním kationtem mimobuněčných tekutin a s chlorem ovlivňuje osmotický tlak a pH vnitřního prostředí."
+    ],
+    "memory": "Sodík venku."
+  },
+  {
+    "id": 260,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Voda a soli",
+    "bookRef": "Machová · Voda a soli · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Kdy podle učebnice stoupá potřeba sodíku?",
+    "options": [
+      "Ve spánku",
+      "U kojence krmeného mateřským mlékem",
+      "Při chladu a odpočinku",
+      "Při práci v horku, silném pocení, zvracení a průjmech"
+    ],
+    "answer": 3,
+    "title": "Při práci v horku, silném pocení, zvracení a průjmech",
+    "paragraphs": [
+      "Se ztrátou vody se ztrácí i chlorid sodný. Kojenci stačí malé množství sodíku z mateřského mléka."
+    ],
+    "memory": "Pot odnáší sůl."
+  },
+  {
+    "id": 261,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Voda a soli",
+    "bookRef": "Machová · Voda a soli · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Jak se projeví nedostatek vápníku v krevní plazmě na svalech?",
+    "options": [
+      "Zvýší se svalový tonus, mohou vzniknout křeče",
+      "Svaly ochabnou a přestanou reagovat",
+      "Zrychlí se trávení",
+      "Nemá na svaly vliv"
+    ],
+    "answer": 0,
+    "title": "Zvýší se svalový tonus, mohou vzniknout křeče",
+    "paragraphs": [
+      "Ionty vápníku snižují nervosvalovou dráždivost. Při jejich nedostatku dráždivost stoupá a mohou vzniknout křeče."
+    ],
+    "memory": "Málo vápníku = křeče."
+  },
+  {
+    "id": 262,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Voda a soli",
+    "bookRef": "Machová · Voda a soli · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Jaká část přijatého vápníku se podle učebnice nevstřebá?",
+    "options": [
+      "Asi 1 %",
+      "Asi polovina",
+      "Asi 90 %",
+      "Vstřebá se všechen"
+    ],
+    "answer": 1,
+    "title": "Asi polovina",
+    "paragraphs": [
+      "Asi polovina vápníku se nevstřebá, proto musí být v potravě každý den. Hlavním zdrojem je mléko."
+    ],
+    "memory": "Půlka vápníku odejde."
+  },
+  {
+    "id": 263,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Vitaminy",
+    "bookRef": "Machová · Vitaminy · str. 104",
+    "sourcePages": "104",
+    "sourceItem": "str. 104",
+    "question": "Nedostatek kterého vitaminu způsobuje kožní chorobu pelagru?",
+    "options": [
+      "Riboflavinu (B₂)",
+      "Biotinu (H)",
+      "Niacinu (PP)",
+      "Vitaminu K"
+    ],
+    "answer": 2,
+    "title": "Niacinu (PP)",
+    "paragraphs": [
+      "Nedostatek niacinu (vitamin PP, kyselina nikotinová) vede k pelagře, průjmům a nervovým poruchám."
+    ],
+    "memory": "PP = proti pelagře."
+  },
+  {
+    "id": 264,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Vitaminy",
+    "bookRef": "Machová · Vitaminy · str. 104",
+    "sourcePages": "104",
+    "sourceItem": "str. 104",
+    "question": "Jaká je podle učebnice doporučená denní dávka vitaminu C pro těhotnou ženu?",
+    "options": [
+      "10 mg",
+      "1 g",
+      "30 mg",
+      "100 mg"
+    ],
+    "answer": 3,
+    "title": "100 mg",
+    "paragraphs": [
+      "Kojenci potřebují asi 30 mg, děti 50–70 mg, dospělí 70–75 mg, těhotné a kojící ženy 100 mg vitaminu C denně."
+    ],
+    "memory": "Těhotná sto miligramů céčka."
+  },
+  {
+    "id": 265,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Vitaminy",
+    "bookRef": "Machová · Vitaminy · str. 105",
+    "sourcePages": "105",
+    "sourceItem": "str. 105",
+    "question": "Jak podle učebnice může dojít k předávkování vitaminy?",
+    "options": [
+      "Jen užíváním vitaminových preparátů, ne běžnou stravou",
+      "Pitím vody",
+      "Pobytem na slunci",
+      "Konzumací zeleniny"
+    ],
+    "answer": 0,
+    "title": "Jen užíváním vitaminových preparátů, ne běžnou stravou",
+    "paragraphs": [
+      "Hypervitaminóza je zbytečná a u některých vitaminů škodlivá. Vzniká jen při podávání preparátů, ne z běžné stravy."
+    ],
+    "memory": "Předávkování z tablet, ne z jídla."
+  },
+  {
+    "id": 266,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Energie",
+    "bookRef": "Machová · Energie · str. 105",
+    "sourcePages": "105",
+    "sourceItem": "str. 105",
+    "question": "Kolik energie podle učebnice poskytne 1 g tuku?",
+    "options": [
+      "17,1 kJ",
+      "38,9 kJ",
+      "23,4 kJ",
+      "4,2 kJ"
+    ],
+    "answer": 1,
+    "title": "38,9 kJ",
+    "paragraphs": [
+      "Gram sacharidů dá 17,1 kJ, bílkovin v organismu 17,1 kJ (spálením 23,4 kJ) a tuků 38,9 kJ."
+    ],
+    "memory": "Tuk má energie dvakrát víc."
+  },
+  {
+    "id": 267,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Energie",
+    "bookRef": "Machová · Energie · str. 105",
+    "sourcePages": "105",
+    "sourceItem": "str. 105",
+    "question": "Kolik energie poskytne 1 g bílkovin v organismu podle učebnice?",
+    "options": [
+      "38,9 kJ",
+      "23,4 kJ",
+      "17,1 kJ",
+      "50 kJ"
+    ],
+    "answer": 2,
+    "title": "17,1 kJ",
+    "paragraphs": [
+      "Spálením 1 g bílkovin se uvolní 23,4 kJ, ale v organismu se využije jen 17,1 kJ, protože dusík odchází v močovině."
+    ],
+    "memory": "Bílkovina v těle jako cukr."
+  },
+  {
+    "id": 268,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Bazální metabolismus",
+    "bookRef": "Machová · Bazální metabolismus · str. 106",
+    "sourcePages": "106",
+    "sourceItem": "str. 106",
+    "question": "Jakou hodnotu bazálního metabolismu dosahuje podle učebnice dospělý muž?",
+    "options": [
+      "Asi 600 kJ za 24 hodin",
+      "Asi 60 000 kJ za 24 hodin",
+      "Asi 1000 kJ za 24 hodin",
+      "Přes 6000 kJ za 24 hodin"
+    ],
+    "answer": 3,
+    "title": "Přes 6000 kJ za 24 hodin",
+    "paragraphs": [
+      "Dospělý muž má bazální metabolismus přes 6000 kJ za den, žena kolem 5500 kJ."
+    ],
+    "memory": "Muž šest tisíc kilojoulů."
+  },
+  {
+    "id": 269,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Bazální metabolismus",
+    "bookRef": "Machová · Bazální metabolismus · str. 106",
+    "sourcePages": "106",
+    "sourceItem": "str. 106",
+    "question": "Kdy dosahuje relativní bazální metabolismus (na m² povrchu těla) maxima?",
+    "options": [
+      "Kolem 1,5 roku",
+      "Při narození",
+      "V pubertě",
+      "Ve 25 letech"
+    ],
+    "answer": 0,
+    "title": "Kolem 1,5 roku",
+    "paragraphs": [
+      "Relativní bazální metabolismus je nejvyšší kolem 1,5 roku a pak během dětství i dospělosti klesá (kromě puberty)."
+    ],
+    "memory": "Batole má nejrychlejší metabolismus."
+  },
+  {
+    "id": 270,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Bazální metabolismus",
+    "bookRef": "Machová · Bazální metabolismus · str. 106",
+    "sourcePages": "106",
+    "sourceItem": "str. 106",
+    "question": "Jak podle učebnice ovlivňuje duševní práce energetický metabolismus?",
+    "options": [
+      "Zvyšuje ho více než těžká fyzická práce",
+      "Jen málo",
+      "Snižuje ho na polovinu",
+      "Zdvojnásobí ho"
+    ],
+    "answer": 1,
+    "title": "Jen málo",
+    "paragraphs": [
+      "Tělesná aktivita metabolismus zvyšuje výrazně, duševní práce jen málo."
+    ],
+    "memory": "Myšlení moc nespálí."
+  },
+  {
+    "id": 271,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Výživa",
+    "bookRef": "Machová · Výživa · str. 106",
+    "sourcePages": "106",
+    "sourceItem": "str. 106",
+    "question": "Jaký doporučený poměr živin v denní dávce uvádí učebnice?",
+    "options": [
+      "Cukry 20 %, tuky 60 %, bílkoviny 20 %",
+      "Cukry 80 %, tuky 10 %, bílkoviny 10 %",
+      "Cukry 50–55 %, tuky 30–35 %, bílkoviny 12–15 %",
+      "Cukry, tuky a bílkoviny po třetině"
+    ],
+    "answer": 2,
+    "title": "Cukry 50–55 %, tuky 30–35 %, bílkoviny 12–15 %",
+    "paragraphs": [
+      "Tabulka doporučuje 50–55 % cukrů, 30–35 % tuků a 12–15 % bílkovin."
+    ],
+    "memory": "Polovina cukry, třetina tuky."
+  },
+  {
+    "id": 272,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Výživa",
+    "bookRef": "Machová · Výživa · str. 107",
+    "sourcePages": "107",
+    "sourceItem": "str. 107",
+    "question": "Ve kterých potravinách jsou podle učebnice plnohodnotné bílkoviny?",
+    "options": [
+      "V obilí a luštěninách",
+      "V ovoci",
+      "V rostlinných olejích",
+      "V mase, mléce a vejcích"
+    ],
+    "answer": 3,
+    "title": "V mase, mléce a vejcích",
+    "paragraphs": [
+      "Plnohodnotné bílkoviny obsahují všechny esenciální aminokyseliny a jsou živočišného původu. Rostlinné bílkoviny jsou neplnohodnotné."
+    ],
+    "memory": "Plnohodnotné ze zvířat."
+  },
+  {
+    "id": 273,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Výživa",
+    "bookRef": "Machová · Výživa · str. 107",
+    "sourcePages": "107",
+    "sourceItem": "str. 107",
+    "question": "Kolik bílkovin na kilogram hmotnosti potřebují podle učebnice dospělí?",
+    "options": [
+      "Asi 1,0 g/kg",
+      "Asi 5 g/kg",
+      "Asi 0,1 g/kg",
+      "Asi 3 g/kg"
+    ],
+    "answer": 0,
+    "title": "Asi 1,0 g/kg",
+    "paragraphs": [
+      "Hygienické bílkovinné minimum je u kojenců asi 2 g/kg, u dospívajících 1,5 g/kg, u dospělých asi 1 g/kg a u sportovců 1,3–2 g/kg."
+    ],
+    "memory": "Dospělý gram na kilo."
+  },
+  {
+    "id": 274,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Výživa",
+    "bookRef": "Machová · Výživa · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Proč jsou podle učebnice pro výživu nejvýhodnější rostlinné tuky?",
+    "options": [
+      "Neobsahují žádnou energii",
+      "Obsahují esenciální mastné kyseliny",
+      "Obsahují nejvíce cholesterolu",
+      "Obsahují vitamin B₁₂"
+    ],
+    "answer": 1,
+    "title": "Obsahují esenciální mastné kyseliny",
+    "paragraphs": [
+      "Rostlinné tuky jsou nejvýhodnější pro obsah esenciálních mastných kyselin, z živočišných máslo pro vitamin A."
+    ],
+    "memory": "Olej pro esenciální kyseliny."
+  },
+  {
+    "id": 275,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Výživa",
+    "bookRef": "Machová · Výživa · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Kolik vlákniny by podle učebnice mělo být v denní dávce potravy?",
+    "options": [
+      "Nejméně 1 g",
+      "Nejméně 150 g",
+      "Nejméně 15 g",
+      "Žádná, tělo ji nevyužije"
+    ],
+    "answer": 2,
+    "title": "Nejméně 15 g",
+    "paragraphs": [
+      "Vlákninu tělo neumí využít, ale nejméně 15 g denně je potřeba pro peristaltiku a vyprazdňování."
+    ],
+    "memory": "Patnáct gramů vlákniny."
+  },
+  {
+    "id": 276,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Výživa",
+    "bookRef": "Machová · Výživa · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Na denní příjem kterých minerálních látek je podle učebnice třeba dbát zvlášť u dětí, těhotných a kojících?",
+    "options": [
+      "Sodíku a chloru",
+      "Draslíku a síry",
+      "Fluoru a manganu",
+      "Vápníku a železa"
+    ],
+    "answer": 3,
+    "title": "Vápníku a železa",
+    "paragraphs": [
+      "Smíšená strava obvykle pokryje potřebu minerálů, ale u dětí, těhotných a kojících je třeba hlídat vápník a železo."
+    ],
+    "memory": "Vápník a železo hlídat."
+  },
+  {
+    "id": 277,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Výživa",
+    "bookRef": "Machová · Výživa · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Co je kvalitativní podvýživa?",
+    "options": [
+      "Nedostatečné zastoupení nezbytné složky potravy, zejména bílkovin",
+      "Celkově málo potravy",
+      "Nadbytek tuků",
+      "Nedostatek vody"
+    ],
+    "answer": 0,
+    "title": "Nedostatečné zastoupení nezbytné složky potravy, zejména bílkovin",
+    "paragraphs": [
+      "Kvantitativní podvýživa = málo potravy celkově, kvalitativní = chybí nezbytná složka, hlavně bílkoviny."
+    ],
+    "memory": "Kvalita = co chybí."
+  },
+  {
+    "id": 278,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Výživa",
+    "bookRef": "Machová · Výživa · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Co podle učebnice nejčastěji způsobuje obezitu?",
+    "options": [
+      "Genetické vady",
+      "Přejídání a nedostatečná pohybová aktivita",
+      "Poruchy žláz s vnitřní sekrecí",
+      "Nedostatek vitaminů"
+    ],
+    "answer": 1,
+    "title": "Přejídání a nedostatečná pohybová aktivita",
+    "paragraphs": [
+      "Obezita nejčastěji vzniká, když příjem cukrů a tuků převyšuje výdej energie. Genetické a hormonální příčiny jsou méně časté."
+    ],
+    "memory": "Víc jíst než spálit = tuk."
+  },
+  {
+    "id": 279,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Kůže",
+    "bookRef": "Machová · Kůže · str. 109",
+    "sourcePages": "109",
+    "sourceItem": "str. 109",
+    "question": "Jakou plochu má podle učebnice kůže dospělého?",
+    "options": [
+      "0,2 m²",
+      "10 m²",
+      "1,6 až 2 m²",
+      "80 m²"
+    ],
+    "answer": 2,
+    "title": "1,6 až 2 m²",
+    "paragraphs": [
+      "Kůže pokrývá povrch těla a u dospělého má plochu 1,6–2 m²."
+    ],
+    "memory": "Kůže asi dva metry čtvereční."
+  },
+  {
+    "id": 280,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Kůže",
+    "bookRef": "Machová · Kůže · str. 109",
+    "sourcePages": "109",
+    "sourceItem": "str. 109",
+    "question": "Kde je kůže nejtenčí a kde nejtlustší?",
+    "options": [
+      "Nejtenčí na zádech, nejtlustší na víčkách",
+      "Nejtenčí na dlaních, nejtlustší na čele",
+      "Všude stejná",
+      "Nejtenčí na očních víčkách, nejtlustší na chodidlech a dlaních"
+    ],
+    "answer": 3,
+    "title": "Nejtenčí na očních víčkách, nejtlustší na chodidlech a dlaních",
+    "paragraphs": [
+      "Tloušťka kůže je 1–4 mm. Nejtenčí je na očních víčkách, nejtlustší na chodidlech a dlaních."
+    ],
+    "memory": "Víčka tenká, chodidla tlustá."
+  },
+  {
+    "id": 281,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Kůže",
+    "bookRef": "Machová · Kůže · str. 109",
+    "sourcePages": "109",
+    "sourceItem": "str. 109",
+    "question": "Proč je kůže malých dětí velmi citlivá na ultrafialové záření?",
+    "options": [
+      "Obsahuje jen málo melaninu",
+      "Nemá škáru",
+      "Neobsahuje cévy",
+      "Má příliš mnoho rohoviny"
+    ],
+    "answer": 0,
+    "title": "Obsahuje jen málo melaninu",
+    "paragraphs": [
+      "Melanin chrání před UV paprsky. Pokožka malých dětí ho má málo, proto je citlivá na slunce."
+    ],
+    "memory": "Málo melaninu = snadno se spálí."
+  },
+  {
+    "id": 282,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Kůže",
+    "bookRef": "Machová · Kůže · str. 109",
+    "sourcePages": "109",
+    "sourceItem": "str. 109",
+    "question": "Kde v kůži téměř chybí melanin?",
+    "options": [
+      "V kůži obličeje",
+      "V kůži dlaní a chodidel",
+      "V kůži zad",
+      "V kůži paží"
+    ],
+    "answer": 1,
+    "title": "V kůži dlaní a chodidel",
+    "paragraphs": [
+      "Melanin není rozložen rovnoměrně a v kůži dlaní a chodidel téměř chybí."
+    ],
+    "memory": "Dlaně se neopálí."
+  },
+  {
+    "id": 283,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Kůže",
+    "bookRef": "Machová · Kůže · str. 109",
+    "sourcePages": "109",
+    "sourceItem": "str. 109",
+    "question": "Proč je kůže malých dětí zranitelnější než u dospělých?",
+    "options": [
+      "Má více potních žláz",
+      "Nemá žádný melanin",
+      "Má tenčí vrstvu zrohovatělých buněk",
+      "Nemá podkožní tuk"
+    ],
+    "answer": 2,
+    "title": "Má tenčí vrstvu zrohovatělých buněk",
+    "paragraphs": [
+      "Rohovina chrání před tlakem a chemickými vlivy. Malé děti mají tenčí zrohovatělou vrstvu."
+    ],
+    "memory": "Tenká rohovina = snadné zranění."
+  },
+  {
+    "id": 284,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Kůže",
+    "bookRef": "Machová · Kůže · str. 110",
+    "sourcePages": "110",
+    "sourceItem": "str. 110",
+    "question": "Jak velké je podle učebnice prokrvení kůže v termoneutrálním prostředí?",
+    "options": [
+      "Asi 5 l/min stále",
+      "Asi 10 ml/min",
+      "Kůže není prokrvená",
+      "Asi 150–500 ml/min, při rozšíření cév až 3 l a více"
+    ],
+    "answer": 3,
+    "title": "Asi 150–500 ml/min, při rozšíření cév až 3 l a více",
+    "paragraphs": [
+      "V termoneutrálním prostředí je prokrvení kůže 150–500 ml/min. Při rozšíření cév stoupne až na 3 l a více."
+    ],
+    "memory": "Kůže umí pojmout litry krve."
+  },
+  {
+    "id": 285,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Termoregulace",
+    "bookRef": "Machová · Termoregulace · str. 110",
+    "sourcePages": "110",
+    "sourceItem": "str. 110",
+    "question": "Který orgán je podle učebnice nejteplejším místem v těle?",
+    "options": [
+      "Játra",
+      "Kůže",
+      "Plíce",
+      "Mozek"
+    ],
+    "answer": 0,
+    "title": "Játra",
+    "paragraphs": [
+      "Nejteplejší jsou játra, kde probíhá intenzivní látková přeměna."
+    ],
+    "memory": "Játra hřejí nejvíc."
+  },
+  {
+    "id": 286,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Termoregulace",
+    "bookRef": "Machová · Termoregulace · str. 110",
+    "sourcePages": "110",
+    "sourceItem": "str. 110",
+    "question": "Jaké zvýšení a snížení tělesné teploty má podle učebnice smrtelné následky?",
+    "options": [
+      "Nad 38 °C a pod 36 °C",
+      "Nad 41 °C a pod 25 °C",
+      "Nad 50 °C a pod 0 °C",
+      "Nad 39 °C a pod 33 °C"
+    ],
+    "answer": 1,
+    "title": "Nad 41 °C a pod 25 °C",
+    "paragraphs": [
+      "Zvýšení teploty těla nad 41 °C a snížení pod 25 °C má smrtelné následky."
+    ],
+    "memory": "41 nahoru, 25 dolů."
+  },
+  {
+    "id": 287,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Termoregulace",
+    "bookRef": "Machová · Termoregulace · str. 111",
+    "sourcePages": "111",
+    "sourceItem": "str. 111",
+    "question": "Jaké rozmezí teploty prostředí označuje učebnice jako teplotní neutrální zónu?",
+    "options": [
+      "18–22 °C",
+      "35–40 °C",
+      "28–32 °C",
+      "0–10 °C"
+    ],
+    "answer": 2,
+    "title": "28–32 °C",
+    "paragraphs": [
+      "V termoneutrální zóně 28–32 °C je rovnováha mezi tvorbou a výdejem tepla s minimální činností termoregulace."
+    ],
+    "memory": "Neutrál kolem třiceti."
+  },
+  {
+    "id": 288,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Termoregulace",
+    "bookRef": "Machová · Termoregulace · str. 111",
+    "sourcePages": "111",
+    "sourceItem": "str. 111",
+    "question": "Asi v kolika letech dosahuje termoregulace dítěte plného rozvinutí?",
+    "options": [
+      "Ihned po narození",
+      "Kolem šesti let",
+      "V pubertě",
+      "Kolem jednoho roku"
+    ],
+    "answer": 3,
+    "title": "Kolem jednoho roku",
+    "paragraphs": [
+      "Po narození termoregulace není plně vyvinutá. S rozvojem nervové soustavy se zlepšuje a plně se rozvine kolem jednoho roku."
+    ],
+    "memory": "Termostat se doladí do roka."
+  },
+  {
+    "id": 289,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Termoregulace",
+    "bookRef": "Machová · Termoregulace · str. 111",
+    "sourcePages": "111",
+    "sourceItem": "str. 111",
+    "question": "Čím vytvářejí teplo novorozenci, kteří ještě nemají dostatečně vyvinuté svaly?",
+    "options": [
+      "Metabolickou aktivitou hnědého tuku pod lopatkami",
+      "Svalovým třesem",
+      "Pocením",
+      "Zrychleným dýcháním"
+    ],
+    "answer": 0,
+    "title": "Metabolickou aktivitou hnědého tuku pod lopatkami",
+    "paragraphs": [
+      "U novorozenců a malých kojenců vzniká teplo v hnědém tuku uloženém na zádech pod lopatkami."
+    ],
+    "memory": "Hnědý tuk = kamínka miminka."
+  },
+  {
+    "id": 290,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 112",
+    "sourcePages": "112",
+    "sourceItem": "str. 112",
+    "question": "Ve výši kterých obratlů leží ledviny?",
+    "options": [
+      "Prvního až třetího hrudního",
+      "Prvního až třetího bederního",
+      "Čtvrtého a pátého bederního",
+      "V úrovni kosti křížové"
+    ],
+    "answer": 1,
+    "title": "Prvního až třetího bederního",
+    "paragraphs": [
+      "Ledviny leží v tukovém polštáři na zadní břišní stěně po obou stranách páteře ve výši L1–L3."
+    ],
+    "memory": "Ledviny u L1–L3."
+  },
+  {
+    "id": 291,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 112",
+    "sourcePages": "112",
+    "sourceItem": "str. 112",
+    "question": "Na kolik pyramid je podle učebnice rozdělena dřeň ledviny?",
+    "options": [
+      "2 až 3",
+      "Asi 100",
+      "10 až 20",
+      "Jedna"
+    ],
+    "answer": 2,
+    "title": "10 až 20",
+    "paragraphs": [
+      "Dřeň tvoří 10–20 kuželovitých pyramid, které se sbíhají do ledvinových bradavek."
+    ],
+    "memory": "Desítka pyramid."
+  },
+  {
+    "id": 292,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 113",
+    "sourcePages": "113",
+    "sourceItem": "str. 113",
+    "question": "Proč je přívodná tepénka glomerulu širší než odvodná?",
+    "options": [
+      "Aby krev v glomerulu nezůstávala",
+      "Aby moč tekla zpět do krve",
+      "Aby se zrychlila resorpce glukózy",
+      "Udržuje se tím vysoký filtrační tlak krve"
+    ],
+    "answer": 3,
+    "title": "Udržuje se tím vysoký filtrační tlak krve",
+    "paragraphs": [
+      "Širší přívodná a užší odvodná tepénka udržují v glomerulu dostatečně vysoký filtrační tlak."
+    ],
+    "memory": "Široký vtok, úzký výtok = tlak."
+  },
+  {
+    "id": 293,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 113",
+    "sourcePages": "113",
+    "sourceItem": "str. 113",
+    "question": "Kolik nefronů obsahuje podle učebnice každá ledvina?",
+    "options": [
+      "Asi milion",
+      "Asi tisíc",
+      "Asi sto milionů",
+      "Asi deset"
+    ],
+    "answer": 0,
+    "title": "Asi milion",
+    "paragraphs": [
+      "Každá ledvina má asi milion nefronů a jejich počet je definitivní už při narození."
+    ],
+    "memory": "Milion nefronů."
+  },
+  {
+    "id": 294,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 113",
+    "sourcePages": "113",
+    "sourceItem": "str. 113",
+    "question": "Kdy je podle učebnice definitivně dán počet nefronů?",
+    "options": [
+      "V pubertě",
+      "Už při narození",
+      "Ve 25 letech",
+      "Nefrony přibývají celý život"
+    ],
+    "answer": 1,
+    "title": "Už při narození",
+    "paragraphs": [
+      "Počet nefronů je definitivní už při narození, dál se nepřidávají."
+    ],
+    "memory": "Nefrony jsou od narození spočítané."
+  },
+  {
+    "id": 295,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 113",
+    "sourcePages": "113",
+    "sourceItem": "str. 113",
+    "question": "Kolik nefronů ústí podle učebnice do jednoho sběracího kanálku?",
+    "options": [
+      "Jeden",
+      "Asi 1000",
+      "5–10",
+      "50–100"
+    ],
+    "answer": 2,
+    "title": "5–10",
+    "paragraphs": [
+      "Nefron končí stočeným kanálkem II. řádu, který ústí do sběracího kanálku. Do každého ústí 5–10 nefronů."
+    ],
+    "memory": "Sběrač pro pět až deset nefronů."
+  },
+  {
+    "id": 296,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 113",
+    "sourcePages": "113",
+    "sourceItem": "str. 113",
+    "question": "Kolik krve projde podle učebnice ledvinami za minutu?",
+    "options": [
+      "0,1 l",
+      "5 l",
+      "13 l",
+      "1,3 l"
+    ],
+    "answer": 3,
+    "title": "1,3 l",
+    "paragraphs": [
+      "Ledvinami projde 1,3 l krve za minutu, takže všechna krev těla projde ledvinami za 4–5 minut."
+    ],
+    "memory": "Ledviny dostanou čtvrtinu srdečního výdeje."
+  },
+  {
+    "id": 297,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 113",
+    "sourcePages": "113",
+    "sourceItem": "str. 113",
+    "question": "Kolik procent vody, glukózy a NaCl se vrací z primární moči zpět do krve?",
+    "options": [
+      "99 % vody, 100 % glukózy, 99,5 % NaCl",
+      "50 % vody, 50 % glukózy, 50 % NaCl",
+      "10 % vody, 0 % glukózy, 90 % NaCl",
+      "Nic se nevrací"
+    ],
+    "answer": 0,
+    "title": "99 % vody, 100 % glukózy, 99,5 % NaCl",
+    "paragraphs": [
+      "Tubulární resorpcí se vrací 99 % vody, veškerá glukóza a 99,5 % NaCl, moč se zahušťuje."
+    ],
+    "memory": "Glukóza se vrací celá."
+  },
+  {
+    "id": 298,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 114",
+    "sourcePages": "114",
+    "sourceItem": "str. 114",
+    "question": "Které látky přijaté jako léky se podle učebnice vylučují tubulární exkrecí?",
+    "options": [
+      "Glukóza a aminokyseliny",
+      "Penicilin a sulfonamidy",
+      "Vitamin K a železo",
+      "Bílkoviny plazmy"
+    ],
+    "answer": 1,
+    "title": "Penicilin a sulfonamidy",
+    "paragraphs": [
+      "Současně se resorpcí probíhá v kanálcích vylučování některých iontů a léků, například penicilinu a sulfonamidů."
+    ],
+    "memory": "Penicilin vylučují kanálky."
+  },
+  {
+    "id": 299,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 114",
+    "sourcePages": "114",
+    "sourceItem": "str. 114",
+    "question": "Kolik moči vyloučí podle učebnice dítě ve věku 1–3 let za 24 hodin?",
+    "options": [
+      "Asi 2 l",
+      "Asi 50 ml",
+      "Asi 0,5 l",
+      "Asi 5 l"
+    ],
+    "answer": 2,
+    "title": "Asi 0,5 l",
+    "paragraphs": [
+      "Diuréza dětí 1–3 roky je asi 0,5 l, v dospělosti kolem 1,5 l."
+    ],
+    "memory": "Batole půl litru."
+  },
+  {
+    "id": 300,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ledviny",
+    "bookRef": "Machová · Ledviny · str. 114",
+    "sourcePages": "114",
+    "sourceItem": "str. 114",
+    "question": "Kdy je podle učebnice diuréza nižší?",
+    "options": [
+      "Při chladu",
+      "Při nervovém podráždění",
+      "Po vypití velkého množství tekutin",
+      "Ve spánku, při intenzivní práci a silném pocení"
+    ],
+    "answer": 3,
+    "title": "Ve spánku, při intenzivní práci a silném pocení",
+    "paragraphs": [
+      "Diuréza klesá ve spánku, při práci a pocení. Stoupá v chladu, při nervovém podráždění a po pití."
+    ],
+    "memory": "Spánek a pot = méně moči."
+  }
+]

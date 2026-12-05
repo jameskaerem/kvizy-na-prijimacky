@@ -3,13 +3,13 @@
 - **Repozitář a web:** `jameskaerem/kvizy-na-prijimacky`, větev `main`, web https://jameskaerem.github.io/kvizy-na-prijimacky/. Původní adresa https://jameskaerem.github.io/somatologie-otazky/ zůstává během migrace dostupná pro export zálohy. Kopie briefu je na stránce projektu „📋 Entrance Test Materials for my 💗“ v Notionu (databáze Projects).
 - **Cíl a styl:** české webové kvízy k přijímačkám pro Markétu. Každá učebnice nebo sbírka je samostatná záložka s tematickými sekcemi. Dávky nejvýše 50 otázek, každá se zdrojem (soubor a strana nebo číslo úlohy), vysvětlením a kontrolou duplicit. Vzhled ve stylu aplikace se zápisky [fyzio-zapisky](https://github.com/jameskaerem/fyzio-zapisky).
 
-## Aktuální stav (2. 12. 2026, v2.93.0)
+## Aktuální stav (5. 12. 2026, v2.113.0)
 
-- Somatologie 630, biologie 900 (uzavřená), České Budějovice 683 (9 sekcí, zmapováno), LF MU 786 (317 fyzika, 330 chemie, 139 biologie; publikace Mornstein posouzená celá, od ID 770 i úlohy s odpovědí „žádná“), 2. LF UK 1 566 (600 fyzika, 391 chemie, 575 biologie; od ID 738 formát s více správnými odpověďmi, další ID 1567).
-- Všechny PR #1–#54 jsou sloučené, žádný není otevřený. Mapy pokrytí: [LF MU](work/MUNI-POKRYTI.md), [UK](work/UK-POKRYTI.md), [biologie](work/COVERAGE_AUDIT.md), [Budějovice](work/BUDEJOVICE.md).
+- Somatologie 630, biologie 900 (uzavřená), České Budějovice 683 (9 sekcí, zmapováno), LF MU 786 (317 fyzika, 330 chemie, 139 biologie; publikace Mornstein posouzená celá, od ID 770 i úlohy s odpovědí „žádná“), 2. LF UK 1 566 (600 fyzika, 391 chemie, 575 biologie; od ID 738 formát s více správnými odpověďmi, další ID 1567), Biologie člověka pro učitele (Machová) 981 (šestá záložka od v2.94.0, kniha posouzená celá, tištěné strany 18–256).
+- PR #1–#55 jsou sloučené. Mapy pokrytí: [LF MU](work/MUNI-POKRYTI.md), [UK](work/UK-POKRYTI.md), [Machová](work/MACHOVA-POKRYTI.md), [biologie](work/COVERAGE_AUDIT.md), [Budějovice](work/BUDEJOVICE.md).
 - Samostatný HTML vzniká z `work/build.py`, šablony, stylů, JS a bank v JSON. Nasazuje se vygenerovaný `index.html`. Pravidla a kontrolní příkazy jsou v [CLAUDE.md](CLAUDE.md).
 - Úložiště běží v prohlížeči. Záloha JSON přenáší chyby, tipy, opakování a rozpracovaná kola všech předmětů i sekcí.
-- [Soupis originálů](work/SOURCES.json) eviduje 13 souborů. Originální PDF a ZIP jsou ve složce vlastníka („Webový Kvíz“ na jeho počítači), GitHub nese jen kód, vlastní otázky a evidenci pokrytí.
+- [Soupis originálů](work/SOURCES.json) eviduje 14 souborů. Originální PDF a ZIP jsou ve složce vlastníka („Webový Kvíz“ na jeho počítači), GitHub nese jen kód, vlastní otázky a evidenci pokrytí.
 
 ## Rozhodnutí (platí)
 
@@ -26,4 +26,5 @@
 ## Další krok
 
 - Chemie UK: úlohy s více správnými odpověďmi ověřit z PDF s tučným klíčem (na počítači vlastníka) a přidat od ID 1567.
-- Jinak čekat na další učebnici nebo zadání; nová učebnice = nová záložka a vlastní mapa pokrytí.
+- Machová: kniha posouzená celá, případné doplňky jen jako nové otázky od ID 982, OCR text je ve zdrojích projektu `zdroje-machova/machova-ocr.txt`.
+- Nová učebnice = nová záložka a vlastní mapa pokrytí.

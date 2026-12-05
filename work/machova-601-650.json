@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 601,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Placenta",
+    "bookRef": "Machová · Placenta · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Jak se nazývá ochranná bariéra placenty proti škodlivinám z těla matky?",
+    "options": [
+      "Fetoplacentární bariéra",
+      "Hematoencefalická bariéra",
+      "Kožní bariéra",
+      "Imunitní bariéra střeva"
+    ],
+    "answer": 0,
+    "title": "Fetoplacentární bariéra",
+    "paragraphs": [
+      "Bariéra není dokonalá, některé škodliviny, viry a léky jí projdou."
+    ],
+    "memory": "Fetus + placenta."
+  },
+  {
+    "id": 602,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Placenta",
+    "bookRef": "Machová · Placenta · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Kdy má placenta podle učebnice maximální funkční výkonnost?",
+    "options": [
+      "Ve 12. týdnu",
+      "Mezi 36. a 38. týdnem",
+      "Ve 20. týdnu",
+      "Po 42. týdnu"
+    ],
+    "answer": 1,
+    "title": "Mezi 36. a 38. týdnem",
+    "paragraphs": [
+      "Funkce placenty vrcholí kolem 38. týdne, později se objevují známky dysfunkce."
+    ],
+    "memory": "Vrchol před porodem."
+  },
+  {
+    "id": 603,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Placenta",
+    "bookRef": "Machová · Placenta · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Jakou funkční plochu má podle učebnice placenta na konci těhotenství?",
+    "options": [
+      "Asi 1 m2",
+      "Asi 100 m2",
+      "12 až 14 m2, jako resorpční plocha střeva dospělého",
+      "Asi 0,5 m2"
+    ],
+    "answer": 2,
+    "title": "12 až 14 m2, jako resorpční plocha střeva dospělého",
+    "paragraphs": [
+      "Velká plocha klků umožňuje výměnu látek mezi krví matky a plodu."
+    ],
+    "memory": "Placenta jako střevo."
+  },
+  {
+    "id": 604,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Placenta",
+    "bookRef": "Machová · Placenta · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Kdy se vyvine placentární a plodový oběh?",
+    "options": [
+      "Ve druhém týdnu",
+      "V šestém měsíci",
+      "Až při porodu",
+      "Koncem druhého měsíce nitroděložního vývoje"
+    ],
+    "answer": 3,
+    "title": "Koncem druhého měsíce nitroděložního vývoje",
+    "paragraphs": [
+      "Placentární oběh pracuje od konce druhého měsíce do konce plodového období."
+    ],
+    "memory": "Konec druhého měsíce."
+  },
+  {
+    "id": 605,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodový oběh",
+    "bookRef": "Machová · Plodový oběh · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Kterou krev vede pupeční žíla?",
+    "options": [
+      "Krev bohatou kyslíkem a živinami z placenty do plodu",
+      "Odkysličenou krev z plodu do placenty",
+      "Krev z plic plodu",
+      "Lymfu"
+    ],
+    "answer": 0,
+    "title": "Krev bohatou kyslíkem a živinami z placenty do plodu",
+    "paragraphs": [
+      "Pupeční žíla přivádí okysličenou krev, pupeční tepny odvádějí oxid uhličitý a odpadní látky."
+    ],
+    "memory": "Žíla k plodu nese kyslík."
+  },
+  {
+    "id": 606,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodový oběh",
+    "bookRef": "Machová · Plodový oběh · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Jak se nazývá spojka, kterou se větev pupeční žíly spojuje pod játry s dolní dutou žilou?",
+    "options": [
+      "Tepenná dučej (ductus arteriosus)",
+      "Žilní dučej (ductus venosus)",
+      "Oválné okénko",
+      "Vrátnicová žíla"
+    ],
+    "answer": 1,
+    "title": "Žilní dučej (ductus venosus)",
+    "paragraphs": [
+      "Žilní dučej převádí část okysličené krve mimo játra do dolní duté žíly."
+    ],
+    "memory": "Venosus = žilní."
+  },
+  {
+    "id": 607,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodový oběh",
+    "bookRef": "Machová · Plodový oběh · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Kudy přechází většina krve plodu z pravé síně přímo do levé síně?",
+    "options": [
+      "Tepennou dučejí",
+      "Žilní dučejí",
+      "Oválným okénkem v mezisíňové přepážce",
+      "Plicními žilami"
+    ],
+    "answer": 2,
+    "title": "Oválným okénkem v mezisíňové přepážce",
+    "paragraphs": [
+      "Malý oběh u plodu nepracuje, proto krev obchází plíce oválným okénkem."
+    ],
+    "memory": "Okénko mezi síněmi."
+  },
+  {
+    "id": 608,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodový oběh",
+    "bookRef": "Machová · Plodový oběh · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Kudy odchází krev z plicní tepny plodu do aorty?",
+    "options": [
+      "Oválným okénkem",
+      "Žilní dučejí",
+      "Pupeční žílou",
+      "Tepennou dučejí (ductus arteriosus Botalli)"
+    ],
+    "answer": 3,
+    "title": "Tepennou dučejí (ductus arteriosus Botalli)",
+    "paragraphs": [
+      "I krev, která se dostane do pravé komory, obchází plíce tepennou dučejí."
+    ],
+    "memory": "Botallova dučej."
+  },
+  {
+    "id": 609,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodový oběh",
+    "bookRef": "Machová · Plodový oběh · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Ze kterých tepen odstupují pupeční tepny?",
+    "options": [
+      "Z vnitřních tepen kyčelních",
+      "Z aorty u srdce",
+      "Z ledvinových tepen",
+      "Z plicní tepny"
+    ],
+    "answer": 0,
+    "title": "Z vnitřních tepen kyčelních",
+    "paragraphs": [
+      "Pupeční tepny vedou krev z plodu do placenty a odstupují z vnitřních kyčelních tepen."
+    ],
+    "memory": "Kyčelní tepny k pupku."
+  },
+  {
+    "id": 610,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodový oběh",
+    "bookRef": "Machová · Plodový oběh · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Co podráždí dýchací centrum novorozence po přestřižení pupečníku?",
+    "options": [
+      "Chlad porodního sálu jen",
+      "Nedostatek kyslíku a nahromadění oxidu uhličitého",
+      "Hlad",
+      "Světlo"
+    ],
+    "answer": 1,
+    "title": "Nedostatek kyslíku a nahromadění oxidu uhličitého",
+    "paragraphs": [
+      "Po přerušení placentárního oběhu stoupne CO2 a klesne O2, což vyvolá první dýchací pohyby."
+    ],
+    "memory": "První nádech z nouze."
+  },
+  {
+    "id": 611,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodový oběh",
+    "bookRef": "Machová · Plodový oběh · str. 188",
+    "sourcePages": "188",
+    "sourceItem": "str. 188",
+    "question": "Proč se po narození uzavře oválné okénko?",
+    "options": [
+      "Zaroste už v děloze",
+      "Uzavře ho pupečník",
+      "Do levé síně přichází z plic více krve a stoupne v ní tlak",
+      "Rozšíří se plicní tepna"
+    ],
+    "answer": 2,
+    "title": "Do levé síně přichází z plic více krve a stoupne v ní tlak",
+    "paragraphs": [
+      "Zapojením malého oběhu stoupne tlak v levé síni a okénko se uzavře."
+    ],
+    "memory": "Tlak zavře dvířka."
+  },
+  {
+    "id": 612,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodový oběh",
+    "bookRef": "Machová · Plodový oběh · str. 188",
+    "sourcePages": "188",
+    "sourceItem": "str. 188",
+    "question": "Které vrozené srdeční vady jsou podle učebnice nejčastější?",
+    "options": [
+      "Chybění srdce",
+      "Dvě srdce",
+      "Zdvojená aorta",
+      "Otevřená tepenná dučej a otvor v přepážce síní či komor"
+    ],
+    "answer": 3,
+    "title": "Otevřená tepenná dučej a otvor v přepážce síní či komor",
+    "paragraphs": [
+      "Přetrvávají-li poměry fetálního oběhu, vznikají vrozené srdeční vady."
+    ],
+    "memory": "Zbytky plodového oběhu."
+  },
+  {
+    "id": 613,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Nervová soustava plodu",
+    "bookRef": "Machová · Nervová soustava plodu · str. 188",
+    "sourcePages": "188",
+    "sourceItem": "str. 188",
+    "question": "Od kterého měsíce se na hemisférách začíná vyvíjet šedá kůra (neopallium)?",
+    "options": [
+      "Od začátku třetího měsíce",
+      "Od prvního týdne",
+      "Od osmého měsíce",
+      "Až po porodu"
+    ],
+    "answer": 0,
+    "title": "Od začátku třetího měsíce",
+    "paragraphs": [
+      "Kůra je zpočátku hladká, brázdy se objevují od pátého měsíce."
+    ],
+    "memory": "Kůra od třetího měsíce."
+  },
+  {
+    "id": 614,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Nervová soustava plodu",
+    "bookRef": "Machová · Nervová soustava plodu · str. 188",
+    "sourcePages": "188",
+    "sourceItem": "str. 188",
+    "question": "Kdy končí vytváření brázd a závitů (gyrifikace) na povrchu mozku?",
+    "options": [
+      "Ve třetím měsíci",
+      "V posledním fetálním měsíci",
+      "V pátém roce života",
+      "V pubertě"
+    ],
+    "answer": 1,
+    "title": "V posledním fetálním měsíci",
+    "paragraphs": [
+      "Hlavní brázdy jsou patrné od pátého měsíce, gyrifikace končí v posledním měsíci."
+    ],
+    "memory": "Vrásky hotové před porodem."
+  },
+  {
+    "id": 615,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Nervová soustava plodu",
+    "bookRef": "Machová · Nervová soustava plodu · str. 188",
+    "sourcePages": "188",
+    "sourceItem": "str. 188",
+    "question": "Od kterého týdne lze podle učebnice zjistit spontánní pohyby plodu?",
+    "options": [
+      "Od 4. týdne",
+      "Od 30. týdne",
+      "Od 14. týdne",
+      "Až po narození"
+    ],
+    "answer": 2,
+    "title": "Od 14. týdne",
+    "paragraphs": [
+      "Plod pohybuje rty, jazykem, polyká a hýbe končetinami, matka to ale zatím necítí."
+    ],
+    "memory": "Čtrnáct týdnů pohyby."
+  },
+  {
+    "id": 616,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 188",
+    "sourcePages": "188",
+    "sourceItem": "str. 188",
+    "question": "Na konci kterého lunárního měsíce je ukončen vývoj obličeje a rozlišeno zevní pohlavní ústrojí?",
+    "options": [
+      "Prvního",
+      "Šestého",
+      "Devátého",
+      "Třetího"
+    ],
+    "answer": 3,
+    "title": "Třetího",
+    "paragraphs": [
+      "Ve 3. měsíci jsou vytvořena víčka spojená epitelem, prsty s počátky nehtů a rozlišené genitálie."
+    ],
+    "memory": "Třetí měsíc tvář hotová."
+  },
+  {
+    "id": 617,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Jak se nazývají drobné chloupky pokrývající tělo plodu v pátém měsíci?",
+    "options": [
+      "Lanugo",
+      "Plodový maz",
+      "Řasy",
+      "Vibrisy"
+    ],
+    "answer": 0,
+    "title": "Lanugo",
+    "paragraphs": [
+      "Lanugo začíná ke konci 5. měsíce vypadávat. Plodový maz chrání kůži před plodovou vodou."
+    ],
+    "memory": "Lanugo = jemné chmýří."
+  },
+  {
+    "id": 618,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Co chrání jemnou pokožku plodu před účinkem plodové vody?",
+    "options": [
+      "Lanugo",
+      "Plodový maz",
+      "Podkožní tuk",
+      "Amnion přímo"
+    ],
+    "answer": 1,
+    "title": "Plodový maz",
+    "paragraphs": [
+      "Mazové žlázy produkují od 5. měsíce plodový maz."
+    ],
+    "memory": "Maz jako krém."
+  },
+  {
+    "id": 619,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "V kterém lunárním měsíci začíná matka zřetelně vnímat pohyby plodu?",
+    "options": [
+      "Ve druhém",
+      "V devátém",
+      "V pátém",
+      "V desátém"
+    ],
+    "answer": 2,
+    "title": "V pátém",
+    "paragraphs": [
+      "V 5. měsíci jsou pohyby tak intenzivní, že je matka vnímá, a srdeční ozvy jsou slyšitelné přes břišní stěnu."
+    ],
+    "memory": "Pátý měsíc kopání."
+  },
+  {
+    "id": 620,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Ke konci kterého měsíce začíná být možný samostatný život plodu mimo dělohu?",
+    "options": [
+      "Třetího",
+      "Čtvrtého",
+      "Desátého až po porodu",
+      "Šestého lunárního měsíce"
+    ],
+    "answer": 3,
+    "title": "Šestého lunárního měsíce",
+    "paragraphs": [
+      "Na konci 6. měsíce jsou orgány v hlavních rysech vyvinuty, ale většina takto předčasně narozených dětí umírá pro nezralost."
+    ],
+    "memory": "Šestý měsíc hranice."
+  },
+  {
+    "id": 621,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "V kterém lunárním měsíci se začínají oddělovat víčka srostlá epitelem?",
+    "options": [
+      "V sedmém",
+      "Ve třetím",
+      "V pátém",
+      "V desátém"
+    ],
+    "answer": 0,
+    "title": "V sedmém",
+    "paragraphs": [
+      "V 7. měsíci přibývá podkožní tuk, na víčkách jsou řasy a víčka se oddělují."
+    ],
+    "memory": "Sedmý měsíc otevře oči."
+  },
+  {
+    "id": 622,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Který z uvedených znaků patří ke znakům donošenosti?",
+    "options": [
+      "Tělo je pokryto lanugem",
+      "Nehty přečnívají přes konečky prstů",
+      "Kůže je červená a průsvitná",
+      "Víčka jsou srostlá"
+    ],
+    "answer": 1,
+    "title": "Nehty přečnívají přes konečky prstů",
+    "paragraphs": [
+      "Znaky donošenosti jsou nehty přes konečky, sestouplá varlata a velké stydké pysky kryjící malé."
+    ],
+    "memory": "Nehty přes okraj."
+  },
+  {
+    "id": 623,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Jak se podle učebnice odhaduje délka plodu od 6. lunárního měsíce?",
+    "options": [
+      "Pořadové číslo měsíce na druhou",
+      "Číslo měsíce × 10",
+      "Pořadové číslo měsíce × 5 v centimetrech",
+      "Číslo měsíce × 2"
+    ],
+    "answer": 2,
+    "title": "Pořadové číslo měsíce × 5 v centimetrech",
+    "paragraphs": [
+      "V prvních měsících se délka rovná čtverci čísla měsíce, od šestého se číslo násobí pěti."
+    ],
+    "memory": "Do pátého na druhou, pak krát pět."
+  },
+  {
+    "id": 624,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Jaká je podle schématu délka plodu na konci 4. lunárního měsíce?",
+    "options": [
+      "8 cm",
+      "20 cm",
+      "4 cm",
+      "16 cm"
+    ],
+    "answer": 3,
+    "title": "16 cm",
+    "paragraphs": [
+      "V prvních pěti měsících se délka rovná druhé mocnině čísla měsíce, tedy 4 × 4 = 16 cm."
+    ],
+    "memory": "Čtyři na druhou."
+  },
+  {
+    "id": 625,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst plodu",
+    "bookRef": "Machová · Růst plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Jaká je podle schématu délka donošeného plodu na konci 10. lunárního měsíce?",
+    "options": [
+      "50 cm",
+      "100 cm",
+      "40 cm",
+      "30 cm"
+    ],
+    "answer": 0,
+    "title": "50 cm",
+    "paragraphs": [
+      "Od šestého měsíce platí číslo měsíce × 5, tedy 10 × 5 = 50 cm."
+    ],
+    "memory": "Deset krát pět."
+  },
+  {
+    "id": 626,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Poloha plodu",
+    "bookRef": "Machová · Poloha plodu · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Jakou polohu zaujímá plod na konci těhotenství nejčastěji?",
+    "options": [
+      "Podélnou koncem pánevním",
+      "Podélnou hlavičkou",
+      "Příčnou",
+      "Šikmou nohama napřed"
+    ],
+    "answer": 1,
+    "title": "Podélnou hlavičkou",
+    "paragraphs": [
+      "Plod má dlouhou osu rovnoběžnou s osou dělohy a hlavu dole, skloněnou k hrudníku."
+    ],
+    "memory": "Hlavou dolů."
+  },
+  {
+    "id": 627,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Poloha plodu",
+    "bookRef": "Machová · Poloha plodu · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Kolik plodů je podle učebnice v poloze podélné koncem pánevním?",
+    "options": [
+      "Asi 40 %",
+      "Asi 0,1 %",
+      "Asi 4 %",
+      "Asi 25 %"
+    ],
+    "answer": 2,
+    "title": "Asi 4 %",
+    "paragraphs": [
+      "Poloha koncem pánevním je u asi 4 % plodů, příčná u necelého 1 %. Častěji se volí císařský řez."
+    ],
+    "memory": "Koncem pánevním čtyři procenta."
+  },
+  {
+    "id": 628,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mnohočetné těhotenství",
+    "bookRef": "Machová · Mnohočetné těhotenství · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Jak často připadá ve středoevropské populaci porod dvojčat na jednočetné porody?",
+    "options": [
+      "1 na 8",
+      "1 na 800",
+      "1 na 8000",
+      "1 na 80"
+    ],
+    "answer": 3,
+    "title": "1 na 80",
+    "paragraphs": [
+      "Trojčata připadají na 80 na druhou, čtyřčata na 80 na třetí porodů."
+    ],
+    "memory": "Dvojčata jednou z osmdesáti."
+  },
+  {
+    "id": 629,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Mnohočetné těhotenství",
+    "bookRef": "Machová · Mnohočetné těhotenství · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "U kterých žen bývá podle učebnice mnohočetné těhotenství častější?",
+    "options": [
+      "Po hormonální antikoncepci nebo asistované reprodukci",
+      "U žen mladších 18 let",
+      "U žen s krevní skupinou 0",
+      "U žen s nízkou postavou"
+    ],
+    "answer": 0,
+    "title": "Po hormonální antikoncepci nebo asistované reprodukci",
+    "paragraphs": [
+      "Mnohočetná těhotenství jsou zatížena častějšími komplikacemi a menší porodní hmotností."
+    ],
+    "memory": "Hormony a asistovaná reprodukce."
+  },
+  {
+    "id": 630,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Délka těhotenství",
+    "bookRef": "Machová · Délka těhotenství · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Kolik dní má lunární měsíc?",
+    "options": [
+      "30 dní",
+      "28 dní",
+      "31 dní",
+      "21 dní"
+    ],
+    "answer": 1,
+    "title": "28 dní",
+    "paragraphs": [
+      "Délka těhotenství se udává v 10 lunárních měsících po 28 dnech. Kalendářní měsíce nejsou přesné."
+    ],
+    "memory": "Lunární měsíc 28 dní."
+  },
+  {
+    "id": 631,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Délka těhotenství",
+    "bookRef": "Machová · Délka těhotenství · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Mezi kterými týdny se rodí donošený plod?",
+    "options": [
+      "Mezi 28. a 32. týdnem",
+      "Mezi 32. a 36. týdnem",
+      "Mezi 38. a 42. týdnem",
+      "Po 42. týdnu"
+    ],
+    "answer": 2,
+    "title": "Mezi 38. a 42. týdnem",
+    "paragraphs": [
+      "Dítě narozené před 38. týdnem je nedonošené, od 42. týdne přenášené."
+    ],
+    "memory": "38 až 42."
+  },
+  {
+    "id": 632,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Délka těhotenství",
+    "bookRef": "Machová · Délka těhotenství · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Jak se podle učebnice označuje plod narozený ve 42. týdnu a později?",
+    "options": [
+      "Donošený",
+      "Nedonošený",
+      "Potracený",
+      "Přenošený"
+    ],
+    "answer": 3,
+    "title": "Přenošený",
+    "paragraphs": [
+      "Placenta ve 42. týdnu už může vykazovat známky dysfunkce, proto se tu klade hranice přenášení."
+    ],
+    "memory": "Po termínu přenošený."
+  },
+  {
+    "id": 633,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Délka těhotenství",
+    "bookRef": "Machová · Délka těhotenství · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Jak učebnice definuje samovolný potrat?",
+    "options": [
+      "Vypuzení plodu před 28. týdnem bez známek života",
+      "Porod před 38. týdnem",
+      "Porod po 42. týdnu",
+      "Ukončení těhotenství lékařem"
+    ],
+    "answer": 0,
+    "title": "Vypuzení plodu před 28. týdnem bez známek života",
+    "paragraphs": [
+      "Samovolný potrat je vypuzení plodu před 28. týdnem, pokud nejeví srdeční ozvy, dýchání ani svalovou činnost."
+    ],
+    "memory": "Potrat před 28. týdnem."
+  },
+  {
+    "id": 634,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Fetopatie",
+    "bookRef": "Machová · Fetopatie · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Co je fetopatie?",
+    "options": [
+      "Porucha vývoje zárodku v prvních týdnech",
+      "Poškození jedince v plodovém období po skončení organogeneze",
+      "Dědičná choroba",
+      "Porucha pohlavních chromozomů"
+    ],
+    "answer": 1,
+    "title": "Poškození jedince v plodovém období po skončení organogeneze",
+    "paragraphs": [
+      "Ve fetálním období nevznikají velké malformace, ale škodlivina zpomalí nebo zastaví vývoj orgánu, hlavně mozku."
+    ],
+    "memory": "Feto = plod."
+  },
+  {
+    "id": 635,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Fetopatie",
+    "bookRef": "Machová · Fetopatie · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Kolikrát zvyšuje cukrovka matky podle učebnice výskyt malformací?",
+    "options": [
+      "Desetinásobně",
+      "O 5 %",
+      "Až trojnásobně",
+      "Vůbec nezvyšuje"
+    ],
+    "answer": 2,
+    "title": "Až trojnásobně",
+    "paragraphs": [
+      "Cukrovka matky může ohrožovat plod, i když je žena ještě bez příznaků."
+    ],
+    "memory": "Cukrovka až třikrát."
+  },
+  {
+    "id": 636,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Fetopatie",
+    "bookRef": "Machová · Fetopatie · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Jak se nazývá typická kombinace malformací plodu u cukrovky matky?",
+    "options": [
+      "Downův syndrom",
+      "Fetální alkoholový syndrom",
+      "Marfanův syndrom",
+      "Syndrom kaudální regrese"
+    ],
+    "answer": 3,
+    "title": "Syndrom kaudální regrese",
+    "paragraphs": [
+      "Syndrom kaudální regrese postihuje bederní páteř, kost křížovou a dolní končetiny."
+    ],
+    "memory": "Kaudální = dolní."
+  },
+  {
+    "id": 637,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Fetopatie",
+    "bookRef": "Machová · Fetopatie · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Od kterého měsíce prostupuje původce příjice placentou?",
+    "options": [
+      "Od pátého měsíce",
+      "Od prvního týdne",
+      "Od devátého měsíce",
+      "Neprostupuje"
+    ],
+    "answer": 0,
+    "title": "Od pátého měsíce",
+    "paragraphs": [
+      "Treponema pallidum prostupuje placentou od pátého měsíce, příznaky se objeví 2. až 8. týden po narození."
+    ],
+    "memory": "Příjice od pátého měsíce."
+  },
+  {
+    "id": 638,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Fetopatie",
+    "bookRef": "Machová · Fetopatie · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Jak se podle učebnice projevuje u novorozence kouření matky?",
+    "options": [
+      "Vyšší porodní hmotností",
+      "Nižší porodní délkou a hmotností",
+      "Žloutenkou",
+      "Vrozenou hluchotou"
+    ],
+    "answer": 1,
+    "title": "Nižší porodní délkou a hmotností",
+    "paragraphs": [
+      "Kouření snižuje schopnost krve vázat kyslík a plod trpí hypoxií. Po jedné cigaretě se zrychlí jeho ozvy."
+    ],
+    "memory": "Kouření zmenšuje dítě."
+  },
+  {
+    "id": 639,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Fetopatie",
+    "bookRef": "Machová · Fetopatie · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Jak se nazývá soubor vývojových poruch dítěte při alkoholismu matky?",
+    "options": [
+      "Syndrom kaudální regrese",
+      "Rubeolární embryopatie",
+      "Fetální alkoholový syndrom",
+      "Downův syndrom"
+    ],
+    "answer": 2,
+    "title": "Fetální alkoholový syndrom",
+    "paragraphs": [
+      "Je spojen s mentální retardací, změnami obličeje a boltců a retardací růstu."
+    ],
+    "memory": "FAS."
+  },
+  {
+    "id": 640,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Fetopatie",
+    "bookRef": "Machová · Fetopatie · str. 191",
+    "sourcePages": "191",
+    "sourceItem": "str. 191",
+    "question": "Co může po porodu vyvolat užívání drog matkou v těhotenství?",
+    "options": [
+      "Kryptorchismus",
+      "Daltonismus",
+      "Hemofilii",
+      "Abstinenční příznaky novorozence"
+    ],
+    "answer": 3,
+    "title": "Abstinenční příznaky novorozence",
+    "paragraphs": [
+      "Drogy zpomalují nitroděložní růst, poškozují orgány a novorozenec může mít abstinenční příznaky."
+    ],
+    "memory": "Novorozenec na odvykačce."
+  },
+  {
+    "id": 641,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 191",
+    "sourcePages": "191",
+    "sourceItem": "str. 191",
+    "question": "Kolik žen má podle učebnice některé známky rizikového těhotenství?",
+    "options": [
+      "Asi 30 %",
+      "Asi 3 %",
+      "Asi 80 %",
+      "Asi 0,3 %"
+    ],
+    "answer": 0,
+    "title": "Asi 30 %",
+    "paragraphs": [
+      "Známky rizika má asi 30 % žen, ale odchylky po narození má jen asi 10 % jejich dětí."
+    ],
+    "memory": "Třetina žen."
+  },
+  {
+    "id": 642,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 191",
+    "sourcePages": "191",
+    "sourceItem": "str. 191",
+    "question": "Do kterých čtyř skupin se dělí rizikové faktory těhotenství?",
+    "options": [
+      "Strava, spánek, pohyb, hygiena",
+      "Všeobecná anamnéza, předchozí těhotenství, nynější těhotenství, společenské faktory",
+      "Věk, výška, váha, krevní skupina",
+      "Otec, matka, prarodiče, sourozenci"
+    ],
+    "answer": 1,
+    "title": "Všeobecná anamnéza, předchozí těhotenství, nynější těhotenství, společenské faktory",
+    "paragraphs": [
+      "Faktory z první skupiny samy nejsou patologické, ale v kombinaci s jinými zvyšují riziko."
+    ],
+    "memory": "Anamnéza, minulost, přítomnost, společnost."
+  },
+  {
+    "id": 643,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 191",
+    "sourcePages": "191",
+    "sourceItem": "str. 191",
+    "question": "Kdy je podle učebnice věk matky rizikovým znakem?",
+    "options": [
+      "Je-li mezi 20 a 30 lety",
+      "Je-li starší než 25 let",
+      "Je-li mladší než 17 let nebo starší než 35 let",
+      "Věk nikdy není rizikem"
+    ],
+    "answer": 2,
+    "title": "Je-li mladší než 17 let nebo starší než 35 let",
+    "paragraphs": [
+      "Mladé matky mívají nepříznivou sociální situaci, starší častěji choroby a děti s chromozomálními odchylkami."
+    ],
+    "memory": "Pod 17, nad 35."
+  },
+  {
+    "id": 644,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 191",
+    "sourcePages": "191",
+    "sourceItem": "str. 191",
+    "question": "Ve kterém věku by podle učebnice měly ženy ideálně plánovat první těhotenství?",
+    "options": [
+      "Mezi 15. a 18. rokem",
+      "Mezi 35. a 40. rokem",
+      "Po 40. roce",
+      "Mezi 20. a 30. rokem"
+    ],
+    "answer": 3,
+    "title": "Mezi 20. a 30. rokem",
+    "paragraphs": [
+      "Toto období odpovídá tělesné, psychické i sociální zralosti."
+    ],
+    "memory": "Dvacet až třicet."
+  },
+  {
+    "id": 645,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 191",
+    "sourcePages": "191",
+    "sourceItem": "str. 191",
+    "question": "Jaká výška ženy je podle učebnice pro naši populaci hranicí rizikovosti těhotenství?",
+    "options": [
+      "150 cm",
+      "160 cm",
+      "140 cm",
+      "170 cm"
+    ],
+    "answer": 0,
+    "title": "150 cm",
+    "paragraphs": [
+      "Malé ženy mívají drobnější děti a častěji rodí předčasně."
+    ],
+    "memory": "Metr padesát."
+  },
+  {
+    "id": 646,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 191",
+    "sourcePages": "191",
+    "sourceItem": "str. 191",
+    "question": "Jak dlouho musí trvat neschopnost otěhotnět, aby se považovala za významný rizikový prvek?",
+    "options": [
+      "Alespoň měsíc",
+      "Alespoň dva roky",
+      "Alespoň deset let",
+      "Jeden týden"
+    ],
+    "answer": 1,
+    "title": "Alespoň dva roky",
+    "paragraphs": [
+      "Po léčbě sterility často vzniká mnohočetné těhotenství, potrat nebo předčasný porod."
+    ],
+    "memory": "Dva roky sterility."
+  },
+  {
+    "id": 647,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 192",
+    "sourcePages": "192",
+    "sourceItem": "str. 192",
+    "question": "Jaké riziko pro další těhotenství může mít interrupce výškrabem?",
+    "options": [
+      "Vznik dvojčat",
+      "Žádné riziko",
+      "Poškození děložní svaloviny a hrdla s rizikem potratu či předčasného porodu",
+      "Vyšší porodní hmotnost dítěte"
+    ],
+    "answer": 2,
+    "title": "Poškození děložní svaloviny a hrdla s rizikem potratu či předčasného porodu",
+    "paragraphs": [
+      "Kyretáž může poškodit myometrium a dilatace uzávěr hrdla. Nejrizikovější je ukončení prvního těhotenství u velmi mladé ženy."
+    ],
+    "memory": "Zásah do dělohy má následky."
+  },
+  {
+    "id": 648,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 192",
+    "sourcePages": "192",
+    "sourceItem": "str. 192",
+    "question": "Které onemocnění matky podle učebnice nejvíce ohrožuje těhotenství?",
+    "options": [
+      "Rýma",
+      "Krátkozrakost",
+      "Alergie na pyl",
+      "Cukrovka"
+    ],
+    "answer": 3,
+    "title": "Cukrovka",
+    "paragraphs": [
+      "Cukrovka je spojena s vysokou perinatální úmrtností, potraty, malformacemi a někdy velkou porodní hmotností."
+    ],
+    "memory": "Cukrovka nejvíc."
+  },
+  {
+    "id": 649,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 192",
+    "sourcePages": "192",
+    "sourceItem": "str. 192",
+    "question": "Co znamenají písmena v názvu EPH-gestóza?",
+    "options": [
+      "Edémy, proteinurie, hypertenze",
+      "Embryo, placenta, hormon",
+      "Epilepsie, paralýza, hypotonie",
+      "Erytrocyty, plazma, hemoglobin"
+    ],
+    "answer": 0,
+    "title": "Edémy, proteinurie, hypertenze",
+    "paragraphs": [
+      "Pozdní gestóza se objevuje v poslední třetině těhotenství a po porodu ustupuje."
+    ],
+    "memory": "Otoky, bílkovina, tlak."
+  },
+  {
+    "id": 650,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rizikové těhotenství",
+    "bookRef": "Machová · Rizikové těhotenství · str. 192",
+    "sourcePages": "192",
+    "sourceItem": "str. 192",
+    "question": "Jak se nazývá křečové stadium pozdní gestózy se ztrátou vědomí?",
+    "options": [
+      "Epilepsie",
+      "Eklampsie",
+      "Tetanie",
+      "Kryptorchismus"
+    ],
+    "answer": 1,
+    "title": "Eklampsie",
+    "paragraphs": [
+      "Eklampsie může být smrtelná pro matku i plod, proto je důležitá prenatální péče."
+    ],
+    "memory": "Eklampsie = křeče."
+  }
+]

@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 101,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly krku",
+    "bookRef": "Machová · Svaly krku · str. 59",
+    "sourcePages": "59",
+    "sourceItem": "str. 59",
+    "question": "Proč se svaly kloněné (scaleni) uplatňují jako pomocné dýchací svaly?",
+    "options": [
+      "Zdvihají první dvě žebra, ke kterým se upínají",
+      "Stahují bránici dolů",
+      "Rozšiřují průdušnici",
+      "Stlačují břišní dutinu"
+    ],
+    "answer": 0,
+    "title": "Zdvihají první dvě žebra, ke kterým se upínají",
+    "paragraphs": [
+      "Svaly kloněné spojují krční obratle s prvními dvěma žebry. Zdvižením žeber pomáhají při vdechu."
+    ],
+    "memory": "Kloněné svaly táhnou žebra nahoru."
+  },
+  {
+    "id": 102,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly hrudníku",
+    "bookRef": "Machová · Svaly hrudníku · str. 59",
+    "sourcePages": "59",
+    "sourceItem": "str. 59",
+    "question": "Jakou funkci má velký sval prsní při fixovaných horních končetinách?",
+    "options": [
+      "Stahuje lopatky k sobě",
+      "Zdvihá žebra a stává se pomocným dýchacím svalem",
+      "Otáčí hlavou",
+      "Ohýbá trup do strany"
+    ],
+    "answer": 1,
+    "title": "Zdvihá žebra a stává se pomocným dýchacím svalem",
+    "paragraphs": [
+      "Velký sval prsní přitahuje paži k hrudníku. Když jsou končetiny fixované, zdvihá žebra a pomáhá při vdechu."
+    ],
+    "memory": "Opřené ruce = prsní sval pomáhá dýchat."
+  },
+  {
+    "id": 103,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly hrudníku",
+    "bookRef": "Machová · Svaly hrudníku · str. 60",
+    "sourcePages": "60",
+    "sourceItem": "str. 60",
+    "question": "Jakou funkci má pilovitý sval přední?",
+    "options": [
+      "Přitahuje paži k hrudníku",
+      "Zvedá klíční kost",
+      "Oddaluje lopatky od sebe a otáčí jejich kloubní jamkou nahoru",
+      "Ohýbá předloktí"
+    ],
+    "answer": 2,
+    "title": "Oddaluje lopatky od sebe a otáčí jejich kloubní jamkou nahoru",
+    "paragraphs": [
+      "Pilovitý sval přední začíná devíti zuby na žebrech a upíná se na vnitřní okraj lopatky. Oddaluje lopatky a pomáhá vzpažení."
+    ],
+    "memory": "Pilovitý sval tlačí lopatku dopředu."
+  },
+  {
+    "id": 104,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly hrudníku",
+    "bookRef": "Machová · Svaly hrudníku · str. 60",
+    "sourcePages": "60",
+    "sourceItem": "str. 60",
+    "question": "Kolik velkých otvorů je v bránici a čemu slouží?",
+    "options": [
+      "Jeden, pro jícen",
+      "Dva, pro průdušnici a jícen",
+      "Čtyři, pro obě duté žíly, aortu a jícen",
+      "Tři, pro aortu, dolní dutou žílu a jícen"
+    ],
+    "answer": 3,
+    "title": "Tři, pro aortu, dolní dutou žílu a jícen",
+    "paragraphs": [
+      "Bránicí procházejí aorta, dolní dutá žíla a jícen. Střed bránice tvoří plochá šlacha."
+    ],
+    "memory": "Bránice: aorta, žíla, jícen."
+  },
+  {
+    "id": 105,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly hrudníku",
+    "bookRef": "Machová · Svaly hrudníku · str. 60",
+    "sourcePages": "60",
+    "sourceItem": "str. 60",
+    "question": "Kam sahá v klidu pravá brániční klenba podle učebnice?",
+    "options": [
+      "Asi do čtvrtého mezižebří",
+      "Do druhého mezižebří",
+      "K desátému žebru",
+      "K pupku"
+    ],
+    "answer": 0,
+    "title": "Asi do čtvrtého mezižebří",
+    "paragraphs": [
+      "Pravá klenba sahá v klidu asi do čtvrtého mezižebří, levá asi o 1–2 cm níže, protože na střed bránice naléhá srdce."
+    ],
+    "memory": "Pravá výš, levá pod srdcem níž."
+  },
+  {
+    "id": 106,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly břicha",
+    "bookRef": "Machová · Svaly břicha · str. 60",
+    "sourcePages": "60",
+    "sourceItem": "str. 60",
+    "question": "Čím je napříč přerušen přímý sval břišní?",
+    "options": [
+      "Svislým otvorem pro jícen",
+      "Třemi vodorovnými šlachovými příčkami",
+      "Kruhovým svěračem",
+      "Kloubní chrupavkou"
+    ],
+    "answer": 1,
+    "title": "Třemi vodorovnými šlachovými příčkami",
+    "paragraphs": [
+      "Přímým svalem břišním procházejí tři vodorovné šlachové příčky a svislá vazivová přepážka ho dělí na dvě poloviny."
+    ],
+    "memory": "„Pekáč buchet“ dělají šlachové příčky."
+  },
+  {
+    "id": 107,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly zad",
+    "bookRef": "Machová · Svaly zad · str. 61",
+    "sourcePages": "61",
+    "sourceItem": "str. 61",
+    "question": "Jak se souhrnně nazývají dlouhé svaly zádové probíhající rovnoběžně podél páteře?",
+    "options": [
+      "Sval trapézový",
+      "Široký sval zádový",
+      "Vzpřimovač páteře",
+      "Čtyřhranný sval bederní"
+    ],
+    "answer": 2,
+    "title": "Vzpřimovač páteře",
+    "paragraphs": [
+      "Pod širokým svalem zádovým leží dlouhé svaly podél páteře, souhrnně vzpřimovač páteře. Nejhlouběji jsou krátké svaly spojující obratle."
+    ],
+    "memory": "Erector spinae drží záda rovně."
+  },
+  {
+    "id": 108,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly zad",
+    "bookRef": "Machová · Svaly zad · str. 61",
+    "sourcePages": "61",
+    "sourceItem": "str. 61",
+    "question": "Jaký pohyb paže provádí široký sval zádový?",
+    "options": [
+      "Zdvihá paži do upažení",
+      "Ohýbá předloktí",
+      "Natahuje loket",
+      "Otáčí paži dovnitř a zapažuje ji"
+    ],
+    "answer": 3,
+    "title": "Otáčí paži dovnitř a zapažuje ji",
+    "paragraphs": [
+      "Široký sval zádový jde od dolní poloviny páteře, kosti křížové a kyčelní na malý hrbolek kosti pažní. Otáčí paži dovnitř a zapažuje."
+    ],
+    "memory": "Latissimus táhne paži dozadu a dolů."
+  },
+  {
+    "id": 109,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly zad",
+    "bookRef": "Machová · Svaly zad · str. 62",
+    "sourcePages": "62",
+    "sourceItem": "str. 62",
+    "question": "Který sval tvoří největší část pánevního dna?",
+    "options": [
+      "Zdvihač řitní",
+      "Příčný sval břišní",
+      "Velký sval hýžďový",
+      "Čtyřhranný sval bederní"
+    ],
+    "answer": 0,
+    "title": "Zdvihač řitní",
+    "paragraphs": [
+      "Pánevní dno uzavírá dutinu břišní a z největší části je tvoří zdvihač řitní. Jeho část působí jako svěrač konečníku."
+    ],
+    "memory": "Levator ani nese pánevní dno."
+  },
+  {
+    "id": 110,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly končetin",
+    "bookRef": "Machová · Svaly končetin · str. 62",
+    "sourcePages": "62",
+    "sourceItem": "str. 62",
+    "question": "Kde se upíná trojhlavý sval pažní?",
+    "options": [
+      "Na drsnatině kosti vřetenní",
+      "Na loketním výběžku kosti loketní",
+      "Na hákovitém výběžku lopatky",
+      "Na velkém hrbolku kosti pažní"
+    ],
+    "answer": 1,
+    "title": "Na loketním výběžku kosti loketní",
+    "paragraphs": [
+      "Trojhlavý sval začíná jednou hlavou na lopatce a dvěma na kosti pažní a upíná se na loketní výběžek. Natahuje loket."
+    ],
+    "memory": "Triceps tahá za loket."
+  },
+  {
+    "id": 111,
+    "section": "opora",
+    "subject": "Kostra a svaly",
+    "category": "Kostra a svaly · Svaly končetin",
+    "bookRef": "Machová · Svaly končetin · str. 62",
+    "sourcePages": "62",
+    "sourceItem": "str. 62",
+    "question": "Které dva svaly předloktí provádějí pronaci?",
+    "options": [
+      "Dvojhlavý sval pažní a sval supinující",
+      "Sval vřetenní a hluboký sval pažní",
+      "Pronující sval oblý a pronující sval čtyřhranný",
+      "Trojhlavý sval pažní a sval loketní"
+    ],
+    "answer": 2,
+    "title": "Pronující sval oblý a pronující sval čtyřhranný",
+    "paragraphs": [
+      "Pronaci, tedy otočení dlaně dolů, provádí pronující sval oblý a pronující sval čtyřhranný. Supinaci zajišťuje sval supinující spolu s dvojhlavým svalem pažním."
+    ],
+    "memory": "Pronace = dlaň k zemi, pronátory dva."
+  },
+  {
+    "id": 112,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Jaké množství hemoglobinu má podle učebnice novorozenec?",
+    "options": [
+      "Průměrně 110 g/l",
+      "Průměrně 140 g/l",
+      "Průměrně 70 g/l",
+      "Průměrně 200 g/l"
+    ],
+    "answer": 3,
+    "title": "Průměrně 200 g/l",
+    "paragraphs": [
+      "Novorozenec má asi 200 g/l. Hodnota pak klesá na nejnižších 110 g/l koncem prvního roku a do puberty stoupá na 140 g/l u dívek a 150 g/l u chlapců."
+    ],
+    "memory": "Novorozenec 200, roční dítě 110."
+  },
+  {
+    "id": 113,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Jak se nazývá sloučenina hemoglobinu s oxidem uhličitým?",
+    "options": [
+      "Karbaminohemoglobin",
+      "Karboxyhemoglobin",
+      "Oxyhemoglobin",
+      "Methemoglobin"
+    ],
+    "answer": 0,
+    "title": "Karbaminohemoglobin",
+    "paragraphs": [
+      "S CO₂ vzniká volně vázaný karbaminohemoglobin. S oxidem uhelnatým vzniká pevný karboxyhemoglobin."
+    ],
+    "memory": "Karbamino = CO₂, karboxy = CO."
+  },
+  {
+    "id": 114,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Který český fyziolog objevil roku 1934 feritin?",
+    "options": [
+      "Jan Janský",
+      "Vilém Laufberger",
+      "Jan Evangelista Purkyně",
+      "Jan Jesenius"
+    ],
+    "answer": 1,
+    "title": "Vilém Laufberger",
+    "paragraphs": [
+      "Železo se ukládá v játrech, slezině a kostní dřeni jako feritin. Objevil ho Vilém Laufberger."
+    ],
+    "memory": "Laufberger a železo."
+  },
+  {
+    "id": 115,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Asi do kterého věku mají podle učebnice všechny kosti plně výkonnou kostní dřeň?",
+    "options": [
+      "Asi do prvního roku",
+      "Asi do patnácti let",
+      "Asi do čtvrtého roku",
+      "Do dvaceti pěti let"
+    ],
+    "answer": 2,
+    "title": "Asi do čtvrtého roku",
+    "paragraphs": [
+      "Do čtvrtého roku je krvetvorná dřeň ve všech kostech, v dospělosti zůstává jen v plochých a krátkých kostech."
+    ],
+    "memory": "Do čtyř let krvetvorba všude."
+  },
+  {
+    "id": 116,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Jakou hodnotu hematokritu uvádí učebnice u muže a u ženy?",
+    "options": [
+      "Muž 55 %, žena 50 %",
+      "Muž 35 %, žena 30 %",
+      "U obou 60 %",
+      "Muž 45 %, žena 41 %"
+    ],
+    "answer": 3,
+    "title": "Muž 45 %, žena 41 %",
+    "paragraphs": [
+      "Hematokrit je podíl erytrocytů v objemu krve, u muže 45 %, u ženy 41 %."
+    ],
+    "memory": "Muž 45, žena 41."
+  },
+  {
+    "id": 117,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 67",
+    "sourcePages": "67",
+    "sourceItem": "str. 67",
+    "question": "Kdy má člověk podle učebnice nejvíce bílých krvinek?",
+    "options": [
+      "Po narození, asi 20 000 v 1 mm³",
+      "V pubertě",
+      "V dospělosti",
+      "Ve stáří"
+    ],
+    "answer": 0,
+    "title": "Po narození, asi 20 000 v 1 mm³",
+    "paragraphs": [
+      "Po narození je bílých krvinek nejvíce, asi 20 000/mm³. Do roka klesnou na polovinu a v pubertě se ustálí na hodnotě dospělých."
+    ],
+    "memory": "Novorozenec má leukocytů nejvíc."
+  },
+  {
+    "id": 118,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 67",
+    "sourcePages": "67",
+    "sourceItem": "str. 67",
+    "question": "Proč se má krev na počet bílých krvinek odebírat ráno nalačno a v tělesném klidu?",
+    "options": [
+      "Ráno je nejvíc červených krvinek",
+      "Leukocytóza vzniká fyziologicky i po jídle a při tělesné námaze",
+      "Bílé krvinky se tvoří jen v noci",
+      "Jídlo ničí bílé krvinky"
+    ],
+    "answer": 1,
+    "title": "Leukocytóza vzniká fyziologicky i po jídle a při tělesné námaze",
+    "paragraphs": [
+      "Počet bílých krvinek fyziologicky stoupá po jídle, při námaze a v těhotenství. Proto se odběr dělá ráno, nalačno a v klidu."
+    ],
+    "memory": "Nalačno a v klidu, jinak falešná leukocytóza."
+  },
+  {
+    "id": 119,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 67",
+    "sourcePages": "67",
+    "sourceItem": "str. 67",
+    "question": "Kolik procent leukocytů tvoří podle učebnice granulocyty?",
+    "options": [
+      "Asi 10 %",
+      "Asi 30 %",
+      "Asi 75 %",
+      "Asi 99 %"
+    ],
+    "answer": 2,
+    "title": "Asi 75 %",
+    "paragraphs": [
+      "Granulocyty s laločnatým jádrem tvoří 75 % leukocytů a vznikají v červené kostní dřeni."
+    ],
+    "memory": "Tři čtvrtiny jsou granulocyty."
+  },
+  {
+    "id": 120,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 67",
+    "sourcePages": "67",
+    "sourceItem": "str. 67",
+    "question": "Jak se nazývá rozpočet bílých krvinek, tedy jejich vzájemný poměr?",
+    "options": [
+      "Hematokrit",
+      "Elektrokardiogram",
+      "Sedimentace",
+      "Leukogram"
+    ],
+    "answer": 3,
+    "title": "Leukogram",
+    "paragraphs": [
+      "Poměr jednotlivých druhů bílých krvinek se mění s věkem a nemocemi, jeho stanovení se nazývá leukogram."
+    ],
+    "memory": "Leuko-gram = zápis bílých."
+  },
+  {
+    "id": 121,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 67",
+    "sourcePages": "67",
+    "sourceItem": "str. 67",
+    "question": "Které bílé krvinky jsou podle učebnice největší?",
+    "options": [
+      "Monocyty",
+      "Lymfocyty",
+      "Eozinofily",
+      "Bazofily"
+    ],
+    "answer": 0,
+    "title": "Monocyty",
+    "paragraphs": [
+      "Monocyty měří 10–15 µm a mají významnou schopnost fagocytózy."
+    ],
+    "memory": "Mono = velký jedináček."
+  },
+  {
+    "id": 122,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 68",
+    "sourcePages": "68",
+    "sourceItem": "str. 68",
+    "question": "Jak dlouho podle učebnice trvá srážení krve?",
+    "options": [
+      "30 sekund",
+      "7 až 11 minut",
+      "1 hodinu",
+      "24 hodin"
+    ],
+    "answer": 1,
+    "title": "7 až 11 minut",
+    "paragraphs": [
+      "Všechny tři fáze srážení proběhnou za 7–11 minut. Týden po narození je srážlivost prodloužená."
+    ],
+    "memory": "Sraženina asi za deset minut."
+  },
+  {
+    "id": 123,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 68",
+    "sourcePages": "68",
+    "sourceItem": "str. 68",
+    "question": "Jaká je podle učebnice normální sedimentace u zdravého muže?",
+    "options": [
+      "20–50 mm za hodinu",
+      "0,2–0,5 mm za hodinu",
+      "2–5 mm za hodinu",
+      "50–100 mm za hodinu"
+    ],
+    "answer": 2,
+    "title": "2–5 mm za hodinu",
+    "paragraphs": [
+      "U zdravého muže je sedimentace 2–5 mm za hodinu, u ženy asi 3–8 mm. Při zánětech se zrychluje."
+    ],
+    "memory": "Muž do pěti milimetrů."
+  },
+  {
+    "id": 124,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 69",
+    "sourcePages": "69",
+    "sourceItem": "str. 69",
+    "question": "Asi do kolika let probíhá podle učebnice zrání imunitního systému?",
+    "options": [
+      "Asi do 1 roku",
+      "Asi do 3 let",
+      "Až do 30 let",
+      "Asi do 15 let"
+    ],
+    "answer": 3,
+    "title": "Asi do 15 let",
+    "paragraphs": [
+      "Složky imunity se objevují postupně a imunitní systém zraje asi do 15 let."
+    ],
+    "memory": "Imunita dozrává do patnácti."
+  },
+  {
+    "id": 125,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 69",
+    "sourcePages": "69",
+    "sourceItem": "str. 69",
+    "question": "Která složka imunity se podle učebnice vyvíjí až po narození?",
+    "options": [
+      "Protilátková imunita",
+      "Fagocytóza",
+      "Buněčná imunita",
+      "Všechny složky jsou vyvinuty už v plodu"
+    ],
+    "answer": 0,
+    "title": "Protilátková imunita",
+    "paragraphs": [
+      "V plodovém období je vyvinuta fagocytóza a později buněčná imunita. Protilátková imunita se vyvíjí až po narození."
+    ],
+    "memory": "Protilátky si dítě dělá až venku."
+  },
+  {
+    "id": 126,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 69",
+    "sourcePages": "69",
+    "sourceItem": "str. 69",
+    "question": "Proč je dítě v prvním roce života odolné proti látkám, proti nimž je imunní matka?",
+    "options": [
+      "Vytváří si je samo už v plodovém období",
+      "Má protilátky, které přešly placentou z krve matky",
+      "Dostává je výhradně očkováním",
+      "Má vyšší počet červených krvinek"
+    ],
+    "answer": 1,
+    "title": "Má protilátky, které přešly placentou z krve matky",
+    "paragraphs": [
+      "Protilátky z krve matky přecházejí placentou do plodu a chrání dítě v prvním roce. Učebnice tuto imunitu nazývá vrozenou."
+    ],
+    "memory": "Maminčiny protilátky na první rok."
+  },
+  {
+    "id": 127,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 69",
+    "sourcePages": "69",
+    "sourceItem": "str. 69",
+    "question": "Co v posledních letech podle učebnice nahrazuje sérum při pasivní imunizaci dětí?",
+    "options": [
+      "Oslabené bakterie",
+      "Antibiotika",
+      "Gamaglobulin",
+      "Vitamin C"
+    ],
+    "answer": 2,
+    "title": "Gamaglobulin",
+    "paragraphs": [
+      "Pasivní imunita se získá vstříknutím hotových protilátek. Místo celého séra se používá gamaglobulin, na který jsou protilátky vázány."
+    ],
+    "memory": "Gamaglobulin = hotové protilátky."
+  },
+  {
+    "id": 128,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krev",
+    "bookRef": "Machová · Krev · str. 69",
+    "sourcePages": "69",
+    "sourceItem": "str. 69",
+    "question": "Jak se nazývá stav přecitlivělosti při opakovaném vniknutí téhož antigenu, který může vést až k šoku?",
+    "options": [
+      "Imunizace",
+      "Aglutinace",
+      "Diapedéza",
+      "Anafylaxe"
+    ],
+    "answer": 3,
+    "title": "Anafylaxe",
+    "paragraphs": [
+      "Opakované vniknutí antigenu, například protitetanového séra, může vyvolat anafylaxi s poruchami dýchání a oběhu až anafylaktickým šokem."
+    ],
+    "memory": "Anafylaxe = prudká reakce na opakování."
+  },
+  {
+    "id": 129,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krevní skupiny",
+    "bookRef": "Machová · Krevní skupiny · str. 70",
+    "sourcePages": "70",
+    "sourceItem": "str. 70",
+    "question": "Která krevní skupina je u nás podle učebnice nejčastější a která nejvzácnější?",
+    "options": [
+      "Nejčastější A, nejvzácnější AB",
+      "Nejčastější 0, nejvzácnější B",
+      "Nejčastější B, nejvzácnější A",
+      "Nejčastější AB, nejvzácnější 0"
+    ],
+    "answer": 0,
+    "title": "Nejčastější A, nejvzácnější AB",
+    "paragraphs": [
+      "U našeho obyvatelstva převažuje skupina A a nejvzácnější je AB."
+    ],
+    "memory": "A nejčastěji, AB nejméně."
+  },
+  {
+    "id": 130,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krevní skupiny",
+    "bookRef": "Machová · Krevní skupiny · str. 70",
+    "sourcePages": "70",
+    "sourceItem": "str. 70",
+    "question": "Kdo a kdy objevil Rh faktor?",
+    "options": [
+      "Jan Janský v roce 1907",
+      "Landsteiner a Wiener v roce 1940",
+      "Mendel v roce 1865",
+      "Pasteur v roce 1885"
+    ],
+    "answer": 1,
+    "title": "Landsteiner a Wiener v roce 1940",
+    "paragraphs": [
+      "Rh faktor objevili Landsteiner a Wiener roku 1940 při pokusech s krvinkami opice makaka rhesus."
+    ],
+    "memory": "Rhesus 1940."
+  },
+  {
+    "id": 131,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krevní skupiny",
+    "bookRef": "Machová · Krevní skupiny · str. 70",
+    "sourcePages": "70",
+    "sourceItem": "str. 70",
+    "question": "Kolik procent lidí je podle učebnice Rh pozitivních?",
+    "options": [
+      "Asi 15 %",
+      "Asi 50 %",
+      "Asi 85 %",
+      "Asi 99 %"
+    ],
+    "answer": 2,
+    "title": "Asi 85 %",
+    "paragraphs": [
+      "Rh pozitivních je asi 85 %, zbytek je Rh negativní."
+    ],
+    "memory": "Většina, asi 85 %, je Rh+."
+  },
+  {
+    "id": 132,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Krevní skupiny",
+    "bookRef": "Machová · Krevní skupiny · str. 70",
+    "sourcePages": "70",
+    "sourceItem": "str. 70",
+    "question": "Kdy se používá k transfuzi jen krevní plazma?",
+    "options": [
+      "Při chudokrevnosti z nedostatku železa",
+      "Při každé ztrátě krve",
+      "Jen u novorozenců",
+      "Když je dost červených krvinek, ale malý objem krve, například při popáleninách"
+    ],
+    "answer": 3,
+    "title": "Když je dost červených krvinek, ale malý objem krve, například při popáleninách",
+    "paragraphs": [
+      "Plazma se podává, když je dostatek krvinek, ale chybí objem krve (popáleniny). Jindy se dodávají jen červené krvinky."
+    ],
+    "memory": "Popálenina ztrácí plazmu."
+  },
+  {
+    "id": 133,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 71",
+    "sourcePages": "71",
+    "sourceItem": "str. 71",
+    "question": "Kolik váží srdce novorozence podle učebnice?",
+    "options": [
+      "Asi 20–25 g",
+      "Asi 250–330 g",
+      "Asi 2–3 g",
+      "Asi 100 g"
+    ],
+    "answer": 0,
+    "title": "Asi 20–25 g",
+    "paragraphs": [
+      "Srdce novorozence váží asi 20–25 g, dospělého 250–330 g. V prvním období po narození je srdce relativně větší než v dospělosti."
+    ],
+    "memory": "Novorozenec 20 g, dospělý 300 g."
+  },
+  {
+    "id": 134,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 72",
+    "sourcePages": "72",
+    "sourceItem": "str. 72",
+    "question": "Které sporty podle učebnice nejvíce vedou ke vzniku sportovního srdce?",
+    "options": [
+      "Vzpírání a sprint",
+      "Cyklistika, veslování a běh na dlouhé tratě",
+      "Šachy a lukostřelba",
+      "Gymnastika a skoky"
+    ],
+    "answer": 1,
+    "title": "Cyklistika, veslování a běh na dlouhé tratě",
+    "paragraphs": [
+      "Myokard se přizpůsobuje práci zvětšením. Sportovní srdce vzniká hlavně při cyklistice, veslování a běhu na dlouhé tratě."
+    ],
+    "memory": "Vytrvalci mají velké srdce."
+  },
+  {
+    "id": 135,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 72",
+    "sourcePages": "72",
+    "sourceItem": "str. 72",
+    "question": "Kolik procent celkové spotřeby kyslíku spotřebuje srdce v klidu?",
+    "options": [
+      "1–2 %",
+      "30–40 %",
+      "10–15 %",
+      "50 %"
+    ],
+    "answer": 2,
+    "title": "10–15 %",
+    "paragraphs": [
+      "Myokard je velmi citlivý na nedostatek kyslíku. V klidu spotřebuje 10–15 % kyslíku organismu, při práci čtyř- až pětinásobek."
+    ],
+    "memory": "Srdce v klidu desetinu kyslíku."
+  },
+  {
+    "id": 136,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 72",
+    "sourcePages": "72",
+    "sourceItem": "str. 72",
+    "question": "Jak se nazývá jeden cyklus srdeční činnosti, tedy naplnění dutin a vypuzení objemu?",
+    "options": [
+      "Srdeční ozva",
+      "Minutový objem",
+      "Tepová vlna",
+      "Srdeční revoluce"
+    ],
+    "answer": 3,
+    "title": "Srdeční revoluce",
+    "paragraphs": [
+      "Jeden cyklus naplnění a vypuzení je srdeční revoluce. Má tři fáze: systolu síní, systolu komor a diastolu komor."
+    ],
+    "memory": "Revoluce = jedna otáčka srdce."
+  },
+  {
+    "id": 137,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 73",
+    "sourcePages": "73",
+    "sourceItem": "str. 73",
+    "question": "Čím se vlákna převodního systému srdečního liší od ostatních vláken myokardu?",
+    "options": [
+      "Bohatým obsahem sarkoplazmy a malým množstvím fibril",
+      "Jsou nervového původu",
+      "Jsou z hladké svaloviny",
+      "Nemají žádnou sarkoplazmu"
+    ],
+    "answer": 0,
+    "title": "Bohatým obsahem sarkoplazmy a malým množstvím fibril",
+    "paragraphs": [
+      "Převodní systém tvoří zvláštní svalová vlákna s hojnou sarkoplazmou a malým množstvím fibril."
+    ],
+    "memory": "Převodní vlákna: víc plazmy, míň fibril."
+  },
+  {
+    "id": 138,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 74",
+    "sourcePages": "74",
+    "sourceItem": "str. 74",
+    "question": "O kolik je bazální tepová frekvence ve spánku nižší než klidová v bdělém stavu?",
+    "options": [
+      "O 1–2 tepy",
+      "O 10–20 tepů za minutu",
+      "O 40–50 tepů",
+      "Není nižší"
+    ],
+    "answer": 1,
+    "title": "O 10–20 tepů za minutu",
+    "paragraphs": [
+      "Nejnižší frekvence je ve spánku (bazální), o 10–20 tepů nižší než klidová v bdělém stavu."
+    ],
+    "memory": "Spánek ubere deset až dvacet tepů."
+  },
+  {
+    "id": 139,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 74",
+    "sourcePages": "74",
+    "sourceItem": "str. 74",
+    "question": "Jaká je tepová frekvence novorozence podle učebnice?",
+    "options": [
+      "Kolem 70 tepů za minutu",
+      "Kolem 40 tepů za minutu",
+      "Kolem 140 tepů za minutu",
+      "Kolem 220 tepů za minutu"
+    ],
+    "answer": 2,
+    "title": "Kolem 140 tepů za minutu",
+    "paragraphs": [
+      "Novorozenec má frekvenci asi 140/min. Nejrychleji klesá v prvních třech letech, v dospělosti je kolem 70/min."
+    ],
+    "memory": "Miminko 140, dospělý 70."
+  },
+  {
+    "id": 140,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 74",
+    "sourcePages": "74",
+    "sourceItem": "str. 74",
+    "question": "Jaký je tepový (systolický) objem v klidu podle učebnice?",
+    "options": [
+      "5–8 ml",
+      "600–800 ml",
+      "5 l",
+      "60–80 ml"
+    ],
+    "answer": 3,
+    "title": "60–80 ml",
+    "paragraphs": [
+      "Tepový objem je v klidu 60–80 ml, při práci 100–150 ml. Je to možné, protože se srdce v klidu nevyprazdňuje dokonale."
+    ],
+    "memory": "Jeden stah asi 70 ml."
+  },
+  {
+    "id": 141,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 74",
+    "sourcePages": "74",
+    "sourceItem": "str. 74",
+    "question": "Na kolik se může podle učebnice zvětšit minutový srdeční objem při namáhavé svalové práci?",
+    "options": [
+      "Až na 40 l",
+      "Až na 10 l",
+      "Až na 100 l",
+      "Nemění se"
+    ],
+    "answer": 0,
+    "title": "Až na 40 l",
+    "paragraphs": [
+      "V klidu je minutový objem asi 5 l (70 ml × 72). Při namáhavé práci může stoupnout až na 40 l."
+    ],
+    "memory": "Z pěti litrů až na čtyřicet."
+  },
+  {
+    "id": 142,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Srdce",
+    "bookRef": "Machová · Srdce · str. 75",
+    "sourcePages": "75",
+    "sourceItem": "str. 75",
+    "question": "V kterém mezižebří lze nahmatat úder srdečního hrotu?",
+    "options": [
+      "Ve druhém mezižebří vpravo",
+      "V pátém mezižebří vlevo",
+      "V osmém mezižebří vlevo",
+      "Pod pravým žeberním obloukem"
+    ],
+    "answer": 1,
+    "title": "V pátém mezižebří vlevo",
+    "paragraphs": [
+      "Při systole komor naráží srdeční hrot na stěnu hrudníku v pátém mezižebří vlevo."
+    ],
+    "memory": "Hrot v pátém mezižebří."
+  },
+  {
+    "id": 143,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Cévy",
+    "bookRef": "Machová · Cévy · str. 75",
+    "sourcePages": "75",
+    "sourceItem": "str. 75",
+    "question": "Jakou funkci mají vazokonstrikční vlákna ve stěně tepen podle učebnice?",
+    "options": [
+      "Jsou parasympatická a cévy rozšiřují",
+      "Vedou bolest z cév",
+      "Jsou sympatická a cévy stahují",
+      "Tvoří elastická vlákna"
+    ],
+    "answer": 2,
+    "title": "Jsou sympatická a cévy stahují",
+    "paragraphs": [
+      "Vazokonstrikční vlákna jsou sympatická a cévy zužují, vazodilatační jsou parasympatická a cévy rozšiřují."
+    ],
+    "memory": "Konstrikce = stažení."
+  },
+  {
+    "id": 144,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Cévy",
+    "bookRef": "Machová · Cévy · str. 75",
+    "sourcePages": "75",
+    "sourceItem": "str. 75",
+    "question": "Kudy vedou vzruchy z baroreceptorů a chemoreceptorů v oblouku aorty a rozvětvení krkavic do prodloužené míchy?",
+    "options": [
+      "Lícním nervem",
+      "Zrakovým nervem",
+      "Míšními nervy bederními",
+      "Bloudivým a jazykohltanovým nervem"
+    ],
+    "answer": 3,
+    "title": "Bloudivým a jazykohltanovým nervem",
+    "paragraphs": [
+      "Z receptorů v oblouku aorty a rozvětvení krkavic jdou vzruchy dostředivými vlákny bloudivého a jazykohltanového nervu."
+    ],
+    "memory": "X. a IX. nerv hlásí tlak."
+  },
+  {
+    "id": 145,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Cévy",
+    "bookRef": "Machová · Cévy · str. 76",
+    "sourcePages": "76",
+    "sourceItem": "str. 76",
+    "question": "Kde se při lékařském vyšetření měří krevní tlak?",
+    "options": [
+      "V tepně pažní",
+      "Ve vřetenní tepně",
+      "V krkavici",
+      "V dolní duté žíle"
+    ],
+    "answer": 0,
+    "title": "V tepně pažní",
+    "paragraphs": [
+      "Krevním tlakem se při vyšetření myslí vždy tlak v tepně pažní, měřený tonometrem."
+    ],
+    "memory": "Manžeta na paži."
+  },
+  {
+    "id": 146,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Cévy",
+    "bookRef": "Machová · Cévy · str. 76",
+    "sourcePages": "76",
+    "sourceItem": "str. 76",
+    "question": "Kolikrát je podle učebnice celkový průřez všech kapilár větší než průřez aorty?",
+    "options": [
+      "Asi 7krát",
+      "Asi 700krát",
+      "Asi 70 000krát",
+      "Je stejný"
+    ],
+    "answer": 1,
+    "title": "Asi 700krát",
+    "paragraphs": [
+      "Průřez všech kapilár je asi 700krát větší než průřez aorty, proto se proud krve zpomaluje."
+    ],
+    "memory": "Široké kapilární řečiště, pomalý proud."
+  },
+  {
+    "id": 147,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Cévy",
+    "bookRef": "Machová · Cévy · str. 76",
+    "sourcePages": "76",
+    "sourceItem": "str. 76",
+    "question": "Jak rychle teče krev podle učebnice v aortě a ve vlásečnici v klidu?",
+    "options": [
+      "V aortě 3 cm/s, ve vlásečnici 5 cm/s",
+      "V obou stejně, asi 10 cm/s",
+      "V aortě 30 cm/s, ve vlásečnici 0,5 mm/s",
+      "V aortě 0,5 mm/s, ve vlásečnici 30 cm/s"
+    ],
+    "answer": 2,
+    "title": "V aortě 30 cm/s, ve vlásečnici 0,5 mm/s",
+    "paragraphs": [
+      "V klidu teče krev v aortě rychlostí 30 cm/s, ve vlásečnici jen 0,5 mm/s. Zpomalení umožňuje výměnu látek."
+    ],
+    "memory": "Aorta spěchá, kapilára se loudá."
+  },
+  {
+    "id": 148,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Velký oběh",
+    "bookRef": "Machová · Velký oběh · str. 78",
+    "sourcePages": "78",
+    "sourceItem": "str. 78",
+    "question": "Ve výši kterého obratle se břišní aorta vidličnatě větví?",
+    "options": [
+      "Ve výši prvního hrudního obratle",
+      "Ve výši sedmého krčního obratle",
+      "Ve výši křížové kosti",
+      "Ve výši čtvrtého bederního obratle"
+    ],
+    "answer": 3,
+    "title": "Ve výši čtvrtého bederního obratle",
+    "paragraphs": [
+      "Břišní aorta se větví ve výši čtvrtého bederního obratle na společné tepny kyčelní pro dolní končetiny."
+    ],
+    "memory": "L4 = rozdvojení aorty."
+  },
+  {
+    "id": 149,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Velký oběh",
+    "bookRef": "Machová · Velký oběh · str. 78",
+    "sourcePages": "78",
+    "sourceItem": "str. 78",
+    "question": "Které tepny vystupují ze vzestupné aorty?",
+    "options": [
+      "Pouze dvě tepny věnčité",
+      "Kmen hlavopažní a levá krkavice",
+      "Tepny mezižeberní",
+      "Tepny ledvinové"
+    ],
+    "answer": 0,
+    "title": "Pouze dvě tepny věnčité",
+    "paragraphs": [
+      "Ze vzestupné aorty odstupují jen věnčité tepny pro srdce. Z oblouku pak kmen hlavopažní, levá krkavice a levá podklíčková tepna."
+    ],
+    "memory": "Vzestupná aorta krmí jen srdce."
+  },
+  {
+    "id": 150,
+    "section": "obeh",
+    "subject": "Krev, imunita a oběh",
+    "category": "Krev, imunita a oběh · Velký oběh",
+    "bookRef": "Machová · Velký oběh · str. 78",
+    "sourcePages": "78",
+    "sourceItem": "str. 78",
+    "question": "Které tepny odstupují přímo z oblouku aorty?",
+    "options": [
+      "Pravá a levá krkavice a obě podklíčkové",
+      "Kmen hlavopažní, levá společná krkavice a levá tepna podklíčková",
+      "Věnčité tepny",
+      "Tepny kyčelní"
+    ],
+    "answer": 1,
+    "title": "Kmen hlavopažní, levá společná krkavice a levá tepna podklíčková",
+    "paragraphs": [
+      "Z oblouku aorty vychází kmen hlavopažní (dělí se na pravou krkavici a podklíčkovou), levá společná krkavice a levá podklíčková tepna."
+    ],
+    "memory": "Oblouk: kmen, krkavice, podklíčková."
+  }
+]

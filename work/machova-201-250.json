@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 201,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Trávicí soustava",
+    "bookRef": "Machová · Trávicí soustava · str. 91",
+    "sourcePages": "91",
+    "sourceItem": "str. 91",
+    "question": "Které reflexní vyměšování trávicích šťáv je u člověka podle učebnice významnější?",
+    "options": [
+      "Podmíněně reflexní, vyvolané vůní, vzhledem a prostředím jídla",
+      "Nepodmíněně reflexní z chuťových pohárků",
+      "Výhradně hormonální",
+      "Vyměšování vyvolané hladem v noci"
+    ],
+    "answer": 0,
+    "title": "Podmíněně reflexní, vyvolané vůní, vzhledem a prostředím jídla",
+    "paragraphs": [
+      "Podmíněně reflexní vyměšování se vytváří zkušeností. Šťávy se vyměšují už před jídlem při vůni a pohledu na stůl, proto je pro děti důležité příjemné prostředí."
+    ],
+    "memory": "Oči a nos spouštějí trávení."
+  },
+  {
+    "id": 202,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Trávicí soustava",
+    "bookRef": "Machová · Trávicí soustava · str. 91",
+    "sourcePages": "91",
+    "sourceItem": "str. 91",
+    "question": "Ze kterých čtyř vrstev se skládá stěna trávicí trubice?",
+    "options": [
+      "Pokožka, škára, podkoží a sval",
+      "Sliznice, podslizniční vazivo, svalová vrstva a zevní obal",
+      "Epitel, chrupavka, kost a vazivo",
+      "Sliznice, chrupavka, hladký sval a kůže"
+    ],
+    "answer": 1,
+    "title": "Sliznice, podslizniční vazivo, svalová vrstva a zevní obal",
+    "paragraphs": [
+      "Kromě dutiny ústní a hltanu má trávicí trubice stejnou stavbu: sliznice, podslizniční vazivo, svalovina a zevní obal."
+    ],
+    "memory": "Zevnitř: sliz, vazivo, sval, obal."
+  },
+  {
+    "id": 203,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Trávicí soustava",
+    "bookRef": "Machová · Trávicí soustava · str. 92",
+    "sourcePages": "92",
+    "sourceItem": "str. 92",
+    "question": "Které úseky trávicí trubice mají příčně pruhovanou, vůlí ovládanou svalovinu?",
+    "options": [
+      "Žaludek a dvanáctník",
+      "Celé tenké střevo",
+      "Hltan, horní dvě třetiny jícnu a zevní svěrač řitní",
+      "Tlusté střevo a vnitřní svěrač"
+    ],
+    "answer": 2,
+    "title": "Hltan, horní dvě třetiny jícnu a zevní svěrač řitní",
+    "paragraphs": [
+      "Svalovina trávicí trubice je převážně hladká. Příčně pruhovaná je na začátku (hltan, dvě třetiny jícnu) a v zevním svěrači řitním."
+    ],
+    "memory": "Začátek a konec ovládáme vůlí."
+  },
+  {
+    "id": 204,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dutina ústní",
+    "bookRef": "Machová · Dutina ústní · str. 93",
+    "sourcePages": "93",
+    "sourceItem": "str. 93",
+    "question": "Jak se nazývá tvrdé patro, jehož klenutí se sbíhá v ostré hraně?",
+    "options": [
+      "Rozštěp patra",
+      "Měkké patro",
+      "Patrový oblouk",
+      "Gotické patro"
+    ],
+    "answer": 3,
+    "title": "Gotické patro",
+    "paragraphs": [
+      "Gotické patro se poměrně často vyskytuje u odchylek v počtu chromozomů, například u Downova syndromu."
+    ],
+    "memory": "Gotika = ostrý oblouk."
+  },
+  {
+    "id": 205,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dutina ústní",
+    "bookRef": "Machová · Dutina ústní · str. 93",
+    "sourcePages": "93",
+    "sourceItem": "str. 93",
+    "question": "Co se podle učebnice děje s mandlemi po pubertě?",
+    "options": [
+      "Lymfatická tkáň se redukuje a mandle se zmenšují",
+      "Mandle se zvětšují",
+      "Mandle zkostnatí",
+      "Mandle se mění v slinné žlázy"
+    ],
+    "answer": 0,
+    "title": "Lymfatická tkáň se redukuje a mandle se zmenšují",
+    "paragraphs": [
+      "Po pubertě se lymfatická tkáň redukuje a mandle se zmenšují."
+    ],
+    "memory": "Po pubertě mandle ubývají."
+  },
+  {
+    "id": 206,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dutina ústní",
+    "bookRef": "Machová · Dutina ústní · str. 93",
+    "sourcePages": "93",
+    "sourceItem": "str. 93",
+    "question": "Jaký jazyk mají podle učebnice často děti s Downovým syndromem?",
+    "options": [
+      "Hladký jazyk bez bradavek",
+      "Rozbrázděný jazyk",
+      "Rozdvojený jazyk",
+      "Zkrácený jazyk bez uzdičky"
+    ],
+    "answer": 1,
+    "title": "Rozbrázděný jazyk",
+    "paragraphs": [
+      "Rozbrázděný jazyk (lingua scrotalis) a gotické patro jsou častými znaky Downova syndromu."
+    ],
+    "memory": "Down: brázdy na jazyku."
+  },
+  {
+    "id": 207,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Dutina ústní",
+    "bookRef": "Machová · Dutina ústní · str. 94",
+    "sourcePages": "94",
+    "sourceItem": "str. 94",
+    "question": "Jak se nazývá ústní dýchání, které u dítěte převládne jako zlozvyk?",
+    "options": [
+      "Paradoxní dýchání",
+      "Brániční dýchání",
+      "Habituální (návykové) ústní dýchání",
+      "Kostální dýchání"
+    ],
+    "answer": 2,
+    "title": "Habituální (návykové) ústní dýchání",
+    "paragraphs": [
+      "Při dumlání prstů se otvírá přední i zadní závěr ústní dutiny. U některých dětí pak převládne návykové ústní dýchání."
+    ],
+    "memory": "Habitus = zvyk."
+  },
+  {
+    "id": 208,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Zuby",
+    "bookRef": "Machová · Zuby · str. 94",
+    "sourcePages": "94",
+    "sourceItem": "str. 94",
+    "question": "Kolik procent minerálních látek obsahuje sklovina podle učebnice?",
+    "options": [
+      "50 %",
+      "70 %",
+      "10 %",
+      "98 %"
+    ],
+    "answer": 3,
+    "title": "98 %",
+    "paragraphs": [
+      "Sklovina je nejtvrdší tkání těla, protože obsahuje 98 % minerálních látek."
+    ],
+    "memory": "Sklovina skoro samý minerál."
+  },
+  {
+    "id": 209,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Zuby",
+    "bookRef": "Machová · Zuby · str. 94",
+    "sourcePages": "94",
+    "sourceItem": "str. 94",
+    "question": "Čemu se svým složením podobá zubní cement?",
+    "options": [
+      "Kostní tkáni",
+      "Sklovině",
+      "Chrupavce",
+      "Zubní dřeni"
+    ],
+    "answer": 0,
+    "title": "Kostní tkáni",
+    "paragraphs": [
+      "Krček a kořen kryje zubní cement, složením podobný kostní tkáni."
+    ],
+    "memory": "Cement jako kost."
+  },
+  {
+    "id": 210,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Zuby",
+    "bookRef": "Machová · Zuby · str. 94",
+    "sourcePages": "94",
+    "sourceItem": "str. 94",
+    "question": "Větvemi kterého nervu jsou nervová vlákna zubní dřeně?",
+    "options": [
+      "Lícního nervu",
+      "Trojklaného nervu",
+      "Bloudivého nervu",
+      "Jazykohltanového nervu"
+    ],
+    "answer": 1,
+    "title": "Trojklaného nervu",
+    "paragraphs": [
+      "Kanálkem v kořeni vstupují do dřeně cévy a nervy, které jsou větvemi trojklaného nervu."
+    ],
+    "memory": "Zuby bolí přes trojklanný nerv."
+  },
+  {
+    "id": 211,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Zuby",
+    "bookRef": "Machová · Zuby · str. 94",
+    "sourcePages": "94",
+    "sourceItem": "str. 94",
+    "question": "Kdy podle učebnice zpravidla probíhá prořezávání mléčných zubů?",
+    "options": [
+      "Mezi 1. a 3. měsícem",
+      "Mezi 3. a 5. rokem",
+      "Mezi 6. a 24. měsícem",
+      "Až po šestém roce"
+    ],
+    "answer": 2,
+    "title": "Mezi 6. a 24. měsícem",
+    "paragraphs": [
+      "Dočasný chrup se prořezává zpravidla mezi 6. a 24. měsícem a obsahuje 20 zubů."
+    ],
+    "memory": "Mléčné zuby od půl roku do dvou let."
+  },
+  {
+    "id": 212,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Zuby",
+    "bookRef": "Machová · Zuby · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Které zuby trvalého chrupu se prořezávají zpravidla jako první, asi v šesti letech?",
+    "options": [
+      "Střední řezáky",
+      "Špičáky",
+      "Třetí stoličky",
+      "První stoličky"
+    ],
+    "answer": 3,
+    "title": "První stoličky",
+    "paragraphs": [
+      "Asi v šesti letech se prořežou první stoličky, pak řezáky, třenové zuby a špičáky. Druhé stoličky kolem 14 let."
+    ],
+    "memory": "Šestka v šesti letech."
+  },
+  {
+    "id": 213,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Zuby",
+    "bookRef": "Machová · Zuby · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Kdy podle učebnice narůstají druhé stoličky?",
+    "options": [
+      "Kolem 14 let",
+      "Kolem 6 let",
+      "Kolem 9 let",
+      "Po 18. roce"
+    ],
+    "answer": 0,
+    "title": "Kolem 14 let",
+    "paragraphs": [
+      "Druhé stoličky narůstají kolem 14 let. Třetí stoličky se objevují nepravidelně, a pokud se prořežou, bývá to až po 18. roce."
+    ],
+    "memory": "Sedmička ve čtrnácti."
+  },
+  {
+    "id": 214,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Zuby",
+    "bookRef": "Machová · Zuby · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Jak se nazývá běžný skus, při kterém se horní zuby kladou před dolní?",
+    "options": [
+      "Klešťový skus",
+      "Nůžkovitý skus",
+      "Otevřený skus",
+      "Dolní předkus"
+    ],
+    "answer": 1,
+    "title": "Nůžkovitý skus",
+    "paragraphs": [
+      "Asi u 80 % lidí se horní řezáky kladou před dolní, tomu se říká nůžkovitý skus. Při klešťovém skusu nasedají řezáky na sebe."
+    ],
+    "memory": "Nůžky se překrývají."
+  },
+  {
+    "id": 215,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Zuby",
+    "bookRef": "Machová · Zuby · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Co je otevřený skus?",
+    "options": [
+      "Skus, kdy řezáky nasedají na sebe",
+      "Skus s velkou dolní čelistí",
+      "Vývojová vada, kdy se přední zuby při sevření čelistí vůbec nedotýkají",
+      "Normální skus malých dětí"
+    ],
+    "answer": 2,
+    "title": "Vývojová vada, kdy se přední zuby při sevření čelistí vůbec nedotýkají",
+    "paragraphs": [
+      "Při otevřeném skusu mají čelisti normální postavení, ale mezi předními zuby zůstává mezera."
+    ],
+    "memory": "Otevřený = zuby se nepotkají."
+  },
+  {
+    "id": 216,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Zuby",
+    "bookRef": "Machová · Zuby · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Které hlásky podle učebnice zuby pomáhají tvořit?",
+    "options": [
+      "Samohlásky",
+      "Hrdelní hlásky",
+      "Nosové hlásky",
+      "Retozubné hlásky a sykavky"
+    ],
+    "answer": 3,
+    "title": "Retozubné hlásky a sykavky",
+    "paragraphs": [
+      "Zuby jsou důležité pro tvoření některých souhlásek, například retozubných a sykavek."
+    ],
+    "memory": "Bez zubů se šišlá."
+  },
+  {
+    "id": 217,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Slinné žlázy",
+    "bookRef": "Machová · Slinné žlázy · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Kde ústí vývod příušní žlázy?",
+    "options": [
+      "Proti druhé horní stoličce",
+      "Pod hrotem jazyka",
+      "Do nosohltanu",
+      "Za dolními řezáky"
+    ],
+    "answer": 0,
+    "title": "Proti druhé horní stoličce",
+    "paragraphs": [
+      "Příušní žláza je největší, leží před ušním boltcem a její dlouhý vývod prochází tváří a ústí proti druhé horní stoličce."
+    ],
+    "memory": "Příušní ústí u horní sedmičky."
+  },
+  {
+    "id": 218,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Slinné žlázy",
+    "bookRef": "Machová · Slinné žlázy · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Kde mají vývody podjazyková a podčelistní žláza?",
+    "options": [
+      "Proti druhé horní stoličce",
+      "Pod hrotem jazyka",
+      "Na tvrdém patře",
+      "V nosohltanu"
+    ],
+    "answer": 1,
+    "title": "Pod hrotem jazyka",
+    "paragraphs": [
+      "Podjazyková a podčelistní žláza leží na spodině ústní a jejich vývody ústí pod hrotem jazyka."
+    ],
+    "memory": "Dvě malé žlázy pod jazykem."
+  },
+  {
+    "id": 219,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Slinné žlázy",
+    "bookRef": "Machová · Slinné žlázy · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Kolik slin se podle učebnice vyloučí průměrně za den?",
+    "options": [
+      "Asi 100 ml",
+      "Asi 5 l",
+      "Asi 1 l",
+      "Asi 10 l"
+    ],
+    "answer": 2,
+    "title": "Asi 1 l",
+    "paragraphs": [
+      "Denně se vyloučí asi 1 l slin. Obsahují hlavně vodu a asi 0,5 % rozpuštěných látek."
+    ],
+    "memory": "Litr slin denně."
+  },
+  {
+    "id": 220,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Trávení v ústech",
+    "bookRef": "Machová · Trávení v ústech · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Čím se vybavuje polykací reflex?",
+    "options": [
+      "Dotykem jazyka na zubech",
+      "Plným žaludkem",
+      "Vůlí při každém soustu",
+      "Dotykem sousta na měkkém patře a patrových obloucích"
+    ],
+    "answer": 3,
+    "title": "Dotykem sousta na měkkém patře a patrových obloucích",
+    "paragraphs": [
+      "Polykací reflex je nepodmíněný s centrem v prodloužené míše. Vybaví se, když se sousto dotkne měkkého patra a patrových oblouků."
+    ],
+    "memory": "Patro spouští polknutí."
+  },
+  {
+    "id": 221,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Jícen",
+    "bookRef": "Machová · Jícen · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Jak dlouhý je podle učebnice jícen?",
+    "options": [
+      "Asi 25 cm",
+      "Asi 5 cm",
+      "Asi 1 m",
+      "Asi 50 cm"
+    ],
+    "answer": 0,
+    "title": "Asi 25 cm",
+    "paragraphs": [
+      "Jícen je asi 25 cm dlouhý, začíná ve výši šestého krčního obratle a prochází bránicí do žaludku."
+    ],
+    "memory": "Jícen čtvrt metru."
+  },
+  {
+    "id": 222,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Jícen",
+    "bookRef": "Machová · Jícen · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Ve výši kterého obratle začíná jícen?",
+    "options": [
+      "Prvního krčního obratle",
+      "Šestého krčního obratle",
+      "Čtvrtého hrudního obratle",
+      "Prvního bederního obratle"
+    ],
+    "answer": 1,
+    "title": "Šestého krčního obratle",
+    "paragraphs": [
+      "Jícen začíná ve výši těla šestého krčního obratle a sestupuje před páteří."
+    ],
+    "memory": "Jícen startuje u C6."
+  },
+  {
+    "id": 223,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Jaký objem může mít podle učebnice naplněný žaludek?",
+    "options": [
+      "Až 150 ml",
+      "Až 5 l",
+      "Až 1,5 l",
+      "Až 10 l"
+    ],
+    "answer": 2,
+    "title": "Až 1,5 l",
+    "paragraphs": [
+      "Žaludek je vakovité rozšíření trávicí trubice, při naplnění až 1,5 l."
+    ],
+    "memory": "Žaludek jeden a půl litru."
+  },
+  {
+    "id": 224,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Jak se nazývá vyústění jícnu do žaludku?",
+    "options": [
+      "Vrátník",
+      "Dvanáctník",
+      "Fundus",
+      "Česlo"
+    ],
+    "answer": 3,
+    "title": "Česlo",
+    "paragraphs": [
+      "Vstup z jícnu je česlo, výstup do dvanáctníku vrátník. Oba mají silné svěrače."
+    ],
+    "memory": "Česlo vpouští, vrátník vypouští."
+  },
+  {
+    "id": 225,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Kolik žaludeční šťávy se podle učebnice vyloučí za den?",
+    "options": [
+      "Asi 2 l",
+      "Asi 0,2 l",
+      "Asi 10 l",
+      "Asi 20 ml"
+    ],
+    "answer": 0,
+    "title": "Asi 2 l",
+    "paragraphs": [
+      "Trubicovité žlázky žaludeční sliznice vyloučí za den asi 2 l silně kyselé žaludeční šťávy."
+    ],
+    "memory": "Dva litry kyseliny denně."
+  },
+  {
+    "id": 226,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Na co štěpí pepsin bílkoviny podle učebnice?",
+    "options": [
+      "Přímo na aminokyseliny",
+      "Na albumózy a peptony",
+      "Na glukózu",
+      "Na glycerol a mastné kyseliny"
+    ],
+    "answer": 1,
+    "title": "Na albumózy a peptony",
+    "paragraphs": [
+      "Pepsin vzniká z pepsinogenu působením HCl a štěpí bílkoviny na jednodušší, ve vodě rozpustné albumózy a peptony."
+    ],
+    "memory": "Pepsin dělá peptony."
+  },
+  {
+    "id": 227,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Proč je chymozin důležitý zvláště u kojenců?",
+    "options": [
+      "Štěpí škroby z mléka",
+      "Ničí bakterie v mléce",
+      "Sráží mléko a tím ho zadržuje v žaludku",
+      "Vstřebává vitamin D"
+    ],
+    "answer": 2,
+    "title": "Sráží mléko a tím ho zadržuje v žaludku",
+    "paragraphs": [
+      "Chymozin sráží mléko, takže zůstane déle v žaludku a lépe se tráví."
+    ],
+    "memory": "Chymozin = sýřidlo."
+  },
+  {
+    "id": 228,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Proč má žaludeční lipáza jen malou účinnost?",
+    "options": [
+      "Štěpí jen bílkoviny",
+      "V kyselém prostředí se ihned rozpadne",
+      "Vzniká jen v noci",
+      "Štěpí jen emulgované tuky, hlavně drobné kapénky tuku v mléce"
+    ],
+    "answer": 3,
+    "title": "Štěpí jen emulgované tuky, hlavně drobné kapénky tuku v mléce",
+    "paragraphs": [
+      "Žaludeční lipáza štěpí jen emulgované tuky, prakticky drobné kapénky tuku v mléce. Hlavní trávení tuků je v tenkém střevě."
+    ],
+    "memory": "Žaludek tráví tuk jen v mléce."
+  },
+  {
+    "id": 229,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Co tvoří některé buňky žaludku, aby se mohl vstřebat vitamin B₁₂?",
+    "options": [
+      "Vnitřní faktor",
+      "Gastrin",
+      "Pepsinogen",
+      "Sekretin"
+    ],
+    "answer": 0,
+    "title": "Vnitřní faktor",
+    "paragraphs": [
+      "Vnitřní faktor je glykoprotein, který se váže s vitaminem B₁₂ a umožňuje jeho vstřebání v tenkém střevě."
+    ],
+    "memory": "B₁₂ potřebuje vnitřní faktor."
+  },
+  {
+    "id": 230,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 97",
+    "sourcePages": "97",
+    "sourceItem": "str. 97",
+    "question": "Jak působí na sekreci žaludeční šťávy hněv, strach a spěch?",
+    "options": [
+      "Zvyšují ji",
+      "Snižují ji",
+      "Nemají vliv",
+      "Úplně ji zastaví na několik dní"
+    ],
+    "answer": 1,
+    "title": "Snižují ji",
+    "paragraphs": [
+      "Klid a dobrá nálada sekreci podporují, hněv, strach, rozrušení a spěch ji snižují."
+    ],
+    "memory": "V klidu se tráví líp."
+  },
+  {
+    "id": 231,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 97",
+    "sourcePages": "97",
+    "sourceItem": "str. 97",
+    "question": "Jak dlouho se pevná potrava podle učebnice zdržuje v žaludku?",
+    "options": [
+      "10 až 20 minut",
+      "1 den",
+      "3 až 7 hodin",
+      "30 minut až 1 hodinu"
+    ],
+    "answer": 2,
+    "title": "3 až 7 hodin",
+    "paragraphs": [
+      "Tekutiny žaludkem pouze procházejí. Pevná potrava v něm zůstane 3–7 hodin."
+    ],
+    "memory": "Pevné jídlo 3–7 hodin."
+  },
+  {
+    "id": 232,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Žaludek",
+    "bookRef": "Machová · Žaludek · str. 97",
+    "sourcePages": "97",
+    "sourceItem": "str. 97",
+    "question": "Která jídla zůstávají v žaludku nejdéle?",
+    "options": [
+      "Škrobovitá",
+      "Bílkovinná",
+      "Tekutá",
+      "Tučná"
+    ],
+    "answer": 3,
+    "title": "Tučná",
+    "paragraphs": [
+      "Nejkratší dobu zůstávají v žaludku škrobovitá jídla, déle bílkovinná a nejdéle tučná."
+    ],
+    "memory": "Tuk leží v žaludku nejdéle."
+  },
+  {
+    "id": 233,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tenké střevo",
+    "bookRef": "Machová · Tenké střevo · str. 97",
+    "sourcePages": "97",
+    "sourceItem": "str. 97",
+    "question": "Jak dlouhé je podle učebnice tenké střevo?",
+    "options": [
+      "Asi 3–5 m",
+      "Asi 30 cm",
+      "Asi 1,5 m",
+      "Asi 15 m"
+    ],
+    "answer": 0,
+    "title": "Asi 3–5 m",
+    "paragraphs": [
+      "Tenké střevo měří asi 3–5 m, proto je složené v kličky."
+    ],
+    "memory": "Tenké střevo několik metrů."
+  },
+  {
+    "id": 234,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tenké střevo",
+    "bookRef": "Machová · Tenké střevo · str. 98",
+    "sourcePages": "98",
+    "sourceItem": "str. 98",
+    "question": "Co leží v kličce dvanáctníku?",
+    "options": [
+      "Žlučník",
+      "Hlava slinivky břišní",
+      "Slezina",
+      "Pravá ledvina"
+    ],
+    "answer": 1,
+    "title": "Hlava slinivky břišní",
+    "paragraphs": [
+      "Dvanáctník má tvar podkovy přes bederní páteř a v jeho kličce leží hlava slinivky břišní."
+    ],
+    "memory": "Slinivka v podkově dvanáctníku."
+  },
+  {
+    "id": 235,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tenké střevo",
+    "bookRef": "Machová · Tenké střevo · str. 98",
+    "sourcePages": "98",
+    "sourceItem": "str. 98",
+    "question": "Proč žluč podle učebnice není pravou trávicí šťávou?",
+    "options": [
+      "Je kyselá",
+      "Netvoří se v těle",
+      "Neobsahuje enzymy",
+      "Vstřebává se v žaludku"
+    ],
+    "answer": 2,
+    "title": "Neobsahuje enzymy",
+    "paragraphs": [
+      "Žluč neobsahuje enzymy, ale je nezbytná pro emulgaci tuků na drobné kapénky."
+    ],
+    "memory": "Žluč emulguje, netráví."
+  },
+  {
+    "id": 236,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tenké střevo",
+    "bookRef": "Machová · Tenké střevo · str. 98",
+    "sourcePages": "98",
+    "sourceItem": "str. 98",
+    "question": "Které tkáňové hormony z dvanáctníku řídí sekreci pankreatické šťávy?",
+    "options": [
+      "Gastrin a inzulin",
+      "Adrenalin a tyroxin",
+      "Glukagon a kortizol",
+      "Pankreozymin a sekretin"
+    ],
+    "answer": 3,
+    "title": "Pankreozymin a sekretin",
+    "paragraphs": [
+      "Látkové řízení pankreatické sekrece má větší význam a zajišťují je pankreozymin a sekretin z dvanáctníku."
+    ],
+    "memory": "Sekretin vyzve slinivku."
+  },
+  {
+    "id": 237,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tenké střevo",
+    "bookRef": "Machová · Tenké střevo · str. 98",
+    "sourcePages": "98",
+    "sourceItem": "str. 98",
+    "question": "Kolik střevní šťávy se podle učebnice denně vyloučí?",
+    "options": [
+      "Asi 3 l",
+      "Asi 0,3 l",
+      "Asi 10 l",
+      "Asi 30 ml"
+    ],
+    "answer": 0,
+    "title": "Asi 3 l",
+    "paragraphs": [
+      "Drobné žlázy sliznice tenkého střeva vyměšují asi 3 l střevní šťávy denně."
+    ],
+    "memory": "Tři litry střevní šťávy."
+  },
+  {
+    "id": 238,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tenké střevo",
+    "bookRef": "Machová · Tenké střevo · str. 98",
+    "sourcePages": "98",
+    "sourceItem": "str. 98",
+    "question": "Na co štěpí erepsin natrávené bílkoviny?",
+    "options": [
+      "Na peptony",
+      "Na aminokyseliny",
+      "Na glukózu",
+      "Na mastné kyseliny"
+    ],
+    "answer": 1,
+    "title": "Na aminokyseliny",
+    "paragraphs": [
+      "Erepsin ve střevní šťávě dokončuje štěpení bílkovin na aminokyseliny."
+    ],
+    "memory": "Erepsin končí bílkoviny."
+  },
+  {
+    "id": 239,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tenké střevo",
+    "bookRef": "Machová · Tenké střevo · str. 98",
+    "sourcePages": "98",
+    "sourceItem": "str. 98",
+    "question": "Kam se ze střevních klků vstřebávají produkty štěpení tuků?",
+    "options": [
+      "Do vrátnicové žíly",
+      "Do žluči",
+      "Do mízy",
+      "Do moči"
+    ],
+    "answer": 2,
+    "title": "Do mízy",
+    "paragraphs": [
+      "Většina látek se vstřebává do krve, produkty štěpení tuků do mízy."
+    ],
+    "memory": "Tuk jde mízou."
+  },
+  {
+    "id": 240,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tlusté střevo",
+    "bookRef": "Machová · Tlusté střevo · str. 99",
+    "sourcePages": "99",
+    "sourceItem": "str. 99",
+    "question": "Kolikrát denně se podle učebnice opakují velké posunové pohyby tlustého střeva?",
+    "options": [
+      "Jednou týdně",
+      "Každou minutu",
+      "20krát za hodinu",
+      "3–4krát denně"
+    ],
+    "answer": 3,
+    "title": "3–4krát denně",
+    "paragraphs": [
+      "Velké posunové pohyby se opakují 3–4krát denně, zejména po naplnění žaludku novým jídlem."
+    ],
+    "memory": "Po jídle se tlusté střevo pohne."
+  },
+  {
+    "id": 241,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tlusté střevo",
+    "bookRef": "Machová · Tlusté střevo · str. 99",
+    "sourcePages": "99",
+    "sourceItem": "str. 99",
+    "question": "Proč lze léky podávat v čípcích?",
+    "options": [
+      "Sliznice tlustého střeva umí vstřebávat",
+      "Konečník tvoří trávicí enzymy",
+      "Čípky se rozpustí v žaludku",
+      "Tlusté střevo nemá sliznici"
+    ],
+    "answer": 0,
+    "title": "Sliznice tlustého střeva umí vstřebávat",
+    "paragraphs": [
+      "V tlustém střevě se vstřebává voda a soli. Vstřebávací schopnosti sliznice se využívá při podávání léků v čípcích."
+    ],
+    "memory": "Čípek se vstřebá konečníkem."
+  },
+  {
+    "id": 242,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tlusté střevo",
+    "bookRef": "Machová · Tlusté střevo · str. 99",
+    "sourcePages": "99",
+    "sourceItem": "str. 99",
+    "question": "Které bakterie převládají ve střevě kojeného dítěte?",
+    "options": [
+      "Bakterie hnilobné",
+      "Bakterie mléčného kvašení",
+      "Bakterie octového kvašení",
+      "Žádné"
+    ],
+    "answer": 1,
+    "title": "Bakterie mléčného kvašení",
+    "paragraphs": [
+      "U kojených dětí převládají bakterie mléčného kvašení, po zavedení další výživy přibudou hnilobné."
+    ],
+    "memory": "Kojenec = mléčné bakterie."
+  },
+  {
+    "id": 243,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Tlusté střevo",
+    "bookRef": "Machová · Tlusté střevo · str. 99",
+    "sourcePages": "99",
+    "sourceItem": "str. 99",
+    "question": "Kde je centrum defekačního reflexu?",
+    "options": [
+      "V prodloužené míše",
+      "V mozečku",
+      "V bedrokřížovém oddílu míchy",
+      "V hypotalamu"
+    ],
+    "answer": 2,
+    "title": "V bedrokřížovém oddílu míchy",
+    "paragraphs": [
+      "Vyprazdňování je zpočátku nepodmíněný reflex s centrem v bedrokřížové míše, později ho ovládá vůle."
+    ],
+    "memory": "Defekace z dolní míchy."
+  },
+  {
+    "id": 244,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Játra",
+    "bookRef": "Machová · Játra · str. 99",
+    "sourcePages": "99",
+    "sourceItem": "str. 99",
+    "question": "Kolik váží podle učebnice játra?",
+    "options": [
+      "Asi 150 g",
+      "Asi 5 kg",
+      "Asi 500 g",
+      "Asi 1,5 kg"
+    ],
+    "answer": 3,
+    "title": "Asi 1,5 kg",
+    "paragraphs": [
+      "Játra jsou největší žláza těla, váží asi 1,5 kg a jsou temně červená, protože jsou bohatě prokrvená."
+    ],
+    "memory": "Játra kilo a půl."
+  },
+  {
+    "id": 245,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Játra",
+    "bookRef": "Machová · Játra · str. 100",
+    "sourcePages": "100",
+    "sourceItem": "str. 100",
+    "question": "Jakou část tepla celého organismu tvoří podle učebnice játra?",
+    "options": [
+      "Asi jednu sedminu",
+      "Asi polovinu",
+      "Asi jednu setinu",
+      "Žádné teplo netvoří"
+    ],
+    "answer": 0,
+    "title": "Asi jednu sedminu",
+    "paragraphs": [
+      "Kvůli velké chemické aktivitě jsou játra jedním z nejteplejších orgánů a vzniká v nich asi sedmina tělesného tepla."
+    ],
+    "memory": "Játra = topení těla."
+  },
+  {
+    "id": 246,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Játra",
+    "bookRef": "Machová · Játra · str. 100",
+    "sourcePages": "100",
+    "sourceItem": "str. 100",
+    "question": "Které minerální látky podle učebnice zadržují játra?",
+    "options": [
+      "Sodík a draslík",
+      "Železo, měď a kobalt",
+      "Jod a fluor",
+      "Vápník a fosfor"
+    ],
+    "answer": 1,
+    "title": "Železo, měď a kobalt",
+    "paragraphs": [
+      "Jaterní buňky ukládají glykogen, vitaminy (hlavně B₁₂) a minerální soli Fe, Cu a Co."
+    ],
+    "memory": "Játra skladují kovy."
+  },
+  {
+    "id": 247,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Metabolismus",
+    "bookRef": "Machová · Metabolismus · str. 101",
+    "sourcePages": "101",
+    "sourceItem": "str. 101",
+    "question": "Jak se mění poměr anabolismu a katabolismu během života?",
+    "options": [
+      "Po celý život převládá katabolismus",
+      "V dětství převládá katabolismus",
+      "V dětství převládá anabolismus, v dospělosti jsou v rovnováze, ve stáří převažuje katabolismus",
+      "Poměr se nemění"
+    ],
+    "answer": 2,
+    "title": "V dětství převládá anabolismus, v dospělosti jsou v rovnováze, ve stáří převažuje katabolismus",
+    "paragraphs": [
+      "Dětství = růst, převaha anabolismu. Dospělost = rovnováha. Stáří = převaha katabolismu a pokles metabolismu."
+    ],
+    "memory": "Dítě staví, stařec bourá."
+  },
+  {
+    "id": 248,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Metabolismus",
+    "bookRef": "Machová · Metabolismus · str. 101",
+    "sourcePages": "101",
+    "sourceItem": "str. 101",
+    "question": "Jak velkou zásobu glykogenu má podle učebnice celé tělo?",
+    "options": [
+      "Asi 4 kg",
+      "Asi 40 g",
+      "Asi 4 g",
+      "Asi 400 g"
+    ],
+    "answer": 3,
+    "title": "Asi 400 g",
+    "paragraphs": [
+      "Celková zásoba glykogenu je asi 400 g a při intenzivní práci se může vyčerpat i za dvě hodiny."
+    ],
+    "memory": "Glykogenu čtyři sta gramů."
+  },
+  {
+    "id": 249,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Metabolismus",
+    "bookRef": "Machová · Metabolismus · str. 101",
+    "sourcePages": "101",
+    "sourceItem": "str. 101",
+    "question": "Proč se děti podle učebnice nemají zatěžovat vytrvalostní a namáhavou aktivitou?",
+    "options": [
+      "Mají menší zásobu glykogenu kvůli méně vyvinutým svalům a játrům",
+      "Nemají inzulin",
+      "Mají příliš mnoho červených krvinek",
+      "Jejich srdce nemá převodní systém"
+    ],
+    "answer": 0,
+    "title": "Mají menší zásobu glykogenu kvůli méně vyvinutým svalům a játrům",
+    "paragraphs": [
+      "Zásoba glykogenu je u dětí menší, protože mají méně vyvinuté svaly a játra."
+    ],
+    "memory": "Malá zásoba, krátký výkon."
+  },
+  {
+    "id": 250,
+    "section": "dychani",
+    "subject": "Dýchání a trávení",
+    "category": "Dýchání a trávení · Metabolismus",
+    "bookRef": "Machová · Metabolismus · str. 101",
+    "sourcePages": "101",
+    "sourceItem": "str. 101",
+    "question": "Jakou hodnotu glykémie uvádí učebnice?",
+    "options": [
+      "Asi 35–67 mmol/l",
+      "Asi 3,5–6,7 mmol/l, tj. asi 1 g glukózy v litru krve",
+      "Asi 0,1–0,5 mmol/l",
+      "Asi 10 g glukózy v litru krve"
+    ],
+    "answer": 1,
+    "title": "Asi 3,5–6,7 mmol/l, tj. asi 1 g glukózy v litru krve",
+    "paragraphs": [
+      "Hladina cukru v krvi se udržuje asi na 3,5–6,7 mmol/l. Po jídle přechodně stoupá, při práci klesá."
+    ],
+    "memory": "Gram cukru na litr krve."
+  }
+]

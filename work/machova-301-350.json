@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 301,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Moč",
+    "bookRef": "Machová · Moč · str. 114",
+    "sourcePages": "114",
+    "sourceItem": "str. 114",
+    "question": "Kdy je podle učebnice diuréza vyšší?",
+    "options": [
+      "Při chladu, nervovém podráždění a po větším příjmu tekutin",
+      "Ve spánku",
+      "Při silném pocení",
+      "Při intenzivní tělesné práci"
+    ],
+    "answer": 0,
+    "title": "Při chladu, nervovém podráždění a po větším příjmu tekutin",
+    "paragraphs": [
+      "Diuréza stoupá v chladu, při nervovém podráždění a po pití, klesá ve spánku, při práci a pocení."
+    ],
+    "memory": "Zima a nervy = víc moči."
+  },
+  {
+    "id": 302,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Moč",
+    "bookRef": "Machová · Moč · str. 114",
+    "sourcePages": "114",
+    "sourceItem": "str. 114",
+    "question": "Proč vylučují ledviny dětí relativně více vody než ledviny dospělého?",
+    "options": [
+      "Dětské ledviny nemají kanálky",
+      "Dítě přijímá vzhledem k hmotnosti více tekutin",
+      "Děti se nepotí",
+      "Děti netvoří antidiuretický hormon"
+    ],
+    "answer": 1,
+    "title": "Dítě přijímá vzhledem k hmotnosti více tekutin",
+    "paragraphs": [
+      "Dítě přijímá vzhledem k hmotnosti více tekutin, a proto relativně více vody vylučuje."
+    ],
+    "memory": "Víc pije, víc čůrá."
+  },
+  {
+    "id": 303,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Moč",
+    "bookRef": "Machová · Moč · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Za jak dlouho vede podle učebnice zastavení činnosti ledvin ke smrti?",
+    "options": [
+      "Během několika minut",
+      "Během několika let",
+      "Během několika dní",
+      "Nikdy, zastoupí je kůže"
+    ],
+    "answer": 2,
+    "title": "Během několika dní",
+    "paragraphs": [
+      "Vylučování moči je nezbytné. Zastavení činnosti ledvin vede během několika dní ke smrti."
+    ],
+    "memory": "Bez ledvin jen dny."
+  },
+  {
+    "id": 304,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Močové cesty",
+    "bookRef": "Machová · Močové cesty · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Jak dlouhý je podle učebnice močovod?",
+    "options": [
+      "Asi 3 cm",
+      "Asi 1 m",
+      "Asi 10 cm",
+      "Asi 30 cm"
+    ],
+    "answer": 3,
+    "title": "Asi 30 cm",
+    "paragraphs": [
+      "Močovod je párová trubice dlouhá asi 30 cm s průměrem 4–7 mm, moč jím sestupuje peristaltikou."
+    ],
+    "memory": "Močovod třicet centimetrů."
+  },
+  {
+    "id": 305,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Močové cesty",
+    "bookRef": "Machová · Močové cesty · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Kde leží močový měchýř u dětí na rozdíl od dospělých?",
+    "options": [
+      "Výše, mezi pupkem a horním okrajem spony stydké",
+      "Níže, v malé pánvi pod konečníkem",
+      "V dutině hrudní",
+      "Za ledvinami"
+    ],
+    "answer": 0,
+    "title": "Výše, mezi pupkem a horním okrajem spony stydké",
+    "paragraphs": [
+      "U dospělých leží měchýř za sponou stydkou, u dětí výš mezi pupkem a horním okrajem spony."
+    ],
+    "memory": "Dětský měchýř je výš."
+  },
+  {
+    "id": 306,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Močové cesty",
+    "bookRef": "Machová · Močové cesty · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Při jaké náplni močového měchýře se podle učebnice dostavuje nucení na moč?",
+    "options": [
+      "Asi 30 ml",
+      "Asi 300 ml",
+      "Asi 3 l",
+      "Asi 1,5 l"
+    ],
+    "answer": 1,
+    "title": "Asi 300 ml",
+    "paragraphs": [
+      "Nucení se dostaví asi při 300 ml (fyziologická kapacita), skutečná kapacita je dvojnásobná."
+    ],
+    "memory": "Tři deci a už to tlačí."
+  },
+  {
+    "id": 307,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Močové cesty",
+    "bookRef": "Machová · Močové cesty · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Kdy se dítě podle učebnice začíná učit ovládat močení?",
+    "options": [
+      "V šesti letech",
+      "Ihned po narození",
+      "Ke konci kojeneckého věku",
+      "V pubertě"
+    ],
+    "answer": 2,
+    "title": "Ke konci kojeneckého věku",
+    "paragraphs": [
+      "Ke konci kojeneckého věku se dítě učí ovládat močení, které se stává podmíněným reflexem."
+    ],
+    "memory": "Kolem roka se začíná nočník."
+  },
+  {
+    "id": 308,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Pohlavní soustava",
+    "bookRef": "Machová · Pohlavní soustava · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Ze kterého základu se v zárodečném období zakládají pohlavní a močová soustava?",
+    "options": [
+      "Z ektodermu nervové trubice",
+      "Z entodermu trávicí trubice",
+      "Ze žloutkového váčku",
+      "Z párové mezodermové lišty"
+    ],
+    "answer": 3,
+    "title": "Z párové mezodermové lišty",
+    "paragraphs": [
+      "Obě soustavy vznikají z párové mezodermové lišty, proto je jejich vývoj těsně spjatý."
+    ],
+    "memory": "Moč a pohlaví ze stejné lišty."
+  },
+  {
+    "id": 309,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Pohlavní soustava",
+    "bookRef": "Machová · Pohlavní soustava · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Kdy začínají varlata sestupovat do šourku?",
+    "options": [
+      "Koncem sedmého měsíce nitroděložního vývoje",
+      "Ve 4. týdnu",
+      "Až v pubertě",
+      "Kolem prvního roku"
+    ],
+    "answer": 0,
+    "title": "Koncem sedmého měsíce nitroděložního vývoje",
+    "paragraphs": [
+      "Varlata se zakládají v bederní krajině a sestupují koncem 7. měsíce tříselným kanálem. U donošeného novorozence je sestup ukončen."
+    ],
+    "memory": "Sestup v sedmém měsíci."
+  },
+  {
+    "id": 310,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Pohlavní soustava",
+    "bookRef": "Machová · Pohlavní soustava · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Kolem kolika let začíná podle učebnice u žen klimakterium?",
+    "options": [
+      "Kolem 30 let",
+      "Kolem 45 let",
+      "Kolem 60 let",
+      "Kolem 20 let"
+    ],
+    "answer": 1,
+    "title": "Kolem 45 let",
+    "paragraphs": [
+      "Kolem 45. roku začíná postupné vyhasínání činnosti pohlavních žláz a končí menstruace (menopauza)."
+    ],
+    "memory": "Přechod kolem 45."
+  },
+  {
+    "id": 311,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Mužské pohlavní ústrojí",
+    "bookRef": "Machová · Mužské pohlavní ústrojí · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Jak dlouhé jsou podle učebnice dohromady semenotvorné kanálky varlete?",
+    "options": [
+      "Asi 25 cm",
+      "Asi 2,5 m",
+      "Až 250 m",
+      "Asi 2,5 km"
+    ],
+    "answer": 2,
+    "title": "Až 250 m",
+    "paragraphs": [
+      "Lalůčky varlete vyplňují mnohonásobně stočené semenotvorné kanálky o celkové délce až 250 m."
+    ],
+    "memory": "Kanálky na čtvrt kilometru."
+  },
+  {
+    "id": 312,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Mužské pohlavní ústrojí",
+    "bookRef": "Machová · Mužské pohlavní ústrojí · str. 116",
+    "sourcePages": "116",
+    "sourceItem": "str. 116",
+    "question": "Jak dlouho podle učebnice trvá dozrávání spermií?",
+    "options": [
+      "Asi 3 dny",
+      "Asi 1 rok",
+      "Asi 10 hodin",
+      "Asi 75 dní"
+    ],
+    "answer": 3,
+    "title": "Asi 75 dní",
+    "paragraphs": [
+      "Dozrávání spermií je nepřetržitý proces řízený FSH a testosteronem a trvá asi 75 dní."
+    ],
+    "memory": "Spermie zrají dva a půl měsíce."
+  },
+  {
+    "id": 313,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Mužské pohlavní ústrojí",
+    "bookRef": "Machová · Mužské pohlavní ústrojí · str. 116",
+    "sourcePages": "116",
+    "sourceItem": "str. 116",
+    "question": "Jak dlouhý je podle učebnice chámovod?",
+    "options": [
+      "Asi 40 cm",
+      "Asi 4 cm",
+      "Asi 1,5 m",
+      "Asi 10 cm"
+    ],
+    "answer": 0,
+    "title": "Asi 40 cm",
+    "paragraphs": [
+      "Chámovod je asi 40 cm dlouhý kanálek, který jde z nadvarlete tříselným kanálem k močovému měchýři a prostatou do močové trubice."
+    ],
+    "memory": "Chámovod čtyřicet centimetrů."
+  },
+  {
+    "id": 314,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Mužské pohlavní ústrojí",
+    "bookRef": "Machová · Mužské pohlavní ústrojí · str. 116",
+    "sourcePages": "116",
+    "sourceItem": "str. 116",
+    "question": "Kolik spermií je podle učebnice v 1 ml ejakulátu?",
+    "options": [
+      "Asi 100 tisíc",
+      "Asi 100 milionů",
+      "Asi 1 milion",
+      "Asi 10 miliard"
+    ],
+    "answer": 1,
+    "title": "Asi 100 milionů",
+    "paragraphs": [
+      "V 1 ml ejakulátu je asi 100 milionů spermií, jedna ejakulace má 2–5 ml."
+    ],
+    "memory": "Sto milionů na mililitr."
+  },
+  {
+    "id": 315,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ženské pohlavní ústrojí",
+    "bookRef": "Machová · Ženské pohlavní ústrojí · str. 116",
+    "sourcePages": "116",
+    "sourceItem": "str. 116",
+    "question": "Kolik nezralých vajíček je podle učebnice ve vaječníku novorozené dívky?",
+    "options": [
+      "Asi 400",
+      "Asi 4 tisíce",
+      "Asi 400 tisíc",
+      "Asi 4 miliony"
+    ],
+    "answer": 2,
+    "title": "Asi 400 tisíc",
+    "paragraphs": [
+      "Novorozená dívka má asi 400 tisíc nezralých vajíček, v pubertě asi 4 tisíce a za život jich dozraje asi 400."
+    ],
+    "memory": "400 000 → 4 000 → 400."
+  },
+  {
+    "id": 316,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ženské pohlavní ústrojí",
+    "bookRef": "Machová · Ženské pohlavní ústrojí · str. 116",
+    "sourcePages": "116",
+    "sourceItem": "str. 116",
+    "question": "Kolik vajíček podle učebnice dozraje během pohlavní zralosti ženy?",
+    "options": [
+      "Asi 4 000",
+      "Asi 40",
+      "Asi 400 000",
+      "Asi 400"
+    ],
+    "answer": 3,
+    "title": "Asi 400",
+    "paragraphs": [
+      "Od puberty do přechodu (asi 15–45 let) dozraje v Graafových folikulech asi 400 vajíček."
+    ],
+    "memory": "Čtyři sta zralých vajíček."
+  },
+  {
+    "id": 317,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ženské pohlavní ústrojí",
+    "bookRef": "Machová · Ženské pohlavní ústrojí · str. 116",
+    "sourcePages": "116",
+    "sourceItem": "str. 116",
+    "question": "Jak dlouhý je podle učebnice vejcovod?",
+    "options": [
+      "Asi 12 cm",
+      "Asi 1 cm",
+      "Asi 40 cm",
+      "Asi 3 cm"
+    ],
+    "answer": 0,
+    "title": "Asi 12 cm",
+    "paragraphs": [
+      "Vejcovod je asi 12 cm dlouhý. Vajíčko posunují peristaltika jeho svaloviny a řasinky."
+    ],
+    "memory": "Vejcovod dvanáct centimetrů."
+  },
+  {
+    "id": 318,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ženské pohlavní ústrojí",
+    "bookRef": "Machová · Ženské pohlavní ústrojí · str. 116",
+    "sourcePages": "116",
+    "sourceItem": "str. 116",
+    "question": "Kam sahá děložní dno ke konci těhotenství?",
+    "options": [
+      "K pupku",
+      "Až pod bránici",
+      "K poševnímu vchodu",
+      "K močovému měchýři"
+    ],
+    "answer": 1,
+    "title": "Až pod bránici",
+    "paragraphs": [
+      "V těhotenství se děloha mnohonásobně zvětšuje a ke konci sahá děložní dno až pod bránici."
+    ],
+    "memory": "Děloha dorůstá k bránici."
+  },
+  {
+    "id": 319,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ženské pohlavní ústrojí",
+    "bookRef": "Machová · Ženské pohlavní ústrojí · str. 117",
+    "sourcePages": "117",
+    "sourceItem": "str. 117",
+    "question": "Jak silné jsou podle učebnice stěny dělohy?",
+    "options": [
+      "Asi 1,5 mm",
+      "Asi 5 cm",
+      "Asi 1,5 cm",
+      "Asi 0,1 mm"
+    ],
+    "answer": 2,
+    "title": "Asi 1,5 cm",
+    "paragraphs": [
+      "Děloha má asi 1,5 cm silné stěny z hladké svaloviny a dutinu vystlanou sliznicí (endometrium)."
+    ],
+    "memory": "Děloha – silný sval."
+  },
+  {
+    "id": 320,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ženské pohlavní ústrojí",
+    "bookRef": "Machová · Ženské pohlavní ústrojí · str. 117",
+    "sourcePages": "117",
+    "sourceItem": "str. 117",
+    "question": "Jak dlouhá je podle učebnice pochva?",
+    "options": [
+      "2–3 cm",
+      "20–25 cm",
+      "1 cm",
+      "8–10 cm"
+    ],
+    "answer": 3,
+    "title": "8–10 cm",
+    "paragraphs": [
+      "Pochva je trubicovitá, asi 3 cm široká a 8–10 cm dlouhá, při porodu tvoří porodní cestu."
+    ],
+    "memory": "Pochva asi deset centimetrů."
+  },
+  {
+    "id": 321,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ženské pohlavní ústrojí",
+    "bookRef": "Machová · Ženské pohlavní ústrojí · str. 117",
+    "sourcePages": "117",
+    "sourceItem": "str. 117",
+    "question": "Proč pomáhá poševní cytologie v diagnostice poruch vaječníků?",
+    "options": [
+      "Epitel pochvy se mění podle sekrece vaječníkových hormonů",
+      "Pochva tvoří vajíčka",
+      "Pochva produkuje estrogeny",
+      "Poševní buňky obsahují spermie"
+    ],
+    "answer": 0,
+    "title": "Epitel pochvy se mění podle sekrece vaječníkových hormonů",
+    "paragraphs": [
+      "Epitelová výstelka pochvy se mění během ovariálního cyklu v závislosti na hormonech vaječníku."
+    ],
+    "memory": "Pochva zrcadlí hormony."
+  },
+  {
+    "id": 322,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ženské pohlavní ústrojí",
+    "bookRef": "Machová · Ženské pohlavní ústrojí · str. 117",
+    "sourcePages": "117",
+    "sourceItem": "str. 117",
+    "question": "Kde ústí Bartholiniho žlázy?",
+    "options": [
+      "Do močové trubice",
+      "Při poševním vchodu",
+      "Do dělohy",
+      "Do vejcovodu"
+    ],
+    "answer": 1,
+    "title": "Při poševním vchodu",
+    "paragraphs": [
+      "Při poševním vchodu ústí dvě větší předsíňové (Bartholiniho) žlázy, které vyměšují hlen."
+    ],
+    "memory": "Bartholin u vchodu."
+  },
+  {
+    "id": 323,
+    "section": "vylucovani",
+    "subject": "Kůže, vylučování a rozmnožování",
+    "category": "Kůže, vylučování a rozmnožování · Ovariální cyklus",
+    "bookRef": "Machová · Ovariální cyklus · str. 117",
+    "sourcePages": "117",
+    "sourceItem": "str. 117",
+    "question": "Kolem kterého dne cyklu začíná zanikat žluté tělísko, pokud nedojde k oplození?",
+    "options": [
+      "Kolem 5. dne",
+      "Kolem 14. dne",
+      "Kolem 24. dne",
+      "Kolem 40. dne"
+    ],
+    "answer": 2,
+    "title": "Kolem 24. dne",
+    "paragraphs": [
+      "Bez oplození začne žluté tělísko kolem 24. dne zanikat, produkce progesteronu klesá a po 28 dnech začne zrát nový folikul."
+    ],
+    "memory": "Tělísko končí kolem 24. dne."
+  },
+  {
+    "id": 324,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Žlázy s vnitřní sekrecí",
+    "bookRef": "Machová · Žlázy s vnitřní sekrecí · str. 118",
+    "sourcePages": "118",
+    "sourceItem": "str. 118",
+    "question": "Jak se nazývají hormony, které ovlivňují činnost jiných žláz s vnitřní sekrecí?",
+    "options": [
+      "Efektorové hormony",
+      "Tkáňové hormony",
+      "Pohlavní hormony",
+      "Glandotropní hormony"
+    ],
+    "answer": 3,
+    "title": "Glandotropní hormony",
+    "paragraphs": [
+      "Glandotropní hormony (glandula = žláza) tvoří přední lalok hypofýzy. Efektorové hormony působí přímo na regulovaný orgán."
+    ],
+    "memory": "Glandotropní = na žlázu."
+  },
+  {
+    "id": 325,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Hypofýza",
+    "bookRef": "Machová · Hypofýza · str. 119",
+    "sourcePages": "119",
+    "sourceItem": "str. 119",
+    "question": "Jakou výšku může podle učebnice dosáhnout člověk při gigantismu?",
+    "options": [
+      "Až tři metry",
+      "Až 2 m",
+      "Až 5 m",
+      "Výška se nemění"
+    ],
+    "answer": 0,
+    "title": "Až tři metry",
+    "paragraphs": [
+      "Nadměrné vyměšování růstového hormonu v dětství zrychlí růst a konečná výška může být až tři metry."
+    ],
+    "memory": "Gigant až tři metry."
+  },
+  {
+    "id": 326,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Hypofýza",
+    "bookRef": "Machová · Hypofýza · str. 119",
+    "sourcePages": "119",
+    "sourceItem": "str. 119",
+    "question": "Proč je kojící žena podle učebnice prakticky neplodná?",
+    "options": [
+      "Netvoří se estrogeny vůbec",
+      "V době kojení je fyziologický přebytek prolaktinu",
+      "Oxytocin ničí vajíčka",
+      "Kojení snižuje tělesnou teplotu"
+    ],
+    "answer": 1,
+    "title": "V době kojení je fyziologický přebytek prolaktinu",
+    "paragraphs": [
+      "Přebytek prolaktinu bývá spojen s neplodností. Při kojení vzniká fyziologicky a chrání matku před příliš časným početím."
+    ],
+    "memory": "Prolaktin = přírodní antikoncepce."
+  },
+  {
+    "id": 327,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Hypofýza",
+    "bookRef": "Machová · Hypofýza · str. 120",
+    "sourcePages": "120",
+    "sourceItem": "str. 120",
+    "question": "Jak se nazývá „vnitřní opiát“ tvořený předním lalokem hypofýzy?",
+    "options": [
+      "Melatonin",
+      "Oxytocin",
+      "Beta-endorfin",
+      "Adrenalin"
+    ],
+    "answer": 2,
+    "title": "Beta-endorfin",
+    "paragraphs": [
+      "Beta-endorfin objevený koncem 70. let je roztroušen v mozku a usnadňuje snášení bolesti a stresu."
+    ],
+    "memory": "Endorfin tlumí bolest."
+  },
+  {
+    "id": 328,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Hypofýza",
+    "bookRef": "Machová · Hypofýza · str. 120",
+    "sourcePages": "120",
+    "sourceItem": "str. 120",
+    "question": "Jak se nazývá funkční celek hypotalamu a předního laloku hypofýzy?",
+    "options": [
+      "Sympatoadrenální systém",
+      "Retikuloendotelová soustava",
+      "Limbický systém",
+      "Hypotalamo-hypofyzární systém"
+    ],
+    "answer": 3,
+    "title": "Hypotalamo-hypofyzární systém",
+    "paragraphs": [
+      "Hypotalamické uvolňovací faktory se krví dostávají do adenohypofýzy a povzbuzují tvorbu hormonů."
+    ],
+    "memory": "Hypotalamus velí hypofýze."
+  },
+  {
+    "id": 329,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Hypofýza",
+    "bookRef": "Machová · Hypofýza · str. 120",
+    "sourcePages": "120",
+    "sourceItem": "str. 120",
+    "question": "Kde se ve skutečnosti tvoří hormony zadního laloku hypofýzy?",
+    "options": [
+      "V nervových buňkách hypotalamu",
+      "V předním laloku hypofýzy",
+      "V šišince",
+      "V nadledvinách"
+    ],
+    "answer": 0,
+    "title": "V nervových buňkách hypotalamu",
+    "paragraphs": [
+      "Zadní lalok je vychlípenina mezimozku. Hormony se tvoří v hypotalamu, vlákny putují do hypofýzy a tam se hromadí."
+    ],
+    "memory": "Zadní lalok je jen sklad."
+  },
+  {
+    "id": 330,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Hypofýza",
+    "bookRef": "Machová · Hypofýza · str. 120",
+    "sourcePages": "120",
+    "sourceItem": "str. 120",
+    "question": "Jak se nazývá onemocnění z nedostatku antidiuretického hormonu?",
+    "options": [
+      "Úplavice cukrová (diabetes mellitus)",
+      "Úplavice močová (žíznivka, diabetes insipidus)",
+      "Addisonova choroba",
+      "Myxedém"
+    ],
+    "answer": 1,
+    "title": "Úplavice močová (žíznivka, diabetes insipidus)",
+    "paragraphs": [
+      "Při nedostatku ADH je moč řídká, nemocný hodně močí a má velkou žízeň."
+    ],
+    "memory": "Insipidus = bez chuti, hodně vody."
+  },
+  {
+    "id": 331,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Hypofýza",
+    "bookRef": "Machová · Hypofýza · str. 120",
+    "sourcePages": "120",
+    "sourceItem": "str. 120",
+    "question": "Kdy je děloha nejcitlivější na oxytocin?",
+    "options": [
+      "U netěhotné ženy",
+      "Na začátku těhotenství",
+      "Na konci těhotenství",
+      "V pubertě"
+    ],
+    "answer": 2,
+    "title": "Na konci těhotenství",
+    "paragraphs": [
+      "Citlivost dělohy na oxytocin je nejmenší u netěhotné ženy a nejvyšší na konci těhotenství."
+    ],
+    "memory": "Oxytocin spouští porod."
+  },
+  {
+    "id": 332,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Šišinka",
+    "bookRef": "Machová · Šišinka · str. 120",
+    "sourcePages": "120",
+    "sourceItem": "str. 120",
+    "question": "Jak ovlivňuje melatonin podle učebnice nástup puberty?",
+    "options": [
+      "Urychluje pubertu",
+      "Nemá na pubertu vliv",
+      "Způsobuje předčasnou pubertu",
+      "Brzdí v dětství tvorbu pohlavních hormonů, a umožňuje tak plynulý nástup puberty"
+    ],
+    "answer": 3,
+    "title": "Brzdí v dětství tvorbu pohlavních hormonů, a umožňuje tak plynulý nástup puberty",
+    "paragraphs": [
+      "Melatonin v dětství tlumí tvorbu pohlavních hormonů, takže puberta nastupuje pomalu a plynule."
+    ],
+    "memory": "Melatonin drží pubertu na uzdě."
+  },
+  {
+    "id": 333,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Štítná žláza",
+    "bookRef": "Machová · Štítná žláza · str. 121",
+    "sourcePages": "121",
+    "sourceItem": "str. 121",
+    "question": "Kolik váží podle učebnice nezvětšená štítná žláza?",
+    "options": [
+      "Asi 20 g",
+      "Asi 2 g",
+      "Asi 200 g",
+      "Asi 2 kg"
+    ],
+    "answer": 0,
+    "title": "Asi 20 g",
+    "paragraphs": [
+      "Štítná žláza je největší endokrinní žláza a váží asi 20 g. Patologicky zvětšená může vážit i několik kilogramů."
+    ],
+    "memory": "Štítná žláza dvacet gramů."
+  },
+  {
+    "id": 334,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Štítná žláza",
+    "bookRef": "Machová · Štítná žláza · str. 121",
+    "sourcePages": "121",
+    "sourceItem": "str. 121",
+    "question": "V jaké formě se ukládá tyroxin do zásoby v koloidu váčků štítné žlázy?",
+    "options": [
+      "Jako jodid draselný",
+      "Jako tyreoglobulin",
+      "Jako kalcitonin",
+      "Jako tyreotropin"
+    ],
+    "answer": 1,
+    "title": "Jako tyreoglobulin",
+    "paragraphs": [
+      "Vytvořený hormon se částečně ukládá v koloidu jako tyreoglobulin a z něj se podle potřeby uvolňuje tyroxin."
+    ],
+    "memory": "Tyreoglobulin = zásobárna."
+  },
+  {
+    "id": 335,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Štítná žláza",
+    "bookRef": "Machová · Štítná žláza · str. 121",
+    "sourcePages": "121",
+    "sourceItem": "str. 121",
+    "question": "Jak se nazývá hypofunkce štítné žlázy v dospělosti s rosolovitými otoky?",
+    "options": [
+      "Kretenismus",
+      "Basedowova nemoc",
+      "Myxedém",
+      "Akromegalie"
+    ],
+    "answer": 2,
+    "title": "Myxedém",
+    "paragraphs": [
+      "Myxedém je častější u žen. Snižuje se látková přeměna, zpomaluje srdce a vznikají rosolovité otoky."
+    ],
+    "memory": "Myxedém = otoky."
+  },
+  {
+    "id": 336,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Štítná žláza",
+    "bookRef": "Machová · Štítná žláza · str. 121",
+    "sourcePages": "121",
+    "sourceItem": "str. 121",
+    "question": "Který charakteristický příznak má Basedowova nemoc?",
+    "options": [
+      "Bronzová kůže",
+      "Rosolovité otoky",
+      "Obří vzrůst",
+      "Vystouplé oční koule"
+    ],
+    "answer": 3,
+    "title": "Vystouplé oční koule",
+    "paragraphs": [
+      "Hyperfunkce štítné žlázy zrychlí metabolismus a srdce, nemocný hubne, je neklidný a má vystouplé oči."
+    ],
+    "memory": "Basedow = vypoulené oči."
+  },
+  {
+    "id": 337,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Příštítná tělíska",
+    "bookRef": "Machová · Příštítná tělíska · str. 121",
+    "sourcePages": "121",
+    "sourceItem": "str. 121",
+    "question": "Kolik váží podle učebnice příštítná tělíska dohromady?",
+    "options": [
+      "Asi 100 mg",
+      "Asi 10 g",
+      "Asi 1 g",
+      "Asi 1 mg"
+    ],
+    "answer": 0,
+    "title": "Asi 100 mg",
+    "paragraphs": [
+      "Příštítná tělíska jsou dva páry čočkovitých útvarů na zadní straně štítné žlázy, dohromady asi 100 mg."
+    ],
+    "memory": "Tělíska jen desetina gramu."
+  },
+  {
+    "id": 338,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Příštítná tělíska",
+    "bookRef": "Machová · Příštítná tělíska · str. 122",
+    "sourcePages": "122",
+    "sourceItem": "str. 122",
+    "question": "Co způsobuje zvýšené množství parathormonu?",
+    "options": [
+      "Křeče a tetanii",
+      "Vyplavování vápníku a fosforu z kostí, kosti se snadno lámou",
+      "Zvýšení glykémie",
+      "Vznik strumy"
+    ],
+    "answer": 1,
+    "title": "Vyplavování vápníku a fosforu z kostí, kosti se snadno lámou",
+    "paragraphs": [
+      "Nadbytek parathormonu vyplavuje vápník a fosfor z kostí a zvyšuje jejich vylučování močí. Kosti se lámou a špatně hojí."
+    ],
+    "memory": "Moc parathormonu = křehké kosti."
+  },
+  {
+    "id": 339,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Brzlík",
+    "bookRef": "Machová · Brzlík · str. 122",
+    "sourcePages": "122",
+    "sourceItem": "str. 122",
+    "question": "Jak se nazývají hormony brzlíku?",
+    "options": [
+      "Tyroxin a kalcitonin",
+      "Katecholaminy",
+      "Thymosiny",
+      "Kortikoidy"
+    ],
+    "answer": 2,
+    "title": "Thymosiny",
+    "paragraphs": [
+      "Brzlík tvoří thymosiny, které podmiňují vývoj imunitního systému. Dozrávají v něm T-lymfocyty."
+    ],
+    "memory": "Thymus tvoří thymosiny."
+  },
+  {
+    "id": 340,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Brzlík",
+    "bookRef": "Machová · Brzlík · str. 122",
+    "sourcePages": "122",
+    "sourceItem": "str. 122",
+    "question": "Co se děje s brzlíkem po ukončení puberty?",
+    "options": [
+      "Dále roste až do stáří",
+      "Mění se v kost",
+      "Přesouvá se do krku",
+      "Zmenšuje se a ukládá se do něj tuk"
+    ],
+    "answer": 3,
+    "title": "Zmenšuje se a ukládá se do něj tuk",
+    "paragraphs": [
+      "Brzlík roste od narození do puberty, pak se zmenšuje a prorůstá tukem."
+    ],
+    "memory": "Po pubertě brzlík tuční."
+  },
+  {
+    "id": 341,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Nadledviny",
+    "bookRef": "Machová · Nadledviny · str. 122",
+    "sourcePages": "122",
+    "sourceItem": "str. 122",
+    "question": "Kolik váží podle učebnice nadledviny?",
+    "options": [
+      "5–10 g",
+      "50–100 g",
+      "0,5–1 g",
+      "500 g"
+    ],
+    "answer": 0,
+    "title": "5–10 g",
+    "paragraphs": [
+      "Nadledviny leží na horních pólech ledvin, váží 5–10 g a mají kůru a dřeň, vlastně dvě samostatné žlázy."
+    ],
+    "memory": "Nadledvina pár gramů."
+  },
+  {
+    "id": 342,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Nadledviny",
+    "bookRef": "Machová · Nadledviny · str. 122",
+    "sourcePages": "122",
+    "sourceItem": "str. 122",
+    "question": "Jak se nazývá tvorba glukózy z aminokyselin v játrech, kterou podporují glukokortikoidy?",
+    "options": [
+      "Glykogenolýza",
+      "Glukoneogeneze",
+      "Glykolýza",
+      "Lipémie"
+    ],
+    "answer": 1,
+    "title": "Glukoneogeneze",
+    "paragraphs": [
+      "Glukokortikoidy podporují přeměnu bílkovin na aminokyseliny, z nichž játra tvoří glukózu (glukoneogeneze)."
+    ],
+    "memory": "Neo-geneze = nová glukóza."
+  },
+  {
+    "id": 343,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Nadledviny",
+    "bookRef": "Machová · Nadledviny · str. 122",
+    "sourcePages": "122",
+    "sourceItem": "str. 122",
+    "question": "Jaký typický příznak má Addisonova choroba?",
+    "options": [
+      "Vystouplé oči",
+      "Obří vzrůst",
+      "Bronzové zbarvení kůže",
+      "Rozbrázděný jazyk"
+    ],
+    "answer": 2,
+    "title": "Bronzové zbarvení kůže",
+    "paragraphs": [
+      "Addisonova choroba vzniká při sníženém vyměšování hormonů kůry nadledvin, typická je bronzová kůže, slabost a únava."
+    ],
+    "memory": "Addison = bronzová kůže."
+  },
+  {
+    "id": 344,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Nadledviny",
+    "bookRef": "Machová · Nadledviny · str. 123",
+    "sourcePages": "123",
+    "sourceItem": "str. 123",
+    "question": "Proč poškození dřeně nadledvin podle učebnice není životu nebezpečné?",
+    "options": [
+      "Dřeň netvoří žádné hormony",
+      "Funkci převezme štítná žláza",
+      "Dřeň po narození zaniká",
+      "Její funkci do značné míry nahradí sympatické nervstvo"
+    ],
+    "answer": 3,
+    "title": "Její funkci do značné míry nahradí sympatické nervstvo",
+    "paragraphs": [
+      "Dřeň a sympatikus tvoří sympatoadrenální systém. Noradrenalin vzniká i na zakončeních sympatiku, takže dřeň lze nahradit."
+    ],
+    "memory": "Sympatikus zastoupí dřeň."
+  },
+  {
+    "id": 345,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Langerhansovy ostrůvky",
+    "bookRef": "Machová · Langerhansovy ostrůvky · str. 123",
+    "sourcePages": "123",
+    "sourceItem": "str. 123",
+    "question": "Kolik Langerhansových ostrůvků obsahuje podle učebnice slinivka břišní?",
+    "options": [
+      "Jeden až dva miliony",
+      "Asi tisíc",
+      "Asi sto",
+      "Asi sto milionů"
+    ],
+    "answer": 0,
+    "title": "Jeden až dva miliony",
+    "paragraphs": [
+      "Slinivka obsahuje 1–2 miliony oválných ostrůvků velkých 0,5 mm s bohatým krevním zásobením."
+    ],
+    "memory": "Milion ostrůvků."
+  },
+  {
+    "id": 346,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Langerhansovy ostrůvky",
+    "bookRef": "Machová · Langerhansovy ostrůvky · str. 124",
+    "sourcePages": "124",
+    "sourceItem": "str. 124",
+    "question": "Jaké látky vznikají při oxidaci mastných kyselin u neléčené cukrovky?",
+    "options": [
+      "Močovina",
+      "Ketonové látky, například aceton",
+      "Kyselina mléčná",
+      "Glykogen"
+    ],
+    "answer": 1,
+    "title": "Ketonové látky, například aceton",
+    "paragraphs": [
+      "Při nedostatku glukózy tělo spaluje tuky a vzniká více ketonových látek, které odcházejí močí nebo se vydechují."
+    ],
+    "memory": "Cukrovka voní acetonem."
+  },
+  {
+    "id": 347,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Langerhansovy ostrůvky",
+    "bookRef": "Machová · Langerhansovy ostrůvky · str. 124",
+    "sourcePages": "124",
+    "sourceItem": "str. 124",
+    "question": "Čím se liší diabetes I. typu od II. typu podle učebnice?",
+    "options": [
+      "I. typ vzniká po 40 letech",
+      "II. typ se vždy léčí injekcemi",
+      "I. typ = absolutní nedostatek inzulinu, začíná v mládí; II. typ = nedostatečná tvorba, obvykle po 40 letech",
+      "Oba typy jsou stejné"
+    ],
+    "answer": 2,
+    "title": "I. typ = absolutní nedostatek inzulinu, začíná v mládí; II. typ = nedostatečná tvorba, obvykle po 40 letech",
+    "paragraphs": [
+      "I. typ vzniká zničením ostrůvků, rychle a v mládí, léčí se inzulinem. II. typ nastupuje pomalu po 40, v 90 % souvisí s obezitou."
+    ],
+    "memory": "Jednička mladí, dvojka obézní."
+  },
+  {
+    "id": 348,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Langerhansovy ostrůvky",
+    "bookRef": "Machová · Langerhansovy ostrůvky · str. 124",
+    "sourcePages": "124",
+    "sourceItem": "str. 124",
+    "question": "Kolik případů diabetu II. typu je podle učebnice spojeno s obezitou?",
+    "options": [
+      "Asi 10 %",
+      "Asi 50 %",
+      "Žádný",
+      "Asi 90 %"
+    ],
+    "answer": 3,
+    "title": "Asi 90 %",
+    "paragraphs": [
+      "Diabetes II. typu je v 90 % případů spojen s obezitou a často stačí dieta a snížení nadváhy."
+    ],
+    "memory": "Dvojka a obezita jdou spolu."
+  },
+  {
+    "id": 349,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Langerhansovy ostrůvky",
+    "bookRef": "Machová · Langerhansovy ostrůvky · str. 124",
+    "sourcePages": "124",
+    "sourceItem": "str. 124",
+    "question": "Co rychle zlepší příznaky hypoglykémie?",
+    "options": [
+      "Podání kostky cukru",
+      "Injekce inzulinu",
+      "Pití vody",
+      "Spánek"
+    ],
+    "answer": 0,
+    "title": "Podání kostky cukru",
+    "paragraphs": [
+      "Při hypoglykémii mozek nemá glukózu a vzniká třes, zmatenost až bezvědomí. Kostka cukru příznaky rychle odstraní."
+    ],
+    "memory": "Hypo = hned cukr."
+  },
+  {
+    "id": 350,
+    "section": "rizeni",
+    "subject": "Hormony a nervová soustava",
+    "category": "Hormony a nervová soustava · Pohlavní žlázy",
+    "bookRef": "Machová · Pohlavní žlázy · str. 125",
+    "sourcePages": "125",
+    "sourceItem": "str. 125",
+    "question": "Jak působí estrogeny na růstové štěrbiny kostí?",
+    "options": [
+      "Brání jejich uzavření",
+      "Urychlují jejich uzavírání",
+      "Nemají vliv",
+      "Rozšiřují je"
+    ],
+    "answer": 1,
+    "title": "Urychlují jejich uzavírání",
+    "paragraphs": [
+      "Estrogeny urychlují uzavírání růstových štěrbin, zadržují vodu (hlavně před menstruací) a snižují cholesterol."
+    ],
+    "memory": "Estrogeny ukončí růst."
+  }
+]

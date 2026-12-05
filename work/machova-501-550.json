@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 501,
+    "section": "smysly",
+    "subject": "Smyslové orgány",
+    "category": "Smyslové orgány · Ústrojí čichové",
+    "bookRef": "Machová · Ústrojí čichové · str. 158",
+    "sourcePages": "158",
+    "sourceItem": "str. 158",
+    "question": "Čím se dráždí čichový receptor?",
+    "options": [
+      "Některými plynnými látkami ve vdechovaném vzduchu",
+      "Látkami rozpuštěnými ve slinách",
+      "Světlem",
+      "Změnou tlaku"
+    ],
+    "answer": 0,
+    "title": "Některými plynnými látkami ve vdechovaném vzduchu",
+    "paragraphs": [
+      "Čichové buňky ve stropu dutiny nosní reagují na plynné látky ve vdechovaném vzduchu."
+    ],
+    "memory": "Čich = plyny."
+  },
+  {
+    "id": 502,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Mendel",
+    "bookRef": "Machová · Mendel · str. 160",
+    "sourcePages": "160",
+    "sourceItem": "str. 160",
+    "question": "Kde se narodil J. G. Mendel?",
+    "options": [
+      "V Praze",
+      "V Hynčicích na Moravě",
+      "V Brně",
+      "Ve Vídni"
+    ],
+    "answer": 1,
+    "title": "V Hynčicích na Moravě",
+    "paragraphs": [
+      "Mendel se narodil v Hynčicích, vstoupil do augustiniánského kláštera v Brně a učil v Znojmě a Brně."
+    ],
+    "memory": "Hynčice, pak Brno."
+  },
+  {
+    "id": 503,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Mendel",
+    "bookRef": "Machová · Mendel · str. 160",
+    "sourcePages": "160",
+    "sourceItem": "str. 160",
+    "question": "Ve kterém roce podle učebnice položil Mendel základy genetiky?",
+    "options": [
+      "1753",
+      "1900",
+      "1865",
+      "1953"
+    ],
+    "answer": 2,
+    "title": "1865",
+    "paragraphs": [
+      "Mendel své výsledky představil v roce 1865. V roce 1953 popsali Watson a Crick DNA."
+    ],
+    "memory": "1865 hrách, 1953 DNA."
+  },
+  {
+    "id": 504,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Mendel",
+    "bookRef": "Machová · Mendel · str. 160",
+    "sourcePages": "160",
+    "sourceItem": "str. 160",
+    "question": "Jak se nazývá rodičovská generace, která je ve sledované vlastnosti stálá?",
+    "options": [
+      "Hybrid",
+      "Heterozygot",
+      "Filiální generace",
+      "Čistá linie"
+    ],
+    "answer": 3,
+    "title": "Čistá linie",
+    "paragraphs": [
+      "Čistá linie dává při samoopylení stále stejné potomstvo, například jen žlutá semena."
+    ],
+    "memory": "Čistá linie se nemění."
+  },
+  {
+    "id": 505,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Mendel",
+    "bookRef": "Machová · Mendel · str. 160",
+    "sourcePages": "160",
+    "sourceItem": "str. 160",
+    "question": "Kterou rostlinu použil Mendel podle učebnice jako příklad dědičnosti smíšené?",
+    "options": [
+      "Nocenku",
+      "Hrách setý",
+      "Fazol",
+      "Kukuřici"
+    ],
+    "answer": 0,
+    "title": "Nocenku",
+    "paragraphs": [
+      "U nocenky je znak hybridů směsí obou rodičů, štěpný poměr je 1 : 2 : 1."
+    ],
+    "memory": "Nocenka mixuje barvy."
+  },
+  {
+    "id": 506,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Vztahy alel",
+    "bookRef": "Machová · Vztahy alel · str. 162",
+    "sourcePages": "162",
+    "sourceItem": "str. 162",
+    "question": "Který příklad úplné dominance uvádí učebnice?",
+    "options": [
+      "Krevní skupina AB",
+      "Albinismus, chybění melaninu u recesivních homozygotů",
+      "Brachydaktylie",
+      "Barva nocenky"
+    ],
+    "answer": 1,
+    "title": "Albinismus, chybění melaninu u recesivních homozygotů",
+    "paragraphs": [
+      "U albinismu stačí jedna dominantní alela pro tvorbu pigmentu. Melanin chybí jen u genotypu aa."
+    ],
+    "memory": "Jedna alela A stačí na pigment."
+  },
+  {
+    "id": 507,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Vztahy alel",
+    "bookRef": "Machová · Vztahy alel · str. 162",
+    "sourcePages": "162",
+    "sourceItem": "str. 162",
+    "question": "Jaký příklad neúplné dominance u člověka uvádí učebnice?",
+    "options": [
+      "Albinismus",
+      "Krevní skupina AB",
+      "Krátkoprstost (brachydaktylie)",
+      "Daltonismus"
+    ],
+    "answer": 2,
+    "title": "Krátkoprstost (brachydaktylie)",
+    "paragraphs": [
+      "Heterozygot Aa má krátké prsty, dominantní homozygot AA je těžce poškozený plod bez prstů."
+    ],
+    "memory": "Brachy = krátký."
+  },
+  {
+    "id": 508,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Vztahy alel",
+    "bookRef": "Machová · Vztahy alel · str. 162",
+    "sourcePages": "162",
+    "sourceItem": "str. 162",
+    "question": "Jaký fenotyp má podle učebnice dominantní homozygot AA pro brachydaktylii?",
+    "options": [
+      "Normální prsty",
+      "Mírně kratší prsty",
+      "Šest prstů",
+      "Těžké poškození plodu bez prstů"
+    ],
+    "answer": 3,
+    "title": "Těžké poškození plodu bez prstů",
+    "paragraphs": [
+      "Ve dvojité dávce má dominantní alela silnější účinek než u heterozygota."
+    ],
+    "memory": "Dvě alely, těžší vada."
+  },
+  {
+    "id": 509,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Krevní skupiny",
+    "bookRef": "Machová · Krevní skupiny · str. 162",
+    "sourcePages": "162",
+    "sourceItem": "str. 162",
+    "question": "Lze podle krevních sér určit, zda je člověk se skupinou A homozygot, nebo heterozygot?",
+    "options": [
+      "Ne, určíme jen fenotyp",
+      "Ano, vždy",
+      "Jen u mužů",
+      "Jen u novorozenců"
+    ],
+    "answer": 0,
+    "title": "Ne, určíme jen fenotyp",
+    "paragraphs": [
+      "Sérem zjistíme jen fenotyp. Skupina A může být AA i A0."
+    ],
+    "memory": "Sérum vidí jen fenotyp."
+  },
+  {
+    "id": 510,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Krevní skupiny",
+    "bookRef": "Machová · Krevní skupiny · str. 162",
+    "sourcePages": "162",
+    "sourceItem": "str. 162",
+    "question": "Proč jsou krevní skupiny vhodné pro spory o otcovství?",
+    "options": [
+      "Mění se během života",
+      "Prostředí nemá vliv na jejich vznik",
+      "Jsou stejné u všech lidí",
+      "Určují pohlaví"
+    ],
+    "answer": 1,
+    "title": "Prostředí nemá vliv na jejich vznik",
+    "paragraphs": [
+      "Krevní skupiny nejsou ovlivněny životním prostředím, proto slouží k identifikaci a v paternitních sporech."
+    ],
+    "memory": "Krev se nemění."
+  },
+  {
+    "id": 511,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Monofaktoriální dědičnost",
+    "bookRef": "Machová · Monofaktoriální dědičnost · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Jak se nazývá dědičnost, kdy jeden znak určuje jeden gen?",
+    "options": [
+      "Polyfaktoriální",
+      "Pohlavně vázaná",
+      "Monofaktoriální",
+      "Mimojaderná"
+    ],
+    "answer": 2,
+    "title": "Monofaktoriální",
+    "paragraphs": [
+      "U člověka se monofaktoriálně dědí málo normálních znaků, ale většina dědičných chorob."
+    ],
+    "memory": "Mono = jeden gen."
+  },
+  {
+    "id": 512,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Monofaktoriální dědičnost",
+    "bookRef": "Machová · Monofaktoriální dědičnost · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Chybění kterého jaterního enzymu je podstatou fenylketonurie?",
+    "options": [
+      "Tyrozinázy",
+      "Laktázy",
+      "Glukóza-6-fosfatázy",
+      "Fenylalaninhydroxylázy"
+    ],
+    "answer": 3,
+    "title": "Fenylalaninhydroxylázy",
+    "paragraphs": [
+      "Bez fenylalaninhydroxylázy se fenylalanin štěpí abnormálně a vzniká kyselina fenylpyrohroznová poškozující mozek."
+    ],
+    "memory": "Fenylalanin se nezpracuje."
+  },
+  {
+    "id": 513,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Monofaktoriální dědičnost",
+    "bookRef": "Machová · Monofaktoriální dědičnost · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Kdy se podle učebnice provádí screening fenylketonurie u novorozenců?",
+    "options": [
+      "5. den po narození",
+      "Ihned po porodu",
+      "V 6 měsících",
+      "Při nástupu do školy"
+    ],
+    "answer": 0,
+    "title": "5. den po narození",
+    "paragraphs": [
+      "Screening se dělá 5. den. Při zvýšeném fenylalaninu se hned zahájí dieta."
+    ],
+    "memory": "Pátý den kapka krve."
+  },
+  {
+    "id": 514,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Pleiotropie",
+    "bookRef": "Machová · Pleiotropie · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Co ucpává vazký hlen u mukoviscidózy?",
+    "options": [
+      "Močovody",
+      "Průdušky a vývody pankreatu",
+      "Žlučník",
+      "Slzné cesty"
+    ],
+    "answer": 1,
+    "title": "Průdušky a vývody pankreatu",
+    "paragraphs": [
+      "Hlenové žlázy tvoří vazký hlen, který ucpává dýchací cesty a pankreatický vývod. Proto vznikají záněty plic a porucha trávení."
+    ],
+    "memory": "Lepkavý hlen."
+  },
+  {
+    "id": 515,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Pleiotropie",
+    "bookRef": "Machová · Pleiotropie · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "S jakou četností se podle učebnice vyskytuje mukoviscidóza?",
+    "options": [
+      "1 : 100",
+      "1 : 100 000",
+      "1 : 2 500",
+      "1 : 10"
+    ],
+    "answer": 2,
+    "title": "1 : 2 500",
+    "paragraphs": [
+      "Mukoviscidóza patří k častým dědičným chorobám, postižený je recesivní homozygot aa."
+    ],
+    "memory": "Jedna z 2 500."
+  },
+  {
+    "id": 516,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Pleiotropie",
+    "bookRef": "Machová · Pleiotropie · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Čím se vyznačuje Marfanův syndrom (arachnodaktylie)?",
+    "options": [
+      "Malým vzrůstem a krátkými prsty",
+      "Chyběním pigmentu",
+      "Lámavostí kostí",
+      "Dlouhými tenkými končetinami a prsty, vysokou postavou a očními poruchami"
+    ],
+    "answer": 3,
+    "title": "Dlouhými tenkými končetinami a prsty, vysokou postavou a očními poruchami",
+    "paragraphs": [
+      "Marfanův syndrom způsobuje jeden dominantní gen s mnoha příznaky, tedy pleiotropie."
+    ],
+    "memory": "Arachno = pavouk."
+  },
+  {
+    "id": 517,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Pleiotropie",
+    "bookRef": "Machová · Pleiotropie · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Jak se nazývá stupeň projevu určitého genu ve fenotypu?",
+    "options": [
+      "Expresivita",
+      "Pleiotropie",
+      "Penetrace mutace",
+      "Dominance"
+    ],
+    "answer": 0,
+    "title": "Expresivita",
+    "paragraphs": [
+      "U Marfanova syndromu nemusí mít každý všechny příznaky, gen se projevuje v různé expresivitě."
+    ],
+    "memory": "Exprese = vyjádření."
+  },
+  {
+    "id": 518,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Rh faktor",
+    "bookRef": "Machová · Rh faktor · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Proč může bilirubin u hemolytické nemoci novorozence poškodit dítě?",
+    "options": [
+      "Ucpává ledviny",
+      "Usazuje se v mozku a poškozuje psychomotorický vývoj",
+      "Ničí kosti",
+      "Způsobuje slepotu"
+    ],
+    "answer": 1,
+    "title": "Usazuje se v mozku a poškozuje psychomotorický vývoj",
+    "paragraphs": [
+      "Játra novorozence nestačí bilirubin zpracovat, ten se dostane do mozku a poškodí ho."
+    ],
+    "memory": "Žlutý mozek."
+  },
+  {
+    "id": 519,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Rh faktor",
+    "bookRef": "Machová · Rh faktor · str. 164",
+    "sourcePages": "164",
+    "sourceItem": "str. 164",
+    "question": "Do kdy po porodu Rh+ dítěte se očkuje Rh− prvorodička anti-D globulinem?",
+    "options": [
+      "Do 7 dnů",
+      "Do 1 měsíce",
+      "Do 72 hodin",
+      "Až před dalším těhotenstvím"
+    ],
+    "answer": 2,
+    "title": "Do 72 hodin",
+    "paragraphs": [
+      "Očkování anti-D do 72 hodin zabrání tvorbě protilátek, které by ohrozily další těhotenství."
+    ],
+    "memory": "Tři dny na anti-D."
+  },
+  {
+    "id": 520,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Chromozomy",
+    "bookRef": "Machová · Chromozomy · str. 164",
+    "sourcePages": "164",
+    "sourceItem": "str. 164",
+    "question": "Kolik tělísek sex-chromatinu je v jádře buňky ženy?",
+    "options": [
+      "Žádné",
+      "Dvě",
+      "Tři",
+      "Jedno"
+    ],
+    "answer": 3,
+    "title": "Jedno",
+    "paragraphs": [
+      "Tělísek je vždy o jedno méně než chromozomů X. Žena XX má jedno, muž XY žádné."
+    ],
+    "memory": "X minus jedna."
+  },
+  {
+    "id": 521,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Chromozomy",
+    "bookRef": "Machová · Chromozomy · str. 164",
+    "sourcePages": "164",
+    "sourceItem": "str. 164",
+    "question": "K čemu se podle učebnice využívá vyšetření sex-chromatinu?",
+    "options": [
+      "K chromozomálnímu vyšetření pohlaví",
+      "K určení krevní skupiny",
+      "K určení věku",
+      "K diagnóze cukrovky"
+    ],
+    "answer": 0,
+    "title": "K chromozomálnímu vyšetření pohlaví",
+    "paragraphs": [
+      "Využívá se například u novorozenců s nedokonale vyvinutým zevním genitálem."
+    ],
+    "memory": "Sex-chromatin určí pohlaví."
+  },
+  {
+    "id": 522,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Dědičnost pohlaví",
+    "bookRef": "Machová · Dědičnost pohlaví · str. 165",
+    "sourcePages": "165",
+    "sourceItem": "str. 165",
+    "question": "Komu předává otec svůj chromozom X?",
+    "options": [
+      "Jen synům",
+      "Jen dcerám",
+      "Synům i dcerám",
+      "Nikomu"
+    ],
+    "answer": 1,
+    "title": "Jen dcerám",
+    "paragraphs": [
+      "Synové dostávají od otce chromozom Y, dcery jeho chromozom X. Matka dává X všem dětem."
+    ],
+    "memory": "Otec dává X dcerám."
+  },
+  {
+    "id": 523,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Cytogenetika",
+    "bookRef": "Machová · Cytogenetika · str. 165",
+    "sourcePages": "165",
+    "sourceItem": "str. 165",
+    "question": "Které buňky se nejčastěji vyšetřují v cytogenetice?",
+    "options": [
+      "Červené krvinky",
+      "Nervové buňky",
+      "Krátkodobě kultivované lymfocyty nebo buňky kostní dřeně",
+      "Buňky vlasů"
+    ],
+    "answer": 2,
+    "title": "Krátkodobě kultivované lymfocyty nebo buňky kostní dřeně",
+    "paragraphs": [
+      "Buňky se uvedou do mitózy, zastaví se v metafázi a chromozomy se nafotografují."
+    ],
+    "memory": "Lymfocyty v metafázi."
+  },
+  {
+    "id": 524,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Aberace",
+    "bookRef": "Machová · Aberace · str. 165",
+    "sourcePages": "165",
+    "sourceItem": "str. 165",
+    "question": "Jak se nazývá přemístění chromozomu nebo jeho části na jiný chromozom?",
+    "options": [
+      "Delece",
+      "Monozomie",
+      "Trizomie",
+      "Translokace"
+    ],
+    "answer": 3,
+    "title": "Translokace",
+    "paragraphs": [
+      "Translokace může způsobit i dědičnou formu Downova syndromu."
+    ],
+    "memory": "Trans = přes."
+  },
+  {
+    "id": 525,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Aberace",
+    "bookRef": "Machová · Aberace · str. 166",
+    "sourcePages": "166",
+    "sourceItem": "str. 166",
+    "question": "Jaké výšky dosahuje podle učebnice průměrně dospělá žena s Turnerovým syndromem?",
+    "options": [
+      "Asi 145 cm",
+      "Asi 175 cm",
+      "Asi 120 cm",
+      "Asi 160 cm"
+    ],
+    "answer": 0,
+    "title": "Asi 145 cm",
+    "paragraphs": [
+      "Růstovou retardaci lze zmírnit podáváním růstového hormonu v dětství."
+    ],
+    "memory": "Malý vzrůst."
+  },
+  {
+    "id": 526,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Aberace",
+    "bookRef": "Machová · Aberace · str. 166",
+    "sourcePages": "166",
+    "sourceItem": "str. 166",
+    "question": "Proč je syndrom fragilního X u chlapců závažnější než u dívek?",
+    "options": [
+      "Chlapci mají dva chromozomy Y",
+      "Chlapci mají jen jeden chromozom X",
+      "Dívky nemají chromozom X",
+      "U dívek se nikdy nevyskytuje"
+    ],
+    "answer": 1,
+    "title": "Chlapci mají jen jeden chromozom X",
+    "paragraphs": [
+      "U dívek je poškozený X vyrovnán druhým zdravým X."
+    ],
+    "memory": "Jedno X nemá zálohu."
+  },
+  {
+    "id": 527,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Aberace",
+    "bookRef": "Machová · Aberace · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Kolik spontánních potratů má podle učebnice příčinu v chromozomální aberaci?",
+    "options": [
+      "Asi 1 %",
+      "Asi 90 %",
+      "30 až 50 %",
+      "Žádné"
+    ],
+    "answer": 2,
+    "title": "30 až 50 %",
+    "paragraphs": [
+      "Aberace velkých chromozomů nejsou slučitelné se životem a vedou k zániku během nitroděložního vývoje."
+    ],
+    "memory": "Třetina až polovina."
+  },
+  {
+    "id": 528,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Downův syndrom",
+    "bookRef": "Machová · Downův syndrom · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Jak se nazývala starším názvem trizomie 21 podle šikmého tvaru očních štěrbin?",
+    "options": [
+      "Arachnodaktylie",
+      "Kretenismus",
+      "Nanismus",
+      "Mongolismus"
+    ],
+    "answer": 3,
+    "title": "Mongolismus",
+    "paragraphs": [
+      "Užší oční štěrbiny se zevními koutky výš vyvolávají dojem šikmého oka."
+    ],
+    "memory": "Starý název podle očí."
+  },
+  {
+    "id": 529,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Downův syndrom",
+    "bookRef": "Machová · Downův syndrom · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Jaká rýha je typická na dlani u Downova syndromu?",
+    "options": [
+      "Jedna příčná flekční rýha",
+      "Žádná rýha",
+      "Tři svislé rýhy",
+      "Kruhová rýha"
+    ],
+    "answer": 0,
+    "title": "Jedna příčná flekční rýha",
+    "paragraphs": [
+      "Ruce mají krátké prsty, anomální dermatoglyfy a jednu příčnou rýhu přes dlaň."
+    ],
+    "memory": "Jedna rýha přes dlaň."
+  },
+  {
+    "id": 530,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Downův syndrom",
+    "bookRef": "Machová · Downův syndrom · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Jaké je podle učebnice riziko Downova syndromu u čtyřicetileté matky?",
+    "options": [
+      "1 : 4 000",
+      "1 : 40",
+      "1 : 4",
+      "1 : 400 000"
+    ],
+    "answer": 1,
+    "title": "1 : 40",
+    "paragraphs": [
+      "Riziko trizomie stoupá s věkem matky. Volná trizomie 21 není dědičná."
+    ],
+    "memory": "Čtyřicet let, jedna ze čtyřiceti."
+  },
+  {
+    "id": 531,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Downův syndrom",
+    "bookRef": "Machová · Downův syndrom · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Která forma Downova syndromu je většinou dědičná?",
+    "options": [
+      "Volná trizomie",
+      "Mozaika vzniklá po porodu",
+      "Translokační",
+      "Žádná"
+    ],
+    "answer": 2,
+    "title": "Translokační",
+    "paragraphs": [
+      "Translokační forma se dědí, polovina postižených má matku přenašečku translokace. Nezávisí na věku matky."
+    ],
+    "memory": "Translokace se dědí."
+  },
+  {
+    "id": 532,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Mutace",
+    "bookRef": "Machová · Mutace · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Jak se nazývají látky nebo faktory, které vyvolávají mutace?",
+    "options": [
+      "Antigeny",
+      "Alergeny",
+      "Hormony",
+      "Mutageny"
+    ],
+    "answer": 3,
+    "title": "Mutageny",
+    "paragraphs": [
+      "Mutageny jsou například ionizující záření a některé chemické látky."
+    ],
+    "memory": "Mutagen dělá mutace."
+  },
+  {
+    "id": 533,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Mutace",
+    "bookRef": "Machová · Mutace · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Jak se nazývá mutace v buňce, která není pohlavní?",
+    "options": [
+      "Somatická mutace",
+      "Gametická mutace",
+      "Genokopie",
+      "Translokace"
+    ],
+    "answer": 0,
+    "title": "Somatická mutace",
+    "paragraphs": [
+      "Somatická mutace se nedědí, ale může způsobit malformace, nádory nebo urychlit stárnutí."
+    ],
+    "memory": "Soma = tělo."
+  },
+  {
+    "id": 534,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Mutace",
+    "bookRef": "Machová · Mutace · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Které mutace mají význam pro dědičnost?",
+    "options": [
+      "Somatické",
+      "Gametické, vzniklé v pohlavních buňkách",
+      "Mutace v kůži",
+      "Mutace ve svalech"
+    ],
+    "answer": 1,
+    "title": "Gametické, vzniklé v pohlavních buňkách",
+    "paragraphs": [
+      "Gametické mutace se přenášejí na potomky."
+    ],
+    "memory": "Gamety nesou dál."
+  },
+  {
+    "id": 535,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Mutace",
+    "bookRef": "Machová · Mutace · str. 168",
+    "sourcePages": "168",
+    "sourceItem": "str. 168",
+    "question": "Proč se recesivní mutace mohou projevit až ve vzdálených generacích?",
+    "options": [
+      "Jsou vždy dominantní",
+      "Projeví se jen u mužů",
+      "Musí se setkat dvě recesivní alely u jednoho jedince",
+      "Okamžitě zmizí"
+    ],
+    "answer": 2,
+    "title": "Musí se setkat dvě recesivní alely u jednoho jedince",
+    "paragraphs": [
+      "Recesivní alela se projeví až v homozygotním stavu, k tomu je třeba, aby se v populaci namnožila."
+    ],
+    "memory": "Recesivní čeká na pár."
+  },
+  {
+    "id": 536,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Metody",
+    "bookRef": "Machová · Metody · str. 168",
+    "sourcePages": "168",
+    "sourceItem": "str. 168",
+    "question": "Co podle učebnice nahrazuje v lidské genetice hybridizační pokusy?",
+    "options": [
+      "Křížení čistých linií",
+      "Pokusy na hrachu",
+      "Genetické inženýrství",
+      "Rozbor rodokmenů"
+    ],
+    "answer": 3,
+    "title": "Rozbor rodokmenů",
+    "paragraphs": [
+      "U lidí nelze dělat pokusy, proto se studují rodokmeny. Nevýhodou je málo dětí a pomalý sled generací."
+    ],
+    "memory": "Rodokmen místo pokusu."
+  },
+  {
+    "id": 537,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Metody",
+    "bookRef": "Machová · Metody · str. 168",
+    "sourcePages": "168",
+    "sourceItem": "str. 168",
+    "question": "Proč se podle učebnice u člověka projevuje větší variabilita než u jiných organismů?",
+    "options": [
+      "Je složitý polyhybrid s velkým počtem chromozomů",
+      "Nemá dominantní alely",
+      "Má haploidní buňky",
+      "Nemá pohlavní chromozomy"
+    ],
+    "answer": 0,
+    "title": "Je složitý polyhybrid s velkým počtem chromozomů",
+    "paragraphs": [
+      "Většina genů je u člověka v heterozygotních kombinacích."
+    ],
+    "memory": "Člověk je mnohonásobný hybrid."
+  },
+  {
+    "id": 538,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Dvojčata",
+    "bookRef": "Machová · Dvojčata · str. 169",
+    "sourcePages": "169",
+    "sourceItem": "str. 169",
+    "question": "Co svědčí pro dědičnou podmíněnost znaku při studiu dvojčat?",
+    "options": [
+      "Stejná shoda u obou typů",
+      "Shoda u jednovaječných a častější neshoda u dvouvaječných",
+      "Neshoda u jednovaječných",
+      "Shoda jen u dvouvaječných"
+    ],
+    "answer": 1,
+    "title": "Shoda u jednovaječných a častější neshoda u dvouvaječných",
+    "paragraphs": [
+      "Konkordance u jednovaječných a diskordance u dvouvaječných ukazuje na vliv genů."
+    ],
+    "memory": "Stejné geny, stejný znak."
+  },
+  {
+    "id": 539,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Typy dědičnosti",
+    "bookRef": "Machová · Typy dědičnosti · str. 170",
+    "sourcePages": "170",
+    "sourceItem": "str. 170",
+    "question": "Kolik dětí je postiženo při autozomálně dominantní dědičnosti v manželství Aa × aa?",
+    "options": [
+      "25 %",
+      "100 %",
+      "50 %",
+      "0 %"
+    ],
+    "answer": 2,
+    "title": "50 %",
+    "paragraphs": [
+      "Heterozygot předá dominantní alelu polovině dětí. Postižena jsou obě pohlaví."
+    ],
+    "memory": "Půl na půl."
+  },
+  {
+    "id": 540,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Typy dědičnosti",
+    "bookRef": "Machová · Typy dědičnosti · str. 170",
+    "sourcePages": "170",
+    "sourceItem": "str. 170",
+    "question": "Jak se v rodokmenu projevuje autozomálně dominantní choroba?",
+    "options": [
+      "Přeskakuje generace",
+      "Postihuje jen muže",
+      "Objeví se náhle u dítěte zdravých rodičů",
+      "Vyskytuje se v po sobě jdoucích generacích bez přerušení"
+    ],
+    "answer": 3,
+    "title": "Vyskytuje se v po sobě jdoucích generacích bez přerušení",
+    "paragraphs": [
+      "Zdraví členové rodiny mají jen zdravé děti, nemocní předávají chorobu dál."
+    ],
+    "memory": "Dominantní nevynechá."
+  },
+  {
+    "id": 541,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Typy dědičnosti",
+    "bookRef": "Machová · Typy dědičnosti · str. 170",
+    "sourcePages": "170",
+    "sourceItem": "str. 170",
+    "question": "Kdy se podle učebnice u vzácných autozomálně recesivních chorob často jedná o příbuzenský sňatek?",
+    "options": [
+      "U rodičů postiženého dítěte z izolovaných oblastí",
+      "Nikdy",
+      "Jen u dominantních chorob",
+      "Jen u chorob vázaných na Y"
+    ],
+    "answer": 0,
+    "title": "U rodičů postiženého dítěte z izolovaných oblastí",
+    "paragraphs": [
+      "Příbuzní mají častěji stejnou recesivní alelu, proto příbuzenské sňatky zvyšují riziko."
+    ],
+    "memory": "Příbuzní sdílejí alely."
+  },
+  {
+    "id": 542,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Typy dědičnosti",
+    "bookRef": "Machová · Typy dědičnosti · str. 171",
+    "sourcePages": "171",
+    "sourceItem": "str. 171",
+    "question": "Jak se nazývá jev, kdy stejný znak podmiňují různé geny, jako u některých forem hluchoty?",
+    "options": [
+      "Pleiotropie",
+      "Genokopie",
+      "Expresivita",
+      "Kodominance"
+    ],
+    "answer": 1,
+    "title": "Genokopie",
+    "paragraphs": [
+      "Dva neslyšící s různými recesivními alelami (ss a hh) mohou mít slyšící dítě sh."
+    ],
+    "memory": "Stejný znak, jiný gen."
+  },
+  {
+    "id": 543,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Typy dědičnosti",
+    "bookRef": "Machová · Typy dědičnosti · str. 171",
+    "sourcePages": "171",
+    "sourceItem": "str. 171",
+    "question": "Kdo se koncem 19. století zabýval dědičností hluchoty?",
+    "options": [
+      "J. G. Mendel",
+      "I. P. Pavlov",
+      "A. G. Bell, vynálezce telefonu",
+      "M. Sovák"
+    ],
+    "answer": 2,
+    "title": "A. G. Bell, vynálezce telefonu",
+    "paragraphs": [
+      "Bell sestavoval rodokmeny rodin s hluchotou a doporučoval vzdělávat neslyšící mezi slyšícími."
+    ],
+    "memory": "Bell a telefon."
+  },
+  {
+    "id": 544,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Typy dědičnosti",
+    "bookRef": "Machová · Typy dědičnosti · str. 171",
+    "sourcePages": "171",
+    "sourceItem": "str. 171",
+    "question": "Čím se vyznačuje Vrolíkova nemoc (osteogenesis imperfecta)?",
+    "options": [
+      "Chyběním pigmentu",
+      "Dlouhými prsty",
+      "Suchou šupinatou kůží",
+      "Značnou lomivostí kostí a modrou bělimou"
+    ],
+    "answer": 3,
+    "title": "Značnou lomivostí kostí a modrou bělimou",
+    "paragraphs": [
+      "Kosti se lámou i v děloze, postižení mají krátké deformované končetiny a modře zbarvenou bělimu."
+    ],
+    "memory": "Skleněné kosti."
+  },
+  {
+    "id": 545,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Typy dědičnosti",
+    "bookRef": "Machová · Typy dědičnosti · str. 171",
+    "sourcePages": "171",
+    "sourceItem": "str. 171",
+    "question": "Chybění kterého enzymu způsobuje generalizovaný albinismus?",
+    "options": [
+      "Tyrozinázy",
+      "Fenylalaninhydroxylázy",
+      "Laktázy",
+      "Amylázy"
+    ],
+    "answer": 0,
+    "title": "Tyrozinázy",
+    "paragraphs": [
+      "Tyrozináza mění tyrozin na melanin. Bez ní pigment chybí v kůži, duhovce i cévnatce."
+    ],
+    "memory": "Tyrozin na melanin."
+  },
+  {
+    "id": 546,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Pohlavně vázaná dědičnost",
+    "bookRef": "Machová · Pohlavně vázaná dědičnost · str. 172",
+    "sourcePages": "172",
+    "sourceItem": "str. 172",
+    "question": "Jak často se podle učebnice vyskytuje daltonismus u mužů a u žen?",
+    "options": [
+      "U 50 % mužů a 50 % žen",
+      "U 8 % mužů a 0,4 % žen",
+      "U 0,4 % mužů a 8 % žen",
+      "U 1 % mužů a 1 % žen"
+    ],
+    "answer": 1,
+    "title": "U 8 % mužů a 0,4 % žen",
+    "paragraphs": [
+      "Daltonismus je recesivní vázaný na X, proto se projeví u mužů mnohem častěji."
+    ],
+    "memory": "Muži osm, ženy necelé půl procenta."
+  },
+  {
+    "id": 547,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Pohlavně vázaná dědičnost",
+    "bookRef": "Machová · Pohlavně vázaná dědičnost · str. 172",
+    "sourcePages": "172",
+    "sourceItem": "str. 172",
+    "question": "Jakou dědičnost má Duchennova svalová dystrofie?",
+    "options": [
+      "Autozomálně dominantní",
+      "Autozomálně recesivní",
+      "Recesivní vázanou na chromozom X",
+      "Vázanou na chromozom Y"
+    ],
+    "answer": 2,
+    "title": "Recesivní vázanou na chromozom X",
+    "paragraphs": [
+      "Duchennovu dystrofii přenášejí matky na syny."
+    ],
+    "memory": "Matka přenašečka, syn nemocný."
+  },
+  {
+    "id": 548,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Pohlavně vázaná dědičnost",
+    "bookRef": "Machová · Pohlavně vázaná dědičnost · str. 172",
+    "sourcePages": "172",
+    "sourceItem": "str. 172",
+    "question": "Proč se Duchennova dystrofie nazývá pseudohypertrofická?",
+    "options": [
+      "Svaly opravdu rostou",
+      "Kosti se zvětšují",
+      "Dítě rychle roste",
+      "Svalovina se nahrazuje tukem a vazivem a lýtka se zdají zvětšená"
+    ],
+    "answer": 3,
+    "title": "Svalovina se nahrazuje tukem a vazivem a lýtka se zdají zvětšená",
+    "paragraphs": [
+      "Úbytek svalů provází zdánlivé zvětšení svalů, hlavně na bércích, protože sval nahrazuje tuk a vazivo."
+    ],
+    "memory": "Velká lýtka, slabé svaly."
+  },
+  {
+    "id": 549,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Pohlavně vázaná dědičnost",
+    "bookRef": "Machová · Pohlavně vázaná dědičnost · str. 172",
+    "sourcePages": "172",
+    "sourceItem": "str. 172",
+    "question": "Jak se dítě s Duchennovou dystrofií zvedá z dřepu?",
+    "options": [
+      "Šplhá rukama po bércích a stehnech",
+      "Vyskočí bez opory",
+      "Přetočí se na bok a vstane rovně",
+      "Vůbec nemůže dřepnout od narození"
+    ],
+    "answer": 0,
+    "title": "Šplhá rukama po bércích a stehnech",
+    "paragraphs": [
+      "Typické vstávání se šplháním po vlastních končetinách vychází ze slabosti svalů pánve a stehen."
+    ],
+    "memory": "Šplhá sám po sobě."
+  },
+  {
+    "id": 550,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Genetika populací",
+    "bookRef": "Machová · Genetika populací · str. 173",
+    "sourcePages": "173",
+    "sourceItem": "str. 173",
+    "question": "Jak se nazývá souhrn genetických informací populace?",
+    "options": [
+      "Genotyp",
+      "Genofond",
+      "Fenotyp",
+      "Karyotyp"
+    ],
+    "answer": 1,
+    "title": "Genofond",
+    "paragraphs": [
+      "Genofond je soubor všech alel populace."
+    ],
+    "memory": "Fond genů."
+  }
+]

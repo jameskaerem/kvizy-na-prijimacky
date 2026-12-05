@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 901,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Definice zdraví",
+    "bookRef": "Machová · Definice zdraví · str. 242",
+    "sourcePages": "242",
+    "sourceItem": "str. 242",
+    "question": "Jak definovala zdraví Světová zdravotnická organizace v roce 1948?",
+    "options": [
+      "Stav úplné tělesné, duševní a sociální pohody, nikoli pouze nepřítomnost nemoci nebo vady",
+      "Nepřítomnost nemoci",
+      "Schopnost pracovat",
+      "Dlouhý život bez úrazu"
+    ],
+    "answer": 0,
+    "title": "Stav úplné tělesné, duševní a sociální pohody, nikoli pouze nepřítomnost nemoci nebo vady",
+    "paragraphs": [
+      "Zdraví má tak tři dimenze, které spolu těsně souvisejí."
+    ],
+    "memory": "Tělo, duše, společnost."
+  },
+  {
+    "id": 902,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Definice zdraví",
+    "bookRef": "Machová · Definice zdraví · str. 242",
+    "sourcePages": "242",
+    "sourceItem": "str. 242",
+    "question": "Proč se 7. duben připomíná jako Světový den zdraví?",
+    "options": [
+      "Narodil se Hippokrates",
+      "V ten den roku 1948 byla založena Světová zdravotnická organizace",
+      "Byla objevena penicilin",
+      "Skončila epidemie"
+    ],
+    "answer": 1,
+    "title": "V ten den roku 1948 byla založena Světová zdravotnická organizace",
+    "paragraphs": [
+      "SZO má sídlo v Ženevě a patří do soustavy OSN."
+    ],
+    "memory": "Sedmý duben = WHO."
+  },
+  {
+    "id": 903,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Determinanty zdraví",
+    "bookRef": "Machová · Determinanty zdraví · str. 242",
+    "sourcePages": "242",
+    "sourceItem": "str. 242",
+    "question": "Na které tři skupiny se dělí zevní determinanty zdraví?",
+    "options": [
+      "Geny, věk, pohlaví",
+      "Výživa, spánek, sport",
+      "Životní styl, kvalita životního a pracovního prostředí, úroveň zdravotní péče",
+      "Rodina, škola, práce"
+    ],
+    "answer": 2,
+    "title": "Životní styl, kvalita životního a pracovního prostředí, úroveň zdravotní péče",
+    "paragraphs": [
+      "Vnitřní determinanty jsou genetické."
+    ],
+    "memory": "Styl, prostředí, péče."
+  },
+  {
+    "id": 904,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Determinanty zdraví",
+    "bookRef": "Machová · Determinanty zdraví · str. 242",
+    "sourcePages": "242",
+    "sourceItem": "str. 242",
+    "question": "Který zevní faktor má podle učebnice na zdraví největší vliv?",
+    "options": [
+      "Zdravotnictví",
+      "Pracovní prostředí",
+      "Podnebí",
+      "Životní styl"
+    ],
+    "answer": 3,
+    "title": "Životní styl",
+    "paragraphs": [
+      "Proto má být výchova ke zdravému životnímu stylu součástí výchovy od útlého věku."
+    ],
+    "memory": "Styl vede."
+  },
+  {
+    "id": 905,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Determinanty zdraví",
+    "bookRef": "Machová · Determinanty zdraví · str. 243",
+    "sourcePages": "243",
+    "sourceItem": "str. 243",
+    "question": "Které rizikové faktory jsou typické pro vznik ischemické choroby srdce?",
+    "options": [
+      "Kouření, nesprávná výživa, nízká pohybová aktivita a nadměrná psychická zátěž",
+      "Nedostatek spánku a jódu",
+      "Infekce a alergie",
+      "Krátkozrakost a vada sluchu"
+    ],
+    "answer": 0,
+    "title": "Kouření, nesprávná výživa, nízká pohybová aktivita a nadměrná psychická zátěž",
+    "paragraphs": [
+      "Ischemická choroba srdce patří mezi civilizační choroby."
+    ],
+    "memory": "Kouř, jídlo, gauč, stres."
+  },
+  {
+    "id": 906,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Determinanty zdraví",
+    "bookRef": "Machová · Determinanty zdraví · str. 243",
+    "sourcePages": "243",
+    "sourceItem": "str. 243",
+    "question": "S čím souvisí nárůst civilizačních chorob podle učebnice?",
+    "options": [
+      "S nedostatkem potravy",
+      "S konzumním životním stylem a technickým pokrokem, který člověka zbavil pohybu",
+      "S infekcemi",
+      "S nízkou průměrnou délkou života"
+    ],
+    "answer": 1,
+    "title": "S konzumním životním stylem a technickým pokrokem, který člověka zbavil pohybu",
+    "paragraphs": [
+      "Změna životního stylu snižuje incidenci těchto chorob."
+    ],
+    "memory": "Blahobyt bez pohybu."
+  },
+  {
+    "id": 907,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Kouření",
+    "bookRef": "Machová · Kouření · str. 243",
+    "sourcePages": "243",
+    "sourceItem": "str. 243",
+    "question": "Za jak dlouho po vdechnutí se nikotin dostane do mozku?",
+    "options": [
+      "Asi za 7 minut",
+      "Asi za hodinu",
+      "Asi za 7 vteřin",
+      "Asi za 7 hodin"
+    ],
+    "answer": 2,
+    "title": "Asi za 7 vteřin",
+    "paragraphs": [
+      "Nikotin je návyková látka, při poklesu jeho hladiny se objevují abstinenční příznaky."
+    ],
+    "memory": "Sedm vteřin."
+  },
+  {
+    "id": 908,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Kouření",
+    "bookRef": "Machová · Kouření · str. 243",
+    "sourcePages": "243",
+    "sourceItem": "str. 243",
+    "question": "Která součást tabákového kouře se usazuje v plicích a způsobuje rakovinu plic?",
+    "options": [
+      "Nikotin",
+      "Oxid uhličitý",
+      "Amoniak",
+      "Dehty"
+    ],
+    "answer": 3,
+    "title": "Dehty",
+    "paragraphs": [
+      "Dehty způsobují i chronický zánět průdušek."
+    ],
+    "memory": "Dehet v plicích."
+  },
+  {
+    "id": 909,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Kouření",
+    "bookRef": "Machová · Kouření · str. 243",
+    "sourcePages": "243",
+    "sourceItem": "str. 243",
+    "question": "Který věk je podle učebnice nejkritičtější pro vznik návyku kouření?",
+    "options": [
+      "Mezi 11. a 15. rokem",
+      "Mezi 5. a 8. rokem",
+      "Mezi 20. a 25. rokem",
+      "Po 30. roce"
+    ],
+    "answer": 0,
+    "title": "Mezi 11. a 15. rokem",
+    "paragraphs": [
+      "Hlavním motivem bývá snaha vypadat dospěleji a získat postavení mezi vrstevníky."
+    ],
+    "memory": "Jedenáct až patnáct."
+  },
+  {
+    "id": 910,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Kouření",
+    "bookRef": "Machová · Kouření · str. 243",
+    "sourcePages": "243",
+    "sourceItem": "str. 243",
+    "question": "Jaká jsou stadia vzniku mladistvého kuřáka?",
+    "options": [
+      "Stadium vzdoru, plnosti a vytáhlosti",
+      "Stadium pokusů, stadium návyku, stadium závislosti",
+      "Prepuberta, puberta, postpuberta",
+      "Stadium odmítání, smlouvání a přijetí"
+    ],
+    "answer": 1,
+    "title": "Stadium pokusů, stadium návyku, stadium závislosti",
+    "paragraphs": [
+      "Na počátku kouří skupina dětí, k závislosti se dostanou jednotlivci."
+    ],
+    "memory": "Zkouší, zvyká, závisí."
+  },
+  {
+    "id": 911,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Kouření",
+    "bookRef": "Machová · Kouření · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Které děti jsou pasivním kouřením ohroženy nejvíce?",
+    "options": [
+      "Nejstarší děti",
+      "Jen děti s astmatem",
+      "Čím mladší dítě, tím je citlivější",
+      "Pasivní kouření děti neohrožuje"
+    ],
+    "answer": 2,
+    "title": "Čím mladší dítě, tím je citlivější",
+    "paragraphs": [
+      "Expozice kouři může přispět k syndromu náhlého úmrtí kojence, zánětu středního ucha a astmatu."
+    ],
+    "memory": "Čím menší, tím víc trpí."
+  },
+  {
+    "id": 912,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Kouření",
+    "bookRef": "Machová · Kouření · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Jak se nazývá postoj, kdy člověk ví o riziku, ale popírá, že by se mohlo týkat právě jeho?",
+    "options": [
+      "Realistický pesimismus",
+      "Abstinence",
+      "Tolerance",
+      "Nereálný optimismus"
+    ],
+    "answer": 3,
+    "title": "Nereálný optimismus",
+    "paragraphs": [
+      "Proto lidé nevzdávají rizikové chování, i když o škodlivosti vědí."
+    ],
+    "memory": "„Mně se to nestane.“"
+  },
+  {
+    "id": 913,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Jak vzniká alkohol (etanol)?",
+    "options": [
+      "Kvašením sacharidů",
+      "Oxidací bílkovin",
+      "Hydrolýzou tuků",
+      "Fotosyntézou"
+    ],
+    "answer": 0,
+    "title": "Kvašením sacharidů",
+    "paragraphs": [
+      "Používá se i v lékařství jako rozpouštědlo a antiseptikum."
+    ],
+    "memory": "Cukr kvasí na líh."
+  },
+  {
+    "id": 914,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Kolik objemových procent alkoholu obsahují podle učebnice destiláty?",
+    "options": [
+      "3 až 8 %",
+      "40 až 60 %",
+      "8 až 14 %",
+      "20 až 30 %"
+    ],
+    "answer": 1,
+    "title": "40 až 60 %",
+    "paragraphs": [
+      "Piva mají 3 až 8 %, stolní vína 8 až 14 %, likéry 20 až 50 %."
+    ],
+    "memory": "Destilát čtyřicet a víc."
+  },
+  {
+    "id": 915,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Čemu přibližně odpovídá 1 promile alkoholu v krvi?",
+    "options": [
+      "1 ml alkoholu na kilogram",
+      "1 g alkoholu na 100 ml",
+      "Asi 1 g alkoholu v 1 litru tekutiny",
+      "10 g alkoholu v litru"
+    ],
+    "answer": 2,
+    "title": "Asi 1 g alkoholu v 1 litru tekutiny",
+    "paragraphs": [
+      "Promile = tisícina."
+    ],
+    "memory": "Gram na litr."
+  },
+  {
+    "id": 916,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Který jaterní enzym zahajuje odbourávání alkoholu?",
+    "options": [
+      "Amyláza",
+      "Pepsin",
+      "Lipáza",
+      "Alkoholdehydrogenáza"
+    ],
+    "answer": 3,
+    "title": "Alkoholdehydrogenáza",
+    "paragraphs": [
+      "Navazuje aldehyddehydrogenáza, většina alkoholu se přemění na vodu a oxid uhličitý."
+    ],
+    "memory": "ADH štěpí alkohol."
+  },
+  {
+    "id": 917,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Který meziprodukt štěpení alkoholu je toxický pro nervovou soustavu?",
+    "options": [
+      "Acetaldehyd",
+      "Glukóza",
+      "Močovina",
+      "Kyselina mléčná"
+    ],
+    "answer": 0,
+    "title": "Acetaldehyd",
+    "paragraphs": [
+      "Acetaldehyd vzniká působením alkoholdehydrogenázy."
+    ],
+    "memory": "Acetaldehyd = kocovina."
+  },
+  {
+    "id": 918,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Proč může alkohol vyvolat hypoglykémii?",
+    "options": [
+      "Zvyšuje tvorbu inzulinu v kůži",
+      "Tlumí tvorbu glukózy v játrech a vyčerpá zásoby glykogenu",
+      "Obsahuje mnoho cukru",
+      "Ničí červené krvinky"
+    ],
+    "answer": 1,
+    "title": "Tlumí tvorbu glukózy v játrech a vyčerpá zásoby glykogenu",
+    "paragraphs": [
+      "Katecholaminy z poplachové reakce vyčerpají jaterní glykogen."
+    ],
+    "memory": "Játra zaneprázdněná alkoholem nedělají cukr."
+  },
+  {
+    "id": 919,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Proč alkohol vede ke ztučnění jater?",
+    "options": [
+      "Alkohol obsahuje tuk",
+      "Játra přestanou tvořit žluč",
+      "V játrech se hromadí triglyceridy z nadbytku glycerolu a uvolněných mastných kyselin",
+      "Zvyšuje se tvorba bílkovin"
+    ],
+    "answer": 2,
+    "title": "V játrech se hromadí triglyceridy z nadbytku glycerolu a uvolněných mastných kyselin",
+    "paragraphs": [
+      "Vysoká hladina katecholaminů uvolňuje mastné kyseliny z tukových zásob."
+    ],
+    "memory": "Alkohol plní játra tukem."
+  },
+  {
+    "id": 920,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Které látky se svým účinkem nejvíce blíží alkoholu?",
+    "options": [
+      "Psychostimulancia",
+      "Halucinogeny",
+      "Antibiotika",
+      "Hypnotika navozující zklidnění a spánek"
+    ],
+    "answer": 3,
+    "title": "Hypnotika navozující zklidnění a spánek",
+    "paragraphs": [
+      "Účinek závisí na množství, stavu konzumenta i jeho náladě."
+    ],
+    "memory": "Alkohol tlumí."
+  },
+  {
+    "id": 921,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Při jaké koncentraci alkoholu v krvi obvykle nastává bezvědomí?",
+    "options": [
+      "Mezi 3 a 4 promile",
+      "Kolem 0,5 promile",
+      "Kolem 1 promile",
+      "Nad 10 promile"
+    ],
+    "answer": 0,
+    "title": "Mezi 3 a 4 promile",
+    "paragraphs": [
+      "Smrt nastává kolem 4 až 5 promile útlumem prodloužené míchy."
+    ],
+    "memory": "Tři až čtyři, bezvědomí."
+  },
+  {
+    "id": 922,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Jsou pocity zvýšené výkonnosti po malé dávce alkoholu skutečné?",
+    "options": [
+      "Ano, výkonnost stoupá",
+      "Ne, jsou subjektivní, už malá koncentrace zpomaluje reflexy a pozornost",
+      "Ano, ale jen u mladých",
+      "Ano, zlepšuje se koordinace"
+    ],
+    "answer": 1,
+    "title": "Ne, jsou subjektivní, už malá koncentrace zpomaluje reflexy a pozornost",
+    "paragraphs": [
+      "Při 1,5 promile se navíc narušuje svalová koordinace."
+    ],
+    "memory": "Cítím se lépe, reaguji hůř."
+  },
+  {
+    "id": 923,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 245",
+    "sourcePages": "245",
+    "sourceItem": "str. 245",
+    "question": "Proč se po alkoholu člověk ve skutečnosti ochlazuje, i když pociťuje horko?",
+    "options": [
+      "Zvyšuje se tvorba tepla",
+      "Zastaví se pocení",
+      "Rozšířenými kožními cévami se ztrácí teplo",
+      "Zužují se kožní cévy"
+    ],
+    "answer": 2,
+    "title": "Rozšířenými kožními cévami se ztrácí teplo",
+    "paragraphs": [
+      "Hlubší cévy se naopak zužují."
+    ],
+    "memory": "Rudý obličej, ztráta tepla."
+  },
+  {
+    "id": 924,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 245",
+    "sourcePages": "245",
+    "sourceItem": "str. 245",
+    "question": "Proč alkohol vyvolává žízeň?",
+    "options": [
+      "Obsahuje sůl",
+      "Zpomaluje činnost ledvin",
+      "Snižuje tvorbu slin vždy",
+      "Zvyšuje tvorbu a vylučování moči a organismus dehydratuje"
+    ],
+    "answer": 3,
+    "title": "Zvyšuje tvorbu a vylučování moči a organismus dehydratuje",
+    "paragraphs": [
+      "Vylučování moči stoupá s narůstající hladinou alkoholu v krvi."
+    ],
+    "memory": "Alkohol žene na záchod."
+  },
+  {
+    "id": 925,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 245",
+    "sourcePages": "245",
+    "sourceItem": "str. 245",
+    "question": "Kolik energie poskytuje podle učebnice 100 g čistého alkoholu?",
+    "options": [
+      "Asi 2930 kJ",
+      "Asi 290 kJ",
+      "Asi 29 000 kJ",
+      "Žádnou"
+    ],
+    "answer": 0,
+    "title": "Asi 2930 kJ",
+    "paragraphs": [
+      "Mnoho alkoholiků proto zanedbává jídlo a jejich strava se stává nevyváženou."
+    ],
+    "memory": "Alkohol je kalorická bomba."
+  },
+  {
+    "id": 926,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Alkohol",
+    "bookRef": "Machová · Alkohol · str. 245",
+    "sourcePages": "245",
+    "sourceItem": "str. 245",
+    "question": "Proč je alkoholismus mladistvých zvlášť nebezpečný?",
+    "options": [
+      "Mladí alkohol nevstřebávají",
+      "Nezralý organismus je citlivější a závislost se rozvíjí rychleji",
+      "Mladí mají větší játra",
+      "Alkohol u nich nepůsobí"
+    ],
+    "answer": 1,
+    "title": "Nezralý organismus je citlivější a závislost se rozvíjí rychleji",
+    "paragraphs": [
+      "Závislost na alkoholu je chronická progresivní nemoc."
+    ],
+    "memory": "Mladý mozek, rychlá závislost."
+  },
+  {
+    "id": 927,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Drogy",
+    "bookRef": "Machová · Drogy · str. 246",
+    "sourcePages": "246",
+    "sourceItem": "str. 246",
+    "question": "Co je drogou podle učebnice?",
+    "options": [
+      "Jakýkoli lék",
+      "Jen nelegální rostlina",
+      "Přírodní nebo syntetická látka ovlivňující chemické procesy v mozku s emočními, psychickými a somatickými účinky",
+      "Jen alkohol"
+    ],
+    "answer": 2,
+    "title": "Přírodní nebo syntetická látka ovlivňující chemické procesy v mozku s emočními, psychickými a somatickými účinky",
+    "paragraphs": [
+      "Zneužívané látky se dělí na tlumivé a povzbudivé."
+    ],
+    "memory": "Droga mění chemii mozku."
+  },
+  {
+    "id": 928,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Drogy",
+    "bookRef": "Machová · Drogy · str. 246",
+    "sourcePages": "246",
+    "sourceItem": "str. 246",
+    "question": "Do které skupiny zneužívaných látek patří morfin a opiáty?",
+    "options": [
+      "Látky s povzbudivým účinkem",
+      "Halucinogeny",
+      "Psychostimulancia",
+      "Látky s tlumivým účinkem"
+    ],
+    "answer": 3,
+    "title": "Látky s tlumivým účinkem",
+    "paragraphs": [
+      "Mezi tlumivé látky patří i sedativa a hypnotika."
+    ],
+    "memory": "Opium tlumí."
+  },
+  {
+    "id": 929,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Drogy",
+    "bookRef": "Machová · Drogy · str. 246",
+    "sourcePages": "246",
+    "sourceItem": "str. 246",
+    "question": "Která psychostimulancia jsou podle učebnice u nás nejznámější?",
+    "options": [
+      "Pervitin",
+      "Morfin",
+      "Heroin",
+      "Diazepam"
+    ],
+    "answer": 0,
+    "title": "Pervitin",
+    "paragraphs": [
+      "Patří mezi látky s povzbudivým účinkem spolu s kokainem."
+    ],
+    "memory": "Pervitin povzbuzuje."
+  },
+  {
+    "id": 930,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Drogy",
+    "bookRef": "Machová · Drogy · str. 246",
+    "sourcePages": "246",
+    "sourceItem": "str. 246",
+    "question": "Které virové infekce se přenášejí společným používáním injekční jehly?",
+    "options": [
+      "Chřipka a spalničky",
+      "HIV a hepatitida B (i C)",
+      "Zarděnky a příušnice",
+      "Tuberkulóza a tetanus"
+    ],
+    "answer": 1,
+    "title": "HIV a hepatitida B (i C)",
+    "paragraphs": [
+      "Největší ohrožení hrozí při intravenózní aplikaci drogy."
+    ],
+    "memory": "Sdílená jehla = HIV a žloutenka."
+  },
+  {
+    "id": 931,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Drogy",
+    "bookRef": "Machová · Drogy · str. 246",
+    "sourcePages": "246",
+    "sourceItem": "str. 246",
+    "question": "O co ve skutečnosti jde patologickému hráči (gamblerovi)?",
+    "options": [
+      "Jen o výhru peněz",
+      "O společnost",
+      "O hru samotnou, ne o peníze",
+      "O odpočinek"
+    ],
+    "answer": 2,
+    "title": "O hru samotnou, ne o peníze",
+    "paragraphs": [
+      "Puzení ke hře postupně převládne nad vůlí i nad rodinnými a pracovními povinnostmi."
+    ],
+    "memory": "Gambler chce hrát."
+  },
+  {
+    "id": 932,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Výživa",
+    "bookRef": "Machová · Výživa · str. 247",
+    "sourcePages": "247",
+    "sourceItem": "str. 247",
+    "question": "Které chyby ve výživě mají vztah k civilizačním chorobám?",
+    "options": [
+      "Nedostatek tuků",
+      "Příliš mnoho zeleniny",
+      "Pití vody",
+      "Nadměrný energetický příjem, živočišné tuky, cholesterol, cukry, sůl a nedostatek vlákniny"
+    ],
+    "answer": 3,
+    "title": "Nadměrný energetický příjem, živočišné tuky, cholesterol, cukry, sůl a nedostatek vlákniny",
+    "paragraphs": [
+      "Nevhodná výživa zvyšuje riziko chorob srdce a cév, nádorů, obezity a cukrovky."
+    ],
+    "memory": "Moc energie, málo vlákniny."
+  },
+  {
+    "id": 933,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Výživa",
+    "bookRef": "Machová · Výživa · str. 247",
+    "sourcePages": "247",
+    "sourceItem": "str. 247",
+    "question": "Kdy podle učebnice začíná ateroskleróza?",
+    "options": [
+      "Již v prvním desetiletí života",
+      "Až po šedesátce",
+      "Až v pubertě",
+      "Jen u kuřáků po 40 letech"
+    ],
+    "answer": 0,
+    "title": "Již v prvním desetiletí života",
+    "paragraphs": [
+      "Živočišné tuky a cholesterol v potravě zvyšují hladinu cholesterolu v krvi."
+    ],
+    "memory": "Ateroskleróza od dětství."
+  },
+  {
+    "id": 934,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Výživa",
+    "bookRef": "Machová · Výživa · str. 247",
+    "sourcePages": "247",
+    "sourceItem": "str. 247",
+    "question": "S čím je spojován vysoký příjem soli?",
+    "options": [
+      "S nízkým krevním tlakem",
+      "S vysokým krevním tlakem a rakovinou žaludku",
+      "S osteoporózou vždy",
+      "S anémií"
+    ],
+    "answer": 1,
+    "title": "S vysokým krevním tlakem a rakovinou žaludku",
+    "paragraphs": [
+      "Vysoký energetický příjem a málo vlákniny se spojují s rakovinou tlustého střeva."
+    ],
+    "memory": "Sůl = tlak."
+  },
+  {
+    "id": 935,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Výživa",
+    "bookRef": "Machová · Výživa · str. 247",
+    "sourcePages": "247",
+    "sourceItem": "str. 247",
+    "question": "Jaký podíl celkového energetického příjmu mají podle učebnice tvořit tuky?",
+    "options": [
+      "Více než 50 %",
+      "Přesně 50 %",
+      "Méně než 30 %",
+      "Méně než 5 %"
+    ],
+    "answer": 2,
+    "title": "Méně než 30 %",
+    "paragraphs": [
+      "Doporučuje se nahrazovat vepřové a tučné výrobky drůbeží a rybami."
+    ],
+    "memory": "Tuky pod třicet procent."
+  },
+  {
+    "id": 936,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Výživa",
+    "bookRef": "Machová · Výživa · str. 247",
+    "sourcePages": "247",
+    "sourceItem": "str. 247",
+    "question": "Kolik čerstvého syrového ovoce a zeleniny se doporučuje denně?",
+    "options": [
+      "Nejméně 50 g",
+      "Nejvýše 100 g",
+      "Nejméně 2 kg",
+      "Nejméně 400 g"
+    ],
+    "answer": 3,
+    "title": "Nejméně 400 g",
+    "paragraphs": [
+      "Zvlášť důležitá je listová zelenina."
+    ],
+    "memory": "Čtyři sta gramů."
+  },
+  {
+    "id": 937,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Výživa",
+    "bookRef": "Machová · Výživa · str. 247",
+    "sourcePages": "247",
+    "sourceItem": "str. 247",
+    "question": "Jaký nežádoucí důsledek má podle učebnice snížená spotřeba mléka a mléčných výrobků?",
+    "options": [
+      "Nedostatečný přívod vápníku",
+      "Nedostatek vitaminu C",
+      "Nadbytek železa",
+      "Nedostatek jódu"
+    ],
+    "answer": 0,
+    "title": "Nedostatečný přívod vápníku",
+    "paragraphs": [
+      "Snížila se naopak příznivě spotřeba živočišných tuků a vajec."
+    ],
+    "memory": "Málo mléka, málo vápníku."
+  },
+  {
+    "id": 938,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Pohyb",
+    "bookRef": "Machová · Pohyb · str. 247",
+    "sourcePages": "247",
+    "sourceItem": "str. 247",
+    "question": "K čemu vede přiměřený pohyb v kostře?",
+    "options": [
+      "K řídnutí kostí",
+      "K robustnosti kostí, zvýraznění úponů a zpevnění kloubních vazů",
+      "K zastavení růstu",
+      "K zkrácení svalů"
+    ],
+    "answer": 1,
+    "title": "K robustnosti kostí, zvýraznění úponů a zpevnění kloubních vazů",
+    "paragraphs": [
+      "Svaly se funkčně zvětšují a mají bohatší cévní zásobení a více glykogenu."
+    ],
+    "memory": "Pohyb posiluje kosti."
+  },
+  {
+    "id": 939,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Pohyb",
+    "bookRef": "Machová · Pohyb · str. 248",
+    "sourcePages": "248",
+    "sourceItem": "str. 248",
+    "question": "Kolik energie má podle učebnice vyžadovat minimální denní pohybová činnost se zdravotním přínosem?",
+    "options": [
+      "Asi 84 kJ",
+      "Asi 8400 kJ",
+      "Asi 840 kJ",
+      "Asi 84 000 kJ"
+    ],
+    "answer": 2,
+    "title": "Asi 840 kJ",
+    "paragraphs": [
+      "Dospělý ji nejjednodušeji splní chůzí po rovině rychlostí asi 5,5 km/h."
+    ],
+    "memory": "Osm set čtyřicet kilojoulů."
+  },
+  {
+    "id": 940,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Pohyb",
+    "bookRef": "Machová · Pohyb · str. 248",
+    "sourcePages": "248",
+    "sourceItem": "str. 248",
+    "question": "Jaké pohybové aktivity jsou nejvhodnější pro děti?",
+    "options": [
+      "Řízený závodní trénink",
+      "Jen chůze",
+      "Žádné",
+      "Spontánní, jejichž trvání a intenzitu si dítě řídí samo"
+    ],
+    "answer": 3,
+    "title": "Spontánní, jejichž trvání a intenzitu si dítě řídí samo",
+    "paragraphs": [
+      "Potřeba pohybu vypěstovaná v dětství je základem pohybu v dospělosti."
+    ],
+    "memory": "Děti ať si běhají samy."
+  },
+  {
+    "id": 941,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Stres",
+    "bookRef": "Machová · Stres · str. 248",
+    "sourcePages": "248",
+    "sourceItem": "str. 248",
+    "question": "Jak se nazývá příčina, která vyvolala stres?",
+    "options": [
+      "Stresor",
+      "Adaptace",
+      "Homeostáza",
+      "Abstinence"
+    ],
+    "answer": 0,
+    "title": "Stresor",
+    "paragraphs": [
+      "Stresory mohou být fyzikální, psychické, traumatické a sociální."
+    ],
+    "memory": "Stresor spouští stres."
+  },
+  {
+    "id": 942,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Stres",
+    "bookRef": "Machová · Stres · str. 248",
+    "sourcePages": "248",
+    "sourceItem": "str. 248",
+    "question": "Které orgány se účastní stresové reakce?",
+    "options": [
+      "Slinivka a žlučník",
+      "Sympatikus, hypotalamus, hypofýza a nadledviny",
+      "Štítná žláza a příštítná tělíska výhradně",
+      "Ledviny a močový měchýř"
+    ],
+    "answer": 1,
+    "title": "Sympatikus, hypotalamus, hypofýza a nadledviny",
+    "paragraphs": [
+      "Stresová reakce je fylogeneticky stará příprava na boj nebo útěk."
+    ],
+    "memory": "Bojuj nebo uteč."
+  },
+  {
+    "id": 943,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Stres",
+    "bookRef": "Machová · Stres · str. 249",
+    "sourcePages": "249",
+    "sourceItem": "str. 249",
+    "question": "Které hormony se uvolňují ve fázi poplachové reakce?",
+    "options": [
+      "Inzulin a glukagon",
+      "Tyroxin a kalcitonin",
+      "Katecholaminy adrenalin a noradrenalin",
+      "Estrogeny"
+    ],
+    "answer": 2,
+    "title": "Katecholaminy adrenalin a noradrenalin",
+    "paragraphs": [
+      "Stoupá krevní tlak, zrychluje se srdce a uvolňuje se glukóza a mastné kyseliny."
+    ],
+    "memory": "Poplach = adrenalin."
+  },
+  {
+    "id": 944,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Stres",
+    "bookRef": "Machová · Stres · str. 249",
+    "sourcePages": "249",
+    "sourceItem": "str. 249",
+    "question": "Jaké jsou tři fáze stresové reakce?",
+    "options": [
+      "Pokus, návyk, závislost",
+      "Prepuberta, puberta, postpuberta",
+      "Akutní, chronická, latentní",
+      "Poplachová, adaptační, fáze vyčerpání"
+    ],
+    "answer": 3,
+    "title": "Poplachová, adaptační, fáze vyčerpání",
+    "paragraphs": [
+      "Fáze vyčerpání nastává při dlouhodobém nebo příliš intenzivním stresoru."
+    ],
+    "memory": "Poplach, odpor, vyčerpání."
+  },
+  {
+    "id": 945,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Stres",
+    "bookRef": "Machová · Stres · str. 249",
+    "sourcePages": "249",
+    "sourceItem": "str. 249",
+    "question": "Proč může být stresová reakce u dnešního člověka škodlivá?",
+    "options": [
+      "Mobilizuje energii pro svalovou práci, která při psychické zátěži nenásleduje",
+      "Netvoří se adrenalin",
+      "Člověk nemá nadledviny",
+      "Stres je vždy zdravý"
+    ],
+    "answer": 0,
+    "title": "Mobilizuje energii pro svalovou práci, která při psychické zátěži nenásleduje",
+    "paragraphs": [
+      "Při častém opakování přispívá k vysokému tlaku, chorobám srdce a vředové chorobě."
+    ],
+    "memory": "Energie připravená, ale nevyužitá."
+  },
+  {
+    "id": 946,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Stres",
+    "bookRef": "Machová · Stres · str. 249",
+    "sourcePages": "249",
+    "sourceItem": "str. 249",
+    "question": "Co je podstatou tréninku z pohledu stresu?",
+    "options": [
+      "Úplné vyhýbání se zátěži",
+      "Opakované zvládnutelné zatížení vede k adaptaci",
+      "Fáze vyčerpání",
+      "Užívání léků"
+    ],
+    "answer": 1,
+    "title": "Opakované zvládnutelné zatížení vede k adaptaci",
+    "paragraphs": [
+      "Není-li stres příliš intenzivní, má pozitivní hodnotu."
+    ],
+    "memory": "Co tě nezničí, to tě posílí."
+  },
+  {
+    "id": 947,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Sexuální chování",
+    "bookRef": "Machová · Sexuální chování · str. 249",
+    "sourcePages": "249",
+    "sourceItem": "str. 249",
+    "question": "Které období je nejvýznamnější pro osvojování mužské a ženské role?",
+    "options": [
+      "Kojenecký věk",
+      "Adolescence",
+      "Předškolní věk",
+      "Dospělost"
+    ],
+    "answer": 2,
+    "title": "Předškolní věk",
+    "paragraphs": [
+      "Dítě dává přednost mužskému nebo ženskému chování ve volbě hraček a her."
+    ],
+    "memory": "Předškolák si vybírá roli."
+  },
+  {
+    "id": 948,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Sexuální chování",
+    "bookRef": "Machová · Sexuální chování · str. 249",
+    "sourcePages": "249",
+    "sourceItem": "str. 249",
+    "question": "Jak se podle učebnice označuje období od mladšího školního věku do puberty z hlediska sexuality?",
+    "options": [
+      "Erotické",
+      "Párové",
+      "Koitální",
+      "Asexuální, sexuální prvky ještě nemají erotický charakter"
+    ],
+    "answer": 3,
+    "title": "Asexuální, sexuální prvky ještě nemají erotický charakter",
+    "paragraphs": [
+      "Objevují se sexuální hry a nápodoba chování dospělých."
+    ],
+    "memory": "Školák je „asexuální“."
+  },
+  {
+    "id": 949,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Sexuální chování",
+    "bookRef": "Machová · Sexuální chování · str. 250",
+    "sourcePages": "250",
+    "sourceItem": "str. 250",
+    "question": "Proč je děložní čípek dospívajících dívek méně odolný proti infekcím?",
+    "options": [
+      "Je pokryt cylindrickým epitelem, který chrání méně než dlaždicový epitel dospělé ženy",
+      "Je pokryt rohovějící kůží",
+      "Nemá žádný epitel",
+      "Je trvale uzavřen"
+    ],
+    "answer": 0,
+    "title": "Je pokryt cylindrickým epitelem, který chrání méně než dlaždicový epitel dospělé ženy",
+    "paragraphs": [
+      "Cylindrický epitel také snadněji podléhá patologickým změnám, které mohou přejít až v karcinom."
+    ],
+    "memory": "Mladý čípek = tenká ochrana."
+  },
+  {
+    "id": 950,
+    "section": "zdravi",
+    "subject": "Člověk a zdraví",
+    "category": "Člověk a zdraví · Sexuální chování",
+    "bookRef": "Machová · Sexuální chování · str. 250",
+    "sourcePages": "250",
+    "sourceItem": "str. 250",
+    "question": "Ve které věkové skupině je výskyt pohlavně přenosných chorob na celém světě nejvyšší?",
+    "options": [
+      "5 až 14 let",
+      "15 až 24 let",
+      "35 až 44 let",
+      "Nad 60 let"
+    ],
+    "answer": 1,
+    "title": "15 až 24 let",
+    "paragraphs": [
+      "Velmi časné zahájení pohlavního života bývá spojeno s promiskuitou a bez antikoncepce."
+    ],
+    "memory": "Mládí = nejvíc pohlavních nemocí."
+  }
+]

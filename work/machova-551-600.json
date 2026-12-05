@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 551,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Genetika populací",
+    "bookRef": "Machová · Genetika populací · str. 173",
+    "sourcePages": "173",
+    "sourceItem": "str. 173",
+    "question": "Proč se v izolátech vyskytují recesivní choroby častěji?",
+    "options": [
+      "Je v nich více mutagenů",
+      "Lidé tam žijí déle",
+      "Častá příbuzenská křížení zvyšují podíl homozygotů",
+      "Dominantní alely tam chybí"
+    ],
+    "answer": 2,
+    "title": "Častá příbuzenská křížení zvyšují podíl homozygotů",
+    "paragraphs": [
+      "V izolované populaci ubývá heterozygotů a přibývá homozygotů, recesivní alely se proto častěji projeví."
+    ],
+    "memory": "Izolát = víc homozygotů."
+  },
+  {
+    "id": 552,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Prevence",
+    "bookRef": "Machová · Prevence · str. 173",
+    "sourcePages": "173",
+    "sourceItem": "str. 173",
+    "question": "Kdy se podle učebnice nejčastěji doporučuje návštěva genetické poradny?",
+    "options": [
+      "Před každým očkováním",
+      "Po dovršení 18 let",
+      "Jen při neplodnosti",
+      "Po narození dítěte s vrozenou vadou, jako prevence v dalším těhotenství"
+    ],
+    "answer": 3,
+    "title": "Po narození dítěte s vrozenou vadou, jako prevence v dalším těhotenství",
+    "paragraphs": [
+      "Poradna objasní, zda vada vznikla vlivem prostředí, nebo dědičně, a odhadne riziko pro další děti."
+    ],
+    "memory": "Po prvním postiženém dítěti."
+  },
+  {
+    "id": 553,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Prevence",
+    "bookRef": "Machová · Prevence · str. 174",
+    "sourcePages": "174",
+    "sourceItem": "str. 174",
+    "question": "Kdy se podle učebnice provádí amniocentéza?",
+    "options": [
+      "V 16. týdnu těhotenství",
+      "V 1. týdnu",
+      "V 36. týdnu",
+      "Až po porodu"
+    ],
+    "answer": 0,
+    "title": "V 16. týdnu těhotenství",
+    "paragraphs": [
+      "Odebere se vzorek plodové vody, z buněk plodu se vypěstuje kultura a sestaví karyotyp."
+    ],
+    "memory": "Šestnáctý týden."
+  },
+  {
+    "id": 554,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Prevence",
+    "bookRef": "Machová · Prevence · str. 174",
+    "sourcePages": "174",
+    "sourceItem": "str. 174",
+    "question": "Která metoda prenatální diagnostiky je podle učebnice nejrozšířenější?",
+    "options": [
+      "Fetoskopie",
+      "Ultrazvukové vyšetření plodu",
+      "Choriová biopsie",
+      "Amniocentéza"
+    ],
+    "answer": 1,
+    "title": "Ultrazvukové vyšetření plodu",
+    "paragraphs": [
+      "Ultrazvuk se používá po celé těhotenství, zobrazuje obrysy plodu, orgány a placentu."
+    ],
+    "memory": "Ultrazvuk nejčastěji."
+  },
+  {
+    "id": 555,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Prevence",
+    "bookRef": "Machová · Prevence · str. 174",
+    "sourcePages": "174",
+    "sourceItem": "str. 174",
+    "question": "Jak se nazývá optický přístroj zaváděný břišní a děložní stěnou k prohlížení povrchu plodu?",
+    "options": [
+      "Ultrazvuk",
+      "Oftalmoskop",
+      "Fetoskop",
+      "Endoskop žaludku"
+    ],
+    "answer": 2,
+    "title": "Fetoskop",
+    "paragraphs": [
+      "Fetoskopie odhalí morfologické vady obličeje a končetin a umožní odběr pupečníkové krve."
+    ],
+    "memory": "Feto = plod, skop = dívat se."
+  },
+  {
+    "id": 556,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Prevence",
+    "bookRef": "Machová · Prevence · str. 175",
+    "sourcePages": "175",
+    "sourceItem": "str. 175",
+    "question": "Jakou výhodu má podle učebnice choriová biopsie?",
+    "options": [
+      "Nevyžaduje žádný odběr",
+      "Určí inteligenci plodu",
+      "Provádí se až po porodu",
+      "Provádí se už v první třetině těhotenství a výsledek je za několik hodin"
+    ],
+    "answer": 3,
+    "title": "Provádí se už v první třetině těhotenství a výsledek je za několik hodin",
+    "paragraphs": [
+      "Odebírá se vzorek klků placenty, klky se rychle dělí a diagnózu lze stanovit velmi brzy."
+    ],
+    "memory": "Klky brzy."
+  },
+  {
+    "id": 557,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Prevence",
+    "bookRef": "Machová · Prevence · str. 175",
+    "sourcePages": "175",
+    "sourceItem": "str. 175",
+    "question": "Do kterého týdne musí být podle učebnice provedeno umělé ukončení těhotenství při potvrzené vadě plodu?",
+    "options": [
+      "Nejpozději do 24. týdne",
+      "Do 4. týdne",
+      "Do 36. týdne",
+      "Kdykoli do porodu"
+    ],
+    "answer": 0,
+    "title": "Nejpozději do 24. týdne",
+    "paragraphs": [
+      "Při prokázané vrozené vadě se doporučuje interrupce, ta musí proběhnout nejpozději do 24. týdne."
+    ],
+    "memory": "Hranice 24 týdnů."
+  },
+  {
+    "id": 558,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Prevence",
+    "bookRef": "Machová · Prevence · str. 175",
+    "sourcePages": "175",
+    "sourceItem": "str. 175",
+    "question": "Kdy se podle učebnice provádí screening hypotyreózy u novorozenců?",
+    "options": [
+      "Ihned po porodu",
+      "5. až 7. den po narození",
+      "Ve 3 letech",
+      "Při nástupu do školy"
+    ],
+    "answer": 1,
+    "title": "5. až 7. den po narození",
+    "paragraphs": [
+      "Screening snížené činnosti štítné žlázy se provádí v prvním týdnu života."
+    ],
+    "memory": "Štítná žláza v prvním týdnu."
+  },
+  {
+    "id": 559,
+    "section": "genetika",
+    "subject": "Genetika",
+    "category": "Genetika · Prevence",
+    "bookRef": "Machová · Prevence · str. 175",
+    "sourcePages": "175",
+    "sourceItem": "str. 175",
+    "question": "Kdy se podle učebnice vyšetřují kyčelní klouby kojenců kvůli vrozené luxaci?",
+    "options": [
+      "V den narození",
+      "Ve 2 letech",
+      "Mezi 3. a 4. měsícem života",
+      "V 6 letech"
+    ],
+    "answer": 2,
+    "title": "Mezi 3. a 4. měsícem života",
+    "paragraphs": [
+      "Všem kojencům se mezi třetím a čtvrtým měsícem vyšetřují kyčle."
+    ],
+    "memory": "Kyčle ve čtvrt roce."
+  },
+  {
+    "id": 560,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst a vývoj",
+    "bookRef": "Machová · Růst a vývoj · str. 178",
+    "sourcePages": "178",
+    "sourceItem": "str. 178",
+    "question": "Jak učebnice definuje vývoj?",
+    "options": [
+      "Jako zvětšování hmotnosti",
+      "Jako dělení buněk",
+      "Jako konec růstu",
+      "Jako souhrn kvalitativních změn organismu"
+    ],
+    "answer": 3,
+    "title": "Jako souhrn kvalitativních změn organismu",
+    "paragraphs": [
+      "Vývoj je objevování a zdokonalování funkcí, ale i ztráta funkcí nepotřebných. Pokračuje až do smrti."
+    ],
+    "memory": "Vývoj = jak."
+  },
+  {
+    "id": 561,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Růst a vývoj",
+    "bookRef": "Machová · Růst a vývoj · str. 178",
+    "sourcePages": "178",
+    "sourceItem": "str. 178",
+    "question": "Jaký je podle učebnice vztah dědičnosti a prostředí při vývoji?",
+    "options": [
+      "Dědičnost stanoví meze, prostředí určí, co se z nich uskuteční",
+      "Rozhoduje jen dědičnost",
+      "Rozhoduje jen prostředí",
+      "Navzájem se nijak neovlivňují"
+    ],
+    "answer": 0,
+    "title": "Dědičnost stanoví meze, prostředí určí, co se z nich uskuteční",
+    "paragraphs": [
+      "Dědičné faktory vymezují možnosti, prostředí rozhodne o jejich naplnění. Jejich účinky se jen nesčítají."
+    ],
+    "memory": "Geny dávají rámec."
+  },
+  {
+    "id": 562,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rozdělení ontogeneze",
+    "bookRef": "Machová · Rozdělení ontogeneze · str. 179",
+    "sourcePages": "179",
+    "sourceItem": "str. 179",
+    "question": "Na která dvě období se dělí ontogenetický vývoj?",
+    "options": [
+      "Embryonální a dospělé",
+      "Prenatální a postnatální",
+      "Dětství a stáří",
+      "Kojenecké a školní"
+    ],
+    "answer": 1,
+    "title": "Prenatální a postnatální",
+    "paragraphs": [
+      "Kratší prenatální období končí porodem, delší postnatální trvá až do smrti."
+    ],
+    "memory": "Před a po narození."
+  },
+  {
+    "id": 563,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Rozdělení ontogeneze",
+    "bookRef": "Machová · Rozdělení ontogeneze · str. 179",
+    "sourcePages": "179",
+    "sourceItem": "str. 179",
+    "question": "Které období zahrnuje konec těhotenství od 28. týdne, porod a první týden po narození?",
+    "options": [
+      "Embryonální období",
+      "Kojenecké období",
+      "Perinatální období",
+      "Batolecí období"
+    ],
+    "answer": 2,
+    "title": "Perinatální období",
+    "paragraphs": [
+      "Perinatální období má vysoké riziko úmrtí a trvalých postižení, zabývá se jím perinatální medicína."
+    ],
+    "memory": "Peri = kolem porodu."
+  },
+  {
+    "id": 564,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 180",
+    "sourcePages": "180",
+    "sourceItem": "str. 180",
+    "question": "Proč umožňuje oplození mimo tělo ženy těhotenství i ženám s neprůchodnými vejcovody?",
+    "options": [
+      "Vajíčko se pak samo uvolní",
+      "Spermie se vstříknou do vaječníku",
+      "Vejcovody se po něm otevřou",
+      "Zárodek se přenese přímo do dělohy"
+    ],
+    "answer": 3,
+    "title": "Zárodek se přenese přímo do dělohy",
+    "paragraphs": [
+      "Při oplození ve zkumavce se zárodek ve stadiu moruly přenese do dělohy a vejcovod se obejde."
+    ],
+    "memory": "Obejít vejcovod."
+  },
+  {
+    "id": 565,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Z které části blastocysty vznikají klky a enzymy, které rozrušují děložní sliznici?",
+    "options": [
+      "Z trofoblastu",
+      "Z embryoblastu",
+      "Z ektodermu",
+      "Ze žloutkového váčku"
+    ],
+    "answer": 0,
+    "title": "Z trofoblastu",
+    "paragraphs": [
+      "Trofoblast rozleptává sliznici, vstřebává z ní živiny a hloubí jamku pro zárodek."
+    ],
+    "memory": "Trofo = výživa."
+  },
+  {
+    "id": 566,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Kdy podle učebnice probíhá uhnízdění (implantace) blastocysty?",
+    "options": [
+      "1. až 2. den",
+      "6. až 15. den po oplození",
+      "30. až 40. den",
+      "Ve 3. měsíci"
+    ],
+    "answer": 1,
+    "title": "6. až 15. den po oplození",
+    "paragraphs": [
+      "Blastocysta se šestý den přikládá k děložní sliznici a postupně se do ní zanoří."
+    ],
+    "memory": "Druhý týden hnízdění."
+  },
+  {
+    "id": 567,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Kde se blastocysta nejčastěji uhnízdí?",
+    "options": [
+      "V hrdle děložním",
+      "Ve vejcovodu",
+      "V horní části dělohy, ve sliznici zadní stěny",
+      "Na vaječníku"
+    ],
+    "answer": 2,
+    "title": "V horní části dělohy, ve sliznici zadní stěny",
+    "paragraphs": [
+      "Normální implantace je nahoře na zadní stěně dělohy. Jinde je vývoj ohrožen."
+    ],
+    "memory": "Nahoře vzadu."
+  },
+  {
+    "id": 568,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Co vzniká, uhnízdí-li se blastocysta v oblasti hrdla děložního?",
+    "options": [
+      "Mimoděložní těhotenství ve vejcovodu",
+      "Dvojčata",
+      "Rozštěp patra",
+      "Vcestné lůžko (placenta praevia)"
+    ],
+    "answer": 3,
+    "title": "Vcestné lůžko (placenta praevia)",
+    "paragraphs": [
+      "Vcestné lůžko se často předčasně odlučuje, způsobuje krvácení a komplikuje porod."
+    ],
+    "memory": "Placenta v cestě."
+  },
+  {
+    "id": 569,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Od kdy se vývojové stadium nazývá zárodek (embryo)?",
+    "options": [
+      "Od začátku druhého týdne",
+      "Od oplození",
+      "Od devátého týdne",
+      "Od porodu"
+    ],
+    "answer": 0,
+    "title": "Od začátku druhého týdne",
+    "paragraphs": [
+      "Od druhého týdne se mluví o zárodku, od devátého týdne o plodu."
+    ],
+    "memory": "Embryo od druhého týdne."
+  },
+  {
+    "id": 570,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Co vzniká z vnitřního zárodečného listu (entodermu)?",
+    "options": [
+      "Pokožka a nervová soustava",
+      "Trávicí trubice, plíce a trávicí žlázy",
+      "Kosti a svaly",
+      "Ledviny a cévy"
+    ],
+    "answer": 1,
+    "title": "Trávicí trubice, plíce a trávicí žlázy",
+    "paragraphs": [
+      "Entoderm dává vznik výstelce trávicí trubice, plicím a trávicím žlázám."
+    ],
+    "memory": "Ento = uvnitř, trávení."
+  },
+  {
+    "id": 571,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Co vzniká ze středního zárodečného listu (mezodermu)?",
+    "options": [
+      "Pokožka a nervová soustava",
+      "Trávicí trubice a plíce",
+      "Kosti, svaly, cévní soustava, pohlavní orgány a ledviny",
+      "Jen krev"
+    ],
+    "answer": 2,
+    "title": "Kosti, svaly, cévní soustava, pohlavní orgány a ledviny",
+    "paragraphs": [
+      "Mezoderm je základem opěrné, pohybové, oběhové, vylučovací a pohlavní soustavy."
+    ],
+    "memory": "Mezo = střed, svaly a kosti."
+  },
+  {
+    "id": 572,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "V kterém týdnu začíná vývoj nervové soustavy ztluštěním ektodermu v nervovou ploténku?",
+    "options": [
+      "V prvním týdnu",
+      "V šestém týdnu",
+      "Ve třetím měsíci",
+      "Ve třetím týdnu"
+    ],
+    "answer": 3,
+    "title": "Ve třetím týdnu",
+    "paragraphs": [
+      "Nervová ploténka se prohloubí, její okraje splynou a vznikne nervová trubice."
+    ],
+    "memory": "Třetí týden ploténka."
+  },
+  {
+    "id": 573,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Na kolik mozkových váčků se nakonec rozšíří přední konec nervové trubice?",
+    "options": [
+      "Na pět",
+      "Na dva",
+      "Na deset",
+      "Na sedm"
+    ],
+    "answer": 0,
+    "title": "Na pět",
+    "paragraphs": [
+      "Nejdřív vzniknou tři, později pět mozkových váčků, základy oddílů mozku."
+    ],
+    "memory": "Tři, pak pět."
+  },
+  {
+    "id": 574,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 182",
+    "sourcePages": "182",
+    "sourceItem": "str. 182",
+    "question": "Jak se nazývá vrozené chybění hemisfér koncového mozku?",
+    "options": [
+      "Hydrocefalie",
+      "Anencefalie",
+      "Mikrocefalie",
+      "Spina bifida"
+    ],
+    "answer": 1,
+    "title": "Anencefalie",
+    "paragraphs": [
+      "Anencefalie vzniká chybným uzávěrem nervové trubice a není slučitelná se životem."
+    ],
+    "memory": "An = bez, encephalon = mozek."
+  },
+  {
+    "id": 575,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 182",
+    "sourcePages": "182",
+    "sourceItem": "str. 182",
+    "question": "Jak se nazývá rozštěp páteře?",
+    "options": [
+      "Anencefalie",
+      "Hypospadie",
+      "Spina bifida",
+      "Palatoschisis"
+    ],
+    "answer": 2,
+    "title": "Spina bifida",
+    "paragraphs": [
+      "Rozštěp páteře bývá v bederní nebo křížové oblasti, může být s výhřezem míšního vaku nebo i míchy."
+    ],
+    "memory": "Bifida = rozdvojená."
+  },
+  {
+    "id": 576,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 182",
+    "sourcePages": "182",
+    "sourceItem": "str. 182",
+    "question": "Která orgánová soustava zahajuje činnost jako první?",
+    "options": [
+      "Nervová",
+      "Trávicí",
+      "Vylučovací",
+      "Oběhová, krev začíná kolovat na začátku 4. týdne"
+    ],
+    "answer": 3,
+    "title": "Oběhová, krev začíná kolovat na začátku 4. týdne",
+    "paragraphs": [
+      "Oběhová soustava zajišťuje přenos kyslíku a živin od matky, proto pracuje nejdřív."
+    ],
+    "memory": "Srdce startuje první."
+  },
+  {
+    "id": 577,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 182",
+    "sourcePages": "182",
+    "sourceItem": "str. 182",
+    "question": "Co se vyvíjí z první žaberní štěrbiny?",
+    "options": [
+      "Zevní zvukovod, bubínek a dutina středního ucha",
+      "Čelisti",
+      "Štítná žláza",
+      "Hrtan"
+    ],
+    "answer": 0,
+    "title": "Zevní zvukovod, bubínek a dutina středního ucha",
+    "paragraphs": [
+      "První štěrbina je nejvýraznější a mění se ve struktury zevního a středního ucha."
+    ],
+    "memory": "Štěrbina = ucho."
+  },
+  {
+    "id": 578,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj obličeje",
+    "bookRef": "Machová · Vývoj obličeje · str. 183",
+    "sourcePages": "183",
+    "sourceItem": "str. 183",
+    "question": "Co vzniká srůstem pravého a levého výběžku dolnočelistního?",
+    "options": [
+      "Nosní křídla",
+      "Dolní čelist, dolní ret a dolní část obličeje",
+      "Horní ret",
+      "Patro"
+    ],
+    "answer": 1,
+    "title": "Dolní čelist, dolní ret a dolní část obličeje",
+    "paragraphs": [
+      "Dolnočelistní výběžky rostou proti sobě a srostou ve střední čáře."
+    ],
+    "memory": "Dolní výběžky = dolní část."
+  },
+  {
+    "id": 579,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj obličeje",
+    "bookRef": "Machová · Vývoj obličeje · str. 183",
+    "sourcePages": "183",
+    "sourceItem": "str. 183",
+    "question": "Co vzniká z postranních výběžků nosních?",
+    "options": [
+      "Philtrum",
+      "Dolní čelist",
+      "Nosní křídla",
+      "Horní čelist"
+    ],
+    "answer": 2,
+    "title": "Nosní křídla",
+    "paragraphs": [
+      "Střední nosní výběžky tvoří prohloubení horního rtu, postranní výběžky nosní křídla."
+    ],
+    "memory": "Postranní = křídla."
+  },
+  {
+    "id": 580,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj obličeje",
+    "bookRef": "Machová · Vývoj obličeje · str. 183",
+    "sourcePages": "183",
+    "sourceItem": "str. 183",
+    "question": "Nedokončením kterého srůstu vzniká rozštěp rtu, horní čelisti a patra?",
+    "options": [
+      "Srůstu dolnočelistních výběžků",
+      "Uzávěru nervové trubice",
+      "Srůstu postranních nosních výběžků s očima",
+      "Srůstu hornočelistních výběžků se středními výběžky nosními"
+    ],
+    "answer": 3,
+    "title": "Srůstu hornočelistních výběžků se středními výběžky nosními",
+    "paragraphs": [
+      "Rozštěp vzniká, když hornočelistní výběžky nesrostou se středními nosními. Převažuje levostranný."
+    ],
+    "memory": "Nesrostlý horní ret."
+  },
+  {
+    "id": 581,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj obličeje",
+    "bookRef": "Machová · Vývoj obličeje · str. 183",
+    "sourcePages": "183",
+    "sourceItem": "str. 183",
+    "question": "Jak se nazývá rozštěp patra?",
+    "options": [
+      "Palatoschisis",
+      "Cheiloschisis",
+      "Spina bifida",
+      "Hypospadie"
+    ],
+    "answer": 0,
+    "title": "Palatoschisis",
+    "paragraphs": [
+      "Rozštěp patra otevírá dutinu ústní do dutiny nosní. Cheiloschisis je rozštěp rtu."
+    ],
+    "memory": "Palatum = patro."
+  },
+  {
+    "id": 582,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj obličeje",
+    "bookRef": "Machová · Vývoj obličeje · str. 183",
+    "sourcePages": "183",
+    "sourceItem": "str. 183",
+    "question": "K jaké poruše řeči vede propojení dutiny ústní s nosní u rozštěpu?",
+    "options": [
+      "K koktavosti",
+      "K huhňavosti",
+      "K afázii",
+      "K šišlání jen na sykavkách"
+    ],
+    "answer": 1,
+    "title": "K huhňavosti",
+    "paragraphs": [
+      "Únik vzduchu do nosu dává řeči huhňavý charakter. Rozštěpy se operují v několika krocích."
+    ],
+    "memory": "Nosem uniká hlas."
+  },
+  {
+    "id": 583,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "Kdy se podle učebnice vytvářejí prsty?",
+    "options": [
+      "Ve třetím týdnu",
+      "Ve čtvrtém měsíci",
+      "V osmém týdnu",
+      "Až po porodu"
+    ],
+    "answer": 2,
+    "title": "V osmém týdnu",
+    "paragraphs": [
+      "Končetiny se vyvíjejí v pátém a šestém týdnu, prsty se objeví v osmém týdnu."
+    ],
+    "memory": "Osmý týden prsty."
+  },
+  {
+    "id": 584,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "Co rozhoduje o tom, zda se z nerozlišeného základu pohlavní žlázy vyvine varle?",
+    "options": [
+      "Strava matky",
+      "Teplota v děloze",
+      "Počet chromozomů X",
+      "Přítomnost chromozomu Y"
+    ],
+    "answer": 3,
+    "title": "Přítomnost chromozomu Y",
+    "paragraphs": [
+      "Za přítomnosti Y se základ mění ve varle, bez Y se vyvíjí vaječník."
+    ],
+    "memory": "Y dělá varle."
+  },
+  {
+    "id": 585,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryonální období",
+    "bookRef": "Machová · Embryonální období · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "Od kterého týdne se projeví morfologické rozdíly mezi vaječníky a varlaty?",
+    "options": [
+      "Od sedmého týdne",
+      "Od druhého týdne",
+      "Od dvacátého týdne",
+      "Až po narození"
+    ],
+    "answer": 0,
+    "title": "Od sedmého týdne",
+    "paragraphs": [
+      "Pohlavní žlázy se zakládají od čtvrtého týdne, rozdíly ve stavbě jsou patrné od sedmého."
+    ],
+    "memory": "Sedmý týden rozdíl."
+  },
+  {
+    "id": 586,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "Jak se nazývají škodlivé vlivy, které vyvolávají malformace orgánů?",
+    "options": [
+      "Mutageny",
+      "Teratogeny",
+      "Alergeny",
+      "Antigeny"
+    ],
+    "answer": 1,
+    "title": "Teratogeny",
+    "paragraphs": [
+      "Teratogeny jsou fyzikální nebo chemické škodliviny působící na zárodek."
+    ],
+    "memory": "Teras = zrůda."
+  },
+  {
+    "id": 587,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "Který teratogen byl objeven jako první?",
+    "options": [
+      "Thalidomid",
+      "Virus zarděnek",
+      "Ionizující záření",
+      "Alkohol"
+    ],
+    "answer": 2,
+    "title": "Ionizující záření",
+    "paragraphs": [
+      "Teratogenní účinek ionizujícího záření popsali Murphy a Goldstein roku 1929."
+    ],
+    "memory": "Záření první."
+  },
+  {
+    "id": 588,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "K čemu vede podle učebnice vždy ozáření pánve matky v prvních dvou měsících těhotenství?",
+    "options": [
+      "K dvojčatům",
+      "K vyšší porodní hmotnosti",
+      "K předčasnému porodu bez následků",
+      "K mentální retardaci dítěte"
+    ],
+    "answer": 3,
+    "title": "K mentální retardaci dítěte",
+    "paragraphs": [
+      "Záření poškozuje lebku, mozek a oči. Čím ranější stadium, tím větší riziko."
+    ],
+    "memory": "Záření a mozek."
+  },
+  {
+    "id": 589,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "Mohou podle učebnice v embryonálním období bakterie a prvoci vyvolat embryopatie?",
+    "options": [
+      "Ne, přecházejí na zárodek jen zřídka, embryopatie způsobují jen viry",
+      "Ano, nejčastěji",
+      "Jen bakterie",
+      "Jen prvoci"
+    ],
+    "answer": 0,
+    "title": "Ne, přecházejí na zárodek jen zřídka, embryopatie způsobují jen viry",
+    "paragraphs": [
+      "Z infekcí může embryopatii vyvolat jen virus, prokázán je u zarděnek a cytomegalie."
+    ],
+    "memory": "Embryopatie = viry."
+  },
+  {
+    "id": 590,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Kdo objevil rubeolární embryopatii a kdy?",
+    "options": [
+      "Mendel v roce 1865",
+      "Gregg v roce 1941 v Austrálii",
+      "Murphy v roce 1929",
+      "Pavlov v roce 1900"
+    ],
+    "answer": 1,
+    "title": "Gregg v roce 1941 v Austrálii",
+    "paragraphs": [
+      "Po velké epidemii zarděnek v Austrálii si Gregg všiml vrozených vad u dětí."
+    ],
+    "memory": "Gregg a zarděnky."
+  },
+  {
+    "id": 591,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Která trojice příznaků je typická pro rubeolární embryopatii?",
+    "options": [
+      "Rozštěp rtu, spina bifida a anencefalie",
+      "Chybění končetin a slepota",
+      "Vrozený zákal čočky, srdeční vada a percepční hluchota",
+      "Hypospadie a žloutenka"
+    ],
+    "answer": 2,
+    "title": "Vrozený zákal čočky, srdeční vada a percepční hluchota",
+    "paragraphs": [
+      "Zarděnky ve 4. až 5. týdnu poškozují oko, ucho, mozek a srdce."
+    ],
+    "memory": "Oko, srdce, ucho."
+  },
+  {
+    "id": 592,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Jak se dnes předchází rubeolární embryopatii?",
+    "options": [
+      "Antibiotiky v těhotenství",
+      "Vitaminem C",
+      "Izolací těhotných",
+      "Očkováním všech dětí ve druhém roce života"
+    ],
+    "answer": 3,
+    "title": "Očkováním všech dětí ve druhém roce života",
+    "paragraphs": [
+      "Děti obou pohlaví se očkují kombinovanou vakcínou proti zarděnkám, příušnicím a spalničkám."
+    ],
+    "memory": "Očkování MMR."
+  },
+  {
+    "id": 593,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Jak se nazývá vada, kdy chybějí dlouhé kosti končetin a ruka se připojuje přímo k trupu?",
+    "options": [
+      "Fokomelie",
+      "Amelie",
+      "Arachnodaktylie",
+      "Brachydaktylie"
+    ],
+    "answer": 0,
+    "title": "Fokomelie",
+    "paragraphs": [
+      "U fokomelie připomínají končetiny ploutve, amelie je úplné chybění končetiny."
+    ],
+    "memory": "Phoke = tuleň."
+  },
+  {
+    "id": 594,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Který lék způsobil v letech 1959 až 1961 vady končetin u asi 12 tisíc dětí?",
+    "options": [
+      "Penicilin",
+      "Thalidomid (Contergan)",
+      "Aspirin",
+      "Inzulin"
+    ],
+    "answer": 1,
+    "title": "Thalidomid (Contergan)",
+    "paragraphs": [
+      "Lék proti nevolnosti a nespavosti užitý mezi 35. a 40. dnem po poslední menstruaci vyvolal amelie a fokomelie."
+    ],
+    "memory": "Contergan a končetiny."
+  },
+  {
+    "id": 595,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Kdy podle učebnice vzniká většina malformací?",
+    "options": [
+      "V době implantace",
+      "Po ukončení organogeneze",
+      "Mezi 20. a 40. dnem vývoje",
+      "V posledním měsíci těhotenství"
+    ],
+    "answer": 2,
+    "title": "Mezi 20. a 40. dnem vývoje",
+    "paragraphs": [
+      "Většina vad vzniká v kritických periodách orgánů. Během implantace a po organogenezi teratogeny malformace nevyvolají."
+    ],
+    "memory": "Kritické dny 20 až 40."
+  },
+  {
+    "id": 596,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Embryopatie",
+    "bookRef": "Machová · Embryopatie · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Kdy přestává citlivost orgánu vůči teratogenu?",
+    "options": [
+      "S oplozením",
+      "Až po porodu",
+      "Nikdy",
+      "S ukončením organogeneze"
+    ],
+    "answer": 3,
+    "title": "S ukončením organogeneze",
+    "paragraphs": [
+      "Teratogen působí jen v kritické periodě, kdy se orgán intenzivně vyvíjí."
+    ],
+    "memory": "Hotový orgán je odolnější."
+  },
+  {
+    "id": 597,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodové období",
+    "bookRef": "Machová · Plodové období · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Kdy začíná plodové (fetální) období?",
+    "options": [
+      "Devátým týdnem",
+      "Druhým týdnem",
+      "Prvním dnem",
+      "Porodem"
+    ],
+    "answer": 0,
+    "title": "Devátým týdnem",
+    "paragraphs": [
+      "V plodovém období orgány rostou a vstupují do funkce, organogeneze je prakticky hotová."
+    ],
+    "memory": "Devátý týden plod."
+  },
+  {
+    "id": 598,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodové období",
+    "bookRef": "Machová · Plodové období · str. 186",
+    "sourcePages": "186",
+    "sourceItem": "str. 186",
+    "question": "Kolik plodové vody je podle učebnice ke konci těhotenství?",
+    "options": [
+      "Asi 100 ml",
+      "Asi 1000 ml",
+      "Asi 5 litrů",
+      "Asi 20 ml"
+    ],
+    "answer": 1,
+    "title": "Asi 1000 ml",
+    "paragraphs": [
+      "Plodová voda chrání plod před otřesy a změnami teploty a umožňuje mu pohyb."
+    ],
+    "memory": "Litr plodové vody."
+  },
+  {
+    "id": 599,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodové období",
+    "bookRef": "Machová · Plodové období · str. 186",
+    "sourcePages": "186",
+    "sourceItem": "str. 186",
+    "question": "Jaký průměr a hmotnost má placenta na konci těhotenství?",
+    "options": [
+      "Asi 5 cm a 50 g",
+      "Asi 50 cm a 3 kg",
+      "Asi 20 cm a 500 g",
+      "Asi 10 cm a 100 g"
+    ],
+    "answer": 2,
+    "title": "Asi 20 cm a 500 g",
+    "paragraphs": [
+      "Placenta má tvar kotouče, plodová část je hladká, mateřskou tvoří děložní sliznice."
+    ],
+    "memory": "Dvacet centimetrů, půl kila."
+  },
+  {
+    "id": 600,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Plodové období",
+    "bookRef": "Machová · Plodové období · str. 186",
+    "sourcePages": "186",
+    "sourceItem": "str. 186",
+    "question": "Mísí se v placentě krev matky a plodu?",
+    "options": [
+      "Ano, úplně",
+      "Jen v posledním měsíci",
+      "Jen při porodu",
+      "Ne, odděluje je stěna klků a vlásečnic plodu"
+    ],
+    "answer": 3,
+    "title": "Ne, odděluje je stěna klků a vlásečnic plodu",
+    "paragraphs": [
+      "Mateřská krev proudí mezi klky, ale od krve plodu je oddělena."
+    ],
+    "memory": "Krev se nemíchá."
+  }
+]

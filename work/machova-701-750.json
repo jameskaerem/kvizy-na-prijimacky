@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 701,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 202",
+    "sourcePages": "202",
+    "sourceItem": "str. 202",
+    "question": "Co je mikrocefalie?",
+    "options": [
+      "Nápadně malá hlava s obvodem výrazně menším než průměr daného věku",
+      "Nápadně velká hlava",
+      "Předčasný srůst jednoho švu",
+      "Chybění lupínků"
+    ],
+    "answer": 0,
+    "title": "Nápadně malá hlava s obvodem výrazně menším než průměr daného věku",
+    "paragraphs": [
+      "Mikrocefalii nejčastěji doprovází postižení mozku spojené s retardací jeho růstu."
+    ],
+    "memory": "Mikro = malá hlava."
+  },
+  {
+    "id": 702,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 202",
+    "sourcePages": "202",
+    "sourceItem": "str. 202",
+    "question": "Kdy se zpravidla začínají prořezávat první mléčné zuby?",
+    "options": [
+      "Při narození",
+      "Mezi pátým a devátým měsícem",
+      "Mezi prvním a druhým měsícem",
+      "Ve druhém roce"
+    ],
+    "answer": 1,
+    "title": "Mezi pátým a devátým měsícem",
+    "paragraphs": [
+      "První zuby dočasného chrupu se prořezávají zpravidla mezi 5. a 9. měsícem."
+    ],
+    "memory": "Půlrok, první zub."
+  },
+  {
+    "id": 703,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 202",
+    "sourcePages": "202",
+    "sourceItem": "str. 202",
+    "question": "Které zuby se nejčastěji prořežou jako první?",
+    "options": [
+      "Horní špičáky",
+      "První stoličky",
+      "Dva vnitřní dolní řezáky",
+      "Vnější horní řezáky"
+    ],
+    "answer": 2,
+    "title": "Dva vnitřní dolní řezáky",
+    "paragraphs": [
+      "Nejčastěji jako první vyrazí dva vnitřní dolní řezáky."
+    ],
+    "memory": "Dole uprostřed začíná."
+  },
+  {
+    "id": 704,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 202",
+    "sourcePages": "202",
+    "sourceItem": "str. 202",
+    "question": "Kolik zubů má dítě průměrně v jednom roce?",
+    "options": [
+      "Dva",
+      "Dvacet",
+      "Dvanáct",
+      "Osm"
+    ],
+    "answer": 3,
+    "title": "Osm",
+    "paragraphs": [
+      "Do konce kojeneckého období se prořežou vnitřní i vnější řezáky nahoře i dole."
+    ],
+    "memory": "Rok, osm řezáků."
+  },
+  {
+    "id": 705,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 202",
+    "sourcePages": "202",
+    "sourceItem": "str. 202",
+    "question": "Kdy se zakládá mléčný chrup?",
+    "options": [
+      "Již ve druhém embryonálním měsíci",
+      "Až po narození",
+      "V šestém měsíci po narození",
+      "V pubertě"
+    ],
+    "answer": 0,
+    "title": "Již ve druhém embryonálním měsíci",
+    "paragraphs": [
+      "Zároveň se na povrchu základů zubů tvoří sklovina, proto mohou léky v těhotenství poškodit její vývoj."
+    ],
+    "memory": "Zuby už v embryu."
+  },
+  {
+    "id": 706,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenec",
+    "bookRef": "Machová · Kojenec · str. 202",
+    "sourcePages": "202",
+    "sourceItem": "str. 202",
+    "question": "Které antibiotikum užívané v těhotenství způsobuje zežloutnutí a poškození skloviny?",
+    "options": [
+      "Penicilin",
+      "Tetracyklin",
+      "Streptomycin",
+      "Erytromycin"
+    ],
+    "answer": 1,
+    "title": "Tetracyklin",
+    "paragraphs": [
+      "Žlutě zbarvený tetracyklin poškozuje sklovinu a zubovinu."
+    ],
+    "memory": "Tetracyklin = žluté zuby."
+  },
+  {
+    "id": 707,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 202",
+    "sourcePages": "202",
+    "sourceItem": "str. 202",
+    "question": "Kdy kojenec poprvé otáčí hlavu za světlem?",
+    "options": [
+      "Ve třech měsících",
+      "V šesti měsících",
+      "Asi po týdnu",
+      "Až v roce"
+    ],
+    "answer": 2,
+    "title": "Asi po týdnu",
+    "paragraphs": [
+      "Za týden otáčí hlavu za světlem, koncem prvního měsíce fixuje lesklý předmět."
+    ],
+    "memory": "Týden, světlo."
+  },
+  {
+    "id": 708,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Kdy se dítě převalí ze zad na břicho a naopak?",
+    "options": [
+      "Ve dvou měsících",
+      "V roce",
+      "V osmnácti měsících",
+      "V šesti měsících"
+    ],
+    "answer": 3,
+    "title": "V šesti měsících",
+    "paragraphs": [
+      "Mezi šestým a osmým měsícem dítě sedí."
+    ],
+    "memory": "Půlroku, převal."
+  },
+  {
+    "id": 709,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Co dovede dítě koncem prvního roku?",
+    "options": [
+      "Stát s přidržením a pokoušet se jít",
+      "Běhat",
+      "Jít do schodů střídavě",
+      "Skákat snožmo"
+    ],
+    "answer": 0,
+    "title": "Stát s přidržením a pokoušet se jít",
+    "paragraphs": [
+      "Koncem prvního roku stojí, drží-li se předmětu, a pokouší se o chůzi."
+    ],
+    "memory": "Rok, první kroky."
+  },
+  {
+    "id": 710,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Kdy se podle učebnice začínají u kojence vytvářet podmíněné reflexy?",
+    "options": [
+      "Až v roce",
+      "Asi od konce prvního měsíce",
+      "Už v děloze",
+      "Ve třech letech"
+    ],
+    "answer": 1,
+    "title": "Asi od konce prvního měsíce",
+    "paragraphs": [
+      "Vyšší nervová činnost se rozvíjí spojováním smyslového vnímání s vrozenými nepodmíněnými reflexy."
+    ],
+    "memory": "Měsíc, první podmíněné."
+  },
+  {
+    "id": 711,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Kdy začíná kojenec rozlišovat barvy?",
+    "options": [
+      "Hned po narození",
+      "Ve druhém roce",
+      "Mezi čtvrtým a šestým měsícem",
+      "Až ve škole"
+    ],
+    "answer": 2,
+    "title": "Mezi čtvrtým a šestým měsícem",
+    "paragraphs": [
+      "Ve třech měsících již fixuje všechny předměty."
+    ],
+    "memory": "Půlrok, barvy."
+  },
+  {
+    "id": 712,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Které části těla jsou u kojence velmi citlivé na dotyk?",
+    "options": [
+      "Záda a hýždě",
+      "Lokty a kolena",
+      "Uši a vlasy",
+      "Rty, tváře a chodidla"
+    ],
+    "answer": 3,
+    "title": "Rty, tváře a chodidla",
+    "paragraphs": [
+      "Hmat je jinak dlouho málo vyvinut, dobře vyvinutá je citlivost pro teplo a chlad."
+    ],
+    "memory": "Pusa, tváře, chodidla."
+  },
+  {
+    "id": 713,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Kolik hodin denně spí kojenec ke konci prvního roku?",
+    "options": [
+      "Asi 14 hodin",
+      "Asi 20 hodin",
+      "Asi 8 hodin",
+      "Asi 10 hodin"
+    ],
+    "answer": 0,
+    "title": "Asi 14 hodin",
+    "paragraphs": [
+      "Prodlužující se doba bdění přispívá k psychickému rozvoji."
+    ],
+    "memory": "Rok, čtrnáct hodin."
+  },
+  {
+    "id": 714,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Kdy se objevuje úsměv jako odpověď na úsměv dospělého?",
+    "options": [
+      "V šestém měsíci",
+      "Ve druhém měsíci",
+      "V roce",
+      "Hned po porodu"
+    ],
+    "answer": 1,
+    "title": "Ve druhém měsíci",
+    "paragraphs": [
+      "Ve třetím a čtvrtém měsíci poznává matku a vítá ji úsměvem."
+    ],
+    "memory": "Dva měsíce, úsměv."
+  },
+  {
+    "id": 715,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Kdy kojenec žvatlá slabiky?",
+    "options": [
+      "Ve druhém měsíci",
+      "Ve druhém roce",
+      "V sedmém až devátém měsíci",
+      "Ve třetím roce"
+    ],
+    "answer": 2,
+    "title": "V sedmém až devátém měsíci",
+    "paragraphs": [
+      "V posledním čtvrtletí prvního roku přicházejí první slova s vědomím významu."
+    ],
+    "memory": "Sedm až devět, slabiky."
+  },
+  {
+    "id": 716,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Psychomotorika kojence",
+    "bookRef": "Machová · Psychomotorika kojence · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Kolik slov obsahuje slovní zásoba dítěte koncem prvního roku?",
+    "options": [
+      "Asi dvě stě slov",
+      "Asi tisíc slov",
+      "Žádné",
+      "Asi tři až pět slov"
+    ],
+    "answer": 3,
+    "title": "Asi tři až pět slov",
+    "paragraphs": [
+      "Jsou to slova, k nimž má dítě nejbližší vztah, často zdvojené slabiky."
+    ],
+    "memory": "Rok, pár slov."
+  },
+  {
+    "id": 717,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenecká úmrtnost",
+    "bookRef": "Machová · Kojenecká úmrtnost · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Jak je definována kojenecká úmrtnost?",
+    "options": [
+      "Počet dětí zemřelých do konce prvního roku na 1000 živě narozených",
+      "Počet zemřelých do 28. dne na 100 narozených",
+      "Počet mrtvě narozených na 1000 porodů",
+      "Počet zemřelých do pěti let na 10 000 dětí"
+    ],
+    "answer": 0,
+    "title": "Počet dětí zemřelých do konce prvního roku na 1000 živě narozených",
+    "paragraphs": [
+      "Zahrnuje úmrtnost novorozeneckou i postneonatální."
+    ],
+    "memory": "Do roka na tisíc."
+  },
+  {
+    "id": 718,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenecká úmrtnost",
+    "bookRef": "Machová · Kojenecká úmrtnost · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Jaký podíl kojenecké úmrtnosti tvoří úmrtnost novorozenecká?",
+    "options": [
+      "Asi desetinu",
+      "Asi čtyři pětiny",
+      "Asi polovinu",
+      "Asi čtvrtinu"
+    ],
+    "answer": 1,
+    "title": "Asi čtyři pětiny",
+    "paragraphs": [
+      "Nejvyšší je úmrtnost první den po narození."
+    ],
+    "memory": "Čtyři pětiny v novorozeneckém období."
+  },
+  {
+    "id": 719,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenecká úmrtnost",
+    "bookRef": "Machová · Kojenecká úmrtnost · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Kdy je kojenecká úmrtnost nejvyšší?",
+    "options": [
+      "V šestém měsíci",
+      "Na konci prvního roku",
+      "První den po narození",
+      "Ve třetím měsíci"
+    ],
+    "answer": 2,
+    "title": "První den po narození",
+    "paragraphs": [
+      "V prvních třech dnech je způsobena hlavně selháním poporodní adaptace."
+    ],
+    "memory": "První den nejhorší."
+  },
+  {
+    "id": 720,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Kojenecká úmrtnost",
+    "bookRef": "Machová · Kojenecká úmrtnost · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Jaká byla kojenecká úmrtnost v českých zemích v polovině 19. století?",
+    "options": [
+      "Asi 25 promile",
+      "Asi 4 promile",
+      "Asi 500 promile",
+      "Asi 250 promile"
+    ],
+    "answer": 3,
+    "title": "Asi 250 promile",
+    "paragraphs": [
+      "Tehdy umíralo asi 250 dětí z 1000 živě narozených, v roce 2000 jen 4,1 promile."
+    ],
+    "memory": "Čtvrtina dětí."
+  },
+  {
+    "id": 721,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 205",
+    "sourcePages": "205",
+    "sourceItem": "str. 205",
+    "question": "Co je charakteristické pro období batolete?",
+    "options": [
+      "Osamostatňování v chůzi, jídle, čistotě a řeči",
+      "Pohlavní dospívání",
+      "Výměna zubů",
+      "Prudký růst mozku jako u kojence"
+    ],
+    "answer": 0,
+    "title": "Osamostatňování v chůzi, jídle, čistotě a řeči",
+    "paragraphs": [
+      "Nezkušenost a snaha po poznání vedou k častým úrazům a otravám."
+    ],
+    "memory": "Batole chce samo."
+  },
+  {
+    "id": 722,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 205",
+    "sourcePages": "205",
+    "sourceItem": "str. 205",
+    "question": "Kolik činí roční přírůstek výšky ve druhém roce?",
+    "options": [
+      "Asi 25 cm",
+      "Asi 12 cm, polovina přírůstku za první rok",
+      "Asi 6 cm",
+      "Asi 3 cm"
+    ],
+    "answer": 1,
+    "title": "Asi 12 cm, polovina přírůstku za první rok",
+    "paragraphs": [
+      "Průměrné dítě měří ve dvou letech 87 cm."
+    ],
+    "memory": "Druhý rok polovina prvního."
+  },
+  {
+    "id": 723,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 205",
+    "sourcePages": "205",
+    "sourceItem": "str. 205",
+    "question": "Kolik procent konečné výšky má dítě ve dvou letech?",
+    "options": [
+      "Přibližně 25 %",
+      "Přibližně 75 %",
+      "Přibližně 50 %",
+      "Přibližně 90 %"
+    ],
+    "answer": 2,
+    "title": "Přibližně 50 %",
+    "paragraphs": [
+      "Výška ve dvou letech činí asi polovinu výšky v dospělosti."
+    ],
+    "memory": "Dva roky, půlka."
+  },
+  {
+    "id": 724,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 205",
+    "sourcePages": "205",
+    "sourceItem": "str. 205",
+    "question": "Jak se mění tvar hrudníku v období batolete?",
+    "options": [
+      "Zůstává kulatý",
+      "Roste jen do hloubky",
+      "Zužuje se",
+      "Roste více do šířky a předozadně se oplošťuje"
+    ],
+    "answer": 3,
+    "title": "Roste více do šířky a předozadně se oplošťuje",
+    "paragraphs": [
+      "U novorozence a kojence byla šířka i hloubka hrudníku přibližně stejná."
+    ],
+    "memory": "Hrudník se rozšiřuje."
+  },
+  {
+    "id": 725,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 205",
+    "sourcePages": "205",
+    "sourceItem": "str. 205",
+    "question": "O kolik se zvětší obvod hlavy ve druhém roce?",
+    "options": [
+      "Jen o 2 cm",
+      "O 12 cm",
+      "O 6 cm",
+      "Nezvětší se"
+    ],
+    "answer": 0,
+    "title": "Jen o 2 cm",
+    "paragraphs": [
+      "Ve třetím roce jen o 1 cm, tříleté dítě má obvod hlavy kolem 50 cm."
+    ],
+    "memory": "Po roce lebka zpomalí."
+  },
+  {
+    "id": 726,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 206",
+    "sourcePages": "206",
+    "sourceItem": "str. 206",
+    "question": "Který zub se v dočasném chrupu prořezává jako poslední?",
+    "options": [
+      "Špičák",
+      "Druhá stolička (20. až 30. měsíc)",
+      "První řezák",
+      "První stolička"
+    ],
+    "answer": 1,
+    "title": "Druhá stolička (20. až 30. měsíc)",
+    "paragraphs": [
+      "Pořadí: první řezák, druhý řezák, první stolička, špičák, druhá stolička."
+    ],
+    "memory": "Druhá stolička nakonec."
+  },
+  {
+    "id": 727,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 206",
+    "sourcePages": "206",
+    "sourceItem": "str. 206",
+    "question": "Kdy je nutné považovat nechodící dítě za patologicky opožděné?",
+    "options": [
+      "Pokud nechodí v 10 měsících",
+      "Pokud nechodí v 12 měsících",
+      "Pokud nechodí ještě ve 20. měsíci",
+      "Pokud neběhá ve dvou letech"
+    ],
+    "answer": 2,
+    "title": "Pokud nechodí ještě ve 20. měsíci",
+    "paragraphs": [
+      "Batole se ve druhém a třetím roce v chůzi zdokonaluje."
+    ],
+    "memory": "Dvacet měsíců, hranice."
+  },
+  {
+    "id": 728,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 206",
+    "sourcePages": "206",
+    "sourceItem": "str. 206",
+    "question": "Jak chodí dítě ve třech letech po schodech?",
+    "options": [
+      "Leze po čtyřech",
+      "Jen přísuvným krokem s držením",
+      "Neumí",
+      "Střídá nohy"
+    ],
+    "answer": 3,
+    "title": "Střídá nohy",
+    "paragraphs": [
+      "V 18 měsících jde do schodů s přidržením přísuvným krokem."
+    ],
+    "memory": "Tři roky, střídavě."
+  },
+  {
+    "id": 729,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 206",
+    "sourcePages": "206",
+    "sourceItem": "str. 206",
+    "question": "Jak si hraje dvouleté dítě ve společnosti jiných dětí?",
+    "options": [
+      "Hraje si samo",
+      "Organizuje hry s pravidly",
+      "Hraje si výhradně ve skupině",
+      "Nehraje si"
+    ],
+    "answer": 0,
+    "title": "Hraje si samo",
+    "paragraphs": [
+      "Na rozdíl od kojence si s předměty skutečně hraje, staví kostky a vozí hračky."
+    ],
+    "memory": "Dva roky, každý sám."
+  },
+  {
+    "id": 730,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Batole",
+    "bookRef": "Machová · Batole · str. 207",
+    "sourcePages": "207",
+    "sourceItem": "str. 207",
+    "question": "Co je subdeprivace dítěte?",
+    "options": [
+      "Těžká ústavní deprivace",
+      "Citové strádání v rodině, která na dítě nemá čas",
+      "Porucha sluchu",
+      "Vrozená vada"
+    ],
+    "answer": 1,
+    "title": "Citové strádání v rodině, která na dítě nemá čas",
+    "paragraphs": [
+      "Rodiče dávají přednost osobním zájmům před zabýváním se dítětem."
+    ],
+    "memory": "Sub = mírnější, doma."
+  },
+  {
+    "id": 731,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj řeči",
+    "bookRef": "Machová · Vývoj řeči · str. 207",
+    "sourcePages": "207",
+    "sourceItem": "str. 207",
+    "question": "Kolik slov zná dítě ke konci druhého roku?",
+    "options": [
+      "Tři až pět",
+      "Kolem tisíce",
+      "Až dvě stě",
+      "Kolem deseti tisíc"
+    ],
+    "answer": 2,
+    "title": "Až dvě stě",
+    "paragraphs": [
+      "Naučí se tvořit věty o dvou až třech slovech a ptá se „co je to?“."
+    ],
+    "memory": "Dva roky, dvě stě."
+  },
+  {
+    "id": 732,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj řeči",
+    "bookRef": "Machová · Vývoj řeči · str. 207",
+    "sourcePages": "207",
+    "sourceItem": "str. 207",
+    "question": "Jak dvouleté dítě mluví samo o sobě?",
+    "options": [
+      "V první osobě „já“",
+      "Ve druhé osobě",
+      "Vůbec o sobě nemluví",
+      "Ve třetí osobě"
+    ],
+    "answer": 3,
+    "title": "Ve třetí osobě",
+    "paragraphs": [
+      "Zájmeno „já“ začíná používat během třetího roku."
+    ],
+    "memory": "Dvouleté = „Péťa chce“."
+  },
+  {
+    "id": 733,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj řeči",
+    "bookRef": "Machová · Vývoj řeči · str. 207",
+    "sourcePages": "207",
+    "sourceItem": "str. 207",
+    "question": "Kolik slov zná dítě ve třech letech?",
+    "options": [
+      "Kolem tisíce",
+      "Kolem dvou set",
+      "Kolem padesáti",
+      "Kolem pěti tisíc"
+    ],
+    "answer": 0,
+    "title": "Kolem tisíce",
+    "paragraphs": [
+      "Slovní zásoba se během třetího roku značně rozšiřuje."
+    ],
+    "memory": "Tři roky, tisíc slov."
+  },
+  {
+    "id": 734,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj řeči",
+    "bookRef": "Machová · Vývoj řeči · str. 207",
+    "sourcePages": "207",
+    "sourceItem": "str. 207",
+    "question": "Čeho je znamením, když dítě začne používat zájmeno „já“?",
+    "options": [
+      "Školní zralosti",
+      "Uvědomování si vlastní identity a odlišení od druhých",
+      "Opožděného vývoje",
+      "Vzdoru"
+    ],
+    "answer": 1,
+    "title": "Uvědomování si vlastní identity a odlišení od druhých",
+    "paragraphs": [
+      "Zároveň se ptá „proč“ a zajímá se o příčinné vztahy."
+    ],
+    "memory": "Já = vím, kdo jsem."
+  },
+  {
+    "id": 735,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj řeči",
+    "bookRef": "Machová · Vývoj řeči · str. 208",
+    "sourcePages": "208",
+    "sourceItem": "str. 208",
+    "question": "Kolem kterého měsíce se růst aktivní slovní zásoby výrazně zrychluje?",
+    "options": [
+      "Kolem 6. měsíce",
+      "Kolem 12. měsíce",
+      "Kolem 21. měsíce",
+      "Kolem 36. měsíce"
+    ],
+    "answer": 2,
+    "title": "Kolem 21. měsíce",
+    "paragraphs": [
+      "Počáteční pomalý vývoj je kolem 21. měsíce vystřídán velkým zrychlením."
+    ],
+    "memory": "Před druhými narozeninami skok."
+  },
+  {
+    "id": 736,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj řeči",
+    "bookRef": "Machová · Vývoj řeči · str. 208",
+    "sourcePages": "208",
+    "sourceItem": "str. 208",
+    "question": "Co je sociabilita?",
+    "options": [
+      "Schopnost číst",
+      "Porucha řeči",
+      "Vrozená plachost",
+      "Schopnost vytvářet a rozvíjet sociální vztahy"
+    ],
+    "answer": 3,
+    "title": "Schopnost vytvářet a rozvíjet sociální vztahy",
+    "paragraphs": [
+      "Sociabilita je předpokladem vývoje řeči jako sociálního pojítka."
+    ],
+    "memory": "Socius = druh."
+  },
+  {
+    "id": 737,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Vývoj řeči",
+    "bookRef": "Machová · Vývoj řeči · str. 208",
+    "sourcePages": "208",
+    "sourceItem": "str. 208",
+    "question": "Jak se projevuje autismus podle učebnice?",
+    "options": [
+      "Dítě nevyhledává komunikaci, odmítá oční kontakt a projevy něhy",
+      "Dítě je přehnaně společenské",
+      "Dítě koktá",
+      "Dítě je hyperaktivní, ale komunikuje"
+    ],
+    "answer": 0,
+    "title": "Dítě nevyhledává komunikaci, odmítá oční kontakt a projevy něhy",
+    "paragraphs": [
+      "Autismus vede k extrémní osamělosti ve společnosti ostatních."
+    ],
+    "memory": "Autos = sám."
+  },
+  {
+    "id": 738,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 208",
+    "sourcePages": "208",
+    "sourceItem": "str. 208",
+    "question": "Jak dlouho trvá předškolní věk?",
+    "options": [
+      "Od dvou do pěti let",
+      "Od začátku čtvrtého do konce šestého roku",
+      "Od tří do sedmi let",
+      "Od jednoho do tří let"
+    ],
+    "answer": 1,
+    "title": "Od začátku čtvrtého do konce šestého roku",
+    "paragraphs": [
+      "Hlavní činností je hra s tvořivými prvky."
+    ],
+    "memory": "Předškolák 3 až 6."
+  },
+  {
+    "id": 739,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 208",
+    "sourcePages": "208",
+    "sourceItem": "str. 208",
+    "question": "Od kterého roku přistupují hry s pravidly?",
+    "options": [
+      "Od druhého roku",
+      "Od sedmého roku",
+      "Od čtvrtého roku",
+      "Od prvního roku"
+    ],
+    "answer": 2,
+    "title": "Od čtvrtého roku",
+    "paragraphs": [
+      "Při hře se rozvíjí myšlení, paměť, řeč, motorika i sebeovládání."
+    ],
+    "memory": "Čtyři roky, pravidla."
+  },
+  {
+    "id": 740,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 209",
+    "sourcePages": "209",
+    "sourceItem": "str. 209",
+    "question": "Jaký je průměrný roční přírůstek výšky v předškolním věku?",
+    "options": [
+      "Asi 12 cm",
+      "Asi 2 cm",
+      "Asi 20 cm",
+      "Asi 6 cm"
+    ],
+    "answer": 3,
+    "title": "Asi 6 cm",
+    "paragraphs": [
+      "Hmotnost se zvyšuje asi o 2 kg za rok."
+    ],
+    "memory": "Šest centimetrů ročně."
+  },
+  {
+    "id": 741,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 209",
+    "sourcePages": "209",
+    "sourceItem": "str. 209",
+    "question": "Kolik měří a váží průměrné šestileté dítě?",
+    "options": [
+      "Asi 118 cm a 22 kg",
+      "Asi 97 cm a 15 kg",
+      "Asi 140 cm a 35 kg",
+      "Asi 105 cm a 17 kg"
+    ],
+    "answer": 0,
+    "title": "Asi 118 cm a 22 kg",
+    "paragraphs": [
+      "Chlapci jsou v průměru jen o 1 cm vyšší a o půl kilogramu těžší než dívky."
+    ],
+    "memory": "Šest let, 118 a 22."
+  },
+  {
+    "id": 742,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 209",
+    "sourcePages": "209",
+    "sourceItem": "str. 209",
+    "question": "Proč mají předškoláci odstávající lopatky a vyčnívající břicho?",
+    "options": [
+      "Mají vadné držení po úrazu",
+      "Zádové a břišní svalstvo je dosud málo vyvinuté",
+      "Mají křivici",
+      "Mají nadváhu"
+    ],
+    "answer": 1,
+    "title": "Zádové a břišní svalstvo je dosud málo vyvinuté",
+    "paragraphs": [
+      "Podkožní tuk je dobře vyvinut a trup je válcovitý bez zúžení v pase."
+    ],
+    "memory": "Slabé svaly, bříško venku."
+  },
+  {
+    "id": 743,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 209",
+    "sourcePages": "209",
+    "sourceItem": "str. 209",
+    "question": "Proč se období do šesti let nazývá neutrální dětství?",
+    "options": [
+      "Dítě je citově neutrální",
+      "Dítě neroste",
+      "Ještě nejsou patrné pohlavní rozdíly v uložení tuku, kostře ani svalstvu",
+      "Nemá vyhraněnou lateralitu"
+    ],
+    "answer": 2,
+    "title": "Ještě nejsou patrné pohlavní rozdíly v uložení tuku, kostře ani svalstvu",
+    "paragraphs": [
+      "V prvních letech je dětské tělo pohlavně neutrální."
+    ],
+    "memory": "Neutrální = bez rozdílu pohlaví."
+  },
+  {
+    "id": 744,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 209",
+    "sourcePages": "209",
+    "sourceItem": "str. 209",
+    "question": "Které období se nazývá obdobím první tělesné plnosti?",
+    "options": [
+      "Od narození do roka",
+      "Od šesti do deseti let",
+      "Puberta",
+      "Od dvou let do konce čtvrtého roku"
+    ],
+    "answer": 3,
+    "title": "Od dvou let do konce čtvrtého roku",
+    "paragraphs": [
+      "Zaoblenost způsobuje dobře vyvinutý tukový polštář kolem svalstva."
+    ],
+    "memory": "Batole a mladší předškolák je kulaťoučký."
+  },
+  {
+    "id": 745,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 210",
+    "sourcePages": "210",
+    "sourceItem": "str. 210",
+    "question": "Kdy probíhá první proměna postavy?",
+    "options": [
+      "Mezi pátým a šestým rokem",
+      "Mezi druhým a třetím rokem",
+      "V osmi letech",
+      "V pubertě"
+    ],
+    "answer": 0,
+    "title": "Mezi pátým a šestým rokem",
+    "paragraphs": [
+      "Na přírůstku výšky se podílejí hlavně dolní končetiny."
+    ],
+    "memory": "Pět až šest, proměna."
+  },
+  {
+    "id": 746,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 210",
+    "sourcePages": "210",
+    "sourceItem": "str. 210",
+    "question": "Jakou část výšky tvoří hlava šestiletého dítěte?",
+    "options": [
+      "Jednu čtvrtinu",
+      "Jednu šestinu",
+      "Jednu osminu",
+      "Polovinu"
+    ],
+    "answer": 1,
+    "title": "Jednu šestinu",
+    "paragraphs": [
+      "Hlava roste pomaleji než končetiny."
+    ],
+    "memory": "Šest let, šestina."
+  },
+  {
+    "id": 747,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 210",
+    "sourcePages": "210",
+    "sourceItem": "str. 210",
+    "question": "Do jakého období přechází dítě v šesti letech po proměně postavy?",
+    "options": [
+      "Do období první tělesné plnosti",
+      "Do období druhé plnosti",
+      "Do období první vytáhlosti",
+      "Do puberty"
+    ],
+    "answer": 2,
+    "title": "Do období první vytáhlosti",
+    "paragraphs": [
+      "Končetiny se prodlužují a vrstva podkožního tuku se ztenčuje."
+    ],
+    "memory": "Šest let, vytáhlé."
+  },
+  {
+    "id": 748,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 210",
+    "sourcePages": "210",
+    "sourceItem": "str. 210",
+    "question": "Jak se zkouší filipínská míra?",
+    "options": [
+      "Měří se rozpětí paží",
+      "Dítě se předkloní a sahá na špičky",
+      "Měří se obvod hlavy",
+      "Dítě ohne pravou paži přes temeno a zjišťuje se, zda prsty dosáhne levého boltce"
+    ],
+    "answer": 3,
+    "title": "Dítě ohne pravou paži přes temeno a zjišťuje se, zda prsty dosáhne levého boltce",
+    "paragraphs": [
+      "Pětileté dítě to nedokáže, šestileté zpravidla ano."
+    ],
+    "memory": "Ruka přes hlavu k uchu."
+  },
+  {
+    "id": 749,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 210",
+    "sourcePages": "210",
+    "sourceItem": "str. 210",
+    "question": "Proč je filipínská míra v šesti letech zpravidla pozitivní?",
+    "options": [
+      "Po proměně postavy jsou končetiny delší",
+      "Dítě je pružnější",
+      "Hlava je větší",
+      "Dítě je silnější"
+    ],
+    "answer": 0,
+    "title": "Po proměně postavy jsou končetiny delší",
+    "paragraphs": [
+      "Prostřední prst se dotkne horního okraje boltce."
+    ],
+    "memory": "Delší ruce dosáhnou."
+  },
+  {
+    "id": 750,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Předškolní věk",
+    "bookRef": "Machová · Předškolní věk · str. 210",
+    "sourcePages": "210",
+    "sourceItem": "str. 210",
+    "question": "Proč se někdy období první proměny postavy říká první puberta?",
+    "options": [
+      "Začínají pohlavní změny",
+      "Hromadí se výchovné problémy a mění se psychika",
+      "Roste ochlupení",
+      "Mutuje hlas"
+    ],
+    "answer": 1,
+    "title": "Hromadí se výchovné problémy a mění se psychika",
+    "paragraphs": [
+      "Děti, které vstupují do první vytáhlosti dříve, vstupují dříve i do puberty."
+    ],
+    "memory": "Šestiletý rebel."
+  }
+]
