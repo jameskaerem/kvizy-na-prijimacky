@@ -263,6 +263,21 @@ Vyřazené kandidáty této dávky: žádný kandidát neopakoval poznatek jiné
 
 Netestováno, protože údaj knihy je zastaralý nebo nejistý: podíl praváků a leváků v pěti letech (str. 211), výskyt LMD a specifických poruch učení (str. 217, 3 až 4 %), výskyt dyspraxie u donošených a nedonošených dětí (str. 218, 40 a 70 %) a výskyt vadného držení těla (str. 219, až 80 %).
 
+## Dávka ID 801–850 (v2.110.0), tištěné strany 221–228
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Ontogenetický vývoj | Starší školní věk: spánek, emoce, druhý vzdor | 221 | 801–805 |
+| Ontogenetický vývoj | Adolescence: růst, predikce výšky, psychika, sociální vývoj | 221–223 | 806–816 |
+| Ontogenetický vývoj | Rizikové chování, poruchy puberty, pohlavní nemoci | 224 | 817–823 |
+| Ontogenetický vývoj | Puberta: hormony, začátek a typy, fáze | 225–226 | 824–834 |
+| Ontogenetický vývoj | Prepubertální akcelerace, druhá proměna postavy | 226–227 | 835–843 |
+| Ontogenetický vývoj | Druhotné pohlavní znaky, menarché, poluce, postpuberta | 228 | 844–850 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): název první menstruace (UK 640), buňky napadané HIV (BIO 828), cesty, kterými se HIV nepřenáší (BIO 830). Definici poluce testuje BIO 730, proto se Machová 848 ptá jen na průměrný věk. Vynechané pro nízkou studijní hodnotu nebo překryv: sexuální podněty jako příčina nevyrovnanosti, dotváření povahy, výživa při prudkém růstu.
+
+Netestováno, protože údaj knihy je zastaralý nebo sporný: AIDS jako nevyléčitelně smrtelné onemocnění a podíl nakažených, kteří neonemocní (str. 225), kapavka jako nejčastější a syfilis jako druhá nejčastější pohlavní nemoc (str. 224). Velikost mozku a lebky „90 % kolem pátého roku“ (str. 227) se neshoduje s „80 % mezi čtvrtým a pátým rokem“ (str. 211, Machová 751), a proto se netestuje.
+
 ## Otevřené případy
 
-- Tištěné strany 221–256 čekají na další dávky (od ID 801): spánek a emoce staršího školáka, adolescence, dospělost, stáří a zdraví.
+- Tištěné strany 229–256 čekají na další dávky (od ID 851): postpuberta, dospělost, stáří a zdraví.
