@@ -293,6 +293,22 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): podí
 
 Netestováno, protože údaj knihy je zastaralý, sporný nebo neobjektivní: maximální délka lidského života kolem 115 let (str. 237), podíl mužů s lysinou (str. 237), podíl postižených a mentálně retardovaných dětí a zastaralý termín „debilita“ (str. 235–236), vazby Kretschmerových typů na povahu a duševní nemoci (str. 238).
 
+## Dávka ID 901–950 (v2.112.0), tištěné strany 242–250
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Člověk a zdraví | Definice a determinanty zdraví, civilizační choroby | 242–243 | 901–906 |
+| Člověk a zdraví | Kouření a pasivní kouření | 243–244 | 907–912 |
+| Člověk a zdraví | Alkohol: metabolismus, účinky, poškození | 244–245 | 913–926 |
+| Člověk a zdraví | Drogy a patologické hráčství | 246 | 927–931 |
+| Člověk a zdraví | Nesprávná výživa, nízká pohybová aktivita | 247–248 | 932–940 |
+| Člověk a zdraví | Stres a stresová reakce | 248–249 | 941–946 |
+| Člověk a zdraví | Vývoj sexuálního chování, rizika předčasného pohlavního života | 249–250 | 947–950 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): oxid uhelnatý a hemoglobin (BIO 820), fetální alkoholový syndrom (Machová 639), somatická a psychická závislost (BIO 812, 813), kortizol a glukoneogeneze (Machová 342). Machová 903 a 904 doplňují BIO 842 (pojem civilizační choroby) o determinanty zdraví, Machová 945 doplňuje BIO 582 (hormony dřeně nadledvin) o fázi stresové reakce.
+
+Netestováno, protože údaj knihy je zastaralý nebo sporný: statistiky kouření, pití a užívání drog z let 1995–1999 (str. 243–246), zákon č. 37/1989 Sb. a věková hranice 16 let pro tabák, které už neplatí (str. 245), přirovnání hodiny pasivního kouření k 15 cigaretám (str. 244), hepatitida C jako téměř vždy chronická (str. 246), zařazení marihuany mezi povzbudivé látky (str. 246).
+
 ## Otevřené případy
 
-- Tištěné strany 242–256 čekají na další dávky (od ID 901): kapitola Člověk a zdraví (determinanty zdraví, kouření, alkohol, drogy, výživa, pohyb, stres a další).
+- Tištěné strany 250–256 čekají na závěrečnou dávku (od ID 951): životní prostředí a zdraví, zdravotní stav obyvatelstva, programy podpory zdraví, udržitelný rozvoj.
