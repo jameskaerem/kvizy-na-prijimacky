@@ -199,6 +199,20 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): Hardy
 
 Netestováno, protože údaj knihy je sporný: hypospadie jako nejčastější vrozená vada vůbec.
 
+## Dávka ID 601–650 (v2.106.0), tištěné strany 187–192
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Ontogenetický vývoj | Funkce placenty, placentární a plodový oběh | 187–188 | 601–612 |
+| Ontogenetický vývoj | Nervová soustava a růst plodu, znaky donošenosti | 188–189 | 613–625 |
+| Ontogenetický vývoj | Poloha plodu, mnohočetné těhotenství, délka těhotenství | 189–190 | 626–633 |
+| Ontogenetický vývoj | Fetopatie | 190–191 | 634–640 |
+| Ontogenetický vývoj | Rizikové těhotenství | 191–192 | 641–650 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): choriogonadotropin z placenty (SOM 439, 590), dvě pupeční tepny a jedna žíla (BIO 762), kryptorchismus (SOM 540), začátek sestupu varlat (Machová 309), 40 týdnů od poslední menstruace (BIO 769), toxoplazma v těhotenství (UK 963), hranice interrupce ve 24. týdnu (Machová 557). Bez duplicity, ale vynechané pro nízkou studijní hodnotu: hlava jako polovina délky plodu.
+
+Netestováno, protože údaj knihy je zastaralý nebo jen právní: lhůty interrupcí podle zákonů z let 1957 až 1986, počty komplikací interrupcí, oxid uhelnatý připsaný nikotinu.
+
 ## Otevřené případy
 
-- Tištěné strany 187–256 čekají na další dávky (od ID 601): funkce placenty, porod, postnatální období a zdraví.
+- Tištěné strany 193–256 čekají na další dávky (od ID 651): prenatální péče, porod, postnatální období a zdraví.
