@@ -88,6 +88,20 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): ští
 
 Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): parasympatikus a trávení (BIO 521), sací reflex (BIO 787, SOM 623), ozubice (BIO 259), ptyalin a maltóza (BIO 285), gastrin (SOM 290), bilirubin a biliverdin (ČB 522), trypsin ze slinivky (UK 499), glukagon (BIO 591), cévy jaterní branky (ČB 330), vláknina (BIO 320), výměna mléčného chrupu v 6 letech (SOM 278), příušnice (LF MU 245), mucin (BIO 263). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: tři fáze zpracování potravy, kruhový sval ústní, poloha patrových mandlí, uzdička, povlak jazyka, funkce třenových zubů, klidová poloha dutiny ústní, ortodoncie, kývavé pohyby, rozměry tlustého střeva, následky zvracení, začátek žaludeční peristaltiky. Tvrzení knihy, že bakterie osidlují střevo až několik dní po narození, se netestuje (osidlování začíná už při porodu).
 
+## Dávka ID 251–300 (v2.99.0), tištěné strany 102–114
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Dýchání a trávení | Metabolismus bílkovin a tuků | 102 | 251–253 |
+| Dýchání a trávení | Metabolismus vody a solí | 103 | 254–262 |
+| Dýchání a trávení | Vitaminy, přeměna energie, bazální metabolismus | 104–106 | 263–270 |
+| Dýchání a trávení | Zásady výživy, podvýživa, otylost | 106–108 | 271–278 |
+| Kůže, vylučování a rozmnožování | Soustava kožní | 109–110 | 279–284 |
+| Kůže, vylučování a rozmnožování | Regulace tělesné teploty | 110–111 | 285–289 |
+| Kůže, vylučování a rozmnožování | Ledviny, nefron, tvorba moči, diuréza | 112–114 | 290–300 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): močovina jako zplodina bílkovin (BIO 299), beri-beri (UK 644), nedostatek riboflavinu (UK 536), vitamin B₁₂ a krvetvorba (SOM 335), vitamin K a střevní bakterie (SOM 336), hypovitaminóza (SOM 327–329), provitamin A (UK 551), kyselina linolová (BIO 322), vápník v kostech (BIO 17), parathormon (BIO 571), makroergní sloučeniny (LF MU 639), dermatoglyfy (SOM 385), rozmístění mazových žláz (SOM 387, 389), množství potu (SOM 390), podmínky bazálního metabolismu (BIO 372). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: potřeba bílkovin u dospělých, tvorba tuků ve střevní stěně, přírůstek solí, chloridový aniont, draslík a glykogen, název bílkovinného minima, tuky u těžce pracujících, tuky v chladu, podíl sacharidů na energii (překryv s poměrem živin), biologické oxidace, ústí mazových žláz.
+
 ## Otevřené případy
 
-- Tištěné strany 102–256 čekají na další dávky (od ID 251): metabolismus tuků a bílkovin, výživa, pak kůže a vylučování.
+- Tištěné strany 115–256 čekají na další dávky (od ID 301): močové cesty, pohlavní soustava, pak hormony a nervová soustava.
