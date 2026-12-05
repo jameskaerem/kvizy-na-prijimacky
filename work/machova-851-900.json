@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 851,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Puberta",
+    "bookRef": "Machová · Puberta · str. 229",
+    "sourcePages": "229",
+    "sourceItem": "str. 229",
+    "question": "Co se děje s hladinou pohlavních hormonů v postpubertě?",
+    "options": [
+      "Prudce stoupá",
+      "Klesne na nulu",
+      "Snižuje se a ustaluje na hodnotách dospělosti",
+      "Nemění se od dětství"
+    ],
+    "answer": 2,
+    "title": "Snižuje se a ustaluje na hodnotách dospělosti",
+    "paragraphs": [
+      "U chlapců se dokončuje tělesné ochlupení a vývoj svalstva."
+    ],
+    "memory": "Po bouři klid."
+  },
+  {
+    "id": 852,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Puberta",
+    "bookRef": "Machová · Puberta · str. 229",
+    "sourcePages": "229",
+    "sourceItem": "str. 229",
+    "question": "Co se podle přehledu pubertálních změn objevuje u dívek nejdříve, v 10 až 11 letech?",
+    "options": [
+      "Menarché",
+      "Axilární ochlupení",
+      "Akné",
+      "Začátek vývoje prsů (stadium poupěte)"
+    ],
+    "answer": 3,
+    "title": "Začátek vývoje prsů (stadium poupěte)",
+    "paragraphs": [
+      "Menarché přichází ve 12 až 13 letech, axilární ochlupení ve 13 až 14 letech."
+    ],
+    "memory": "Nejdřív poupě."
+  },
+  {
+    "id": 853,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Puberta",
+    "bookRef": "Machová · Puberta · str. 229",
+    "sourcePages": "229",
+    "sourceItem": "str. 229",
+    "question": "Kdy podle přehledu pubertálních změn začíná u chlapců hlasová mutace?",
+    "options": [
+      "Ve 13 až 14 letech",
+      "V 10 letech",
+      "V 17 letech",
+      "V 8 letech"
+    ],
+    "answer": 0,
+    "title": "Ve 13 až 14 letech",
+    "paragraphs": [
+      "Ve 14 až 15 letech pokračuje mutace a objevuje se první poluce."
+    ],
+    "memory": "Třináctiletý mutuje."
+  },
+  {
+    "id": 854,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 229",
+    "sourcePages": "229",
+    "sourceItem": "str. 229",
+    "question": "Jak se nazývá rozložení individuálních hodnot kolem aritmetického průměru, které graficky znázorňuje Gaussova křivka?",
+    "options": [
+      "Bimodální rozložení",
+      "Normální distribuce (normální variabilita)",
+      "Lineární trend",
+      "Exponenciální růst"
+    ],
+    "answer": 1,
+    "title": "Normální distribuce (normální variabilita)",
+    "paragraphs": [
+      "Hodnota znaku bude pravděpodobně blízká průměru a jen málo pravděpodobně extrémní."
+    ],
+    "memory": "Gauss = zvon."
+  },
+  {
+    "id": 855,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 231",
+    "sourcePages": "231",
+    "sourceItem": "str. 231",
+    "question": "Co zahrnuje rozpětí aritmetického průměru plus minus trojnásobek směrodatné odchylky?",
+    "options": [
+      "Asi 50 % populace",
+      "Jen průměrné jedince",
+      "Téměř 100 % proměnlivosti znaku v populaci",
+      "Jen extrémní hodnoty"
+    ],
+    "answer": 2,
+    "title": "Téměř 100 % proměnlivosti znaku v populaci",
+    "paragraphs": [
+      "Průměr a směrodatná odchylka tvoří vývojovou normu znaku pro věk a pohlaví."
+    ],
+    "memory": "Tři sigmy = skoro všichni."
+  },
+  {
+    "id": 856,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 232",
+    "sourcePages": "232",
+    "sourceItem": "str. 232",
+    "question": "Jak se vypočítá Body Mass Index?",
+    "options": [
+      "Výška dělená hmotností",
+      "Hmotnost krát výška",
+      "Obvod pasu dělený výškou",
+      "Hmotnost v kilogramech dělená druhou mocninou výšky v metrech"
+    ],
+    "answer": 3,
+    "title": "Hmotnost v kilogramech dělená druhou mocninou výšky v metrech",
+    "paragraphs": [
+      "Normální rozmezí BMI je 18,5 až 24,9."
+    ],
+    "memory": "Kila děleno metry na druhou."
+  },
+  {
+    "id": 857,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 232",
+    "sourcePages": "232",
+    "sourceItem": "str. 232",
+    "question": "Jaké BMI odpovídá podle učebnice nadváze?",
+    "options": [
+      "25,0 až 29,9",
+      "18,5 až 24,9",
+      "30,0 až 34,9",
+      "Nad 40"
+    ],
+    "answer": 0,
+    "title": "25,0 až 29,9",
+    "paragraphs": [
+      "Od 30 začíná obezita prvního stupně."
+    ],
+    "memory": "Pětadvacet až třicet nadváha."
+  },
+  {
+    "id": 858,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 232",
+    "sourcePages": "232",
+    "sourceItem": "str. 232",
+    "question": "Která zápěstní kost osifikuje jako první, v prvním roce?",
+    "options": [
+      "Kost hrášková",
+      "Kost hlavatá",
+      "Kost loďkovitá",
+      "Kost trapézová"
+    ],
+    "answer": 1,
+    "title": "Kost hlavatá",
+    "paragraphs": [
+      "Kost hrášková osifikuje jako poslední, ve dvanáctém roce."
+    ],
+    "memory": "Hlavatá první, hrášková poslední."
+  },
+  {
+    "id": 859,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 232",
+    "sourcePages": "232",
+    "sourceItem": "str. 232",
+    "question": "Která zápěstní kost osifikuje jako poslední, ve dvanáctém roce?",
+    "options": [
+      "Kost hlavatá",
+      "Kost hákovitá",
+      "Kost hrášková",
+      "Kost trojhranná"
+    ],
+    "answer": 2,
+    "title": "Kost hrášková",
+    "paragraphs": [
+      "Pořadí osifikace je hlavatá, hákovitá a trojhranná, poloměsíčitá, loďkovitá a trapézové, hrášková."
+    ],
+    "memory": "Hráška nakonec."
+  },
+  {
+    "id": 860,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 232",
+    "sourcePages": "232",
+    "sourceItem": "str. 232",
+    "question": "Co signalizuje srůst hlavice s tělem záprstní kosti palce?",
+    "options": [
+      "Konec růstu",
+      "Začátek druhé dentice",
+      "Předčasnou pubertu vždy",
+      "Blízký nástup menarché"
+    ],
+    "answer": 3,
+    "title": "Blízký nástup menarché",
+    "paragraphs": [
+      "Kostní věk je cennou informací v době puberty, například pro předpověď definitivní výšky."
+    ],
+    "memory": "Palec hlásí menstruaci."
+  },
+  {
+    "id": 861,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 232",
+    "sourcePages": "232",
+    "sourceItem": "str. 232",
+    "question": "Kdy je podle učebnice růst dítěte patologicky opožděn?",
+    "options": [
+      "Když je výška o tři směrodatné odchylky pod průměrem věkové skupiny",
+      "Když je o 1 cm pod průměrem",
+      "Když je dítě nejmenší ve třídě",
+      "Když je o jednu směrodatnou odchylku pod průměrem"
+    ],
+    "answer": 0,
+    "title": "Když je výška o tři směrodatné odchylky pod průměrem věkové skupiny",
+    "paragraphs": [
+      "Minus dvě směrodatné odchylky znamenají růst velmi opožděný."
+    ],
+    "memory": "Minus tři sigmy = patologie."
+  },
+  {
+    "id": 862,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 232",
+    "sourcePages": "232",
+    "sourceItem": "str. 232",
+    "question": "Co je třeba zjistit, než označíme malý nebo velký vzrůst dítěte za patologický?",
+    "options": [
+      "Krevní skupinu",
+      "Jakou výšku mají rodiče",
+      "Počet zubů",
+      "Školní prospěch"
+    ],
+    "answer": 1,
+    "title": "Jakou výšku mají rodiče",
+    "paragraphs": [
+      "Malý či velký vzrůst bývá nejčastěji způsoben dědičností."
+    ],
+    "memory": "Nejdřív se podívej na rodiče."
+  },
+  {
+    "id": 863,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 233",
+    "sourcePages": "233",
+    "sourceItem": "str. 233",
+    "question": "Která nesnášenlivost potravy může způsobit malý vzrůst?",
+    "options": [
+      "Nesnášenlivost vitaminu C",
+      "Alergie na pyl",
+      "Nesnášenlivost lepku (celiakie)",
+      "Nesnášenlivost vody"
+    ],
+    "answer": 2,
+    "title": "Nesnášenlivost lepku (celiakie)",
+    "paragraphs": [
+      "Celiakie poruší vstřebávání v tenkém střevě."
+    ],
+    "memory": "Lepek a malý růst."
+  },
+  {
+    "id": 864,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 233",
+    "sourcePages": "233",
+    "sourceItem": "str. 233",
+    "question": "Jaké pravidlo platí pro růstovou retardaci podle doby jejího vzniku?",
+    "options": [
+      "Čím později, tím horší",
+      "Doba vzniku nehraje roli",
+      "Vždy se vyrovná",
+      "Čím dříve nastává, tím bývá těžší"
+    ],
+    "answer": 3,
+    "title": "Čím dříve nastává, tím bývá těžší",
+    "paragraphs": [
+      "Retardace může začít již nitroděložně nízkou porodní hmotností."
+    ],
+    "memory": "Čím dřív, tím hůř."
+  },
+  {
+    "id": 865,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Posouzení růstu",
+    "bookRef": "Machová · Posouzení růstu · str. 233",
+    "sourcePages": "233",
+    "sourceItem": "str. 233",
+    "question": "Co bývá obvykle signálem náhlého zpomalení až zastavení růstu u dosud dobře rostoucího dítěte?",
+    "options": [
+      "Nepříznivá změna sociálního prostředí nebo propuknutí vážné choroby",
+      "Normální jev puberty",
+      "Dobré stravování",
+      "Příliš mnoho spánku"
+    ],
+    "answer": 0,
+    "title": "Nepříznivá změna sociálního prostředí nebo propuknutí vážné choroby",
+    "paragraphs": [
+      "Jde o velmi nepříznivý varovný jev."
+    ],
+    "memory": "Zastavený růst = poplach."
+  },
+  {
+    "id": 866,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Sekulární trend",
+    "bookRef": "Machová · Sekulární trend · str. 233",
+    "sourcePages": "233",
+    "sourceItem": "str. 233",
+    "question": "Co je sekulární trend?",
+    "options": [
+      "Zpomalování růstu dětí",
+      "Zvyšování výšky a hmotnosti dospělých a urychlení růstu a vývoje dětí za poslední století",
+      "Sezónní kolísání růstu",
+      "Růstová porucha"
+    ],
+    "answer": 1,
+    "title": "Zvyšování výšky a hmotnosti dospělých a urychlení růstu a vývoje dětí za poslední století",
+    "paragraphs": [
+      "Název je od latinského saeculum = století."
+    ],
+    "memory": "Saeculum = století."
+  },
+  {
+    "id": 867,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Sekulární trend",
+    "bookRef": "Machová · Sekulární trend · str. 233",
+    "sourcePages": "233",
+    "sourceItem": "str. 233",
+    "question": "O kolik se zvyšovala výška mladých mužů od začátku 20. století?",
+    "options": [
+      "O 5 cm za deset let",
+      "O 1 mm za deset let",
+      "Zhruba o 1 cm za deset let",
+      "Neměnila se"
+    ],
+    "answer": 2,
+    "title": "Zhruba o 1 cm za deset let",
+    "paragraphs": [
+      "Současná průměrná výška dvacetiletých mužů je asi 179 cm, o 10 cm víc než na začátku století."
+    ],
+    "memory": "Centimetr za dekádu."
+  },
+  {
+    "id": 868,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Sekulární trend",
+    "bookRef": "Machová · Sekulární trend · str. 234",
+    "sourcePages": "234",
+    "sourceItem": "str. 234",
+    "question": "Kdo provedl v roce 1895 první velký výzkum výšky a hmotnosti českých školních dětí?",
+    "options": [
+      "Vojtěch Fetter",
+      "František Blažek",
+      "Jan Evangelista Purkyně",
+      "Jindřich Matiegka"
+    ],
+    "answer": 3,
+    "title": "Jindřich Matiegka",
+    "paragraphs": [
+      "Za pomoci učitelů shromáždil údaje asi 100 000 školních dětí."
+    ],
+    "memory": "Matiegka 1895."
+  },
+  {
+    "id": 869,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Sekulární trend",
+    "bookRef": "Machová · Sekulární trend · str. 234",
+    "sourcePages": "234",
+    "sourceItem": "str. 234",
+    "question": "V jakých intervalech se od roku 1951 konají celostátní antropologické výzkumy dětí a mládeže?",
+    "options": [
+      "Každých deset let",
+      "Každý rok",
+      "Každých pět let",
+      "Každých padesát let"
+    ],
+    "answer": 0,
+    "title": "Každých deset let",
+    "paragraphs": [
+      "Zavedl je antropolog Vojtěch Fetter."
+    ],
+    "memory": "Desetiletá měření."
+  },
+  {
+    "id": 870,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Sekulární trend",
+    "bookRef": "Machová · Sekulární trend · str. 234",
+    "sourcePages": "234",
+    "sourceItem": "str. 234",
+    "question": "O kolik se podle učebnice urychlil růst chlapců v první polovině 20. století?",
+    "options": [
+      "Asi o měsíc",
+      "Asi o dva roky",
+      "Asi o deset let",
+      "Neurychlil se"
+    ],
+    "answer": 1,
+    "title": "Asi o dva roky",
+    "paragraphs": [
+      "Výšky 140 cm dosáhl chlapec roku 1895 ve 14 letech, roku 1951 již ve 12 letech."
+    ],
+    "memory": "140 cm o dva roky dřív."
+  },
+  {
+    "id": 871,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Sekulární trend",
+    "bookRef": "Machová · Sekulární trend · str. 234",
+    "sourcePages": "234",
+    "sourceItem": "str. 234",
+    "question": "Jaká výjimka se objevuje ve vývoji hmotnosti při sekulárním trendu?",
+    "options": [
+      "Chlapci hubnou",
+      "Kojenci hubnou",
+      "Dívky po desátém roce mají tendenci k zeštíhlování",
+      "Žádná"
+    ],
+    "answer": 2,
+    "title": "Dívky po desátém roce mají tendenci k zeštíhlování",
+    "paragraphs": [
+      "Tato tendence se u dívek pozoruje od roku 1961."
+    ],
+    "memory": "Dívky štíhlejší."
+  },
+  {
+    "id": 872,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Sekulární trend",
+    "bookRef": "Machová · Sekulární trend · str. 234",
+    "sourcePages": "234",
+    "sourceItem": "str. 234",
+    "question": "Jak se změnil průměrný věk menarché od roku 1895?",
+    "options": [
+      "Z 13 na 15,5 let",
+      "Nezměnil se",
+      "Z 18 na 10 let",
+      "Z asi 15,5 let na asi 13 let"
+    ],
+    "answer": 3,
+    "title": "Z asi 15,5 let na asi 13 let",
+    "paragraphs": [
+      "Dospívání se urychlilo o dva a půl roku, po roce 1960 už se věk menarché nesnižuje."
+    ],
+    "memory": "Menarché o dva a půl roku dřív."
+  },
+  {
+    "id": 873,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Sekulární trend",
+    "bookRef": "Machová · Sekulární trend · str. 234",
+    "sourcePages": "234",
+    "sourceItem": "str. 234",
+    "question": "Co je hlavní příčinou sekulární akcelerace?",
+    "options": [
+      "Zlepšování sociálních a ekonomických podmínek",
+      "Změna klimatu",
+      "Mutace genů",
+      "Větší sluneční aktivita"
+    ],
+    "answer": 0,
+    "title": "Zlepšování sociálních a ekonomických podmínek",
+    "paragraphs": [
+      "Hned po ekonomickém faktoru následuje vzdělání rodičů, hlavně matek."
+    ],
+    "memory": "Blahobyt = rychlejší růst."
+  },
+  {
+    "id": 874,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Ohrožení dítěte",
+    "bookRef": "Machová · Ohrožení dítěte · str. 235",
+    "sourcePages": "235",
+    "sourceItem": "str. 235",
+    "question": "Čím jsou děti nejvíce ohroženy v době porodu a raném postnatálním období?",
+    "options": [
+      "Infekcemi z jídla",
+      "Hypoxií, nedonošeností, přenášením a traumatizací za porodu",
+      "Úrazy ve škole",
+      "Kouřením"
+    ],
+    "answer": 1,
+    "title": "Hypoxií, nedonošeností, přenášením a traumatizací za porodu",
+    "paragraphs": [
+      "Škodlivé vlivy v tomto úseku vedou k velmi těžkým, často trvalým postižením, hlavně mozku."
+    ],
+    "memory": "Kolem porodu kyslík a zralost."
+  },
+  {
+    "id": 875,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Ohrožení dítěte",
+    "bookRef": "Machová · Ohrožení dítěte · str. 235",
+    "sourcePages": "235",
+    "sourceItem": "str. 235",
+    "question": "Co se v dalších fázích postnatálního období uplatňuje nepříznivě zejména?",
+    "options": [
+      "Hypoxie za porodu",
+      "Kouření matky",
+      "Infekce a úrazy",
+      "Přenášení"
+    ],
+    "answer": 2,
+    "title": "Infekce a úrazy",
+    "paragraphs": [
+      "Již záhy působí i vlivy konkrétního sociálního prostředí."
+    ],
+    "memory": "Po porodu infekce a úrazy."
+  },
+  {
+    "id": 876,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Ohrožení dítěte",
+    "bookRef": "Machová · Ohrožení dítěte · str. 235",
+    "sourcePages": "235",
+    "sourceItem": "str. 235",
+    "question": "Co jsou kritické periody ve vývoji dítěte?",
+    "options": [
+      "Období nemocí",
+      "Období zkoušek",
+      "Období puberty jen",
+      "Období, kdy dítě nutně potřebuje správné psychické a sociální podněty a citovou vazbu"
+    ],
+    "answer": 3,
+    "title": "Období, kdy dítě nutně potřebuje správné psychické a sociální podněty a citovou vazbu",
+    "paragraphs": [
+      "Vývoj v nejranějším období se označuje za usměrňující celoživotní faktor."
+    ],
+    "memory": "Kritická perioda = teď nebo nikdy."
+  },
+  {
+    "id": 877,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Ohrožení dítěte",
+    "bookRef": "Machová · Ohrožení dítěte · str. 235",
+    "sourcePages": "235",
+    "sourceItem": "str. 235",
+    "question": "Které děti se řadí do kategorie ohrožených dětí?",
+    "options": [
+      "Děti, jejichž prostředí je natolik odchylné, že může ohrozit jejich vývoj a začlenění do společnosti",
+      "Děti tělesně postižené",
+      "Děti s vadou zraku",
+      "Děti nemocné chřipkou"
+    ],
+    "answer": 0,
+    "title": "Děti, jejichž prostředí je natolik odchylné, že může ohrozit jejich vývoj a začlenění do společnosti",
+    "paragraphs": [
+      "Důsledkem bývá zanedbanost, citová deprivace a poruchy chování."
+    ],
+    "memory": "Ohrožené = rizikové prostředí."
+  },
+  {
+    "id": 878,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Další období věku",
+    "bookRef": "Machová · Další období věku · str. 236",
+    "sourcePages": "236",
+    "sourceItem": "str. 236",
+    "question": "Jak dlouho trvá období plné dospělosti?",
+    "options": [
+      "Od 15 do 18 let",
+      "Od 18 do 30 let",
+      "Od 30 do 45 let",
+      "Od 45 do 60 let"
+    ],
+    "answer": 1,
+    "title": "Od 18 do 30 let",
+    "paragraphs": [
+      "Z biologického hlediska je to optimální doba k založení rodiny."
+    ],
+    "memory": "Osmnáct až třicet."
+  },
+  {
+    "id": 879,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Další období věku",
+    "bookRef": "Machová · Další období věku · str. 236",
+    "sourcePages": "236",
+    "sourceItem": "str. 236",
+    "question": "Jak dlouho trvá období zralosti?",
+    "options": [
+      "Od 18 do 30 let",
+      "Od 45 do 60 let",
+      "Od 30 do 45 let",
+      "Od 60 do 75 let"
+    ],
+    "answer": 2,
+    "title": "Od 30 do 45 let",
+    "paragraphs": [
+      "Je charakteristické vývojovou stabilitou při vrcholu tělesného rozvoje."
+    ],
+    "memory": "Třicet až čtyřicet pět."
+  },
+  {
+    "id": 880,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Další období věku",
+    "bookRef": "Machová · Další období věku · str. 236",
+    "sourcePages": "236",
+    "sourceItem": "str. 236",
+    "question": "Kterým švem začíná v období zralosti srůstání lebečních kostí?",
+    "options": [
+      "Švem věncovým",
+      "Švem šupinovým",
+      "Švem čelním",
+      "Švem šípovým asi 3 cm nad švem lambdovým"
+    ],
+    "answer": 3,
+    "title": "Švem šípovým asi 3 cm nad švem lambdovým",
+    "paragraphs": [
+      "Ve druhé polovině období zralosti začínají šedivět vlasy."
+    ],
+    "memory": "Šípový první srůstá."
+  },
+  {
+    "id": 881,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Další období věku",
+    "bookRef": "Machová · Další období věku · str. 236",
+    "sourcePages": "236",
+    "sourceItem": "str. 236",
+    "question": "Jak dlouho trvá období středního věku?",
+    "options": [
+      "Od 45 do 60 let",
+      "Od 30 do 45 let",
+      "Od 60 do 75 let",
+      "Od 40 do 50 let"
+    ],
+    "answer": 0,
+    "title": "Od 45 do 60 let",
+    "paragraphs": [
+      "V první polovině tohoto období končí u žen reprodukční věk."
+    ],
+    "memory": "Čtyřicet pět až šedesát."
+  },
+  {
+    "id": 882,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Další období věku",
+    "bookRef": "Machová · Další období věku · str. 236",
+    "sourcePages": "236",
+    "sourceItem": "str. 236",
+    "question": "Jak dlouho přetrvává u mužů tvorba spermií?",
+    "options": [
+      "Do 45 let",
+      "Prakticky až do konce života",
+      "Do 30 let",
+      "Do 60 let přesně"
+    ],
+    "answer": 1,
+    "title": "Prakticky až do konce života",
+    "paragraphs": [
+      "Funkční změny klimakteria nastávají u mužů později a méně nápadně."
+    ],
+    "memory": "Muži do konce."
+  },
+  {
+    "id": 883,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Další období věku",
+    "bookRef": "Machová · Další období věku · str. 236",
+    "sourcePages": "236",
+    "sourceItem": "str. 236",
+    "question": "Jaké věkové rozmezí označuje učebnice jako období stáří?",
+    "options": [
+      "Od 45 do 60 let",
+      "Od 75 do 90 let",
+      "Od 60 do 75 let",
+      "Nad 90 let"
+    ],
+    "answer": 2,
+    "title": "Od 60 do 75 let",
+    "paragraphs": [
+      "Nad 75 let je vysoké stáří, nad 90 let věk kmetský."
+    ],
+    "memory": "Šedesát až sedmdesát pět."
+  },
+  {
+    "id": 884,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Další období věku",
+    "bookRef": "Machová · Další období věku · str. 236",
+    "sourcePages": "236",
+    "sourceItem": "str. 236",
+    "question": "Jak se nazývá obor, který studuje stárnutí a stáří?",
+    "options": [
+      "Pediatrie",
+      "Geriatrie výhradně dětí",
+      "Auxologie",
+      "Gerontologie"
+    ],
+    "answer": 3,
+    "title": "Gerontologie",
+    "paragraphs": [
+      "Prevence stárnutí může prodloužit střední věk a umožnit aktivní stáří."
+    ],
+    "memory": "Geron = stařec."
+  },
+  {
+    "id": 885,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Stárnutí",
+    "bookRef": "Machová · Stárnutí · str. 236",
+    "sourcePages": "236",
+    "sourceItem": "str. 236",
+    "question": "Proč se ve stáří zmenšuje výška těla?",
+    "options": [
+      "Snižují se meziobratlové ploténky a páteř se ohýbá v hrudní části",
+      "Kosti se zkracují",
+      "Svaly rostou",
+      "Lebka se zmenšuje"
+    ],
+    "answer": 0,
+    "title": "Snižují se meziobratlové ploténky a páteř se ohýbá v hrudní části",
+    "paragraphs": [
+      "Vazivo ztrácí pružnost hlavně ztrátou pružnosti elastických vláken."
+    ],
+    "memory": "Ploténky se slehnou."
+  },
+  {
+    "id": 886,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Stárnutí",
+    "bookRef": "Machová · Stárnutí · str. 237",
+    "sourcePages": "237",
+    "sourceItem": "str. 237",
+    "question": "Jak se ve stáří mění sluch?",
+    "options": [
+      "Nejdříve se ztrácí hluboké tóny",
+      "Nejdříve se ztrácí schopnost zachycovat vysoké tóny",
+      "Sluch se zlepšuje",
+      "Nemění se"
+    ],
+    "answer": 1,
+    "title": "Nejdříve se ztrácí schopnost zachycovat vysoké tóny",
+    "paragraphs": [
+      "Někdy trvá déle i pochopení významu slov při dobrém sluchu (psychická hluchota)."
+    ],
+    "memory": "Nejdřív zmizí výšky."
+  },
+  {
+    "id": 887,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Stárnutí",
+    "bookRef": "Machová · Stárnutí · str. 237",
+    "sourcePages": "237",
+    "sourceItem": "str. 237",
+    "question": "Jak vzniká typický stařecký vzhled s vpadlými ústy a vystouplou bradou?",
+    "options": [
+      "Růstem nosu",
+      "Otokem tváří",
+      "Vypadáváním zubů a následným snižováním čelistí",
+      "Ztrátou vlasů"
+    ],
+    "answer": 2,
+    "title": "Vypadáváním zubů a následným snižováním čelistí",
+    "paragraphs": [
+      "Vzhled obličeje ovlivňuje i ztráta pružnosti škáry a podkožního vaziva."
+    ],
+    "memory": "Bez zubů klesne čelist."
+  },
+  {
+    "id": 888,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Stárnutí",
+    "bookRef": "Machová · Stárnutí · str. 237",
+    "sourcePages": "237",
+    "sourceItem": "str. 237",
+    "question": "Proč se u žen v klimakteriu mohou objevit vousy?",
+    "options": [
+      "Zvyšuje se hladina estrogenů",
+      "Ztrácí se melanin",
+      "Zvyšuje se tvorba tyroxinu",
+      "Snižuje se hladina estrogenních hormonů"
+    ],
+    "answer": 3,
+    "title": "Snižuje se hladina estrogenních hormonů",
+    "paragraphs": [
+      "Ženám vlasy vypadávají jen výjimečně."
+    ],
+    "memory": "Méně estrogenu, víc vousů."
+  },
+  {
+    "id": 889,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Stárnutí",
+    "bookRef": "Machová · Stárnutí · str. 237",
+    "sourcePages": "237",
+    "sourceItem": "str. 237",
+    "question": "Co je podle učebnice nejdůležitější vnitřní příčinou stárnutí?",
+    "options": [
+      "Dědičnost",
+      "Nečinnost",
+      "Stres",
+      "Ionizující záření"
+    ],
+    "answer": 0,
+    "title": "Dědičnost",
+    "paragraphs": [
+      "Dědičnost délky života je druhová a rodová. Uplatňují se i poruchy metabolismu a regulace."
+    ],
+    "memory": "Dlouhověcí rodiče, dlouhý život."
+  },
+  {
+    "id": 890,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Stárnutí",
+    "bookRef": "Machová · Stárnutí · str. 237",
+    "sourcePages": "237",
+    "sourceItem": "str. 237",
+    "question": "Co podle učebnice urychluje stárnutí z vnějších příčin?",
+    "options": [
+      "Přiměřený pohyb",
+      "Nečinnost i přetěžování, prázdnota a velké stresy",
+      "Pěstování zájmů",
+      "Nekouření"
+    ],
+    "answer": 1,
+    "title": "Nečinnost i přetěžování, prázdnota a velké stresy",
+    "paragraphs": [
+      "Rozumná životospráva s přiměřenou tělesnou i psychickou aktivitou stárnutí oddaluje."
+    ],
+    "memory": "Ani lenost, ani dřina."
+  },
+  {
+    "id": 891,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Co je somatotyp?",
+    "options": [
+      "Krevní skupina",
+      "Typ temperamentu",
+      "Prostorové utváření těla dané délkovými, šířkovými a hloubkovými rozměry a vztahy částí těla",
+      "Typ chrupu"
+    ],
+    "answer": 2,
+    "title": "Prostorové utváření těla dané délkovými, šířkovými a hloubkovými rozměry a vztahy částí těla",
+    "paragraphs": [
+      "Somatotyp je z velké části dědičný a výživa nebo aktivita ho ovlivňují poměrně málo."
+    ],
+    "memory": "Soma = tělo."
+  },
+  {
+    "id": 892,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Které dva typy tělesné stavby rozlišoval Hippokrates?",
+    "options": [
+      "Astenický a pyknický",
+      "Endomorfní a ektomorfní",
+      "Respirační a cerebrální",
+      "Ftizický a apoplektický"
+    ],
+    "answer": 3,
+    "title": "Ftizický a apoplektický",
+    "paragraphs": [
+      "Ftizický typ měl sklon k nemocem dýchacího ústrojí, apoplektický k nemocem oběhu."
+    ],
+    "memory": "Hubený a zavalitý."
+  },
+  {
+    "id": 893,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Které tři somatotypy rozlišil E. Kretschmer?",
+    "options": [
+      "Astenický, atletický a pyknický",
+      "Ftizický, apoplektický a normální",
+      "Respirační, digestivní a cerebrální",
+      "Endomorfní, mezomorfní a ektomorfní"
+    ],
+    "answer": 0,
+    "title": "Astenický, atletický a pyknický",
+    "paragraphs": [
+      "Tři Kretschmerovy typy jsou jen krajní případy, většina lidí má rysy více typů."
+    ],
+    "memory": "A-A-P."
+  },
+  {
+    "id": 894,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Jak vypadá astenický typ podle Kretschmera?",
+    "options": [
+      "Široký trup, krátký krk, velké břicho",
+      "Úzký trup, dlouhé končetiny, gracilní kostra, slabé svalstvo",
+      "Silná kostra a svaly",
+      "Velká hlava a krátké nohy"
+    ],
+    "answer": 1,
+    "title": "Úzký trup, dlouhé končetiny, gracilní kostra, slabé svalstvo",
+    "paragraphs": [
+      "Hlava je malá a úzká s oválným obličejem."
+    ],
+    "memory": "Astenik = hubeňour."
+  },
+  {
+    "id": 895,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Čím je nápadný pyknický typ?",
+    "options": [
+      "Dlouhými končetinami",
+      "Silnými svaly",
+      "Převažujícími šířkovými rozměry, kulatým obličejem a sklonem k ukládání tuku",
+      "Malou hlavou"
+    ],
+    "answer": 2,
+    "title": "Převažujícími šířkovými rozměry, kulatým obličejem a sklonem k ukládání tuku",
+    "paragraphs": [
+      "Má velké obvody hlavy, hrudníku a břicha a krátký krk."
+    ],
+    "memory": "Pyknik = kulaťoučký."
+  },
+  {
+    "id": 896,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Na čem je založena Kretschmerova typologie?",
+    "options": [
+      "Na objektivním měření",
+      "Na genetickém testu",
+      "Na rentgenu",
+      "Na subjektivním pozorování"
+    ],
+    "answer": 3,
+    "title": "Na subjektivním pozorování",
+    "paragraphs": [
+      "Pro jednoduchost se dodnes používá k popisu typů v klinické praxi."
+    ],
+    "memory": "Kretschmer od oka."
+  },
+  {
+    "id": 897,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Z čeho odvozuje Sheldon tři složky tělesné stavby?",
+    "options": [
+      "Ze tří zárodečných listů",
+      "Ze tří krevních skupin",
+      "Ze tří typů temperamentu",
+      "Ze tří typů kostí"
+    ],
+    "answer": 0,
+    "title": "Ze tří zárodečných listů",
+    "paragraphs": [
+      "Endomorfní složka odpovídá entodermu, mezomorfní mezodermu, ektomorfní ektodermu."
+    ],
+    "memory": "Endo, mezo, ekto."
+  },
+  {
+    "id": 898,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Kterému Kretschmerovu typu odpovídá výrazný mezomorf?",
+    "options": [
+      "Pyknickému",
+      "Atletickému",
+      "Astenickému",
+      "Žádnému"
+    ],
+    "answer": 1,
+    "title": "Atletickému",
+    "paragraphs": [
+      "Mezomorfní složka je typická převahou kostry, svalů a pojiva."
+    ],
+    "memory": "Mezomorf = svalovec."
+  },
+  {
+    "id": 899,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Kterému Kretschmerovu typu odpovídá výrazný endomorf?",
+    "options": [
+      "Atletickému",
+      "Astenickému",
+      "Pyknickému",
+      "Cerebrálnímu"
+    ],
+    "answer": 2,
+    "title": "Pyknickému",
+    "paragraphs": [
+      "Endomorfní složku tvoří orgány z entodermu, hlavně trávicí trubice."
+    ],
+    "memory": "Endomorf = břicháč."
+  },
+  {
+    "id": 900,
+    "section": "vyvoj",
+    "subject": "Ontogenetický vývoj",
+    "category": "Ontogenetický vývoj · Somatotypy",
+    "bookRef": "Machová · Somatotypy · str. 239",
+    "sourcePages": "239",
+    "sourceItem": "str. 239",
+    "question": "Jak se zapisuje typ tělesné stavby podle Sheldona?",
+    "options": [
+      "Písmenem A až D",
+      "Procentem tuku",
+      "Jedním číslem 1 až 10",
+      "Trojčíslím, každá složka stupněm 1 až 7"
+    ],
+    "answer": 3,
+    "title": "Trojčíslím, každá složka stupněm 1 až 7",
+    "paragraphs": [
+      "První číslo je endomorfní, druhé mezomorfní a třetí ektomorfní složka."
+    ],
+    "memory": "Tři číslice, např. 541."
+  }
+]

@@ -278,6 +278,21 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): náze
 
 Netestováno, protože údaj knihy je zastaralý nebo sporný: AIDS jako nevyléčitelně smrtelné onemocnění a podíl nakažených, kteří neonemocní (str. 225), kapavka jako nejčastější a syfilis jako druhá nejčastější pohlavní nemoc (str. 224). Velikost mozku a lebky „90 % kolem pátého roku“ (str. 227) se neshoduje s „80 % mezi čtvrtým a pátým rokem“ (str. 211, Machová 751), a proto se netestuje.
 
+## Dávka ID 851–900 (v2.111.0), tištěné strany 229–239
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Ontogenetický vývoj | Postpuberta, přehled pubertálních změn | 229 | 851–853 |
+| Ontogenetický vývoj | Posouzení růstu: normální variabilita, směrodatná odchylka, BMI, kostní věk | 229–232 | 854–862 |
+| Ontogenetický vývoj | Patologický růst, sekulární trend | 233–234 | 863–873 |
+| Ontogenetický vývoj | Ohrožení a postižení dítěte | 235 | 874–877 |
+| Ontogenetický vývoj | Další období lidského věku, stárnutí | 236–237 | 878–890 |
+| Ontogenetický vývoj | Somatotypy (Hippokrates, Kretschmer, Sheldon) | 238–239 | 891–900 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): podíl vrozených vývojových vad (Machová 680), hodnocení kostního věku podle zápěstí (Machová 38), Downův a Turnerův syndrom jako příčina malého vzrůstu (Machová 525, UK 296), Marfanův a Klinefelterův syndrom jako příčina vysokého vzrůstu (Machová 516), stařecká dalekozrakost (BIO 679), název klimakteria (Machová 310, BIO 798), konec růstu dívek a chlapců (Machová 807). Vynechané pro nízkou studijní hodnotu nebo překryv: vlivy prostředí na rychlost růstu, nesoulad biologického a kalendářního věku, zubní věk, rozpad izolátů.
+
+Netestováno, protože údaj knihy je zastaralý, sporný nebo neobjektivní: maximální délka lidského života kolem 115 let (str. 237), podíl mužů s lysinou (str. 237), podíl postižených a mentálně retardovaných dětí a zastaralý termín „debilita“ (str. 235–236), vazby Kretschmerových typů na povahu a duševní nemoci (str. 238).
+
 ## Otevřené případy
 
-- Tištěné strany 229–256 čekají na další dávky (od ID 851): postpuberta, dospělost, stáří a zdraví.
+- Tištěné strany 242–256 čekají na další dávky (od ID 901): kapitola Člověk a zdraví (determinanty zdraví, kouření, alkohol, drogy, výživa, pohyb, stres a další).
