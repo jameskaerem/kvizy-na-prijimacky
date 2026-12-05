@@ -115,6 +115,20 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): močo
 
 Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): svěrače močového měchýře (SOM 373), kratší ženská močová trubice (BIO 354), centrum mikce (SOM 369), hypofýza v tureckém sedle (BIO 40), melatonin v noci (BIO 600), kalcitonin (BIO 569), sekreční fáze (BIO 743, SOM 440), proliferační fáze (BIO 742), funkční vrstva při menstruaci (BIO 740), řízení dřeně nadledvin sympatikem (BIO 583), somatomediny (BIO 552), progesteron ze žlutého tělíska (SOM 564), sekret semenných váčků (BIO 729), posun vajíčka vejcovodem (BIO 717). Bez duplicity, ale vynechané pro nízkou studijní hodnotu: Cowperova žláza. Sporná tvrzení knihy se netestují: glukóza a inzulin jako „pozitivní“ zpětná vazba (jde o negativní zpětnou vazbu), zpomalení srdeční frekvence noradrenalinem a odlišení základu varlat už ve 4. týdnu.
 
+## Dávka ID 351–400 (v2.101.0), tištěné strany 125–136
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Hormony a nervová soustava | Pohlavní žlázy, tkáňové hormony | 125 | 351–357 |
+| Hormony a nervová soustava | Reflex, mozkomíšní mok, mícha | 126–127 | 358–363 |
+| Hormony a nervová soustava | Vzestupné a sestupné dráhy, míšní reflexy | 128–130 | 364–374 |
+| Hormony a nervová soustava | Mozek, prodloužená mícha, retikulární formace, most | 131–132 | 375–382 |
+| Hormony a nervová soustava | Mozeček, střední mozek | 133–134 | 383–387 |
+| Hormony a nervová soustava | Talamus, hypotalamus | 134–135 | 388–394 |
+| Hormony a nervová soustava | Koncový mozek, limbický systém, spodinové uzliny | 135–136 | 395–400 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): omozečnice (BIO 472), mok mezi pavučnicí a omozečnicí (BIO 473), Sylviův kanálek (BIO 470), tvorba moku v cévnatých pleteních (ČB 275), objem moku 150 ml (ČB 661), nervová trubice z ektodermu (BIO 453), části mozkového kmene (ČB 112, BIO 466), most a mozeček (SOM 478), čtverohrbolí (BIO 479–481), vazník (BIO 487), šedá hmota (ČB 198), nerv a nervová dráha (BIO 399), obranný míšní reflex (BIO 443). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: části reflexního oblouku, rýhy na míše, míšní segment, motoneurony, rozložení drah v provazcích, nejmenší oddíl mozku, strom života, mozečkový červ, ostrov, cíl míchomozečkových drah.
+
 ## Otevřené případy
 
-- Tištěné strany 125–256 čekají na další dávky (od ID 351): zbytek pohlavních hormonů, nervová soustava, smysly, genetika, ontogeneze a zdraví.
+- Tištěné strany 137–256 čekají na další dávky (od ID 401): mozková kůra, vyšší nervová činnost, obvodové nervy, smysly, genetika, ontogeneze a zdraví.
