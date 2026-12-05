@@ -129,6 +129,23 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): svěr
 
 Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): omozečnice (BIO 472), mok mezi pavučnicí a omozečnicí (BIO 473), Sylviův kanálek (BIO 470), tvorba moku v cévnatých pleteních (ČB 275), objem moku 150 ml (ČB 661), nervová trubice z ektodermu (BIO 453), části mozkového kmene (ČB 112, BIO 466), most a mozeček (SOM 478), čtverohrbolí (BIO 479–481), vazník (BIO 487), šedá hmota (ČB 198), nerv a nervová dráha (BIO 399), obranný míšní reflex (BIO 443). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: části reflexního oblouku, rýhy na míše, míšní segment, motoneurony, rozložení drah v provazcích, nejmenší oddíl mozku, strom života, mozečkový červ, ostrov, cíl míchomozečkových drah.
 
+## Dávka ID 401–450 (v2.102.0), tištěné strany 137–148
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Hormony a nervová soustava | Spodinové uzliny, bílá hmota, šedá kůra | 137 | 401–407 |
+| Hormony a nervová soustava | Korová centra, dominance hemisfér, lateralita | 138 | 408–417 |
+| Hormony a nervová soustava | Obvodové a mozkové nervy | 139–140 | 418–422 |
+| Hormony a nervová soustava | Míšní nervy a pleteně | 141 | 423–428 |
+| Hormony a nervová soustava | Vegetativní nervy | 142 | 429–431 |
+| Hormony a nervová soustava | Nervová činnost, podmíněné reflexy, signální soustavy, reflexní okruh | 143–145 | 432–441 |
+| Hormony a nervová soustava | Paměť, spánek, biorytmy | 146–148 | 442–448 |
+| Hormony a nervová soustava | Vývoj CNS před narozením a po něm | 148 | 449–450 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): šest vrstev neokortexu (BIO 489), motorická kůra v čelním laloku (BIO 493), somatosenzorická kůra v temenním laloku (BIO 496), zraková kůra v týlním laloku (BIO 494), sluchová kůra ve spánkovém laloku (BIO 495), řeč v levé hemisféře (BIO 498), 12 párů hlavových nervů (BIO 467), okohybné nervy III, IV a VI (BIO 883), tři větve trojklaného nervu (UK 637), žvýkací svaly (BIO 884), mimické svaly (BIO 885), nerv bloudivý (BIO 468), nerv přídatný (BIO 887), nerv podjazykový (BIO 888), 31 párů míšních nervů (BIO 455), co inervují vegetativní nervy (SOM 496), acetylcholin parasympatiku (UK 500), sympatikus z hrudní a bederní míchy (BIO 514), sympatický kmen (BIO 516), parasympatická ganglia u orgánů (BIO 517), nepodmíněné reflexy jsou vrozené (SOM 447), Pavlovův pokus (BIO 446–449), sací reflex (BIO 787), melatonin v šišince (BIO 599), nervová soustava z ektodermu (BIO 453). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: tloušťka a plocha kůry, větší podíl asociačních oblastí, vnitřní pouzdro, projekce nohy, nepárová centra řeči, pojem dominance, Sovák a leváci (Sovák je u reflexního okruhu), regenerace nervů, sekretorická a smíšená vlákna, vznik zrakového nervu, název chiasma, čichové nervy, vegetativní vlákna okohybného nervu, nerv předsíňohlemýžďový, spojovací větve, mezižeberní nervy, nerv sedací z bedrokřížové pleteně, vazomotorické nervy, útlum, vyšší nervová činnost a podmíněné reflexy, základ druhé signální soustavy, paměťová stopa, fylogenetická paměť, délka krátkodobé paměti, dvě fáze spánku, osm hodin spánku, vrcholy výkonnosti, brázdy v šestém měsíci.
+
+Netestováno, protože údaj knihy je zastaralý nebo zjevně poškozený OCR: počet neuronů kůry (10–15 miliard), podíl REM spánku u novorozenců (v OCR 0 %), sympatická zakončení jako směs adrenalinu a noradrenalinu, sluchové centrum vnímá „všechny zvuky kromě řeči“, délky střednědobé paměti.
+
 ## Otevřené případy
 
-- Tištěné strany 137–256 čekají na další dávky (od ID 401): mozková kůra, vyšší nervová činnost, obvodové nervy, smysly, genetika, ontogeneze a zdraví.
+- Tištěné strany 149–256 čekají na další dávky (od ID 451): smysly, genetika, ontogeneze a zdraví.
