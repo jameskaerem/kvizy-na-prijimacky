@@ -3,9 +3,9 @@
 - **Repozitář a web:** `jameskaerem/kvizy-na-prijimacky`, větev `main`, web https://jameskaerem.github.io/kvizy-na-prijimacky/. Původní adresa https://jameskaerem.github.io/somatologie-otazky/ zůstává během migrace dostupná pro export zálohy. Kopie briefu je na stránce projektu „📋 Entrance Test Materials for my 💗“ v Notionu (databáze Projects).
 - **Cíl a styl:** české webové kvízy k přijímačkám pro Markétu. Každá učebnice nebo sbírka je samostatná záložka s tematickými sekcemi. Dávky nejvýše 50 otázek, každá se zdrojem (soubor a strana nebo číslo úlohy), vysvětlením a kontrolou duplicit. Vzhled ve stylu aplikace se zápisky [fyzio-zapisky](https://github.com/jameskaerem/fyzio-zapisky).
 
-## Aktuální stav (5. 12. 2026, v2.107.0)
+## Aktuální stav (5. 12. 2026, v2.108.0)
 
-- Somatologie 630, biologie 900 (uzavřená), České Budějovice 683 (9 sekcí, zmapováno), LF MU 786 (317 fyzika, 330 chemie, 139 biologie; publikace Mornstein posouzená celá, od ID 770 i úlohy s odpovědí „žádná“), 2. LF UK 1 566 (600 fyzika, 391 chemie, 575 biologie; od ID 738 formát s více správnými odpověďmi, další ID 1567), Biologie člověka pro učitele (Machová) 700 (šestá záložka od v2.94.0, tištěné strany 18–201 hotové, další ID 701).
+- Somatologie 630, biologie 900 (uzavřená), České Budějovice 683 (9 sekcí, zmapováno), LF MU 786 (317 fyzika, 330 chemie, 139 biologie; publikace Mornstein posouzená celá, od ID 770 i úlohy s odpovědí „žádná“), 2. LF UK 1 566 (600 fyzika, 391 chemie, 575 biologie; od ID 738 formát s více správnými odpověďmi, další ID 1567), Biologie člověka pro učitele (Machová) 750 (šestá záložka od v2.94.0, tištěné strany 18–210 hotové, další ID 751).
 - PR #1–#55 jsou sloučené. Mapy pokrytí: [LF MU](work/MUNI-POKRYTI.md), [UK](work/UK-POKRYTI.md), [Machová](work/MACHOVA-POKRYTI.md), [biologie](work/COVERAGE_AUDIT.md), [Budějovice](work/BUDEJOVICE.md).
 - Samostatný HTML vzniká z `work/build.py`, šablony, stylů, JS a bank v JSON. Nasazuje se vygenerovaný `index.html`. Pravidla a kontrolní příkazy jsou v [CLAUDE.md](CLAUDE.md).
 - Úložiště běží v prohlížeči. Záloha JSON přenáší chyby, tipy, opakování a rozpracovaná kola všech předmětů i sekcí.
@@ -26,5 +26,5 @@
 ## Další krok
 
 - Chemie UK: úlohy s více správnými odpověďmi ověřit z PDF s tučným klíčem (na počítači vlastníka) a přidat od ID 1567.
-- Machová: pokračovat dávkami po 50 od ID 701 (tištěná strana 202, psychomotorický vývoj kojence, pak batole a školní věk), OCR text je ve zdrojích projektu `zdroje-machova/machova-ocr.txt`.
+- Machová: pokračovat dávkami po 50 od ID 751 (tištěná strana 211, druhá dentice a lateralita, pak školní zralost, školní věk a dospívání), OCR text je ve zdrojích projektu `zdroje-machova/machova-ocr.txt`.
 - Nová učebnice = nová záložka a vlastní mapa pokrytí.

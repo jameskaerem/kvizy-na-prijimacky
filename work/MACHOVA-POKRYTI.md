@@ -229,6 +229,23 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): oxyto
 
 Netestováno, protože údaj knihy je nejednotný: hranice přenošení (str. 190 uvádí 42. týden, str. 198 po 41. týdnu).
 
+## Dávka ID 701–750 (v2.108.0), tištěné strany 202–210
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Ontogenetický vývoj | Mikrocefalie, vývoj zubů kojence | 202 | 701–706 |
+| Ontogenetický vývoj | Psychomotorický, smyslový a řečový vývoj kojence | 202–204 | 707–716 |
+| Ontogenetický vývoj | Kojenecká úmrtnost | 204 | 717–720 |
+| Ontogenetický vývoj | Batole: růst, hrudník, lebka | 205 | 721–725 |
+| Ontogenetický vývoj | Batole: dočasný chrup, motorika, hra, subdeprivace | 206–207 | 726–730 |
+| Ontogenetický vývoj | Vývoj řeči, sociabilita, autismus | 207–208 | 731–737 |
+| Ontogenetický vývoj | Předškolní věk: hra, růst, postava | 208–209 | 738–744 |
+| Ontogenetický vývoj | První proměna postavy, filipínská míra | 210 | 745–750 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): délka období batolete (BIO 791), uzávěr předního lupínku v 18. měsíci (Machová 61), počet zubů a chybění třenových zubů v dočasném chrupu (ČB 46, BIO 261, SOM 628), definice frustrace a deprivace (ČB 58, 59), doba prořezávání mléčných špičáků (překryv s Machová 211). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: souvislost mikrocefalie s růstem mozku, fyziologický podklad psychomotorického vývoje, studie celotýdenních jeslí, poloha na bříšku ve třech měsících, stavění s oporou, reakce novorozence na zvuky, opoždění u smyslových vad, vázanost citového vývoje na matku, postneonatální úmrtnost, příčiny poklesu kojenecké úmrtnosti, výška ve třech letech, přírůstky hmotnosti batolete, žvatlání neslyšících dětí.
+
+Netestováno, protože údaj knihy je nejednotný: zdvojnásobení hmotnosti mozku (str. 210 uvádí sedmý měsíc, dřívější kapitola desátý měsíc, který už testuje Machová 453). Netestováno ani zastaralé číslo výskytu autismu (str. 208, 5 až 15 na 10 000 dětí).
+
 ## Otevřené případy
 
-- Tištěné strany 202–256 čekají na další dávky (od ID 701): psychomotorický vývoj kojence, batole, předškolní a školní věk, dospívání, stáří a zdraví.
+- Tištěné strany 211–256 čekají na další dávky (od ID 751): druhá dentice, lateralita, psychomotorika předškoláka, školní zralost, školní věk, dospívání, stáří a zdraví.
