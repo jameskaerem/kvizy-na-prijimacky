@@ -102,6 +102,19 @@ Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): paras
 
 Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): močovina jako zplodina bílkovin (BIO 299), beri-beri (UK 644), nedostatek riboflavinu (UK 536), vitamin B₁₂ a krvetvorba (SOM 335), vitamin K a střevní bakterie (SOM 336), hypovitaminóza (SOM 327–329), provitamin A (UK 551), kyselina linolová (BIO 322), vápník v kostech (BIO 17), parathormon (BIO 571), makroergní sloučeniny (LF MU 639), dermatoglyfy (SOM 385), rozmístění mazových žláz (SOM 387, 389), množství potu (SOM 390), podmínky bazálního metabolismu (BIO 372). Bez duplicity, ale vynechané pro nízkou studijní hodnotu nebo překryv: potřeba bílkovin u dospělých, tvorba tuků ve střevní stěně, přírůstek solí, chloridový aniont, draslík a glykogen, název bílkovinného minima, tuky u těžce pracujících, tuky v chladu, podíl sacharidů na energii (překryv s poměrem živin), biologické oxidace, ústí mazových žláz.
 
+## Dávka ID 301–350 (v2.100.0), tištěné strany 114–125
+
+| Sekce | Kapitola | Strany | ID |
+|---|---|---|---|
+| Kůže, vylučování a rozmnožování | Diuréza, močové cesty, močení | 114–115 | 301–307 |
+| Kůže, vylučování a rozmnožování | Vývoj pohlavních žláz, mužské pohlavní ústrojí | 115–116 | 308–314 |
+| Kůže, vylučování a rozmnožování | Ženské pohlavní ústrojí, ovariální cyklus | 116–117 | 315–323 |
+| Hormony a nervová soustava | Žlázy s vnitřní sekrecí, hypofýza, šišinka | 118–120 | 324–331 |
+| Hormony a nervová soustava | Štítná žláza, příštítná tělíska, brzlík | 121–122 | 332–339 |
+| Hormony a nervová soustava | Nadledviny, Langerhansovy ostrůvky, pohlavní žlázy | 122–125 | 340–350 |
+
+Vyřazené kandidáty této dávky (poznatek už testuje jiná záložka): svěrače močového měchýře (SOM 373), kratší ženská močová trubice (BIO 354), centrum mikce (SOM 369), hypofýza v tureckém sedle (BIO 40), melatonin v noci (BIO 600), kalcitonin (BIO 569), sekreční fáze (BIO 743, SOM 440), proliferační fáze (BIO 742), funkční vrstva při menstruaci (BIO 740), řízení dřeně nadledvin sympatikem (BIO 583), somatomediny (BIO 552), progesteron ze žlutého tělíska (SOM 564), sekret semenných váčků (BIO 729), posun vajíčka vejcovodem (BIO 717). Bez duplicity, ale vynechané pro nízkou studijní hodnotu: Cowperova žláza. Sporná tvrzení knihy se netestují: glukóza a inzulin jako „pozitivní“ zpětná vazba (jde o negativní zpětnou vazbu), zpomalení srdeční frekvence noradrenalinem a odlišení základu varlat už ve 4. týdnu.
+
 ## Otevřené případy
 
-- Tištěné strany 115–256 čekají na další dávky (od ID 301): močové cesty, pohlavní soustava, pak hormony a nervová soustava.
+- Tištěné strany 125–256 čekají na další dávky (od ID 351): zbytek pohlavních hormonů, nervová soustava, smysly, genetika, ontogeneze a zdraví.
