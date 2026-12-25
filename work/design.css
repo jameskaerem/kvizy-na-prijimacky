@@ -443,7 +443,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 .picker-option[aria-selected="true"] { font-weight: 700; background: color-mix(in srgb, var(--subj) 14%, var(--paper)); box-shadow: inset 3px 0 0 var(--subj); }
 .picker-option[aria-selected="true"]::before { background: var(--subj); transform: scale(1.3); }
 .picker-option[aria-selected="true"].active { background: color-mix(in srgb, var(--subj) 20%, var(--paper)); }
-/* Books and their topics in the Přehled středoškolských picker */
+/* Books and their topics in the Chemie a fyzika střední školy picker */
 .picker-book { font-weight: 700; }
 .picker-topic { padding-left: 34px; }
 @keyframes picker-in { from { opacity: 0; transform: translateY(-6px) scale(.98); } to { opacity: 1; transform: none; } }

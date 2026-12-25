@@ -542,7 +542,7 @@ const old293Restored=app(html,old293.storage).read('backupProgress()');
 for(const id of ['somatologie','biologie','budejovice','muni','uk'])assert.deepEqual(old293Restored.subjects[id],v293Backup.subjects[id],id);
 result.machovaQuestions=machBank.length;result.machovaSectionsBackupAndUpgradeFrom293=true;
 
-// Přehled středoškolských (Vacík, Svoboda): seventh subject, two whole-book sections made of topic
+// Chemie a fyzika střední školy (Vacík, Svoboda): seventh subject, two whole-book sections made of topic
 // subsections; v2.113.0 progress, tips, open section rounds and old backups stay intact.
 const prehledBank=fs.readdirSync('work').filter(f=>/^prehled-\d{3,4}-\d{3,4}\.json$/.test(f)).sort((a,b)=>parseInt(a.slice(8))-parseInt(b.slice(8))).flatMap(f=>JSON.parse(fs.readFileSync('work/'+f,'utf8')));
 const pre=app(html);
