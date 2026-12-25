@@ -1,6 +1,6 @@
-# Přehled středoškolských (J. Vacík: chemie, E. Svoboda: fyzika) — mapa pokrytí
+# Chemie a fyzika střední školy (J. Vacík: chemie, E. Svoboda: fyzika) — mapa pokrytí
 
-Kvíz v sedmé záložce „Přehled středoškolských“. Úložiště `prehled-learning-v2`, volba knihy nebo tématu `prehled-section`. Každá kniha je jedna sekce (`chemie`, `fyzika`) a dělí se na témata (`ch-*`, `fy-*`). Otázka má uložené téma, sekce celé knihy se odvozuje při sestavení. Generátory dávek `create_prehled_*.py` (funkce `build_prehled` v `batch_tools.py`), banky `prehled-*.json`, začlenění do aplikace `prehled_integration.py`.
+Kvíz v sedmé záložce „Chemie a fyzika střední školy“ (do verze 2.115.0 „Přehled středoškolských“). Úložiště `prehled-learning-v2`, volba knihy nebo tématu `prehled-section`. Každá kniha je jedna sekce (`chemie`, `fyzika`) a dělí se na témata (`ch-*`, `fy-*`). Otázka má uložené téma, sekce celé knihy se odvozuje při sestavení. Generátory dávek `create_prehled_*.py` (funkce `build_prehled` v `batch_tools.py`), banky `prehled-*.json`, začlenění do aplikace `prehled_integration.py`.
 
 ## Zdroje (zdroje projektu, mimo GitHub)
 
