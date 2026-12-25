@@ -378,8 +378,9 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 .theme-toggle:active { transform: rotate(-30deg) scale(.92); }
 .theme-switching, .theme-switching * { transition: background-color .4s, color .4s, border-color .4s, box-shadow .4s !important; }
 
-/* Seven subject tabs: one row on wide screens, 3 + 3 + 1 (full width) on phones */
-.subject-tabs { grid-template-columns: repeat(7, minmax(0, 1fr)); grid-auto-rows: 1fr; }
+/* Seven subject tabs: 4 + 3 (last one double width) on wide screens, 3 + 3 + 1 on phones */
+.subject-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 1fr; }
+.subject-tabs .prehled-tab { grid-column: span 2; }
 .subject-tabs .muni-tab { grid-column: auto; }
 .subject-tab { min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow-wrap: anywhere; }
 @media (max-width: 620px) {
