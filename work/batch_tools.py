@@ -93,3 +93,25 @@ def build_book(rows, start, out, n=50):
     for q in bank: assert len(set(q['options']))==4 and q['options'][q['answer']]==q['title'] and q['paragraphs'][0] and q['memory']
     assert len({q['question'] for q in bank})==n
     Path(__file__).with_name(out).write_text(json.dumps(bank,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+
+# Přehled středoškolské chemie a fyziky (from prehled 1 on): own single-answer questions based on the
+# exposition of both books. Row format (paragraphs of the explanation are separated by ¶):
+# subsection key|chapter|printed page|prompt|correct|distractor|distractor|distractor|explanation|memory aid
+# The correct answer is rotated to position (id-1) % 4, as in the earlier batches.
+def build_prehled(rows, start, out, n=50):
+    from prehled_integration import SUBSECTIONS
+    bank=[]
+    for i,line in enumerate(rows.strip().splitlines(),start):
+        parts=[p.strip() for p in line.split('|')]
+        assert len(parts)==10,(i,len(parts),line[:80])
+        section,chapter,page,prompt,correct,d1,d2,d3,explanation,memory=parts
+        assert section in SUBSECTIONS,(i,section)
+        _,_,author,name=SUBSECTIONS[section]
+        options=[correct,d1,d2,d3]
+        answer=(i-1)%4
+        options.insert(answer,options.pop(0))
+        bank.append(dict(id=i,section=section,subject=name,category=name+' · '+chapter,bookRef=f'{author} · {chapter} · str. {page}',sourcePages=page,sourceItem='str. '+page,question=prompt,options=options,answer=answer,title=correct,paragraphs=[p.strip() for p in explanation.split('¶')],memory=memory))
+    assert len(bank)==n and bank[-1]['id']==start+n-1,(len(bank),n)
+    for q in bank: assert len(set(q['options']))==4 and all(q['options']) and all(q['paragraphs']) and q['memory'],q['id']
+    assert len({q['question'] for q in bank})==n
+    Path(__file__).with_name(out).write_text(json.dumps(bank,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

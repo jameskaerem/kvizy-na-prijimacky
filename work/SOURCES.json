@@ -87,5 +87,19 @@
     "sha256": "386fa324e69c38c558c545ef7abd9d079178e3973840df1d8244c49b1cf72060",
     "usedForCurrentQuiz": true,
     "note": "Machová, Biologie člověka pro učitele, Karolinum; sken 234 stran PDF (tištěné str. 18–256) bez textové vrstvy, dodán do zdrojů projektu 4. 12. 2026; text čten přes OCR (tesseract, čeština)."
+  },
+  {
+    "path": "Přehled-Středoškolske-Chemie-Vacik.pdf",
+    "bytes": 60191750,
+    "sha256": "c1e3f97d5557462d9293ad0df5c8a1f486356fc8d2955b7b8dfa76c8ff9579c1",
+    "usedForCurrentQuiz": true,
+    "note": "Vacík a kol., Přehled středoškolské chemie, SPN, 3. vyd. 1995; sken 183 dvoustran bez textové vrstvy, dodán do zdrojů projektu 25. 12. 2026; text čten přes OCR (tesseract, čeština)."
+  },
+  {
+    "path": "Prehled-Stredoskolske-Fyziky-Svoboda-PDF-Free.pdf",
+    "bytes": 116351545,
+    "sha256": "4110fb84ae9c8c37026145f57bee40725de69ccf2e008296bd64583c1f6a90c5",
+    "usedForCurrentQuiz": true,
+    "note": "Svoboda a kol., Přehled středoškolské fyziky, Prometheus, dotisk 3. vyd. 2001; sken 482 stran bez textové vrstvy, dodán do zdrojů projektu 25. 12. 2026; text čten přes OCR (tesseract, čeština)."
   }
 ]

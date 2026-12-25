@@ -15,7 +15,7 @@ Před prací si přečti [BRIEF.md](BRIEF.md) a [README.md](README.md). Vešker�
 
 ## Smlouva pro uložený pokrok
 
-- Zachovej klíče `somatologie-learning-v2`, `biologie-learning-v2`, `budejovice-learning-v2`, `market-quiz-subject` a `budejovice-section`, schéma v2 i migraci ze `somatologie-first10-v1`.
+- Zachovej klíče `somatologie-learning-v2`, `biologie-learning-v2`, `budejovice-learning-v2`, `muni-learning-v2`, `uk-learning-v2`, `machova-learning-v2`, `prehled-learning-v2`, `market-quiz-subject` a volby sekcí `budejovice-section`, `muni-section`, `uk-section`, `machova-section` a `prehled-section`, schéma v2 i migraci ze `somatologie-first10-v1`.
 - ID existující otázky a pořadí jejích možností patří k historii uložených odpovědí. Novým otázkám přiděluj nová ID. Opravu správné odpovědi, změnu zařazení nebo odstranění existující otázky nejdřív posuď se správcem i z hlediska rozpracovaných kol. Změna vyžaduje cílený migrační test.
 - U českobudějovických sekcí zachovej jejich identifikátory a oddělená kola. Výsledky otázky se sdílejí v rámci jednoho předmětu mezi sekcemi.
 - Změny úložiště ověř na reálných uložených stavech, včetně chyb, tipů, rozpracovaných kol a exportu a importu. Pro testování používej syntetický pokrok nebo testovací profil.

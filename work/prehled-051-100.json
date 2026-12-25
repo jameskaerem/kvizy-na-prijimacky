@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 51,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Chemická rovnice",
+    "bookRef": "Vacík · Chemická rovnice · str. 45",
+    "sourcePages": "45",
+    "sourceItem": "str. 45",
+    "question": "Co znamená zkratka (aq) za vzorcem v chemické rovnici?",
+    "options": [
+      "Látka je v plynném stavu",
+      "Látka je v pevném stavu",
+      "Látka je rozpuštěná ve vodě",
+      "Látka je čistá kapalina"
+    ],
+    "answer": 2,
+    "title": "Látka je rozpuštěná ve vodě",
+    "paragraphs": [
+      "Zkratka pochází z latinského aqua, voda. Zápis NaCl(aq) tedy znamená slanou vodu, NaCl(s) suché krystalky soli.",
+      "Pozor na dvojici (l) a (aq): roztavená sůl je NaCl(l), protože v ní žádná voda není. Písmeno g znamená plyn (gas), s pevnou látku (solidus) a l kapalinu (liquidus)."
+    ],
+    "memory": "aq = aqua, s = solid, l = liquid, g = gas."
+  },
+  {
+    "id": 52,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Hustota a molární objem",
+    "bookRef": "Vacík · Hustota a molární objem · str. 46",
+    "sourcePages": "46",
+    "sourceItem": "str. 46",
+    "question": "Která z veličin nezávisí na velikosti vzorku?",
+    "options": [
+      "Hmotnost",
+      "Objem",
+      "Látkové množství",
+      "Hustota"
+    ],
+    "answer": 3,
+    "title": "Hustota",
+    "paragraphs": [
+      "Kapka vody i plný bazén mají při stejné teplotě stejnou hustotu, ale hmotnost, objem i látkové množství mají různé. Veličinám nezávislým na množství se říká intenzivní.",
+      "Patří k nim také molární hmotnost, molární objem, teplota nebo koncentrace. Veličiny, které s velikostí vzorku rostou, jsou extenzivní."
+    ],
+    "memory": "INtenzivní = vlastnost uvnitř látky, EXtenzivní = velikost navenek."
+  },
+  {
+    "id": 53,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Hustota a molární objem",
+    "bookRef": "Vacík · Hustota a molární objem · str. 47",
+    "sourcePages": "47",
+    "sourceItem": "str. 47",
+    "question": "Jaký objem zaujmou 0,5 mol ideálního plynu při 0 °C a tlaku 101 325 Pa?",
+    "options": [
+      "11,2 dm³",
+      "22,4 dm³",
+      "44,8 dm³",
+      "5,6 dm³"
+    ],
+    "answer": 0,
+    "title": "11,2 dm³",
+    "paragraphs": [
+      "Za těchto podmínek zaujme 1 mol jakéhokoli ideálního plynu 22,4 dm³. Polovina molu zabere polovinu: 0,5 · 22,4 = 11,2 dm³.",
+      "Nezáleží na tom, zda je to vodík, nebo oxid uhličitý: molekuly plynu jsou od sebe tak daleko, že jejich vlastní velikost objem téměř neovlivní. U kapalin a pevných látek tohle číslo neplatí."
+    ],
+    "memory": "1 mol plynu = 22,4 litru, zhruba dva kbelíky."
+  },
+  {
+    "id": 54,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Hmotnostní zlomek",
+    "bookRef": "Vacík · Hmotnostní zlomek · str. 49",
+    "sourcePages": "49",
+    "sourceItem": "str. 49",
+    "question": "V jakém hmotnostním poměru se slučuje měď se sírou v sulfidu měďnatém CuS (Aᵣ: Cu = 64, S = 32)?",
+    "options": [
+      "1 : 1",
+      "2 : 1",
+      "1 : 2",
+      "4 : 1"
+    ],
+    "answer": 1,
+    "title": "2 : 1",
+    "paragraphs": [
+      "Atomy se slučují v poměru 1 : 1, ale atom mědi je dvakrát těžší než atom síry. Hmotnosti jsou proto 64 : 32, tedy 2 : 1.",
+      "Kdo odpoví 1 : 1, zaměnil počet atomů a jejich hmotnost. Je to jako dvojice meloun a jablko: kusů je stejně, kila ne."
+    ],
+    "memory": "Poměr hmotností = poměr Aᵣ krát počet atomů."
+  },
+  {
+    "id": 55,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Hmotnostní zlomek",
+    "bookRef": "Vacík · Hmotnostní zlomek · str. 49",
+    "sourcePages": "49",
+    "sourceItem": "str. 49",
+    "question": "Kolik procent hmotnosti tvoří vodík ve vodě (Aᵣ: H = 1, O = 16)?",
+    "options": [
+      "Asi 33 %",
+      "Asi 67 %",
+      "Asi 11 %",
+      "Asi 6 %"
+    ],
+    "answer": 2,
+    "title": "Asi 11 %",
+    "paragraphs": [
+      "Ve vodě jsou dva vodíky, dohromady 2, a kyslík 16. Celek má 18, takže 2 : 18 je přibližně 0,11, tedy 11 %.",
+      "Dva ze tří atomů jsou sice vodíky (67 %), ale jsou velmi lehké. Počet atomů a hmotnost nejsou totéž: dvě pírka a cihla jsou tři předměty, ale váží skoro jen cihla."
+    ],
+    "memory": "Voda váží hlavně kyslíkem: 8 : 1."
+  },
+  {
+    "id": 56,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Objemový a molární zlomek",
+    "bookRef": "Vacík · Objemový a molární zlomek · str. 51",
+    "sourcePages": "51",
+    "sourceItem": "str. 51",
+    "question": "Směs obsahuje 1 mol kyslíku a 4 mol dusíku. Jaký je molární zlomek kyslíku?",
+    "options": [
+      "0,25",
+      "0,80",
+      "4,00",
+      "0,20"
+    ],
+    "answer": 3,
+    "title": "0,20",
+    "paragraphs": [
+      "Molární zlomek je počet molů dané látky dělený počtem všech molů ve směsi: 1 : (1 + 4) = 0,2.",
+      "Hodnota 0,25 vyjde, když omylem dělíš jen moly dusíku. Molární zlomek nemá jednotku, nikdy nepřesáhne 1 a součet zlomků všech složek je přesně 1."
+    ],
+    "memory": "Zlomek = já děleno všichni."
+  },
+  {
+    "id": 57,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Látková koncentrace",
+    "bookRef": "Vacík · Látková koncentrace · str. 51",
+    "sourcePages": "51",
+    "sourceItem": "str. 51",
+    "question": "Ve 250 cm³ roztoku je rozpuštěno 0,5 mol látky. Jaká je látková koncentrace?",
+    "options": [
+      "2 mol · dm⁻³",
+      "0,125 mol · dm⁻³",
+      "0,002 mol · dm⁻³",
+      "125 mol · dm⁻³"
+    ],
+    "answer": 0,
+    "title": "2 mol · dm⁻³",
+    "paragraphs": [
+      "Koncentrace je c = n : V, ale objem musí být v dm³ (litrech). 250 cm³ je 0,25 dm³, takže 0,5 : 0,25 = 2 mol · dm⁻³.",
+      "Zdravá kontrola: do čtvrt litru se vešlo půl molu, do celého litru by se tedy vešlo čtyřikrát víc, dva moly. Hodnota 0,125 vznikne násobením místo dělení."
+    ],
+    "memory": "Nejdřív cm³ převeď na litry, pak n děleno V."
+  },
+  {
+    "id": 58,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Látková koncentrace",
+    "bookRef": "Vacík · Látková koncentrace · str. 46",
+    "sourcePages": "46",
+    "sourceItem": "str. 46",
+    "question": "Kolik gramů NaOH (M = 40 g · mol⁻¹) je potřeba na 250 cm³ roztoku o koncentraci 2 mol · dm⁻³?",
+    "options": [
+      "80 g",
+      "20 g",
+      "40 g",
+      "10 g"
+    ],
+    "answer": 1,
+    "title": "20 g",
+    "paragraphs": [
+      "Jdi po malých krocích. Nejdřív moly: n = c · V = 2 · 0,25 = 0,5 mol. Pak gramy: m = n · M = 0,5 · 40 = 20 g.",
+      "Na celý litr by bylo potřeba 80 g, na čtvrtinu litru čtvrtina, tedy 20 g. Stejně se počítá každá navážka v laboratoři."
+    ],
+    "memory": "m = c · V · M („cévéem“)."
+  },
+  {
+    "id": 59,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Změny složení roztoků",
+    "bookRef": "Vacík · Změny složení roztoků · str. 52",
+    "sourcePages": "52",
+    "sourceItem": "str. 52",
+    "question": "Smísíme 100 g 10% a 300 g 30% roztoku téže soli. Kolikaprocentní bude výsledný roztok?",
+    "options": [
+      "20 %",
+      "40 %",
+      "25 %",
+      "15 %"
+    ],
+    "answer": 2,
+    "title": "25 %",
+    "paragraphs": [
+      "Sečti sůl: v prvním roztoku je 10 g, ve druhém 90 g, dohromady 100 g. Celek váží 400 g, takže 100 : 400 = 25 %.",
+      "Prostý průměr 20 % by platil jen pro stejné hmotnosti. Tady je víc silnějšího roztoku, proto se výsledek posune k 30 %. Výsledek musí vždy ležet mezi oběma hodnotami, 40 % je tedy nesmysl."
+    ],
+    "memory": "Sečti sůl, sečti roztoky, vyděl."
+  },
+  {
+    "id": 60,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Změny složení roztoků",
+    "bookRef": "Vacík · Změny složení roztoků · str. 53",
+    "sourcePages": "53",
+    "sourceItem": "str. 53",
+    "question": "Z 200 g 5% roztoku soli se odpaří 100 g vody. Jaký roztok zůstane?",
+    "options": [
+      "2,5%",
+      "5%",
+      "15%",
+      "10%"
+    ],
+    "answer": 3,
+    "title": "10%",
+    "paragraphs": [
+      "Soli je 5 % z 200 g, tedy 10 g, a ta se neodpaří. Po odpaření vody zbude 100 g roztoku a 10 : 100 = 10 %.",
+      "Roztok má poloviční hmotnost, proto je dvakrát silnější. Stejně houstne vývar, který necháš dlouho vařit bez pokličky."
+    ],
+    "memory": "Poloviční roztok = dvojnásobná síla."
+  },
+  {
+    "id": 61,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Výpočty z chemické rovnice",
+    "bookRef": "Vacík · Výpočty z chemické rovnice · str. 55",
+    "sourcePages": "55",
+    "sourceItem": "str. 55",
+    "question": "Kolik molů amoniaku vznikne úplnou reakcí 24 mol vodíku podle rovnice N₂ + 3 H₂ → 2 NH₃?",
+    "options": [
+      "16 mol",
+      "24 mol",
+      "36 mol",
+      "8 mol"
+    ],
+    "answer": 0,
+    "title": "16 mol",
+    "paragraphs": [
+      "Rovnice je recept: ze 3 molů vodíku vzniknou 2 moly amoniaku. Z 24 molů, tedy osmkrát větší dávky, vznikne 8 · 2 = 16 molů.",
+      "Hodnota 8 mol je potřebné množství dusíku. Počty molů se na obou stranách nemusí rovnat, rovnat se musí počty atomů a celková hmotnost."
+    ],
+    "memory": "Koeficienty = recept v molech."
+  },
+  {
+    "id": 62,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Výpočty z chemické rovnice",
+    "bookRef": "Vacík · Výpočty z chemické rovnice · str. 56",
+    "sourcePages": "56",
+    "sourceItem": "str. 56",
+    "question": "Kolik gramů kyslíku je potřeba k úplnému shoření 4 g vodíku na vodu (Aᵣ: H = 1, O = 16)?",
+    "options": [
+      "16 g",
+      "32 g",
+      "64 g",
+      "8 g"
+    ],
+    "answer": 1,
+    "title": "32 g",
+    "paragraphs": [
+      "Rovnice 2 H₂ + O₂ → 2 H₂O říká, že na 2 moly vodíku (4 g) je potřeba 1 mol kyslíku (32 g). Vznikne 36 g vody, a to je přesně 4 + 32.",
+      "Hodnota 16 g odpovídá jednomu atomu O, ale kyslík je dvouatomový, proto má mol O₂ hmotnost 32 g."
+    ],
+    "memory": "Vodík : kyslík = 4 : 32 = 1 : 8."
+  },
+  {
+    "id": 63,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Výpočty z chemické rovnice",
+    "bookRef": "Vacík · Výpočty z chemické rovnice · str. 59",
+    "sourcePages": "59",
+    "sourceItem": "str. 59",
+    "question": "Kolik cm³ kyseliny sírové o koncentraci 0,5 mol · dm⁻³ zneutralizuje 50 cm³ roztoku NaOH o koncentraci 0,2 mol · dm⁻³?",
+    "options": [
+      "20 cm³",
+      "40 cm³",
+      "10 cm³",
+      "50 cm³"
+    ],
+    "answer": 2,
+    "title": "10 cm³",
+    "paragraphs": [
+      "V hydroxidu je 0,2 · 50 = 10 milimolů NaOH. Kyselina sírová má dva kyselé vodíky, takže jí stačí polovina, 5 milimolů. Objem je 5 : 0,5 = 10 cm³.",
+      "Kdo zapomene na poměr 1 : 2, dostane 20 cm³. Vždy začni rovnicí: H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O."
+    ],
+    "memory": "Sírová má dva vodíky, zvládne dva hydroxidy."
+  },
+  {
+    "id": 64,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Výpočty z chemické rovnice",
+    "bookRef": "Vacík · Výpočty z chemické rovnice · str. 59",
+    "sourcePages": "59",
+    "sourceItem": "str. 59",
+    "question": "Jaký objem kyslíku se spotřebuje při spálení 10 dm³ oxidu uhelnatého na oxid uhličitý za stejné teploty a tlaku?",
+    "options": [
+      "10 dm³",
+      "20 dm³",
+      "15 dm³",
+      "5 dm³"
+    ],
+    "answer": 3,
+    "title": "5 dm³",
+    "paragraphs": [
+      "Rovnice je 2 CO + O₂ → 2 CO₂. U plynů za stejných podmínek můžeš místo molů číst rovnou objemy: na 2 díly CO připadá 1 díl O₂, tedy na 10 dm³ jen 5 dm³.",
+      "Vznikne přitom 10 dm³ oxidu uhličitého. Celkový objem se zmenší, ale hmotnost zůstane zachována."
+    ],
+    "memory": "Plyny: koeficienty = díly objemu."
+  },
+  {
+    "id": 65,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Vyčíslování rovnic",
+    "bookRef": "Vacík · Vyčíslování rovnic · str. 61",
+    "sourcePages": "61",
+    "sourceItem": "str. 61",
+    "question": "Které koeficienty správně doplní rovnici _ FeS₂ + _ O₂ → _ Fe₂O₃ + _ SO₂?",
+    "options": [
+      "4, 11, 2, 8",
+      "2, 5, 1, 4",
+      "4, 7, 2, 8",
+      "2, 11, 2, 4"
+    ],
+    "answer": 0,
+    "title": "4, 11, 2, 8",
+    "paragraphs": [
+      "Zkontroluj atomy: vlevo 4 Fe, 8 S a 22 O. Vpravo 2 · 2 = 4 Fe, 8 S a 2 · 3 + 8 · 2 = 22 O. Sedí to.",
+      "U varianty 2, 5, 1, 4 je vlevo jen 10 kyslíků, vpravo 11. Když vyjde lichý počet atomů kyslíku, pomůže zdvojnásobit celou rovnici. Pražením pyritu se takto získává SO₂ pro výrobu kyseliny sírové."
+    ],
+    "memory": "Vyčíslit = stejný počet atomů vlevo i vpravo."
+  },
+  {
+    "id": 66,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Vyčíslování rovnic",
+    "bookRef": "Vacík · Vyčíslování rovnic · str. 62",
+    "sourcePages": "62",
+    "sourceItem": "str. 62",
+    "question": "Na čem stojí vyčíslování redoxních rovnic?",
+    "options": [
+      "Počet molekul vlevo se rovná počtu molekul vpravo",
+      "Počet odevzdaných elektronů se rovná počtu přijatých",
+      "Součet oxidačních čísel je na obou stranách nulový",
+      "Oxidovadlo a redukovadlo mají vždy stejný koeficient"
+    ],
+    "answer": 1,
+    "title": "Počet odevzdaných elektronů se rovná počtu přijatých",
+    "paragraphs": [
+      "Elektrony si látky předávají jako peníze: kolik jeden zaplatí, tolik druhý dostane. Žádný elektron se neztratí ani nevznikne, proto hledáme nejmenší společný násobek.",
+      "Když Mn přijme 5 elektronů a uhlík ze šťavelové kyseliny jich odevzdá 2 na molekulu, budou v poměru 2 : 5. Počet molekul ani koeficienty stejné být nemusejí."
+    ],
+    "memory": "Elektrony: dal = vzal."
+  },
+  {
+    "id": 67,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Vyčíslování rovnic",
+    "bookRef": "Vacík · Vyčíslování rovnic · str. 63",
+    "sourcePages": "63",
+    "sourceItem": "str. 63",
+    "question": "Jaký je koeficient u H⁺ v rovnici 6 Br⁻ + Cr₂O₇²⁻ + _ H⁺ → 3 Br₂ + 2 Cr³⁺ + 7 H₂O?",
+    "options": [
+      "7",
+      "6",
+      "14",
+      "12"
+    ],
+    "answer": 2,
+    "title": "14",
+    "paragraphs": [
+      "Sedm molekul vody obsahuje 14 vodíků, a ty mohou pocházet jen z iontů H⁺. Koeficient je tedy 14.",
+      "Ověříme to i nábojem: vlevo −6 − 2 + 14 = +6, vpravo 2 · (+3) = +6. U iontových rovnic musí sedět atomy i náboje, a právě náboj je výborná kontrola."
+    ],
+    "memory": "Iontová rovnice: sečti atomy, pak i náboje."
+  },
+  {
+    "id": 68,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Stavba atomu",
+    "bookRef": "Vacík · Stavba atomu · str. 65",
+    "sourcePages": "65",
+    "sourceItem": "str. 65",
+    "question": "Kde je soustředěna téměř celá hmotnost atomu?",
+    "options": [
+      "V elektronovém obalu",
+      "Rovnoměrně v celém atomu",
+      "Ve valenčních elektronech",
+      "V atomovém jádře"
+    ],
+    "answer": 3,
+    "title": "V atomovém jádře",
+    "paragraphs": [
+      "Proton i neutron jsou asi 1 836krát těžší než elektron, a proto jádro nese přes 99,9 % hmotnosti. Přitom je nepatrné: kdyby mělo průměr 1 mm, atom by měřil aspoň 10 metrů.",
+      "Atom je tedy hlavně prázdný prostor. Obal rozhoduje o velikosti a chemickém chování, jádro o hmotnosti."
+    ],
+    "memory": "Jádro = váha, obal = velikost a chemie."
+  },
+  {
+    "id": 69,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Složení atomového jádra",
+    "bookRef": "Vacík · Složení atomového jádra · str. 65",
+    "sourcePages": "65",
+    "sourceItem": "str. 65",
+    "question": "Co drží pohromadě protony v jádře, přestože se elektricky odpuzují?",
+    "options": [
+      "Jaderné síly s velmi malým dosahem",
+      "Gravitační přitahování těžkých částic",
+      "Přitahování elektrony z obalu",
+      "Magnetické síly mezi neutrony"
+    ],
+    "answer": 0,
+    "title": "Jaderné síly s velmi malým dosahem",
+    "paragraphs": [
+      "Jaderné síly jsou jako velmi silný suchý zip: drží ohromně, ale jen při těsném dotyku, asi do 10⁻¹⁵ m. Na tak malé vzdálenosti přemůžou odpuzování kladných protonů.",
+      "Neutrony pomáhají jako lepidlo, protože přitahují, ale neodpuzují. Proto těžká jádra potřebují neutronů víc než protonů. Gravitace je v jádře zanedbatelná."
+    ],
+    "memory": "Jaderná síla = silný suchý zip na krátkou vzdálenost."
+  },
+  {
+    "id": 70,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Nuklidy a izotopy",
+    "bookRef": "Vacík · Nuklidy a izotopy · str. 65",
+    "sourcePages": "65",
+    "sourceItem": "str. 65",
+    "question": "Kolik neutronů má atom ²³⁵U, jestliže protonové číslo uranu je 92?",
+    "options": [
+      "92",
+      "143",
+      "235",
+      "327"
+    ],
+    "answer": 1,
+    "title": "143",
+    "paragraphs": [
+      "Číslo nahoře (235) počítá všechny nukleony, číslo 92 jen protony. Zbytek jsou neutrony: 235 − 92 = 143.",
+      "Všimni si, že neutronů je o polovinu víc než protonů. U lehkých jader, jako je ¹²C, bývají počty stejné. Sečtením by vyšlo 327, což nic neznamená."
+    ],
+    "memory": "N = A − Z: všichni mínus protony."
+  },
+  {
+    "id": 71,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Nuklidy a izotopy",
+    "bookRef": "Vacík · Nuklidy a izotopy · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Proč mají izotopy téhož prvku prakticky stejné chemické vlastnosti?",
+    "options": [
+      "Mají stejný počet neutronů v jádře",
+      "Mají stejnou hmotnost atomů",
+      "Mají stejné uspořádání elektronového obalu",
+      "Mají stejný poločas přeměny"
+    ],
+    "answer": 2,
+    "title": "Mají stejné uspořádání elektronového obalu",
+    "paragraphs": [
+      "Chemii dělají elektrony, a těch mají izotopy stejně, protože mají stejný počet protonů. Neutrony navíc jsou jako závaží v batohu: změní váhu, ne povahu.",
+      "Těžší izotop reaguje obvykle o trochu pomaleji. Znatelné je to hlavně u vodíku, kde je deuterium dvakrát těžší než běžný vodík."
+    ],
+    "memory": "Stejný obal = stejná chemie."
+  },
+  {
+    "id": 72,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Radioaktivita",
+    "bookRef": "Vacík · Radioaktivita · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Které jaderné záření je nejpronikavější?",
+    "options": [
+      "Záření alfa",
+      "Záření beta",
+      "Všechna pronikají stejně",
+      "Záření gama"
+    ],
+    "answer": 3,
+    "title": "Záření gama",
+    "paragraphs": [
+      "Záření gama je elektromagnetické vlnění s velkou energií a zastaví ho až silná vrstva olova nebo betonu. Částice alfa zadrží list papíru, beta tenký plech.",
+      "S ionizačními účinky je to obráceně: alfa ionizuje nejsilněji, a právě proto se rychle zabrzdí. Zářič alfa je nebezpečný hlavně tehdy, když se dostane do těla."
+    ],
+    "memory": "Alfa papír, beta plech, gama beton."
+  },
+  {
+    "id": 73,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Radioaktivita",
+    "bookRef": "Vacík · Radioaktivita · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Poločas přeměny radionuklidu je 8 dní. Jaká část původních jader zůstane po 24 dnech?",
+    "options": [
+      "Jedna osmina",
+      "Jedna třetina",
+      "Jedna čtvrtina",
+      "Nezůstane žádné"
+    ],
+    "answer": 0,
+    "title": "Jedna osmina",
+    "paragraphs": [
+      "24 dní jsou tři poločasy. Po každém zůstane polovina: 1 → 1/2 → 1/4 → 1/8. Je to jako půlit dort, nikdy ho nesníš celý.",
+      "Rozpad není rovnoměrný: během každého poločasu ubude polovina toho, co ještě zbývá, ne polovina původního množství. Poločas 8 dní má jod ¹³¹I používaný v medicíně."
+    ],
+    "memory": "Tři poločasy = 3× půlit = osmina."
+  },
+  {
+    "id": 74,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Radioaktivita",
+    "bookRef": "Vacík · Radioaktivita · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Co ovlivní poločas přeměny daného radionuklidu?",
+    "options": [
+      "Zvýšení teploty ho několikanásobně zkrátí",
+      "Žádné z běžných podmínek, je pro nuklid stálý",
+      "Zvýšení tlaku ho několikanásobně prodlouží",
+      "Vazba do sloučeniny ho zruší"
+    ],
+    "answer": 1,
+    "title": "Žádné z běžných podmínek, je pro nuklid stálý",
+    "paragraphs": [
+      "Přeměna probíhá v jádře a tam obyčejná chemie nesahá. Teplota, tlak ani vazba mění jen dění v elektronovém obalu.",
+      "Proto lze radionuklidy používat jako hodiny, například ¹⁴C k určování stáří dřeva a kostí. Radioaktivní odpad ze stejného důvodu nelze „zneškodnit“ spálením."
+    ],
+    "memory": "Jádro neposlouchá teplotu, tlak ani chemii."
+  },
+  {
+    "id": 75,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Bohrův model atomu",
+    "bookRef": "Vacík · Bohrův model atomu · str. 67",
+    "sourcePages": "67",
+    "sourceItem": "str. 67",
+    "question": "Čím Bohr doplnil Rutherfordův planetární model?",
+    "options": [
+      "Elektron se pohybuje v kladně nabité hmotě celého atomu",
+      "Elektron se na dráze pohybuje stále pomaleji a blíží se k jádru",
+      "Elektron obíhá jen po určitých dráhách a na nich nevyzařuje",
+      "Elektron je uložen v jádře spolu s protony a neutrony"
+    ],
+    "answer": 2,
+    "title": "Elektron obíhá jen po určitých dráhách a na nich nevyzařuje",
+    "paragraphs": [
+      "Podle klasické fyziky by obíhající elektron musel zářit, ztrácet energii a spadnout na jádro. Bohr proto povolil jen určité dráhy, jako příčky žebříku: stát můžeš na příčce, ne mezi nimi.",
+      "Záření vzniká jen při přeskoku mezi drahami. Tím Bohr vysvětlil čárové spektrum vodíku, pro atomy s více elektrony však model nestačí."
+    ],
+    "memory": "Bohr = žebřík: jen příčky, skoky svítí."
+  },
+  {
+    "id": 76,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Kvantově mechanický model",
+    "bookRef": "Vacík · Kvantově mechanický model · str. 68",
+    "sourcePages": "68",
+    "sourceItem": "str. 68",
+    "question": "Co říká Heisenbergův princip neurčitosti?",
+    "options": [
+      "Nelze zároveň určit hmotnost a náboj částice",
+      "Nelze určit počet elektronů v atomu bez jeho rozbití",
+      "Nelze určit energii elektronu v žádném atomu",
+      "Nelze zároveň přesně určit polohu a hybnost částice"
+    ],
+    "answer": 3,
+    "title": "Nelze zároveň přesně určit polohu a hybnost částice",
+    "paragraphs": [
+      "Čím přesněji víme, kde elektron je, tím méně víme, jak rychle a kam letí. Není to vada přístrojů, ale vlastnost mikrosvěta. Proto o elektronu mluvíme v pravděpodobnostech, ne v drahách.",
+      "Hmotnost, náboj i energii elektronu v atomu naopak určit lze, a to velmi přesně."
+    ],
+    "memory": "Kde A ZÁROVEŇ jak rychle? Přesně nejde."
+  },
+  {
+    "id": 77,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Kvantově mechanický model",
+    "bookRef": "Vacík · Kvantově mechanický model · str. 72",
+    "sourcePages": "72",
+    "sourceItem": "str. 72",
+    "question": "Co si běžně představujeme pod pojmem orbital v atomu?",
+    "options": [
+      "Prostor, kde se elektron vyskytuje s velkou pravděpodobností",
+      "Kružnici, po které elektron rovnoměrně obíhá kolem jádra",
+      "Obal jádra složený ze samých protonů a neutronů",
+      "Hranici, za kterou se elektron nikdy nedostane"
+    ],
+    "answer": 0,
+    "title": "Prostor, kde se elektron vyskytuje s velkou pravděpodobností",
+    "paragraphs": [
+      "Orbital je jako mapa míst, kde se obvykle zdržuje kočka: většinou na gauči, někdy v kuchyni, výjimečně na střeše. Kreslíme prostor, kde elektron najdeme třeba s 95% pravděpodobností.",
+      "Ostrá hranice neexistuje. Kružnice je orbit z Bohrova modelu, ne orbital. Přesně vzato je orbital vlnová funkce popisující elektron."
+    ],
+    "memory": "Orbit = dráha, orbitAL = oblAk."
+  },
+  {
+    "id": 78,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Kvantová čísla",
+    "bookRef": "Vacík · Kvantová čísla · str. 70",
+    "sourcePages": "70",
+    "sourceItem": "str. 70",
+    "question": "Které vedlejší kvantové číslo patří orbitalům typu d?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": 1,
+    "title": "2",
+    "paragraphs": [
+      "Vedlejší kvantové číslo l určuje typ orbitalu: 0 = s, 1 = p, 2 = d, 3 = f. Začíná se od nuly, proto třetí písmeno má číslo 2.",
+      "Hodnota l musí být menší než hlavní číslo n. Orbitaly d proto existují až od třetí vrstvy: 3d ano, 2d ne."
+    ],
+    "memory": "s p d f = 0 1 2 3 („sportovci pijí dobré frapé“)."
+  },
+  {
+    "id": 79,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Kvantová čísla",
+    "bookRef": "Vacík · Kvantová čísla · str. 70",
+    "sourcePages": "70",
+    "sourceItem": "str. 70",
+    "question": "Kolik orbitalů p je v jedné vrstvě (od n = 2)?",
+    "options": [
+      "1",
+      "5",
+      "3",
+      "7"
+    ],
+    "answer": 2,
+    "title": "3",
+    "paragraphs": [
+      "Pro l = 1 může být magnetické číslo m rovno −1, 0 a 1, to jsou tři možnosti. Tři orbitaly p mají stejný tvar a liší se jen natočením podél os x, y a z.",
+      "Orbital s je v každé vrstvě jeden, orbitalů d je pět a orbitalů f sedm. Počet vždy vyjde jako 2l + 1."
+    ],
+    "memory": "s 1, p 3, d 5, f 7: lichá čísla."
+  },
+  {
+    "id": 80,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Elektronová konfigurace",
+    "bookRef": "Vacík · Elektronová konfigurace · str. 78",
+    "sourcePages": "78",
+    "sourceItem": "str. 78",
+    "question": "Kolik elektronů se nejvýše vejde do vrstvy s hlavním kvantovým číslem n = 3?",
+    "options": [
+      "8",
+      "9",
+      "32",
+      "18"
+    ],
+    "answer": 3,
+    "title": "18",
+    "paragraphs": [
+      "Platí vzorec 2n², tedy 2 · 3² = 18. Skládá se to z 3s (2), 3p (6) a 3d (10).",
+      "Hodnota 9 je počet orbitalů, v každém jsou nejvýš dva elektrony. Číslo 8 platí pro vnější vrstvu vzácných plynů a 32 pro čtvrtou vrstvu."
+    ],
+    "memory": "2n²: 2, 8, 18, 32."
+  },
+  {
+    "id": 81,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Elektronová konfigurace",
+    "bookRef": "Vacík · Elektronová konfigurace · str. 78",
+    "sourcePages": "78",
+    "sourceItem": "str. 78",
+    "question": "Proč se podle výstavbového principu obsazuje hladina 4s dříve než 3d?",
+    "options": [
+      "Má v daném atomu nižší energii",
+      "Vejde se do ní více elektronů",
+      "Leží vždy blíž k jádru než 3d",
+      "Má menší vedlejší kvantové číslo než 1s"
+    ],
+    "answer": 0,
+    "title": "Má v daném atomu nižší energii",
+    "paragraphs": [
+      "Elektrony zaplňují hladiny jako lidé tribunu: nejdřív nejvýhodnější místa. U draslíku a vápníku je energeticky výhodnější 4s, teprve potom přijde na řadu 3d.",
+      "Do 4s se vejdou jen dva elektrony, do 3d deset. Pořadí je 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p."
+    ],
+    "memory": "Nejdřív levnější patro: 4s před 3d."
+  },
+  {
+    "id": 82,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Elektronová konfigurace",
+    "bookRef": "Vacík · Elektronová konfigurace · str. 78",
+    "sourcePages": "78",
+    "sourceItem": "str. 78",
+    "question": "Kolik nepárových elektronů má atom dusíku (Z = 7) v základním stavu?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "0"
+    ],
+    "answer": 1,
+    "title": "3",
+    "paragraphs": [
+      "Dusík má konfiguraci 1s² 2s² 2p³. Podle Hundova pravidla si tři elektrony sednou každý do vlastního orbitalu 2p, jako cestující v autobuse, kteří nejdřív obsadí prázdné dvojsedačky.",
+      "Párovat se začnou až u kyslíku. Pět je počet valenčních elektronů dusíku, ale dva z nich tvoří pár v 2s."
+    ],
+    "memory": "Hund = nejdřív každý sám, pak do páru."
+  },
+  {
+    "id": 83,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Elektronová konfigurace",
+    "bookRef": "Vacík · Elektronová konfigurace · str. 78",
+    "sourcePages": "78",
+    "sourceItem": "str. 78",
+    "question": "Kterému prvku patří konfigurace [Ar] 4s²?",
+    "options": [
+      "Argon",
+      "Draslík",
+      "Vápník",
+      "Hořčík"
+    ],
+    "answer": 2,
+    "title": "Vápník",
+    "paragraphs": [
+      "Symbol [Ar] zastupuje 18 elektronů, k tomu přidej dva: 20 elektronů, a tedy 20 protonů. To je vápník.",
+      "Draslík má jen 4s¹, hořčík [Ne] 3s². Zkratka vzácného plynu ušetří psaní vnitřních vrstev, které se chemických reakcí neúčastní."
+    ],
+    "memory": "Vzácný plyn + zbytek = protonové číslo."
+  },
+  {
+    "id": 84,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Periodická soustava",
+    "bookRef": "Vacík · Periodická soustava · str. 78",
+    "sourcePages": "78",
+    "sourceItem": "str. 78",
+    "question": "Jak zní dnešní periodický zákon?",
+    "options": [
+      "Vlastnosti prvků se periodicky mění v závislosti na počtu neutronů",
+      "Vlastnosti prvků rovnoměrně rostou s relativní atomovou hmotností",
+      "Vlastnosti prvků se opakují vždy přesně po osmi prvcích",
+      "Vlastnosti prvků se periodicky mění v závislosti na protonovém čísle"
+    ],
+    "answer": 3,
+    "title": "Vlastnosti prvků se periodicky mění v závislosti na protonovém čísle",
+    "paragraphs": [
+      "Mendělejev řadil prvky podle atomové hmotnosti, ale některé dvojice mu neseděly, třeba tellur a jod. Vysvětlení přišlo s protonovým číslem: právě to určuje počet elektronů, a tím i vlastnosti.",
+      "Opakování po osmi platí jen pro začátek tabulky, další periody mají 18 a 32 prvků."
+    ],
+    "memory": "Tabulku řadí protony, ne váha."
+  },
+  {
+    "id": 85,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Periodická soustava",
+    "bookRef": "Vacík · Periodická soustava · str. 79",
+    "sourcePages": "79",
+    "sourceItem": "str. 79",
+    "question": "Čím Mendělejev předstihl ostatní autory třídění prvků?",
+    "options": [
+      "Předpověděl vlastnosti dosud neobjevených prvků",
+      "Jako první určil počet protonů v jádrech",
+      "Objevil všechny vzácné plyny",
+      "Zavedl uhlíkový standard atomové hmotnosti"
+    ],
+    "answer": 0,
+    "title": "Předpověděl vlastnosti dosud neobjevených prvků",
+    "paragraphs": [
+      "Mendělejev nejen nechal v tabulce prázdná místa, ale popsal, jaké prvky tam patří. Když se později našlo gallium, skandium a germanium, jeho předpovědi seděly překvapivě přesně.",
+      "Je to jako skládačka, kde podle okolí poznáš, jak vypadá chybějící dílek. Protony tehdy ještě nikdo neznal."
+    ],
+    "memory": "Mendělejev = prorok s mezerami v tabulce."
+  },
+  {
+    "id": 86,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Periodická soustava",
+    "bookRef": "Vacík · Periodická soustava · str. 81",
+    "sourcePages": "81",
+    "sourceItem": "str. 81",
+    "question": "Co mají společného prvky téže periody?",
+    "options": [
+      "Stejný počet valenčních elektronů",
+      "Stejný počet obsazených elektronových vrstev",
+      "Stejné chemické vlastnosti",
+      "Stejný poloměr atomů"
+    ],
+    "answer": 1,
+    "title": "Stejný počet obsazených elektronových vrstev",
+    "paragraphs": [
+      "Číslo periody říká, kolik „pater“ má elektronový obal. Sodík i chlor jsou ve třetí periodě a oba mají tři vrstvy, jinak se ale vůbec nepodobají.",
+      "Stejný počet valenčních elektronů, a proto podobné vlastnosti, mají prvky téže skupiny, tedy sloupce. Poloměr v periodě směrem doprava klesá."
+    ],
+    "memory": "Perioda = patra (vodorovně), skupina = příbuzní (svisle)."
+  },
+  {
+    "id": 87,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Periodická soustava",
+    "bookRef": "Vacík · Periodická soustava · str. 81",
+    "sourcePages": "81",
+    "sourceItem": "str. 81",
+    "question": "Které prvky patří mezi chalkogeny?",
+    "options": [
+      "Fluor, chlor, brom",
+      "Dusík, fosfor, arsen",
+      "Kyslík, síra, selen",
+      "Helium, neon, argon"
+    ],
+    "answer": 2,
+    "title": "Kyslík, síra, selen",
+    "paragraphs": [
+      "Chalkogeny jsou prvky 16. (VI.A) skupiny. Řecké chalkos znamená měď či ruda: tyto prvky se s kovy často vyskytují v rudách, například v sulfidech a oxidech.",
+      "Fluor, chlor a brom jsou halogeny („solitvorné“), helium, neon a argon vzácné plyny."
+    ],
+    "memory": "CHALKOgeny = tvoří rudy, HALOgeny = tvoří soli."
+  },
+  {
+    "id": 88,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Velikost atomů a iontů",
+    "bookRef": "Vacík · Velikost atomů a iontů · str. 83",
+    "sourcePages": "83",
+    "sourceItem": "str. 83",
+    "question": "Jak se mění poloměr atomů nepřechodných prvků v periodě zleva doprava?",
+    "options": [
+      "Zvětšuje se, protože přibývají elektrony",
+      "Nemění se, protože počet vrstev je stejný",
+      "Nejdřív klesá, pak u halogenů prudce roste",
+      "Zmenšuje se, protože roste náboj jádra"
+    ],
+    "answer": 3,
+    "title": "Zmenšuje se, protože roste náboj jádra",
+    "paragraphs": [
+      "Zní to zvráceně: elektronů přibývá, a atom se zmenší. Nové elektrony ale přibývají do téže vrstvy, zatímco silnější jádro si celý obal přitáhne blíž.",
+      "Ve skupině směrem dolů poloměr naopak roste, protože přibývají celé vrstvy. Největší atomy proto najdeš vlevo dole, nejmenší vpravo nahoře."
+    ],
+    "memory": "Doprava silnější jádro = menší atom."
+  },
+  {
+    "id": 89,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Velikost atomů a iontů",
+    "bookRef": "Vacík · Velikost atomů a iontů · str. 83",
+    "sourcePages": "83",
+    "sourceItem": "str. 83",
+    "question": "Který poměr velikostí je správný?",
+    "options": [
+      "Kation Na⁺ je menší než atom Na, anion Cl⁻ je větší než atom Cl",
+      "Kation Na⁺ je větší než atom Na, anion Cl⁻ je menší než atom Cl",
+      "Kation Na⁺ i anion Cl⁻ jsou menší než příslušné atomy",
+      "Kation Na⁺ i anion Cl⁻ mají stejnou velikost jako příslušné atomy"
+    ],
+    "answer": 0,
+    "title": "Kation Na⁺ je menší než atom Na, anion Cl⁻ je větší než atom Cl",
+    "paragraphs": [
+      "Sodík odevzdáním elektronu přijde o celou vnější vrstvu, jako když sundáš zimní bundu. Zbylé elektrony si navíc jádro silněji přitáhne.",
+      "Chlor elektron přijme, elektrony se víc odpuzují a obal se nafoukne. Platí to obecně: kationty jsou menší, anionty větší než jejich atomy."
+    ],
+    "memory": "Kation se svlékl, anion se nafoukl."
+  },
+  {
+    "id": 90,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Ionizační energie",
+    "bookRef": "Vacík · Ionizační energie · str. 84",
+    "sourcePages": "84",
+    "sourceItem": "str. 84",
+    "question": "Proč je druhá ionizační energie lithia mnohem vyšší než první?",
+    "options": [
+      "Druhý elektron se odtrhává z větší vzdálenosti od jádra",
+      "Druhý elektron se odtrhává z vnitřní vrstvy 1s, blízko jádra",
+      "Lithium po ztrátě prvního elektronu ztratí i jeden proton",
+      "Druhý elektron už musí mít opačný náboj než první"
+    ],
+    "answer": 1,
+    "title": "Druhý elektron se odtrhává z vnitřní vrstvy 1s, blízko jádra",
+    "paragraphs": [
+      "Lithium má konfiguraci 1s² 2s¹. První elektron je osamělý ve vnější vrstvě a odejde snadno. Další už sedí hned u jádra a iont Li⁺ má navíc výhodné uspořádání helia.",
+      "Proto lithium tvoří jen ionty Li⁺, nikdy Li²⁺. Prudký skok v ionizačních energiích prozradí, kolik má prvek valenčních elektronů."
+    ],
+    "memory": "Velký skok = sáhli jsme na vnitřní vrstvu."
+  },
+  {
+    "id": 91,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Elektronová afinita",
+    "bookRef": "Vacík · Elektronová afinita · str. 86",
+    "sourcePages": "86",
+    "sourceItem": "str. 86",
+    "question": "Které prvky mají velkou elektronovou afinitu a snadno tvoří anionty?",
+    "options": [
+      "Alkalické kovy",
+      "Vzácné plyny",
+      "Halogeny",
+      "Kovy alkalických zemin"
+    ],
+    "answer": 2,
+    "title": "Halogeny",
+    "paragraphs": [
+      "Elektronová afinita je energie, která se uvolní, když atom přijme elektron. Halogenům chybí do plné vrstvy jediný elektron, takže po něm přímo touží a vznikne z nich F⁻, Cl⁻, Br⁻ nebo I⁻.",
+      "Alkalické kovy naopak jeden elektron rády odevzdají a vzácné plyny mají vrstvu plnou, takže nechtějí nic měnit."
+    ],
+    "memory": "Halogenu chybí 1 elektron = chňapne po něm."
+  },
+  {
+    "id": 92,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Chemická vazba",
+    "bookRef": "Vacík · Chemická vazba · str. 87",
+    "sourcePages": "87",
+    "sourceItem": "str. 87",
+    "question": "Co se děje s energií při vzniku chemické vazby mezi atomy?",
+    "options": [
+      "Spotřebovává se, vzniklý celek má vyšší energii",
+      "Nemění se, atomy se jen přiblíží",
+      "Uvolňuje se jen u iontové vazby, u kovalentní se spotřebuje",
+      "Uvolňuje se, vzniklý celek má nižší energii"
+    ],
+    "answer": 3,
+    "title": "Uvolňuje se, vzniklý celek má nižší energii",
+    "paragraphs": [
+      "Atomy se spojují, protože je to pro ně výhodnější, stejně jako kámen, který se skutálí do údolí. Rozdíl energie se uvolní. Stejně velkou energii musíme dodat, abychom vazbu zase rozbili.",
+      "Častý omyl zní, že energie je „uložena ve vazbách“ a uvolní se jejich přetržením. Přetržení vazby energii vždy stojí."
+    ],
+    "memory": "Spojit = uvolnit, roztrhnout = zaplatit."
+  },
+  {
+    "id": 93,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Chemická vazba",
+    "bookRef": "Vacík · Chemická vazba · str. 91",
+    "sourcePages": "91",
+    "sourceItem": "str. 91",
+    "question": "Která vazba mezi dvěma atomy uhlíku je nejkratší a zároveň nejpevnější?",
+    "options": [
+      "Trojná vazba v ethinu",
+      "Dvojná vazba v ethenu",
+      "Jednoduchá vazba v ethanu",
+      "Všechny jsou stejně dlouhé i pevné"
+    ],
+    "answer": 0,
+    "title": "Trojná vazba v ethinu",
+    "paragraphs": [
+      "Čím víc elektronových párů atomy sdílejí, tím blíž k sobě jsou a tím hůř se roztrhnou. Trojná vazba má energii asi 820, dvojná 598 a jednoduchá 347 kJ na mol.",
+      "Trojná vazba ale není třikrát pevnější: druhá a třetí část (vazby π) jsou slabší než první vazba σ. Proto se u alkenů a alkinů snadno „otevírají“ při adicích."
+    ],
+    "memory": "Víc párů = kratší a pevnější."
+  },
+  {
+    "id": 94,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Chemická vazba",
+    "bookRef": "Vacík · Chemická vazba · str. 93",
+    "sourcePages": "93",
+    "sourceItem": "str. 93",
+    "question": "Proč kapalný kyslík přitahuje magnet, i když vzorec O=O ukazuje jen spárované elektrony?",
+    "options": [
+      "Molekula O₂ obsahuje stopy železa z ocelové nádoby",
+      "Molekula O₂ má dva nepárové elektrony v protivazebných orbitalech",
+      "Molekula O₂ je silně polární a má trvalý dipól",
+      "Molekula O₂ má ve skutečnosti trojnou vazbu"
+    ],
+    "answer": 1,
+    "title": "Molekula O₂ má dva nepárové elektrony v protivazebných orbitalech",
+    "paragraphs": [
+      "Dva poslední elektrony mají na výběr dva stejně výhodné orbitaly, a podle Hundova pravidla si sednou každý do jiného. Nepárové elektrony se chovají jako malé magnetky a látka je paramagnetická.",
+      "Obyčejný čárkový vzorec tohle neukáže, vysvětlí to až model molekulových orbitalů. Řád vazby v O₂ zůstává 2."
+    ],
+    "memory": "O₂ má dva samotáře, proto cítí magnet."
+  },
+  {
+    "id": 95,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Chemická vazba",
+    "bookRef": "Vacík · Chemická vazba · str. 90",
+    "sourcePages": "90",
+    "sourceItem": "str. 90",
+    "question": "Proč neexistuje stálá molekula He₂?",
+    "options": [
+      "Helium má příliš těžké jádro na to, aby se vázalo",
+      "Heliu chybí do plné vrstvy jeden elektron",
+      "Obsadily by se stejně vazebné i protivazebné orbitaly",
+      "Helium má elektrony pouze v orbitalech typu p"
+    ],
+    "answer": 2,
+    "title": "Obsadily by se stejně vazebné i protivazebné orbitaly",
+    "paragraphs": [
+      "Dva atomy helia mají dohromady čtyři elektrony. Dva by vazbu tvořily, další dva by ji ale v protivazebném orbitalu rušily. Výsledek je nula, jako krok dopředu a krok zpět.",
+      "Helium má navíc vrstvu 1s už zaplněnou, takže nemá důvod se vázat. Elektrony v orbitalech p nemá vůbec."
+    ],
+    "memory": "2 lepí, 2 trhají = nic nedrží."
+  },
+  {
+    "id": 96,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Tvar molekul",
+    "bookRef": "Vacík · Tvar molekul · str. 94",
+    "sourcePages": "94",
+    "sourceItem": "str. 94",
+    "question": "Jaký tvar má molekula vody a proč?",
+    "options": [
+      "Lineární, vodíky se od sebe co nejvíce vzdálí",
+      "Rovnostranný trojúhelník, všechny vazby jsou stejně dlouhé",
+      "Pravidelný čtyřstěn, kyslík má čtyři vázané atomy",
+      "Lomený, volné elektronové páry kyslíku odpuzují vazby O–H"
+    ],
+    "answer": 3,
+    "title": "Lomený, volné elektronové páry kyslíku odpuzují vazby O–H",
+    "paragraphs": [
+      "Kyslík má kolem sebe čtyři elektronové páry: dva vazebné a dva volné. Volné páry jsou jako nafouklé balonky, které vazby O–H stlačí k sobě na úhel asi 104,5°.",
+      "Kdyby byla voda lineární, dipóly vazeb by se vyrušily a voda by nebyla polární. Pak by nerozpouštěla sůl a život, jak ho známe, by neexistoval."
+    ],
+    "memory": "Voda = Mickey Mouse: dvě uši vodíku."
+  },
+  {
+    "id": 97,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Chemická vazba",
+    "bookRef": "Vacík · Chemická vazba · str. 92",
+    "sourcePages": "92",
+    "sourceItem": "str. 92",
+    "question": "Molekula má 8 elektronů ve vazebných a 4 v protivazebných orbitalech. Jaký je řád vazby?",
+    "options": [
+      "2",
+      "4",
+      "12",
+      "1"
+    ],
+    "answer": 0,
+    "title": "2",
+    "paragraphs": [
+      "Řád vazby je polovina rozdílu: (8 − 4) : 2 = 2, tedy dvojná vazba. Vazebné elektrony molekulu lepí, protivazebné ji trhají a počítá se, kolik párů lepidla zbude navíc.",
+      "Dělí se dvěma, protože jednu vazbu tvoří dvojice elektronů. Kdo na to zapomene, dostane 4. Nulový řád znamená, že molekula nedrží pohromadě."
+    ],
+    "memory": "(lepí − trhá) : 2."
+  },
+  {
+    "id": 98,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Tvar molekul",
+    "bookRef": "Vacík · Tvar molekul · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Proč není molekula amoniaku rovinná, i když má dusík jen tři vázané atomy vodíku?",
+    "options": [
+      "Atomy vodíku se navzájem přitahují a stahují se k sobě",
+      "Volný elektronový pár dusíku odtlačuje vazby na jednu stranu",
+      "Dusík tvoří s jedním vodíkem dvojnou vazbu",
+      "Dusík nemá žádné valenční elektrony, které by vazby rozložily"
+    ],
+    "answer": 1,
+    "title": "Volný elektronový pár dusíku odtlačuje vazby na jednu stranu",
+    "paragraphs": [
+      "Kolem dusíku jsou čtyři elektronové páry: tři vazebné a jeden volný. Volný pár zabírá místo jako čtvrtý host u stolu, i když na něm žádný atom „nesedí“. Vznikne nízký trojboký jehlan.",
+      "Úhel vazeb je asi 107°. Bor ve fluoridu boritém volný pár nemá, proto je BF₃ opravdu rovinný s úhly 120°."
+    ],
+    "memory": "NH₃ = jehlan s volným párem na špičce."
+  },
+  {
+    "id": 99,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Tvar molekul",
+    "bookRef": "Vacík · Tvar molekul · str. 97",
+    "sourcePages": "97",
+    "sourceItem": "str. 97",
+    "question": "Jaké úhly svírají vazby v molekule methanu?",
+    "options": [
+      "90°",
+      "120°",
+      "Asi 109,5°",
+      "180°"
+    ],
+    "answer": 2,
+    "title": "Asi 109,5°",
+    "paragraphs": [
+      "Čtyři vazby se od sebe chtějí co nejvíc vzdálit. V prostoru to není kříž s úhly 90°, ale čtyřstěn s úhlem 109,5°. Odpovídá tomu hybridizace sp³.",
+      "Úhel 120° patří rovinnému uspořádání sp² (ethen, BF₃) a 180° lineárnímu sp (ethin, BeH₂)."
+    ],
+    "memory": "sp³ 109,5°, sp² 120°, sp 180°."
+  },
+  {
+    "id": 100,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Tvar molekul",
+    "bookRef": "Vacík · Tvar molekul · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Jaký tvar má molekula fluoridu sírového SF₆?",
+    "options": [
+      "Pravidelný čtyřstěn",
+      "Trojboký dvojjehlan",
+      "Rovinný šestiúhelník",
+      "Pravidelný osmistěn"
+    ],
+    "answer": 3,
+    "title": "Pravidelný osmistěn",
+    "paragraphs": [
+      "Šest vazeb se od sebe odtlačí co nejdál: nahoru, dolů, doprava, doleva, dopředu a dozadu. Spojením těchto šesti bodů vznikne osmistěn, který má šest vrcholů a osm stěn.",
+      "Trojboký dvojjehlan má PF₅ s pěti vazbami a čtyřstěn CH₄ se čtyřmi. Název tedy říká počet stěn, ne počet vazeb."
+    ],
+    "memory": "SF₆: 6 vrcholů, 8 stěn."
+  }
+]

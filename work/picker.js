@@ -45,7 +45,7 @@
     const items = [...select.options].map((option, index) => {
       const li = document.createElement('li');
       li.id = id + 'Option' + index;
-      li.className = 'picker-option';
+      li.className = 'picker-option' + (option.dataset.level ? ' picker-' + option.dataset.level : '');
       li.setAttribute('role', 'option');
       li.dataset.value = option.value;
       li.style.setProperty('--i', String(Math.min(index, 12)));
