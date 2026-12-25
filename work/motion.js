@@ -9,10 +9,10 @@
     try { el.animate(frames, {duration: duration || 340, easing: 'cubic-bezier(.2,.75,.25,1)'}); } catch (error) {}
   }
   function markSubject() {
-    if (root && root.setAttribute) root.setAttribute('data-subject', activeSubject);
+    if (root && root.setAttribute) root.setAttribute('data-subject', activeTab());
   }
   function viewKey() {
-    return activeSubject + ':' + (activeSubject === 'budejovice' ? schoolSection : activeSubject === 'muni' ? muniSection : activeSubject === 'uk' ? ukSection : activeSubject === 'machova' ? machovaSection : activeSubject === 'prehled' ? prehledSection : '');
+    return activeTab() + ':' + (activeSubject === 'budejovice' ? schoolSection : activeSubject === 'muni' ? muniSection : activeSubject === 'uk' ? ukSection : activeSubject === 'machova' ? machovaSection : activeSubject === 'prehled' ? prehledSection : '');
   }
   let shownKey = viewKey();
   let shownQuestion = data.session && !data.session.completed ? data.session.currentId : null;
@@ -25,7 +25,7 @@
     shownKey = viewKey();
     if (previous !== shownKey) {
       const before = previous.split(':')[0];
-      const step = subjectIds.indexOf(activeSubject) - subjectIds.indexOf(before);
+      const step = tabIds.indexOf(activeTab()) - tabIds.indexOf(before);
       const offset = step > 0 ? '18px' : step < 0 ? '-18px' : '0';
       play(document.getElementById('subjectPanel'), [
         {opacity: 0, transform: 'translateX(' + offset + ') translateY(' + (step ? '0' : '8px') + ')'},
