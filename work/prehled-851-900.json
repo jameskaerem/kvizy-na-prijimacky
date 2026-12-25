@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 851,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 451",
+    "sourcePages": "451",
+    "sourceItem": "str. 451",
+    "question": "Proč se rentgenové záření hvězd zkoumá hlavně z družic?",
+    "options": [
+      "Hvězdy ho vysílají jen v noci",
+      "Rentgenové záření se ve vakuu zastaví",
+      "Zemská atmosféra ho pohlcuje",
+      "Na Zemi neexistují žádné detektory"
+    ],
+    "answer": 2,
+    "title": "Zemská atmosféra ho pohlcuje",
+    "paragraphs": [
+      "Atmosféra propouští viditelné světlo, část infračerveného záření a rádiové vlny. Rentgenové a gama záření k zemi z kosmu neprojde.",
+      "Pro život je to dobře, astronomové však musí s přístroji nad atmosféru."
+    ],
+    "memory": "Atmosféra má jen dvě velká okna: světlo a rádio."
+  },
+  {
+    "id": 852,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 452",
+    "sourcePages": "452",
+    "sourceItem": "str. 452",
+    "question": "Co tvoří takzvané kosmické záření?",
+    "options": [
+      "Jen viditelné světlo hvězd",
+      "Zvukové vlny z vesmíru",
+      "Kapky vody z komet",
+      "Hlavně rychlé protony a jádra atomů"
+    ],
+    "answer": 3,
+    "title": "Hlavně rychlé protony a jádra atomů",
+    "paragraphs": [
+      "Název je zavádějící, protože nejde převážně o elektromagnetické vlnění. Jsou to částice s vysokou energií.",
+      "Část jich zřejmě urychlily výbuchy supernov. Při nárazu do atmosféry vytvářejí spršky dalších částic, například mionů."
+    ],
+    "memory": "Kosmické záření = déšť částic."
+  },
+  {
+    "id": 853,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 452",
+    "sourcePages": "452",
+    "sourceItem": "str. 452",
+    "question": "Kde je soustředěna téměř všechna hmotnost sluneční soustavy?",
+    "options": [
+      "Ve Slunci",
+      "V Jupiteru",
+      "V pásu planetek",
+      "V kometách"
+    ],
+    "answer": 0,
+    "title": "Ve Slunci",
+    "paragraphs": [
+      "Slunce má přes 99,8 % hmotnosti celé soustavy. Proto svou gravitací řídí pohyb ostatních těles.",
+      "Ze zbytku připadá většina na Jupiter. Země je v celkovém součtu nepatrná."
+    ],
+    "memory": "Slunce je skoro všechno, planety jsou drobky."
+  },
+  {
+    "id": 854,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 452",
+    "sourcePages": "452",
+    "sourceItem": "str. 452",
+    "question": "Starší učebnice uvádějí devět planet. Proč se dnes Pluto mezi planety neřadí?",
+    "options": [
+      "Neobíhá kolem Slunce",
+      "Nevyčistilo okolí své dráhy od podobných těles",
+      "Nemá kulový tvar",
+      "Je ve skutečnosti měsícem Neptunu"
+    ],
+    "answer": 1,
+    "title": "Nevyčistilo okolí své dráhy od podobných těles",
+    "paragraphs": [
+      "Astronomové v roce 2006 zpřesnili, co je planeta. Pluto obíhá v pásu mnoha dalších ledových těles, a proto patří mezi trpasličí planety.",
+      "Kniha je starší a ještě počítá devět planet. Dnes jich uznáváme osm a poslední je Neptun."
+    ],
+    "memory": "Osm planet, Pluto je trpaslík."
+  },
+  {
+    "id": 855,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 453",
+    "sourcePages": "453",
+    "sourceItem": "str. 453",
+    "question": "Jak dlouho k nám letí světlo ze Slunce?",
+    "options": [
+      "Asi 1 sekundu",
+      "Asi 1 den",
+      "Asi 8 minut",
+      "Asi 4 roky"
+    ],
+    "answer": 2,
+    "title": "Asi 8 minut",
+    "paragraphs": [
+      "Vzdálenost 150 milionů km dělíme rychlostí 300 000 km/s. Vyjde 500 s, tedy něco přes 8 minut.",
+      "Slunce proto vždy vidíme takové, jaké bylo před 8 minutami. Od Měsíce letí světlo asi 1,3 s."
+    ],
+    "memory": "Slunce má osm minut zpoždění."
+  },
+  {
+    "id": 856,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 453",
+    "sourcePages": "453",
+    "sourceItem": "str. 453",
+    "question": "Čím se Jupiter a Saturn liší od planet zemského typu?",
+    "options": [
+      "Jsou malé, husté a kamenné",
+      "Obíhají blíž ke Slunci než Země",
+      "Nemají žádnou atmosféru",
+      "Jsou velké, mají malou hustotu a hodně vodíku s heliem"
+    ],
+    "answer": 3,
+    "title": "Jsou velké, mají malou hustotu a hodně vodíku s heliem",
+    "paragraphs": [
+      "Merkur, Venuše, Země a Mars jsou menší a hustší, složené hlavně z hornin a kovů. Obři se složením podobají Slunci.",
+      "Saturn má dokonce menší průměrnou hustotu než voda."
+    ],
+    "memory": "Blízko kámen, daleko plyn."
+  },
+  {
+    "id": 857,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 454",
+    "sourcePages": "454",
+    "sourceItem": "str. 454",
+    "question": "Mezi drahami kterých planet leží hlavní pás planetek?",
+    "options": [
+      "Mezi Marsem a Jupiterem",
+      "Mezi Zemí a Marsem",
+      "Mezi Merkurem a Venuší",
+      "Mezi Saturnem a Uranem"
+    ],
+    "answer": 0,
+    "title": "Mezi Marsem a Jupiterem",
+    "paragraphs": [
+      "Silná gravitace Jupitera zřejmě zabránila tomu, aby se z těles složila planeta.",
+      "Celková hmotnost planetek je mnohem menší než hmotnost Země. Největší těleso pásu je Ceres."
+    ],
+    "memory": "Drobky mezi Marsem a Jupiterem."
+  },
+  {
+    "id": 858,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 454",
+    "sourcePages": "454",
+    "sourceItem": "str. 454",
+    "question": "Které dvě planety nemají žádný známý měsíc?",
+    "options": [
+      "Venuše a Mars",
+      "Merkur a Venuše",
+      "Merkur a Mars",
+      "Uran a Neptun"
+    ],
+    "answer": 1,
+    "title": "Merkur a Venuše",
+    "paragraphs": [
+      "Všechny ostatní planety měsíce mají: Země jeden, Mars dva malé a obří planety desítky i více.",
+      "Měsíc je přirozená družice planety. Některé měsíce obrů se velikostí blíží Merkuru."
+    ],
+    "memory": "Dvě nejbližší u Slunce jsou samy."
+  },
+  {
+    "id": 859,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 455",
+    "sourcePages": "455",
+    "sourceItem": "str. 455",
+    "question": "Kam směřuje chvost komety?",
+    "options": [
+      "Vždy proti směru letu",
+      "Vždy ke Slunci",
+      "Přibližně směrem od Slunce",
+      "Vždy k Zemi"
+    ],
+    "answer": 2,
+    "title": "Přibližně směrem od Slunce",
+    "paragraphs": [
+      "Slunce zahřeje jádro komety a uvolní z něj plyn a prach. Tlak záření a sluneční vítr je odfukují od Slunce.",
+      "Když se kometa vzdaluje, letí proto chvost před ní."
+    ],
+    "memory": "Slunce fouká kometě do vlasů."
+  },
+  {
+    "id": 860,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 455",
+    "sourcePages": "455",
+    "sourceItem": "str. 455",
+    "question": "Jak se jmenuje kus tělesa z vesmíru, který dopadl až na zemský povrch?",
+    "options": [
+      "Meteor",
+      "Kometa",
+      "Planetka",
+      "Meteorit"
+    ],
+    "answer": 3,
+    "title": "Meteorit",
+    "paragraphs": [
+      "Meteoroid je tělísko ve vesmíru, meteor světelný jev při průletu atmosférou. Teprve co dopadne na zem, je meteorit.",
+      "Většina drobných tělísek dolů nedopadne, protože se v atmosféře vypaří."
+    ],
+    "memory": "Meteor letí, meteorit leží."
+  },
+  {
+    "id": 861,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 456",
+    "sourcePages": "456",
+    "sourceItem": "str. 456",
+    "question": "Z čeho podle dnešních představ vznikla sluneční soustava?",
+    "options": [
+      "Z rotujícího mračna plynu a prachu",
+      "Z výbuchu Jupitera",
+      "Ze srážky dvou galaxií",
+      "Z kusů odtržených od Země"
+    ],
+    "answer": 0,
+    "title": "Z rotujícího mračna plynu a prachu",
+    "paragraphs": [
+      "Mračno se vlastní gravitací smršťovalo, roztáčelo a zploštilo do disku. Uprostřed vzniklo Slunce, v disku planety.",
+      "Proto planety obíhají stejným směrem a téměř v jedné rovině. Stalo se to asi před 4,6 miliardy let."
+    ],
+    "memory": "Mračno, disk, Slunce a planety."
+  },
+  {
+    "id": 862,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 458",
+    "sourcePages": "458",
+    "sourceItem": "str. 458",
+    "question": "Odkud pochází železo v naší krvi?",
+    "options": [
+      "Z chemických reakcí v oceánu",
+      "Z jaderných reakcí ve hvězdách dávno před vznikem Slunce",
+      "Vzniklo v zemském jádře štěpením vodíku",
+      "Vzniká v těle z vápníku"
+    ],
+    "answer": 1,
+    "title": "Z jaderných reakcí ve hvězdách dávno před vznikem Slunce",
+    "paragraphs": [
+      "Raný vesmír obsahoval hlavně vodík a helium. Těžší prvky vyrobily až hvězdy a výbuchy je rozptýlily do prostoru.",
+      "Z obohaceného mračna pak vzniklo Slunce, Země i my."
+    ],
+    "memory": "Jsme z hvězdného prachu."
+  },
+  {
+    "id": 863,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 459",
+    "sourcePages": "459",
+    "sourceItem": "str. 459",
+    "question": "Hvězda má roční paralaxu 0,1″. Jak je daleko?",
+    "options": [
+      "0,1 pc",
+      "1 pc",
+      "10 pc",
+      "100 pc"
+    ],
+    "answer": 2,
+    "title": "10 pc",
+    "paragraphs": [
+      "Vzdálenost v parsecích je převrácená hodnota paralaxy v obloukových vteřinách: 1 : 0,1 = 10 pc.",
+      "Čím je hvězda dál, tím menší je její zdánlivý posun během roku. Metoda proto funguje jen u bližších hvězd."
+    ],
+    "memory": "Malá paralaxa, velká dálka."
+  },
+  {
+    "id": 864,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 458",
+    "sourcePages": "458",
+    "sourceItem": "str. 458",
+    "question": "Co je podstatou měření vzdálenosti hvězdy pomocí roční paralaxy?",
+    "options": [
+      "Změříme dobu, za kterou se od hvězdy vrátí radar",
+      "Sečteme všechny spektrální čáry",
+      "Změříme, jak rychle hvězda mrká",
+      "Blízká hvězda se během oběhu Země zdánlivě posune vůči vzdáleným"
+    ],
+    "answer": 3,
+    "title": "Blízká hvězda se během oběhu Země zdánlivě posune vůči vzdáleným",
+    "paragraphs": [
+      "Natáhni ruku a střídavě zavírej oči: palec se proti pozadí posouvá. U hvězd místo dvou očí použijeme dvě místa na dráze Země.",
+      "Z velikosti posunu a poloměru dráhy Země se vypočítá vzdálenost."
+    ],
+    "memory": "Země je hlava, která se kouká ze dvou stran."
+  },
+  {
+    "id": 865,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 459",
+    "sourcePages": "459",
+    "sourceItem": "str. 459",
+    "question": "Které pořadí jednotek je správně od nejkratší k nejdelší?",
+    "options": [
+      "Astronomická jednotka, světelný rok, parsek",
+      "Světelný rok, astronomická jednotka, parsek",
+      "Parsek, světelný rok, astronomická jednotka",
+      "Astronomická jednotka, parsek, světelný rok"
+    ],
+    "answer": 0,
+    "title": "Astronomická jednotka, světelný rok, parsek",
+    "paragraphs": [
+      "Světelný rok má asi 63 000 AU a parsek asi 3,26 světelného roku.",
+      "Nejbližší hvězda po Slunci, Proxima Centauri, je vzdálená asi 1,3 pc neboli 4,2 světelného roku."
+    ],
+    "memory": "AU doma, světelný rok k sousedům, parsek ještě třikrát dál."
+  },
+  {
+    "id": 866,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 460",
+    "sourcePages": "460",
+    "sourceItem": "str. 460",
+    "question": "Jak lze změřit hmotnost dvojhvězdy?",
+    "options": [
+      "Jen podle barvy obou hvězd",
+      "Ze vzdálenosti složek a doby jejich oběhu",
+      "Z rychlosti světla mezi nimi",
+      "Podle počtu planet na obloze"
+    ],
+    "answer": 1,
+    "title": "Ze vzdálenosti složek a doby jejich oběhu",
+    "paragraphs": [
+      "Pohyb hvězd kolem společného těžiště řídí gravitace. Hmotnější dvojice při stejné vzdálenosti oběhne rychleji.",
+      "Stejným způsobem známe hmotnost Slunce z pohybu planet a hmotnost Země z pohybu Měsíce."
+    ],
+    "memory": "Kdo tančí rychle, toho drží velká hmotnost."
+  },
+  {
+    "id": 867,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 460",
+    "sourcePages": "460",
+    "sourceItem": "str. 460",
+    "question": "Hvězda má zářivý výkon stejný jako jiná, ale je třikrát dál. Jak velký zářivý tok od ní dopadá na stejnou plochu?",
+    "options": [
+      "Třikrát menší",
+      "Šestkrát menší",
+      "Devětkrát menší",
+      "Stejný"
+    ],
+    "answer": 2,
+    "title": "Devětkrát menší",
+    "paragraphs": [
+      "Záření se rozloží na povrch koule 4πr². Trojnásobný poloměr znamená devětkrát větší plochu.",
+      "Zdánlivá jasnost proto sama neprozradí, jak hvězda skutečně září."
+    ],
+    "memory": "Třikrát dál, devětkrát slabší."
+  },
+  {
+    "id": 868,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 461",
+    "sourcePages": "461",
+    "sourceItem": "str. 461",
+    "question": "Dvě hvězdy mají stejnou povrchovou teplotu, ale jedna desetkrát větší poloměr. Kolikrát větší má zářivý výkon?",
+    "options": [
+      "10krát",
+      "1 000krát",
+      "10 000krát",
+      "100krát"
+    ],
+    "answer": 3,
+    "title": "100krát",
+    "paragraphs": [
+      "Každý metr čtvereční září stejně, protože teplota je stejná. Povrch koule roste s druhou mocninou poloměru: 10² = 100.",
+      "Proto mohou být červení obři velmi zářiví, i když mají chladnější povrch než Slunce."
+    ],
+    "memory": "Obr svítí plochou."
+  },
+  {
+    "id": 869,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 462",
+    "sourcePages": "462",
+    "sourceItem": "str. 462",
+    "question": "Která hvězda se zdá na obloze jasnější?",
+    "options": [
+      "Hvězda s magnitudou 1",
+      "Hvězda s magnitudou 6",
+      "Hvězda s magnitudou 4",
+      "Všechny stejně, magnituda měří velikost"
+    ],
+    "answer": 0,
+    "title": "Hvězda s magnitudou 1",
+    "paragraphs": [
+      "Stupnice je obrácená: menší číslo znamená jasnější objekt. Šestou magnitudu už zdravé oko vidí jen za velmi tmavé noci.",
+      "Nejjasnější tělesa mají dokonce záporné hodnoty, Slunce asi −26,8."
+    ],
+    "memory": "Magnituda jako pořadí v závodě: 1 je nejlepší."
+  },
+  {
+    "id": 870,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 462",
+    "sourcePages": "462",
+    "sourceItem": "str. 462",
+    "question": "Proč astronomové vedle zdánlivé zavedli absolutní hvězdnou magnitudu?",
+    "options": [
+      "Měří hvězdy bez použití světla",
+      "Porovnává hvězdy, jako by byly všechny stejně daleko",
+      "Udává jejich hmotnost v kilogramech",
+      "Platí jen pro hvězdy viditelné ve dne"
+    ],
+    "answer": 1,
+    "title": "Porovnává hvězdy, jako by byly všechny stejně daleko",
+    "paragraphs": [
+      "Slabá blízká hvězda může vypadat jasněji než vzdálený obr. Proto se jasnost přepočítá na společnou vzdálenost 10 parseků.",
+      "Slunce by z této vzdálenosti bylo jen nenápadnou hvězdou."
+    ],
+    "memory": "Absolutní = všichni na stejné startovní čáře."
+  },
+  {
+    "id": 871,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 463",
+    "sourcePages": "463",
+    "sourceItem": "str. 463",
+    "question": "Spektrální třídy hvězd jsou O, B, A, F, G, K, M. Které tvrzení platí?",
+    "options": [
+      "Třída O je nejchladnější a M nejteplejší",
+      "Písmena udávají vzdálenost hvězdy",
+      "Třída O je nejteplejší a M nejchladnější",
+      "Písmena udávají stáří hvězdy v miliardách let"
+    ],
+    "answer": 2,
+    "title": "Třída O je nejteplejší a M nejchladnější",
+    "paragraphs": [
+      "Řada je seřazená podle klesající povrchové teploty. Slunce patří do třídy G s teplotou povrchu asi 5 800 K.",
+      "Teplota se projeví barvou i čarami ve spektru."
+    ],
+    "memory": "Ó, Bože, Andromeda Fascinuje Galileiho, Keplera, Mě: od horkých k chladným."
+  },
+  {
+    "id": 872,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 464",
+    "sourcePages": "464",
+    "sourceItem": "str. 464",
+    "question": "Odkud bere Slunce energii pro své záření?",
+    "options": [
+      "Z hoření vodíku s kyslíkem",
+      "Ze štěpení jader uranu",
+      "Z tření o meziplanetární plyn",
+      "Ze slučování jader vodíku na helium"
+    ],
+    "answer": 3,
+    "title": "Ze slučování jader vodíku na helium",
+    "paragraphs": [
+      "Ze čtyř protonů postupně vznikne jádro helia, které má o trochu menší hmotnost. Rozdíl se uvolní jako energie.",
+      "Chemické hoření by Slunci vystačilo jen na tisíce let, ne na miliardy."
+    ],
+    "memory": "Slunce nehoří, slučuje."
+  },
+  {
+    "id": 873,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 463",
+    "sourcePages": "463",
+    "sourceItem": "str. 463",
+    "question": "Proč nemohlo být hlavním zdrojem slunečního záření po celou jeho dobu pouhé gravitační smršťování?",
+    "options": [
+      "Vystačilo by jen na desítky milionů let",
+      "Gravitace ve Slunci nepůsobí",
+      "Smršťováním se plyn vždy ochlazuje",
+      "Slunce nemá dostatečnou hmotnost, aby se vůbec smršťovalo"
+    ],
+    "answer": 0,
+    "title": "Vystačilo by jen na desítky milionů let",
+    "paragraphs": [
+      "Smršťování plyn zahřívá a u mladé hvězdy je důležité. Země je však stará miliardy let, a tak musí mít Slunce vydatnější zdroj.",
+      "Tím jsou jaderné reakce v jeho středu."
+    ],
+    "memory": "Gravitace zapálí, jádro udrží."
+  },
+  {
+    "id": 874,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 465",
+    "sourcePages": "465",
+    "sourceItem": "str. 465",
+    "question": "Proč se stabilní hvězda vlastní gravitací nezhroutí?",
+    "options": [
+      "Hvězda nemá uvnitř žádnou gravitaci",
+      "Proti gravitaci působí tlak horkého plynu a záření",
+      "Drží ji pevná kamenná kůra",
+      "Drží ji přitažlivost okolních hvězd"
+    ],
+    "answer": 1,
+    "title": "Proti gravitaci působí tlak horkého plynu a záření",
+    "paragraphs": [
+      "Gravitace stlačuje vrstvy dovnitř, tlak je tlačí ven. V každém místě stabilní hvězdy jsou v rovnováze.",
+      "Když dojde palivo, rovnováha se poruší a hvězda se začne měnit."
+    ],
+    "memory": "Přetahovaná: gravitace dovnitř, tlak ven."
+  },
+  {
+    "id": 875,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 466",
+    "sourcePages": "466",
+    "sourceItem": "str. 466",
+    "question": "Kde na Hertzsprungově-Russellově diagramu leží Slunce a většina hvězd?",
+    "options": [
+      "Mezi bílými trpaslíky",
+      "Ve větvi nadobrů",
+      "Na hlavní posloupnosti",
+      "Mimo diagram"
+    ],
+    "answer": 2,
+    "title": "Na hlavní posloupnosti",
+    "paragraphs": [
+      "Diagram srovnává povrchovou teplotu a zářivý výkon hvězd. Na hlavní posloupnosti hvězdy slučují vodík v jádře, a to trvá nejdéle.",
+      "Právě proto tam většinu hvězd najdeme."
+    ],
+    "memory": "Hlavní posloupnost = dospělý život hvězdy."
+  },
+  {
+    "id": 876,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 466",
+    "sourcePages": "466",
+    "sourceItem": "str. 466",
+    "question": "Bílý trpaslík má horký povrch, a přesto malý zářivý výkon. Proč?",
+    "options": [
+      "Je vždy dál než ostatní hvězdy",
+      "Jeho záření pohltí jeho planety",
+      "Září jen rádiové vlny",
+      "Má velmi malý povrch"
+    ],
+    "answer": 3,
+    "title": "Má velmi malý povrch",
+    "paragraphs": [
+      "Každý metr čtvereční září silně, ale trpaslík je velký jen asi jako Země. Celková plocha je tedy nepatrná.",
+      "Červený obr je pravý opak: chladnější povrch, ale obrovská plocha."
+    ],
+    "memory": "Malá žhavá jiskra proti velkému ohništi."
+  },
+  {
+    "id": 877,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 467",
+    "sourcePages": "467",
+    "sourceItem": "str. 467",
+    "question": "Která hvězda žije na hlavní posloupnosti kratší dobu?",
+    "options": [
+      "Velmi hmotná",
+      "Stejně hmotná jako Slunce",
+      "Desetkrát lehčí než Slunce",
+      "Všechny stejně dlouho"
+    ],
+    "answer": 0,
+    "title": "Velmi hmotná",
+    "paragraphs": [
+      "Hmotná hvězda má víc paliva, ale v horkém středu ho spotřebovává mnohonásobně rychleji.",
+      "Slunce vydrží asi 10 miliard let, nejhmotnější hvězdy jen miliony let."
+    ],
+    "memory": "Velký motor rychle spálí i velkou nádrž."
+  },
+  {
+    "id": 878,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 468",
+    "sourcePages": "468",
+    "sourceItem": "str. 468",
+    "question": "Co se stane s hvězdou podobnou Slunci, když jí ve středu dojde vodík?",
+    "options": [
+      "Okamžitě se změní v černou díru",
+      "Rozepne se a stane se červeným obrem",
+      "Zhasne a zmizí během sekundy",
+      "Změní se v planetu"
+    ],
+    "answer": 1,
+    "title": "Rozepne se a stane se červeným obrem",
+    "paragraphs": [
+      "Přeměna vodíku se přesune do vrstvy kolem heliového jádra. Vnější vrstvy se rozepnou a ochladí, a proto hvězda zčervená.",
+      "Nakonec odhodí obal a zůstane po ní bílý trpaslík."
+    ],
+    "memory": "Slunce: žluté, červený obr, bílý trpaslík."
+  },
+  {
+    "id": 879,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 468",
+    "sourcePages": "468",
+    "sourceItem": "str. 468",
+    "question": "Kde ve vesmíru vznikají prvky těžší než železo, například zlato nebo uran?",
+    "options": [
+      "V jádru dnešního Slunce",
+      "Při chemickém hoření v kometách",
+      "Při bouřlivých dějích, jako jsou výbuchy supernov",
+      "V atmosféře Jupitera"
+    ],
+    "answer": 2,
+    "title": "Při bouřlivých dějích, jako jsou výbuchy supernov",
+    "paragraphs": [
+      "Slučování jader těžších než železo už energii běžně neuvolňuje, a proto hvězdu nepohání. Těžká jádra vznikají hlavně zachytáváním neutronů.",
+      "Podle dnešních poznatků k tomu významně přispívají i srážky neutronových hvězd."
+    ],
+    "memory": "Po železo hvězda topí, dál už bouchá."
+  },
+  {
+    "id": 880,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 468",
+    "sourcePages": "468",
+    "sourceItem": "str. 468",
+    "question": "Co je neutronová hvězda?",
+    "options": [
+      "Hvězda větší než celá sluneční soustava",
+      "Mladá hvězda před zažehnutím reakcí",
+      "Planeta složená z ledu",
+      "Velmi hustý pozůstatek hvězdy o průměru desítek kilometrů"
+    ],
+    "answer": 3,
+    "title": "Velmi hustý pozůstatek hvězdy o průměru desítek kilometrů",
+    "paragraphs": [
+      "Při zhroucení se protony spojily s elektrony na neutrony. Hustota se blíží hustotě atomového jádra.",
+      "Rychle rotující neutronovou hvězdu můžeme pozorovat jako pulsar, který bliká podobně jako maják."
+    ],
+    "memory": "Hmotnost hvězdy, velikost města."
+  },
+  {
+    "id": 881,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: hvězdy",
+    "bookRef": "Svoboda · Astrofyzika: hvězdy · str. 469",
+    "sourcePages": "469",
+    "sourceItem": "str. 469",
+    "question": "Proč z černé díry neunikne ani světlo?",
+    "options": [
+      "Úniková rychlost je pod jejím horizontem větší než rychlost světla",
+      "Černá díra pohlcuje světlo černou barvou povrchu",
+      "Světlo se v ní zpomalí nízkou teplotou",
+      "Uvnitř není žádná gravitace"
+    ],
+    "answer": 0,
+    "title": "Úniková rychlost je pod jejím horizontem větší než rychlost světla",
+    "paragraphs": [
+      "Čím víc hmoty je v malém prostoru, tím rychleji by muselo těleso letět, aby uniklo. Rychleji než světlo to však nejde.",
+      "Černou díru proto poznáme nepřímo, třeba podle pohybu hvězdy, která kolem ní obíhá."
+    ],
+    "memory": "Nestačí ani nejrychlejší běžec."
+  },
+  {
+    "id": 882,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 470",
+    "sourcePages": "470",
+    "sourceItem": "str. 470",
+    "question": "Co je Mléčná dráha, kterou vidíme jako světlý pás na obloze?",
+    "options": [
+      "Pás planetek osvětlených Sluncem",
+      "Naše Galaxie pozorovaná zevnitř",
+      "Chvost velké komety",
+      "Prach v zemské atmosféře"
+    ],
+    "answer": 1,
+    "title": "Naše Galaxie pozorovaná zevnitř",
+    "paragraphs": [
+      "Galaxie má tvar plochého disku a my jsme uvnitř. Při pohledu podél disku splývá světlo obrovského počtu hvězd.",
+      "Ve směru kolmo na disk vidíme hvězd mnohem méně."
+    ],
+    "memory": "Díváme se na talíř z jeho okraje."
+  },
+  {
+    "id": 883,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 471",
+    "sourcePages": "471",
+    "sourceItem": "str. 471",
+    "question": "Kde v naší Galaxii leží Slunce?",
+    "options": [
+      "Přesně ve středu",
+      "Mimo Galaxii",
+      "V disku, daleko od středu",
+      "V jádře kulové hvězdokupy"
+    ],
+    "answer": 2,
+    "title": "V disku, daleko od středu",
+    "paragraphs": [
+      "Slunce je zhruba 8 tisíc parseků od středu a kolem něj obíhá spolu s ostatními hvězdami. Kniha uvádí starší odhad 10 tisíc parseků.",
+      "Jeden oběh mu trvá přes 200 milionů let."
+    ],
+    "memory": "Bydlíme na předměstí Galaxie."
+  },
+  {
+    "id": 884,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 472",
+    "sourcePages": "472",
+    "sourceItem": "str. 472",
+    "question": "Co je „mlhovina v Andromedě“, galaxie M 31?",
+    "options": [
+      "Mrak plynu ve sluneční soustavě",
+      "Nejbližší hvězda",
+      "Zbytek supernovy v Mléčné dráze",
+      "Samostatná galaxie mimo naši Galaxii"
+    ],
+    "answer": 3,
+    "title": "Samostatná galaxie mimo naši Galaxii",
+    "paragraphs": [
+      "Andromeda obsahuje stovky miliard hvězd a na tmavé obloze ji uvidíš i pouhým okem jako mlhavý obláček.",
+      "Se svými menšími sousedy patří spolu s naší Galaxií do místní skupiny."
+    ],
+    "memory": "Andromeda je sousední hvězdné město."
+  },
+  {
+    "id": 885,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 472",
+    "sourcePages": "472",
+    "sourceItem": "str. 472",
+    "question": "Které uspořádání je správně od nejmenšího útvaru k největšímu?",
+    "options": [
+      "Sluneční soustava, galaxie, kupa galaxií, nadkupa",
+      "Galaxie, sluneční soustava, nadkupa, kupa galaxií",
+      "Kupa galaxií, galaxie, sluneční soustava, nadkupa",
+      "Sluneční soustava, kupa galaxií, galaxie, nadkupa"
+    ],
+    "answer": 0,
+    "title": "Sluneční soustava, galaxie, kupa galaxií, nadkupa",
+    "paragraphs": [
+      "Hvězdy s planetami tvoří galaxie, galaxie se sdružují do skupin a kup, a ty do nadkup.",
+      "Teprve na ještě větších vzdálenostech vypadá vesmír přibližně všude stejně."
+    ],
+    "memory": "Dům, město, kraj, stát."
+  },
+  {
+    "id": 886,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 475",
+    "sourcePages": "475",
+    "sourceItem": "str. 475",
+    "question": "Galaxie A je třikrát dál než galaxie B. Co platí podle Hubbleova vztahu?",
+    "options": [
+      "Vzdaluje se třikrát pomaleji",
+      "Vzdaluje se přibližně třikrát rychleji",
+      "Vzdaluje se devětkrát rychleji",
+      "Obě se vzdalují stejně rychle"
+    ],
+    "answer": 1,
+    "title": "Vzdaluje se přibližně třikrát rychleji",
+    "paragraphs": [
+      "Rychlost vzdalování je přímo úměrná vzdálenosti: v = H · r.",
+      "U blízkých galaxií mohou převážit jejich vlastní pohyby. Andromeda se k nám například přibližuje."
+    ],
+    "memory": "Čím dál, tím rychleji pryč."
+  },
+  {
+    "id": 887,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 475",
+    "sourcePages": "475",
+    "sourceItem": "str. 475",
+    "question": "Od nás se vzdalují téměř všechny daleké galaxie. Znamená to, že jsme ve středu vesmíru?",
+    "options": [
+      "Ano, jiné vysvětlení není možné",
+      "Ano, protože Slunce stojí v klidu",
+      "Ne, stejný pohled by měl pozorovatel v každé galaxii",
+      "Ne, galaxie se ve skutečnosti všechny přibližují"
+    ],
+    "answer": 2,
+    "title": "Ne, stejný pohled by měl pozorovatel v každé galaxii",
+    "paragraphs": [
+      "Rozpíná se samotný prostor. Představ si kynoucí těsto s rozinkami: z každé rozinky se ostatní vzdalují.",
+      "Žádná z rozinek kvůli tomu není výjimečná."
+    ],
+    "memory": "Vánočka kyne, rozinky se vzdalují."
+  },
+  {
+    "id": 888,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 476",
+    "sourcePages": "476",
+    "sourceItem": "str. 476",
+    "question": "Co je reliktní záření?",
+    "options": [
+      "Záření vyhořelého jaderného paliva",
+      "Světlo nejbližších hvězd",
+      "Teplo unikající ze středu Země",
+      "Pozůstatek záření z horkého raného vesmíru"
+    ],
+    "answer": 3,
+    "title": "Pozůstatek záření z horkého raného vesmíru",
+    "paragraphs": [
+      "Vesmír se od té doby rozepnul a ochladil. Vlnová délka záření se protáhla do mikrovln a dnes mu odpovídá teplota asi 2,7 K.",
+      "Přichází ze všech směrů téměř stejně. Je silným dokladem horkého počátku vesmíru."
+    ],
+    "memory": "Vychladlá ozvěna velkého třesku."
+  },
+  {
+    "id": 889,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 477",
+    "sourcePages": "477",
+    "sourceItem": "str. 477",
+    "question": "Která představa o velkém třesku je správná?",
+    "options": [
+      "Rozpínat se začal celý prostor, ne hmota do prázdna",
+      "Bomba vybuchla v jednom místě prázdného prostoru",
+      "Vybuchla naše Galaxie",
+      "Srazily se dvě hvězdy"
+    ],
+    "answer": 0,
+    "title": "Rozpínat se začal celý prostor, ne hmota do prázdna",
+    "paragraphs": [
+      "Velký třesk nemá na obloze střed, ze kterého by vše letělo. Hustý a horký stav panoval v celém pozorovatelném vesmíru.",
+      "Podle dnešních měření se to stalo přibližně před 13,8 miliardy let."
+    ],
+    "memory": "Třesk byl všude."
+  },
+  {
+    "id": 890,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 477",
+    "sourcePages": "477",
+    "sourceItem": "str. 477",
+    "question": "Které dva prvky tvořily po velkém třesku téměř všechnu běžnou látku?",
+    "options": [
+      "Uhlík a kyslík",
+      "Vodík a helium",
+      "Železo a nikl",
+      "Dusík a kyslík"
+    ],
+    "answer": 1,
+    "title": "Vodík a helium",
+    "paragraphs": [
+      "V prvních minutách vznikala jen nejlehčí jádra. Podle hmotnosti připadaly asi tři čtvrtiny na vodík a čtvrtina na helium.",
+      "Shoda s pozorovaným složením vesmíru podporuje model velkého třesku. Těžší prvky dodaly až hvězdy."
+    ],
+    "memory": "Začátek vesmíru: H a He."
+  },
+  {
+    "id": 891,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 477",
+    "sourcePages": "477",
+    "sourceItem": "str. 477",
+    "question": "Proč pohyb planet a galaxií řídí gravitace, i když je elektrická síla mezi částicemi mnohem silnější?",
+    "options": [
+      "Elektrická síla ve vesmíru nepůsobí",
+      "Gravitace působí jen na velká tělesa",
+      "Kladné a záporné náboje velkých těles se navzájem vyruší",
+      "Gravitace má krátký dosah"
+    ],
+    "answer": 2,
+    "title": "Kladné a záporné náboje velkých těles se navzájem vyruší",
+    "paragraphs": [
+      "Velká tělesa jsou jako celek téměř elektricky neutrální. Gravitace je naproti tomu mezi běžnou látkou vždy přitažlivá a sčítá se.",
+      "Proto na velkých vzdálenostech převládne, přestože je mezi dvěma protony nepatrná."
+    ],
+    "memory": "Náboje se vyruší, hmotnosti se sčítají."
+  },
+  {
+    "id": 892,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Fyzikální obraz světa",
+    "bookRef": "Svoboda · Fyzikální obraz světa · str. 481",
+    "sourcePages": "481",
+    "sourceItem": "str. 481",
+    "question": "Co předpokládal mechanický obraz světa?",
+    "options": [
+      "Všechny děje způsobuje elektromagnetické pole",
+      "Všechny děje jsou jen náhodné",
+      "Prostor a čas závisejí na pozorovateli",
+      "Všechny děje lze vysvětlit pohybem těles a částic podle Newtonových zákonů"
+    ],
+    "answer": 3,
+    "title": "Všechny děje lze vysvětlit pohybem těles a částic podle Newtonových zákonů",
+    "paragraphs": [
+      "Mechanika skvěle předpověděla pohyb planet a pomohla vysvětlit teplo jako pohyb částic. Selhala u světla a elektromagnetismu.",
+      "Prostor a čas v ní byly pro všechny stejné, absolutní."
+    ],
+    "memory": "Svět jako hodinový stroj."
+  },
+  {
+    "id": 893,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Fyzikální obraz světa",
+    "bookRef": "Svoboda · Fyzikální obraz světa · str. 482",
+    "sourcePages": "482",
+    "sourceItem": "str. 482",
+    "question": "Co znamená působení nablízko mezi dvěma elektrickými náboji?",
+    "options": [
+      "Změna se šíří polem konečnou rychlostí",
+      "Síla vzniká jen při dotyku nábojů",
+      "Síla působí okamžitě na libovolnou vzdálenost",
+      "Síla působí jen do vzdálenosti 1 mm"
+    ],
+    "answer": 0,
+    "title": "Změna se šíří polem konečnou rychlostí",
+    "paragraphs": [
+      "Když pohneš nábojem, druhý se to nedozví hned. Změna elektromagnetického pole k němu ve vakuu dorazí rychlostí světla.",
+      "Prostředníkem působení je pole. Newtonova představa počítala s okamžitým působením na dálku."
+    ],
+    "memory": "Zprávu mezi náboji doručí pole."
+  },
+  {
+    "id": 894,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Fyzikální obraz světa",
+    "bookRef": "Svoboda · Fyzikální obraz světa · str. 483",
+    "sourcePages": "483",
+    "sourceItem": "str. 483",
+    "question": "Které čtyři základní interakce fyzika rozlišuje?",
+    "options": [
+      "Tíhovou, třecí, tlakovou a pružnou",
+      "Gravitační, elektromagnetickou, slabou a silnou",
+      "Elektrickou, magnetickou, tepelnou a světelnou",
+      "Chemickou, jadernou, gravitační a odstředivou"
+    ],
+    "answer": 1,
+    "title": "Gravitační, elektromagnetickou, slabou a silnou",
+    "paragraphs": [
+      "Tření, pružnost i chemické vazby mají elektromagnetický původ. Silná interakce drží jádro a slabá způsobuje například přeměnu beta.",
+      "Gravitace je nejslabší, ale působí na velké vzdálenosti a neruší se."
+    ],
+    "memory": "Gravitace, elektromagnetická, slabá, silná: GESS."
+  },
+  {
+    "id": 895,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Fyzikální obraz světa",
+    "bookRef": "Svoboda · Fyzikální obraz světa · str. 484",
+    "sourcePages": "484",
+    "sourceItem": "str. 484",
+    "question": "Která základní interakce způsobuje přeměnu neutronu na proton při rozpadu beta?",
+    "options": [
+      "Gravitační",
+      "Silná",
+      "Slabá",
+      "Elektromagnetická"
+    ],
+    "answer": 2,
+    "title": "Slabá",
+    "paragraphs": [
+      "Slabá interakce umí změnit druh kvarku: v neutronu se jeden kvark d změní na u. Přitom vznikne elektron a antineutrino.",
+      "Má velmi krátký dosah. Bez ní by nefungoval ani první krok slučování vodíku ve Slunci."
+    ],
+    "memory": "Beta = práce pro slabou."
+  },
+  {
+    "id": 896,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Fyzikální obraz světa",
+    "bookRef": "Svoboda · Fyzikální obraz světa · str. 484",
+    "sourcePages": "484",
+    "sourceItem": "str. 484",
+    "question": "Které částice zprostředkují silnou interakci mezi kvarky?",
+    "options": [
+      "Fotony",
+      "Neutrina",
+      "Elektrony",
+      "Gluony"
+    ],
+    "answer": 3,
+    "title": "Gluony",
+    "paragraphs": [
+      "Kvarky si vyměňují gluony, které je drží v protonech a neutronech. Slovo pochází z anglického glue, lepidlo.",
+      "Elektromagnetickou interakci podobně zprostředkují fotony."
+    ],
+    "memory": "Gluon = lepidlo kvarků."
+  },
+  {
+    "id": 897,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Fyzikální obraz světa",
+    "bookRef": "Svoboda · Fyzikální obraz světa · str. 483",
+    "sourcePages": "483",
+    "sourceItem": "str. 483",
+    "question": "Co říká princip korespondence o vztahu kvantové a klasické fyziky?",
+    "options": [
+      "Pro velká tělesa dává kvantová fyzika prakticky stejné výsledky jako klasická",
+      "Klasická fyzika byla celá chybná",
+      "Kvantová fyzika platí jen pro planety",
+      "Obě teorie se nesmějí nikdy použít současně"
+    ],
+    "answer": 0,
+    "title": "Pro velká tělesa dává kvantová fyzika prakticky stejné výsledky jako klasická",
+    "paragraphs": [
+      "Nová teorie musí vysvětlit i to, co už stará popisovala správně. U velkých těles jsou kvantové skoky nepozorovatelně malé.",
+      "Proto most i dráhu míče počítáme podle Newtona."
+    ],
+    "memory": "Kvantová ve velkém splyne s klasickou."
+  },
+  {
+    "id": 898,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 453",
+    "sourcePages": "453",
+    "sourceItem": "str. 453",
+    "question": "Co je sluneční vítr?",
+    "options": [
+      "Proudění vzduchu ohřátého Sluncem",
+      "Proud nabitých částic ze Slunce",
+      "Tlak světla na zemský povrch",
+      "Pohyb planet kolem Slunce"
+    ],
+    "answer": 1,
+    "title": "Proud nabitých částic ze Slunce",
+    "paragraphs": [
+      "Slunce trvale vyvrhuje hlavně protony a elektrony rychlostí stovek kilometrů za sekundu. Větší část jich od Země odkloní její magnetické pole.",
+      "Částice, které se dostanou do atmosféry u pólů, tam vyvolávají polární záři."
+    ],
+    "memory": "Vítr z částic, polární záře je jeho stopa."
+  },
+  {
+    "id": 899,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: sluneční soustava",
+    "bookRef": "Svoboda · Astrofyzika: sluneční soustava · str. 451",
+    "sourcePages": "451",
+    "sourceItem": "str. 451",
+    "question": "Která otázka patří kosmologii?",
+    "options": [
+      "Z čeho se skládá jádro komety?",
+      "Jak ovlivňuje postavení planet povahu člověka?",
+      "Jak se vyvíjí vesmír jako celek?",
+      "Kolik kráterů má Měsíc?"
+    ],
+    "answer": 2,
+    "title": "Jak se vyvíjí vesmír jako celek?",
+    "paragraphs": [
+      "Kosmologie zkoumá stavbu a vývoj vesmíru jako celku. Vlastnosti hvězd a dalších těles studuje astrofyzika.",
+      "Vliv planet na povahu tvrdí astrologie, která není přírodní vědou."
+    ],
+    "memory": "Kosmologie = celek."
+  },
+  {
+    "id": 900,
+    "section": "fy-vesmir",
+    "subject": "Astrofyzika a obraz světa",
+    "category": "Astrofyzika a obraz světa · Astrofyzika: struktura a vývoj vesmíru",
+    "bookRef": "Svoboda · Astrofyzika: struktura a vývoj vesmíru · str. 470",
+    "sourcePages": "470",
+    "sourceItem": "str. 470",
+    "question": "Čím se kulové hvězdokupy v naší Galaxii obvykle liší od otevřených?",
+    "options": [
+      "Obsahují hlavně mezihvězdný plyn a prach",
+      "Leží uvnitř sluneční soustavy",
+      "Jsou mladší a mají jen několik hvězd",
+      "Jsou starší a mají mnohem více hvězd"
+    ],
+    "answer": 3,
+    "title": "Jsou starší a mají mnohem více hvězd",
+    "paragraphs": [
+      "Kulové hvězdokupy vznikly velmi dávno a obsahují i statisíce hvězd natěsnaných do koule. Leží i vysoko nad diskem Galaxie.",
+      "Otevřené hvězdokupy, například Plejády, jsou mladší, řidší a nacházejí se v disku."
+    ],
+    "memory": "Koule = stará a plná, otevřená = mladá a řídká."
+  }
+]

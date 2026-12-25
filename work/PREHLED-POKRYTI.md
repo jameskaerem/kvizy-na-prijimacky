@@ -218,7 +218,134 @@ Netestováno, protože údaj knihy je zastaralý, sporný nebo chybný:
 
 Strany bez vlastní otázky jsou tabulky, obrázky, řešené příklady stejného typu nebo výklad, který pokrývají otázky k sousední straně a ostatní záložky. Strany 349 a dál jsou rejstřík.
 
+# Fyzika – Svoboda
+
+## Dávka ID 451–500: metody fyziky, veličiny a mechanika hmotného bodu
+
+| Téma | Kapitola | Strany | ID |
+|---|---|---|---|
+| Veličiny a mechanika | Metody fyziky | 11–12 | 451–452 |
+| Veličiny a mechanika | Fyzikální veličiny a jednotky | 13–14 | 453–455 |
+| Veličiny a mechanika | Měření fyzikálních veličin | 16–17 | 456–457 |
+| Veličiny a mechanika | Chyby měření | 17–21 | 458–462 |
+| Veličiny a mechanika | Skalární a vektorové veličiny | 23–28 | 463–467 |
+| Veličiny a mechanika | Kinematika hmotného bodu | 29–41 | 468–476 |
+| Veličiny a mechanika | Volný pád | 43 | 477–478 |
+| Veličiny a mechanika | Pohyb po kružnici | 44 | 479–480 |
+| Veličiny a mechanika | Dynamika hmotného bodu | 48–60 | 481–493 |
+| Veličiny a mechanika | Energie a práce | 62–71 | 494–500 |
+
+## Dávka ID 501–550: gravitace, vrhy, tuhé těleso a tekutiny
+
+| Téma | Kapitola | Strany | ID |
+|---|---|---|---|
+| Veličiny a mechanika | Gravitační pole | 71–77 | 501–506 |
+| Veličiny a mechanika | Vrhy | 78–80 | 507–510 |
+| Veličiny a mechanika | Družice a planety | 81–84 | 511–518 |
+| Veličiny a mechanika | Mechanika tuhého tělesa | 85–95 | 519–529 |
+| Veličiny a mechanika | Jednoduché stroje | 96–97 | 530–532 |
+| Veličiny a mechanika | Tření a odpor | 98–99 | 533–535 |
+| Veličiny a mechanika | Energie tuhého tělesa | 101 | 536–537 |
+| Veličiny a mechanika | Mechanika tekutin | 103–117 | 538–549 |
+| Molekulová fyzika a termika | Kinetická teorie látek | 119 | 550 |
+
+## Dávka ID 551–600: molekulová fyzika, teplo, plyny a pevné látky
+
+| Téma | Kapitola | Strany | ID |
+|---|---|---|---|
+| Molekulová fyzika a termika | Kinetická teorie látek | 121–127 | 551–555 |
+| Molekulová fyzika a termika | Vnitřní energie, teplo, teplota | 128–142 | 556–573 |
+| Molekulová fyzika a termika | Struktura a vlastnosti plynů | 143–153 | 574–584 |
+| Molekulová fyzika a termika | Struktura a vlastnosti pevných látek | 154–164 | 585–600 |
+
+## Dávka ID 601–650: kapaliny, tepelné stroje, kmitání, vlnění a zvuk
+
+| Téma | Kapitola | Strany | ID |
+|---|---|---|---|
+| Molekulová fyzika a termika | Struktura a vlastnosti kapalin | 165–176 | 601–611, 624 |
+| Molekulová fyzika a termika | Vodní pára v atmosféře | 177–178 | 612–613 |
+| Molekulová fyzika a termika | Tepelné motory a chladicí stroje | 180–189 | 614–623, 625 |
+| Kmitání, vlnění a zvuk | Kmitání mechanického oscilátoru | 194–211 | 626–638 |
+| Kmitání, vlnění a zvuk | Mechanické vlnění | 211–226 | 639–644, 646 |
+| Kmitání, vlnění a zvuk | Zvukové vlnění | 228–230 | 645, 647–650 |
+
+## Dávka ID 651–700: elektrické pole a elektrický proud
+
+| Téma | Kapitola | Strany | ID |
+|---|---|---|---|
+| Kmitání, vlnění a zvuk | Zvukové vlnění | 227–231 | 651–653 |
+| Elektřina a magnetismus | Elektrické pole | 234–245 | 654–665 |
+| Elektřina a magnetismus | Elektrický proud v kovech | 247–265 | 666–682 |
+| Elektřina a magnetismus | Elektrický proud v kapalinách, plynech a ve vakuu | 266–281 | 683–698 |
+| Elektřina a magnetismus | Magnetické pole | 282 | 699–700 |
+
+## Dávka ID 701–750: magnetické pole, střídavý proud, elektronika a elektromagnetické vlnění
+
+| Téma | Kapitola | Strany | ID |
+|---|---|---|---|
+| Elektřina a magnetismus | Magnetické pole | 286–295 | 701–708 |
+| Elektřina a magnetismus | Nestacionární magnetické pole | 296–302 | 709–717 |
+| Elektřina a magnetismus | Střídavý proud | 307–320 | 718–730 |
+| Elektřina a magnetismus | Fyzikální základy elektroniky | 321–333 | 731–742 |
+| Elektřina a magnetismus | Elektromagnetické kmitání a vlnění | 338–347 | 743–750 |
+
+## Dávka ID 751–800: optika a elektromagnetické záření
+
+| Téma | Kapitola | Strany | ID |
+|---|---|---|---|
+| Elektřina a magnetismus | Elektromagnetické kmitání a vlnění | 350 | 751 |
+| Optika a záření | Světlo jako elektromagnetické vlnění | 351–372 | 752–774 |
+| Optika a záření | Optické zobrazení a optické soustavy | 373–391 | 775–791 |
+| Optika a záření | Základní radiometrické a fotometrické veličiny | 393–394 | 792–793 |
+| Optika a záření | Elektromagnetické záření | 395–400 | 794–800 |
+
+## Dávka ID 801–850: teorie relativity a fyzika mikrosvěta
+
+| Téma | Kapitola | Strany | ID |
+|---|---|---|---|
+| Relativita a mikrosvět | Speciální teorie relativity | 404–410 | 801–811 |
+| Relativita a mikrosvět | Kvantová fyzika | 412–423 | 812–823 |
+| Relativita a mikrosvět | Fyzika elektronového obalu atomu | 424–435 | 824–830 |
+| Relativita a mikrosvět | Fyzika atomového jádra | 436–450 | 831–850 |
+
+## Dávka ID 851–900: astrofyzika a fyzikální obraz světa
+
+| Téma | Kapitola | Strany | ID |
+|---|---|---|---|
+| Astrofyzika a obraz světa | Astrofyzika: sluneční soustava | 451–458 | 851–862, 898–899 |
+| Astrofyzika a obraz světa | Astrofyzika: hvězdy | 458–469 | 863–881 |
+| Astrofyzika a obraz světa | Astrofyzika: struktura a vývoj vesmíru | 470–477 | 882–891, 900 |
+| Astrofyzika a obraz světa | Fyzikální obraz světa | 481–484 | 892–897 |
+
+## Fyzika: vyřazené a netestované
+
+Nové otázky byly porovnané se všemi záložkami, hlavně s fyzikou UK (Amler) a LF MU, které už fyziku pokrývají početnými úlohami. Kandidáti, kteří zkoušeli stejnou znalost, byli nahrazeni jinou otázkou, například posun spektrálních čar (UK 1493), Ampérovo pravidlo (UK 1270) a astronomická jednotka (518 v této sadě). Příbuzné otázky, které zkoušejí použití nebo příčinu místo definice, zůstaly.
+
+Netestováno nebo opraveno, protože údaj knihy je zastaralý, sporný nebo jde o tiskovou chybu:
+
+- str. 13–14 a 291: definice kilogramu, ampéru, kelvinu a molu před změnou SI z roku 2019,
+- str. 26 a 31: drobná neshoda souřadnic bodu B; 1 rad uvedený jako 57°20′ (přesněji 57°18′),
+- str. 154: amorfní látky označené jako „izomorfní“ místo izotropní,
+- str. 187 a 189: raketoplán jako současný prostředek a freony jako chladiva,
+- str. 269: elektrochemický ekvivalent mědi 329 mg·C⁻¹, správně 0,329 mg·C⁻¹ (otázka 685 počítá s 0,33 mg·C⁻¹),
+- str. 314–315: síť 220/380 V, dnes 230/400 V,
+- str. 349: analogová televize s vakuovou obrazovkou,
+- str. 409: relativistická hmotnost; otázky používají klidovou hmotnost a energii,
+- str. 425: Pfundova série označená n = 4 (správně Brackettova n = 4, Pfundova n = 5),
+- str. 426: ionizační energie vodíku 13,53 eV, v otázce 826 přesnější 13,6 eV s poznámkou,
+- str. 432 a 444: 109 známých prvků,
+- str. 450 a 484: kvarky a gluony jako experimentálně neprokázané,
+- str. 452–454: Pluto jako devátá planeta (otázka 854 vysvětluje dnešní zařazení) a tehdejší počty měsíců a planetek,
+- str. 458: planety u jiných hvězd jako neobjevené,
+- str. 468–469: nejkratší známá perioda pulsaru a hranice hmotnosti pro vznik černé díry (kniha asi 5 hmotností Slunce),
+- str. 470–476: stáří Galaxie, vzdálenost Slunce od jejího středu a rozmezí Hubbleovy konstanty; dnešní údaje uvádějí otázky 883 (vzdálenost Slunce) a 889 (stáří vesmíru),
+- str. 478: budoucnost vesmíru závislá jen na hustotě látky (rozpínání se podle dnešních měření zrychluje),
+- str. 484: slabá interakce popsaná jako výměna fotonů.
+
+Tabulky uvádějí strany, na které otázky odkazují. Ne každá strana má vlastní otázku. Výklad končí stranou 484, strana 485 je tiráž.
+
 ## Stav pokrytí
 
 - **Chemie (Vacík):** posouzená celá, tištěné strany 14–348, 450 otázek (ID 1–450) v 7 tématech.
-- **Fyzika (Svoboda):** připravuje se, pokračuje od ID 451.
+- **Fyzika (Svoboda):** posouzená celá, tištěné strany 8–484, 450 otázek (ID 451–900) v 7 tématech.
+- Případné doplňky jen jako nové otázky od ID 901.

@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 651,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Zvukové vlnění",
+    "bookRef": "Svoboda · Zvukové vlnění · str. 227",
+    "sourcePages": "227",
+    "sourceItem": "str. 227",
+    "question": "Podle čeho fyzika odliší tón od hluku?",
+    "options": [
+      "Tón je vždy tišší než hluk",
+      "Hluk se šíří rychleji než tón",
+      "Tón má periodický průběh, hluk ne",
+      "Hluk nemá žádnou frekvenci ani energii"
+    ],
+    "answer": 2,
+    "title": "Tón má periodický průběh, hluk ne",
+    "paragraphs": [
+      "U tónu se kmitání pravidelně opakuje, a proto má určitou výšku. Tak zní nástroj nebo zpívaná samohláska.",
+      "Hluk, například praskot nebo skřípání, je nepravidelný. Hlasitost o tom nerozhoduje."
+    ],
+    "memory": "Tón má řád, hluk je chaos."
+  },
+  {
+    "id": 652,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Zvukové vlnění",
+    "bookRef": "Svoboda · Zvukové vlnění · str. 229",
+    "sourcePages": "229",
+    "sourceItem": "str. 229",
+    "question": "Proč se v prázdné místnosti hlas „táhne“, ale po dodání závěsů a koberce to přestane?",
+    "options": [
+      "Závěsy zvýší frekvenci hlasu",
+      "Koberec zrychlí šíření zvuku",
+      "Měkké povrchy zvuk lépe odrážejí",
+      "Měkké povrchy pohlcují zvuk a zkrátí dozvuk"
+    ],
+    "answer": 3,
+    "title": "Měkké povrchy pohlcují zvuk a zkrátí dozvuk",
+    "paragraphs": [
+      "Od holých stěn se zvuk mnohokrát odráží a splývá s původním. Tomuto prodloužení říkáme dozvuk.",
+      "Látky a členité plochy zvuk pohltí nebo rozptýlí. Řeč je pak srozumitelnější."
+    ],
+    "memory": "Prázdný pokoj zpívá, zařízený poslouchá."
+  },
+  {
+    "id": 653,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Zvukové vlnění",
+    "bookRef": "Svoboda · Zvukové vlnění · str. 231",
+    "sourcePages": "231",
+    "sourceItem": "str. 231",
+    "question": "Policejní radar vyšle vlny na jedoucí auto a změří odražené vlny. Podle čeho určí rychlost auta?",
+    "options": [
+      "Podle změny frekvence odražených vln",
+      "Podle barvy auta",
+      "Podle hlasitosti motoru",
+      "Podle hmotnosti auta"
+    ],
+    "answer": 0,
+    "title": "Podle změny frekvence odražených vln",
+    "paragraphs": [
+      "Od přijíždějícího auta se vlny vrátí s vyšší frekvencí, od vzdalujícího se s nižší. Čím větší je rozdíl, tím rychleji auto jede.",
+      "Je to Dopplerův jev. Stejně ultrazvuk měří rychlost krve a stejně se mění tón projíždějící sanitky."
+    ],
+    "memory": "Blíž = výš, dál = níž, rozdíl prozradí rychlost."
+  },
+  {
+    "id": 654,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 234",
+    "sourcePages": "234",
+    "sourceItem": "str. 234",
+    "question": "Elementární náboj je přibližně 1,6 · 10⁻¹⁹ C. Který náboj nemůže mít malá kapička oleje?",
+    "options": [
+      "1,6 · 10⁻¹⁹ C",
+      "2,4 · 10⁻¹⁹ C",
+      "3,2 · 10⁻¹⁹ C",
+      "8,0 · 10⁻¹⁹ C"
+    ],
+    "answer": 1,
+    "title": "2,4 · 10⁻¹⁹ C",
+    "paragraphs": [
+      "Náboj volného tělesa je celočíselným násobkem elementárního náboje. Číslo 2,4 : 1,6 = 1,5 není celé.",
+      "Ostatní hodnoty odpovídají jednomu, dvěma a pěti elementárním nábojům. Podobnou úvahou s olejovými kapičkami změřil elementární náboj Millikan."
+    ],
+    "memory": "Náboj se platí jen celými mincemi e."
+  },
+  {
+    "id": 655,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 234",
+    "sourcePages": "234",
+    "sourceItem": "str. 234",
+    "question": "Hřeben se po česání suchých vlasů nabil záporně. Co se stalo?",
+    "options": [
+      "Protony přešly z hřebene na vlasy",
+      "Hřeben vytvořil nové elektrony",
+      "Elektrony přešly z vlasů na hřeben",
+      "Vlasy ztratily všechny atomy"
+    ],
+    "answer": 2,
+    "title": "Elektrony přešly z vlasů na hřeben",
+    "paragraphs": [
+      "Při těsném styku se přemísťují elektrony. Hřeben jich má nadbytek, vlasům chybějí, a proto jsou nabité kladně.",
+      "Celkový náboj se nezměnil. Náboj nelze vytvořit ani zničit, jen přenést."
+    ],
+    "memory": "Stěhují se elektrony, protony sedí v jádře."
+  },
+  {
+    "id": 656,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 235",
+    "sourcePages": "235",
+    "sourceItem": "str. 235",
+    "question": "Dva bodové náboje oddálíš na trojnásobnou vzdálenost. Jak se změní síla mezi nimi?",
+    "options": [
+      "Klesne na třetinu",
+      "Vzroste devětkrát",
+      "Klesne na šestinu",
+      "Klesne na devítinu"
+    ],
+    "answer": 3,
+    "title": "Klesne na devítinu",
+    "paragraphs": [
+      "Podle Coulombova zákona je síla nepřímo úměrná druhé mocnině vzdálenosti. Trojnásobek vzdálenosti tedy znamená 3² = 9krát menší sílu.",
+      "Naproti tomu velikosti nábojů působí přímo úměrně. Dvojnásobný náboj znamená dvojnásobnou sílu."
+    ],
+    "memory": "Vzdálenost ×3, síla : 9."
+  },
+  {
+    "id": 657,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 242",
+    "sourcePages": "242",
+    "sourceItem": "str. 242",
+    "question": "Proč nabitý hřeben přitáhne neutrální papírky?",
+    "options": [
+      "Náboje v papíru se posunou a bližší strana se přitáhne silněji",
+      "Papírky dostanou z hřebene náboj stejného znaménka ještě před přitažením",
+      "Papír obsahuje malé magnety",
+      "Neutrální tělesa nemají žádné elektrony"
+    ],
+    "answer": 0,
+    "title": "Náboje v papíru se posunou a bližší strana se přitáhne silněji",
+    "paragraphs": [
+      "Papír je izolant. V poli hřebene se náboje v molekulách trochu posunou a papír se polarizuje.",
+      "Opačný náboj je hřebenu blíž než souhlasný, takže přitahování převáží nad odpuzováním."
+    ],
+    "memory": "Opačný náboj se přisune blíž a vyhraje."
+  },
+  {
+    "id": 658,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Proč se elektrické siločáry nemohou protínat?",
+    "options": [
+      "Siločáry se navzájem fyzicky odpuzují",
+      "V každém bodě má intenzita jen jeden směr",
+      "Protnutím by zanikl elektrický náboj",
+      "Siločáry jsou vždy rovnoběžné"
+    ],
+    "answer": 1,
+    "title": "V každém bodě má intenzita jen jeden směr",
+    "paragraphs": [
+      "Tečna k siločáře ukazuje směr intenzity pole. V průsečíku by musely existovat dva směry současně, což nejde.",
+      "Siločáry začínají na kladném a končí na záporném náboji. Jsou jen pomůckou pro znázornění pole."
+    ],
+    "memory": "Jeden bod, jedna šipka."
+  },
+  {
+    "id": 659,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 239",
+    "sourcePages": "239",
+    "sourceItem": "str. 239",
+    "question": "Jakou práci vykoná elektrické pole, když se náboj přesune mezi dvěma body téže ekvipotenciální plochy?",
+    "options": [
+      "Vždy největší možnou",
+      "Rovnou velikosti náboje",
+      "Nulovou",
+      "Zápornou a rostoucí s dráhou"
+    ],
+    "answer": 2,
+    "title": "Nulovou",
+    "paragraphs": [
+      "Na ekvipotenciální ploše mají všechny body stejný potenciál. Napětí mezi nimi je nula, a proto W = Q · U = 0.",
+      "Je to podobné jako přesun po vrstevnici na mapě. Na výšce nic nezískáš ani neztratíš."
+    ],
+    "memory": "Ekvipotenciála = elektrická vrstevnice."
+  },
+  {
+    "id": 660,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 240",
+    "sourcePages": "240",
+    "sourceItem": "str. 240",
+    "question": "Pole přenese náboj 2 C mezi místy s napětím 12 V. Jakou vykoná práci?",
+    "options": [
+      "6 J",
+      "14 J",
+      "0,17 J",
+      "24 J"
+    ],
+    "answer": 3,
+    "title": "24 J",
+    "paragraphs": [
+      "Napětí říká, kolik joulů připadne na jeden coulomb: U = W : Q. Proto W = U · Q = 12 · 2 = 24 J.",
+      "Dvanáctivoltová baterie tak každému coulombu poskytne 12 joulů."
+    ],
+    "memory": "Volt = joule na coulomb."
+  },
+  {
+    "id": 661,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 240",
+    "sourcePages": "240",
+    "sourceItem": "str. 240",
+    "question": "Mezi dvěma rovnoběžnými deskami udržuješ stálé napětí a jejich vzdálenost zmenšíš na polovinu. Co se stane s intenzitou pole?",
+    "options": [
+      "Zdvojnásobí se",
+      "Klesne na polovinu",
+      "Nezmění se",
+      "Vzroste čtyřikrát"
+    ],
+    "answer": 0,
+    "title": "Zdvojnásobí se",
+    "paragraphs": [
+      "V homogenním poli platí E = U : d. Při stejném napětí a poloviční vzdálenosti je intenzita dvojnásobná.",
+      "Stejný „elektrický spád“ se vejde na kratší dráhu, je tedy strmější."
+    ],
+    "memory": "Stejné převýšení na kratší cestě = strmější kopec."
+  },
+  {
+    "id": 662,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 241",
+    "sourcePages": "241",
+    "sourceItem": "str. 241",
+    "question": "Proč je posádka v uzavřeném plechovém autě za bouřky dobře chráněna před bleskem?",
+    "options": [
+      "Pneumatiky blesk vždy odpudí",
+      "Náboj zůstává na vnějším povrchu vodivé karoserie",
+      "Plech je dokonalý izolant",
+      "Uvnitř auta je největší intenzita pole"
+    ],
+    "answer": 1,
+    "title": "Náboj zůstává na vnějším povrchu vodivé karoserie",
+    "paragraphs": [
+      "Ve vodiči v elektrostatické rovnováze se náboj rozmístí na povrchu a uvnitř je pole nulové. Karoserie proud svede kolem posádky.",
+      "Takové stínění se nazývá Faradayova klec. Důležité je nedotýkat se kovových částí a mít zavřená okna."
+    ],
+    "memory": "Kovová klec pustí blesk kolem, ne dovnitř."
+  },
+  {
+    "id": 663,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 241",
+    "sourcePages": "241",
+    "sourceItem": "str. 241",
+    "question": "Kde je na nabitém kovovém tělese nejvyšší plošná hustota náboje?",
+    "options": [
+      "Uprostřed objemu tělesa",
+      "Na nejplošší části povrchu",
+      "Na hrotech a ostrých hranách",
+      "V dutině uvnitř tělesa"
+    ],
+    "answer": 2,
+    "title": "Na hrotech a ostrých hranách",
+    "paragraphs": [
+      "Čím více je povrch zakřivený, tím hustěji se tam náboj nahromadí. U hrotu je proto velmi silné pole.",
+      "Využívá toho hromosvod. Z hrotu může náboj snadno přecházet do okolního vzduchu."
+    ],
+    "memory": "Náboj se tlačí do špičky."
+  },
+  {
+    "id": 664,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Mezi desky vzduchového kondenzátoru vložíš izolant s relativní permitivitou 5. Jak se změní jeho kapacita?",
+    "options": [
+      "Klesne na pětinu",
+      "Nezmění se",
+      "Vzroste pětadvacetkrát",
+      "Vzroste pětkrát"
+    ],
+    "answer": 3,
+    "title": "Vzroste pětkrát",
+    "paragraphs": [
+      "Pro deskový kondenzátor platí C = ε₀ · εᵣ · S : d. Kapacita je přímo úměrná relativní permitivitě.",
+      "Izolant se v poli polarizuje a pole mezi deskami zeslabí. Na stejné napětí se proto vejde víc náboje."
+    ],
+    "memory": "Vhodná výplň, větší „skladiště“ náboje."
+  },
+  {
+    "id": 665,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrické pole",
+    "bookRef": "Svoboda · Elektrické pole · str. 245",
+    "sourcePages": "245",
+    "sourceItem": "str. 245",
+    "question": "Kondenzátory 6 µF a 3 µF zapojíš do série. Jaká je výsledná kapacita?",
+    "options": [
+      "2 µF",
+      "9 µF",
+      "4,5 µF",
+      "18 µF"
+    ],
+    "answer": 0,
+    "title": "2 µF",
+    "paragraphs": [
+      "V sérii se sčítají převrácené hodnoty: 1/C = 1/6 + 1/3 = 1/2, takže C = 2 µF.",
+      "Výsledek je menší než nejmenší z obou. U kondenzátorů je to obráceně než u rezistorů: paralelně se kapacity přímo sčítají."
+    ],
+    "memory": "Kondenzátory dělají opak rezistorů."
+  },
+  {
+    "id": 666,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 247",
+    "sourcePages": "247",
+    "sourceItem": "str. 247",
+    "question": "Kudy podle dohody teče proud v kovovém drátu a kam se pohybují elektrony?",
+    "options": [
+      "Proud i elektrony od plus k minus",
+      "Proud od plus k minus, elektrony opačně",
+      "Proud i elektrony od minus k plus",
+      "Proud od minus k plus, elektrony opačně"
+    ],
+    "answer": 1,
+    "title": "Proud od plus k minus, elektrony opačně",
+    "paragraphs": [
+      "Dohodnutý směr proudu odpovídá pohybu kladných nábojů, ve vnějším obvodu tedy od kladného pólu k zápornému.",
+      "Elektrony mají záporný náboj, a proto se pohybují proti dohodnutému směru proudu."
+    ],
+    "memory": "Dohoda vznikla dřív, než známe elektrony. Ty jdou v protisměru."
+  },
+  {
+    "id": 667,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 250",
+    "sourcePages": "250",
+    "sourceItem": "str. 250",
+    "question": "Elektrony se v drátu posouvají méně než milimetr za sekundu. Proč se žárovka rozsvítí skoro hned?",
+    "options": [
+      "Elektrony ve skutečnosti obíhají rychlostí světla",
+      "Žárovka má vlastní zásobu světla",
+      "Elektrické pole se po vodiči rozšíří téměř okamžitě",
+      "Proud nejdřív počká, až elektron doletí ze zdroje"
+    ],
+    "answer": 2,
+    "title": "Elektrické pole se po vodiči rozšíří téměř okamžitě",
+    "paragraphs": [
+      "Volné elektrony jsou už v celém drátu. Po sepnutí se pole velmi rychle rozšíří a všechny se začnou posouvat téměř současně.",
+      "Podobně voda vyteče z plné hadice hned po otevření kohoutku. Nemusí doběhnout až z vodárny."
+    ],
+    "memory": "Plná hadice teče hned."
+  },
+  {
+    "id": 668,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 248",
+    "sourcePages": "248",
+    "sourceItem": "str. 248",
+    "question": "Chceš změřit proud žárovkou a napětí na ní. Jak přístroje zapojíš?",
+    "options": [
+      "Ampérmetr paralelně, voltmetr sériově",
+      "Oba sériově",
+      "Oba paralelně",
+      "Ampérmetr sériově, voltmetr paralelně"
+    ],
+    "answer": 3,
+    "title": "Ampérmetr sériově, voltmetr paralelně",
+    "paragraphs": [
+      "Ampérmetrem musí procházet stejný proud jako žárovkou, proto patří do téže větve. Voltmetr porovnává dva body, a tak se připojí k oběma koncům žárovky.",
+      "Ampérmetr má malý odpor. Přímo na svorky zdroje se připojit nesmí, protože by nastal zkrat."
+    ],
+    "memory": "Ampér v řadě, volt vedle."
+  },
+  {
+    "id": 669,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 253",
+    "sourcePages": "253",
+    "sourceItem": "str. 253",
+    "question": "Proč wolframová žárovka nejčastěji praskne právě při zapnutí?",
+    "options": [
+      "Studené vlákno má malý odpor a projde jím velký proud",
+      "Studené vlákno má velký odpor a proud je malý",
+      "Napětí v síti je po zapnutí dvojnásobné",
+      "Vlákno je při zapnutí nejteplejší"
+    ],
+    "answer": 0,
+    "title": "Studené vlákno má malý odpor a projde jím velký proud",
+    "paragraphs": [
+      "Odpor kovů s teplotou roste. Studené vlákno má mnohem menší odpor než rozžhavené, a proto při zapnutí nastane proudový náraz.",
+      "V teplém kovu ionty mřížky více kmitají a elektrony s nimi častěji narážejí."
+    ],
+    "memory": "Studený kov pouští proud snáz."
+  },
+  {
+    "id": 670,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 253",
+    "sourcePages": "253",
+    "sourceItem": "str. 253",
+    "question": "Drát nahradíš drátem ze stejného kovu, dvakrát delším a s dvojnásobným průměrem. Jak se změní odpor?",
+    "options": [
+      "Zdvojnásobí se",
+      "Klesne na polovinu",
+      "Nezmění se",
+      "Vzroste osmkrát"
+    ],
+    "answer": 1,
+    "title": "Klesne na polovinu",
+    "paragraphs": [
+      "Odpor je R = ρ · l : S. Dvojnásobná délka ho zdvojnásobí, ale dvojnásobný průměr dá čtyřnásobný průřez.",
+      "Celkem tedy 2 : 4 = 1/2. Častá chyba je zapomenout, že průřez roste s druhou mocninou průměru."
+    ],
+    "memory": "Délka ×2, plocha ×4, odpor na půl."
+  },
+  {
+    "id": 671,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 254",
+    "sourcePages": "254",
+    "sourceItem": "str. 254",
+    "question": "Měď má měrný odpor 0,017 Ω·mm²·m⁻¹. Jaký odpor má měděný drát dlouhý 100 m s průřezem 1 mm²?",
+    "options": [
+      "0,17 Ω",
+      "17 Ω",
+      "1,7 Ω",
+      "170 Ω"
+    ],
+    "answer": 2,
+    "title": "1,7 Ω",
+    "paragraphs": [
+      "Dosadíme do R = ρ · l : S, tedy 0,017 · 100 : 1 = 1,7 Ω.",
+      "Měrný odpor zde přímo říká, že jeden metr drátu o průřezu 1 mm² má 0,017 Ω. Stometrový má stokrát víc."
+    ],
+    "memory": "Měrný odpor = odpor jednoho metru s 1 mm²."
+  },
+  {
+    "id": 672,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 254",
+    "sourcePages": "254",
+    "sourceItem": "str. 254",
+    "question": "Co se stane s odporem supravodiče po ochlazení pod jeho kritickou teplotu?",
+    "options": [
+      "Prudce vzroste",
+      "Bude růst přímo úměrně s časem",
+      "Zůstane stejný jako při pokojové teplotě",
+      "Klesne prakticky na nulu"
+    ],
+    "answer": 3,
+    "title": "Klesne prakticky na nulu",
+    "paragraphs": [
+      "Elektrony se v supravodiči spojují do párů a procházejí mřížkou bez obvyklých ztrát. Proud v prstenci tak může téct velmi dlouho.",
+      "Supravodivé cívky vytvářejí silná magnetická pole, například v přístrojích magnetické rezonance."
+    ],
+    "memory": "Super vodič = žádný odpor, žádné hřátí."
+  },
+  {
+    "id": 673,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 256",
+    "sourcePages": "256",
+    "sourceItem": "str. 256",
+    "question": "Zdroj má elektromotorické napětí 4,5 V a vnitřní odpor 1 Ω. Jaký proud projde připojeným rezistorem 8 Ω?",
+    "options": [
+      "0,5 A",
+      "0,56 A",
+      "4,5 A",
+      "0,64 A"
+    ],
+    "answer": 0,
+    "title": "0,5 A",
+    "paragraphs": [
+      "Proud omezuje vnější i vnitřní odpor: I = 4,5 : (8 + 1) = 0,5 A.",
+      "Na svorkách zdroje bude 0,5 · 8 = 4 V. Zbylého 0,5 V připadne na vnitřní odpor."
+    ],
+    "memory": "Nezapomeň přičíst odpor uvnitř baterie."
+  },
+  {
+    "id": 674,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 256",
+    "sourcePages": "256",
+    "sourceItem": "str. 256",
+    "question": "Proč při startování auta pohasnou světlomety?",
+    "options": [
+      "Startér zvýší napětí na baterii",
+      "Velký proud způsobí úbytek napětí na vnitřním odporu baterie",
+      "Žárovky při startu ztratí celý odpor",
+      "Elektromotorické napětí baterie zanikne"
+    ],
+    "answer": 1,
+    "title": "Velký proud způsobí úbytek napětí na vnitřním odporu baterie",
+    "paragraphs": [
+      "Svorkové napětí je U = Uₑ − Rᵢ · I. Startér odebírá velmi velký proud, a proto napětí na svorkách poklesne.",
+      "Světla jsou připojena ke stejným svorkám a dostanou nižší napětí. Po nastartování se rozsvítí opět naplno."
+    ],
+    "memory": "Velký odběr, slabší svorky."
+  },
+  {
+    "id": 675,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 257",
+    "sourcePages": "257",
+    "sourceItem": "str. 257",
+    "question": "Co omezuje proud při zkratu na svorkách baterie?",
+    "options": [
+      "Odpor vypnuté žárovky",
+      "Odpor voltmetru",
+      "Hlavně vnitřní odpor baterie",
+      "Délka doby zkratu"
+    ],
+    "answer": 2,
+    "title": "Hlavně vnitřní odpor baterie",
+    "paragraphs": [
+      "Při zkratu je vnější odpor téměř nulový. Proud je proto největší možný, přibližně Uₑ : Rᵢ.",
+      "Zdroje s velmi malým vnitřním odporem, například autobaterie, mohou dát nebezpečně velký proud. Rozvody chrání pojistky a jističe."
+    ],
+    "memory": "Zkrat = zkratka, na které brzdí jen vnitřek zdroje."
+  },
+  {
+    "id": 676,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 258",
+    "sourcePages": "258",
+    "sourceItem": "str. 258",
+    "question": "Do uzlu přitékají proudy 2 A a 3 A. Jedním z obou zbývajících vodičů odtéká 4 A. Jaký proud teče druhým?",
+    "options": [
+      "1 A do uzlu",
+      "9 A ven z uzlu",
+      "5 A do uzlu",
+      "1 A ven z uzlu"
+    ],
+    "answer": 3,
+    "title": "1 A ven z uzlu",
+    "paragraphs": [
+      "V uzlu se náboj nehromadí. Přitéká celkem 5 A, proto musí 5 A také odtékat, a to 4 A + 1 A.",
+      "Je to první Kirchhoffův zákon. Vychází ze zachování elektrického náboje."
+    ],
+    "memory": "Co do uzlu přiteče, to z něj odteče."
+  },
+  {
+    "id": 677,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 260",
+    "sourcePages": "260",
+    "sourceItem": "str. 260",
+    "question": "Rezistory 10 Ω a 20 Ω jsou v sérii na napětí 12 V. Jaké napětí je na rezistoru 20 Ω?",
+    "options": [
+      "8 V",
+      "4 V",
+      "6 V",
+      "12 V"
+    ],
+    "answer": 0,
+    "title": "8 V",
+    "paragraphs": [
+      "V sérii teče oběma stejný proud 12 : 30 = 0,4 A. Na větším odporu je 0,4 · 20 = 8 V.",
+      "Napětí se dělí ve stejném poměru jako odpory, zde 1 : 2. Na menším rezistoru proto zbudou 4 V."
+    ],
+    "memory": "V sérii: větší odpor si vezme větší napětí."
+  },
+  {
+    "id": 678,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 261",
+    "sourcePages": "261",
+    "sourceItem": "str. 261",
+    "question": "Rezistory 10 Ω a 20 Ω jsou zapojeny vedle sebe. Kterým teče větší proud?",
+    "options": [
+      "Rezistorem 20 Ω, a to dvojnásobný",
+      "Rezistorem 10 Ω, a to dvojnásobný",
+      "Oběma teče stejný proud",
+      "Rezistorem 10 Ω, a to čtyřnásobný"
+    ],
+    "answer": 1,
+    "title": "Rezistorem 10 Ω, a to dvojnásobný",
+    "paragraphs": [
+      "Při paralelním zapojení je na obou stejné napětí. Podle I = U : R teče menším odporem větší proud.",
+      "Proudy jsou v obráceném poměru odporů, tedy 2 : 1."
+    ],
+    "memory": "Voda se hrne širší trubkou."
+  },
+  {
+    "id": 679,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 261",
+    "sourcePages": "261",
+    "sourceItem": "str. 261",
+    "question": "Proč se domácí spotřebiče zapojují paralelně?",
+    "options": [
+      "Všemi musí procházet stejný proud",
+      "Celkový odpor je pak největší možný",
+      "Každý má plné síťové napětí a funguje samostatně",
+      "Vypnutím jednoho se vypnou všechny"
+    ],
+    "answer": 2,
+    "title": "Každý má plné síťové napětí a funguje samostatně",
+    "paragraphs": [
+      "V paralelním zapojení má každá větev stejné napětí. Když vypneš lampu, lednička běží dál.",
+      "V sérii by se napětí dělilo a přerušení jednoho spotřebiče by přerušilo celý obvod."
+    ],
+    "memory": "Každý spotřebič má vlastní cestu."
+  },
+  {
+    "id": 680,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 261",
+    "sourcePages": "261",
+    "sourceItem": "str. 261",
+    "question": "Jak zvětšíš měřicí rozsah ampérmetru?",
+    "options": [
+      "Připojíš k němu do série velký rezistor",
+      "Zvýšíš jeho vnitřní odpor",
+      "Zapojíš ho paralelně ke zdroji",
+      "Připojíš k němu paralelně rezistor (bočník)"
+    ],
+    "answer": 3,
+    "title": "Připojíš k němu paralelně rezistor (bočník)",
+    "paragraphs": [
+      "Bočník s malým odporem převezme část proudu a citlivým přístrojem projde jen bezpečný zbytek.",
+      "U voltmetru se postupuje jinak. Do série se přidá předřadný rezistor, na kterém zůstane část napětí."
+    ],
+    "memory": "Bočník = boční cesta pro proud."
+  },
+  {
+    "id": 681,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 264",
+    "sourcePages": "264",
+    "sourceItem": "str. 264",
+    "question": "Konvice s příkonem 2 000 W ohřívá vodu s účinností 80 %. Kolik tepla předá vodě za 1 minutu?",
+    "options": [
+      "96 kJ",
+      "120 kJ",
+      "1,6 kJ",
+      "150 kJ"
+    ],
+    "answer": 0,
+    "title": "96 kJ",
+    "paragraphs": [
+      "Užitečný výkon je 80 % z 2 000 W, tedy 1 600 W. Za 60 s předá 1 600 · 60 = 96 000 J = 96 kJ.",
+      "Ze zásuvky přitom odebere 120 kJ. Rozdíl 24 kJ ohřeje konvici a okolí."
+    ],
+    "memory": "Příkon platíš, výkon dostaneš."
+  },
+  {
+    "id": 682,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kovech",
+    "bookRef": "Svoboda · Elektrický proud v kovech · str. 265",
+    "sourcePages": "265",
+    "sourceItem": "str. 265",
+    "question": "Kdy odevzdá zdroj s vnitřním odporem Rᵢ do vnějšího obvodu největší výkon?",
+    "options": [
+      "Když je vnější odpor nulový",
+      "Když se vnější odpor rovná vnitřnímu",
+      "Když je vnější odpor nekonečný",
+      "Když je vnější odpor třikrát menší než vnitřní"
+    ],
+    "answer": 1,
+    "title": "Když se vnější odpor rovná vnitřnímu",
+    "paragraphs": [
+      "Při zkratu je na vnějším obvodu nulové napětí, při rozpojení neteče proud. V obou případech je užitečný výkon nulový a největší je mezi nimi, při R = Rᵢ.",
+      "Účinnost je však v tomto případě jen 50 %. Polovina výkonu zahřívá samotný zdroj."
+    ],
+    "memory": "Největší výkon při rovnosti, ale jen půl užitku."
+  },
+  {
+    "id": 683,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 266",
+    "sourcePages": "266",
+    "sourceItem": "str. 266",
+    "question": "Proč roztok kuchyňské soli vede proud, ale roztok cukru téměř ne?",
+    "options": [
+      "Cukr obsahuje víc volných elektronů než sůl",
+      "Sůl ve vodě vytvoří kovovou mřížku",
+      "Sůl se rozpadá na ionty, cukr zůstává v molekulách",
+      "Cukr se ve vodě vůbec nerozpustí"
+    ],
+    "answer": 2,
+    "title": "Sůl se rozpadá na ionty, cukr zůstává v molekulách",
+    "paragraphs": [
+      "Proud v kapalině přenášejí volné ionty. Sůl je uvolní při disociaci, molekuly cukru se rozptýlí celé a bez náboje.",
+      "Látka, která v roztoku nebo tavenině uvolní ionty, se nazývá elektrolyt."
+    ],
+    "memory": "Bez iontů není v kapalině proud."
+  },
+  {
+    "id": 684,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 274",
+    "sourcePages": "274",
+    "sourceItem": "str. 274",
+    "question": "Lžíci chceš elektrolyticky postříbřit. Ke které elektrodě ji připojíš?",
+    "options": [
+      "K anodě, tedy ke kladnému pólu",
+      "K oběma střídavě každou sekundu",
+      "K žádné, stačí ji ponořit",
+      "Ke katodě, tedy k zápornému pólu"
+    ],
+    "answer": 3,
+    "title": "Ke katodě, tedy k zápornému pólu",
+    "paragraphs": [
+      "Kladné ionty stříbra putují k záporné katodě, tam přijmou elektrony a usadí se jako kov.",
+      "Anoda může být ze stříbra. Postupně se rozpouští a doplňuje ionty v roztoku."
+    ],
+    "memory": "Kation letí ke katodě a pokoví ji."
+  },
+  {
+    "id": 685,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 269",
+    "sourcePages": "269",
+    "sourceItem": "str. 269",
+    "question": "Měď má elektrochemický ekvivalent 0,33 mg·C⁻¹. Kolik mědi vyloučí proud 2 A za 1 000 s?",
+    "options": [
+      "660 mg",
+      "330 mg",
+      "165 mg",
+      "66 mg"
+    ],
+    "answer": 0,
+    "title": "660 mg",
+    "paragraphs": [
+      "Nejprve náboj: Q = I · t = 2 · 1 000 = 2 000 C. Pak m = A · Q = 0,33 · 2 000 = 660 mg.",
+      "Elektrochemický ekvivalent tedy říká, kolik látky vyloučí jeden coulomb."
+    ],
+    "memory": "m = A · I · t: „mait“."
+  },
+  {
+    "id": 686,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 269",
+    "sourcePages": "269",
+    "sourceItem": "str. 269",
+    "question": "Jak se mění odpor elektrolytu při zahřívání a čím se liší od kovu?",
+    "options": [
+      "Roste, zatímco u kovu klesá",
+      "Klesá, zatímco u kovu roste",
+      "Klesá stejně jako u kovu",
+      "Nemění se, zatímco u kovu roste"
+    ],
+    "answer": 1,
+    "title": "Klesá, zatímco u kovu roste",
+    "paragraphs": [
+      "V teplejší kapalině je menší vnitřní tření a ionty se pohybují snáz. Proud prochází lépe.",
+      "V kovu naopak silnější kmity mřížky překážejí elektronům, a proto jeho odpor s teplotou roste."
+    ],
+    "memory": "Teplo iontům pomáhá, elektronům v kovu překáží."
+  },
+  {
+    "id": 687,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 271",
+    "sourcePages": "271",
+    "sourceItem": "str. 271",
+    "question": "Ve Voltově článku je zinek a měď v kyselině. Která elektroda je záporným pólem a proč?",
+    "options": [
+      "Měď, protože snáz uvolňuje kladné ionty do roztoku",
+      "Zinek, protože přijímá kladné ionty z mědi",
+      "Zinek, protože snáz uvolňuje kladné ionty do roztoku",
+      "Měď, protože nemá volné elektrony"
+    ],
+    "answer": 2,
+    "title": "Zinek, protože snáz uvolňuje kladné ionty do roztoku",
+    "paragraphs": [
+      "Zinek je méně ušlechtilý. Jeho ionty Zn²⁺ přecházejí do roztoku a elektrony zůstávají v kovu, který se tak nabije záporně.",
+      "Měď je kladným pólem. Ve vnějším obvodu proto elektrony tečou od zinku k mědi."
+    ],
+    "memory": "Zinek se rozpouští a nechá elektrony doma."
+  },
+  {
+    "id": 688,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 272",
+    "sourcePages": "272",
+    "sourceItem": "str. 272",
+    "question": "Proč má plochá baterie napětí 4,5 V?",
+    "options": [
+      "Tvoří ji tři články po 1,5 V spojené vedle sebe",
+      "Obsahuje jediný článek s velkou náplní",
+      "Obsahuje devět článků po 0,5 V vedle sebe",
+      "Tvoří ji tři články po 1,5 V spojené za sebou"
+    ],
+    "answer": 3,
+    "title": "Tvoří ji tři články po 1,5 V spojené za sebou",
+    "paragraphs": [
+      "Napětí článků zapojených do série se sčítají: 1,5 + 1,5 + 1,5 = 4,5 V.",
+      "Při zapojení vedle sebe by napětí zůstalo 1,5 V. Baterie by jen dokázala dodat větší náboj."
+    ],
+    "memory": "Za sebou roste napětí, vedle sebe výdrž."
+  },
+  {
+    "id": 689,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 273",
+    "sourcePages": "273",
+    "sourceItem": "str. 273",
+    "question": "Čím se akumulátor zásadně liší od běžného jednorázového článku?",
+    "options": [
+      "Jeho chemické děje lze nabíjením obrátit",
+      "Nepotřebuje žádný elektrolyt",
+      "Dodává střídavé napětí",
+      "Nemá vnitřní odpor"
+    ],
+    "answer": 0,
+    "title": "Jeho chemické děje lze nabíjením obrátit",
+    "paragraphs": [
+      "Při nabíjení se elektrická energie ukládá do chemických změn elektrod. Při vybíjení probíhá děj opačně a článek dodává proud.",
+      "V jednorázovém článku se elektroda postupně spotřebuje a běžným způsobem ji neobnovíme."
+    ],
+    "memory": "Akumulátor akumuluje znovu a znovu."
+  },
+  {
+    "id": 690,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 274",
+    "sourcePages": "274",
+    "sourceItem": "str. 274",
+    "question": "Proč musíš u elektrolytického kondenzátoru dodržet označení + a −?",
+    "options": [
+      "Při přepólování se změní na rezistor o nulové hmotnosti",
+      "Při přepólování se poškodí jeho tenká oxidová vrstva",
+      "Kladný vývod je vždy uzemněný",
+      "Bez označení by neprošel světelný signál"
+    ],
+    "answer": 1,
+    "title": "Při přepólování se poškodí jeho tenká oxidová vrstva",
+    "paragraphs": [
+      "Dielektrikem je tenounká vrstva oxidu na jedné fólii. Drží jen při správné polaritě, při opačné se kondenzátor zničí a může i prasknout.",
+      "Díky tak tenké vrstvě má však při malých rozměrech velkou kapacitu."
+    ],
+    "memory": "Tenká vrstva, velká kapacita, citlivý na směr."
+  },
+  {
+    "id": 691,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 274",
+    "sourcePages": "274",
+    "sourceItem": "str. 274",
+    "question": "Proč suchý vzduch za běžných podmínek téměř nevede proud?",
+    "options": [
+      "Molekuly vzduchu se nepohybují",
+      "Vzduch obsahuje jen záporné ionty",
+      "Obsahuje velmi málo volných nabitých částic",
+      "Vzduch má příliš nízkou hustotu, aby existovalo elektrické pole"
+    ],
+    "answer": 2,
+    "title": "Obsahuje velmi málo volných nabitých částic",
+    "paragraphs": [
+      "Molekuly vzduchu jsou elektricky neutrální a pole je neusměrní. Proud vznikne až po ionizaci, tedy po uvolnění elektronů a vzniku iontů.",
+      "Ionizovat může plamen, ultrafialové či rentgenové záření nebo velmi silné elektrické pole."
+    ],
+    "memory": "Nejdřív rozbít neutrálu, pak teče proud."
+  },
+  {
+    "id": 692,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 275",
+    "sourcePages": "275",
+    "sourceItem": "str. 275",
+    "question": "Co udržuje samostatný výboj, i když odstraníš vnější zdroj ionizace?",
+    "options": [
+      "Rekombinace všech iontů",
+      "Stálé ochlazování plynu",
+      "Nulové napětí mezi elektrodami",
+      "Ionizace nárazem urychlených elektronů"
+    ],
+    "answer": 3,
+    "title": "Ionizace nárazem urychlených elektronů",
+    "paragraphs": [
+      "Silné pole urychlí elektrony tak, že při srážce vyrazí z molekul další elektrony. Jejich počet lavinovitě roste.",
+      "U nesamostatného výboje tohle nestačí. Když ionizátor odstraníme, volné částice zaniknou a proud ustane."
+    ],
+    "memory": "Jeden elektron vyrazí další: lavina."
+  },
+  {
+    "id": 693,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 277",
+    "sourcePages": "277",
+    "sourceItem": "str. 277",
+    "question": "Jakým druhem elektrického výboje je blesk?",
+    "options": [
+      "Jiskrovým",
+      "Doutnavým",
+      "Korónou trvající hodiny",
+      "Nesamostatným"
+    ],
+    "answer": 0,
+    "title": "Jiskrovým",
+    "paragraphs": [
+      "Blesk je krátký a velmi silný samostatný výboj. Pole mezi mraky nebo mrakem a zemí způsobí lavinovitou ionizaci vzduchu.",
+      "Trvá jen zlomek sekundy. Vzduch se prudce ohřeje, rozepne a vznikne hrom."
+    ],
+    "memory": "Blesk je obří jiskra."
+  },
+  {
+    "id": 694,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 277",
+    "sourcePages": "277",
+    "sourceItem": "str. 277",
+    "question": "Který výboj využívá svářeč ke spojování kovů?",
+    "options": [
+      "Doutnavý",
+      "Obloukový",
+      "Koróna",
+      "Katodové záření"
+    ],
+    "answer": 1,
+    "title": "Obloukový",
+    "paragraphs": [
+      "V oblouku teče velký proud a teplota dosahuje tisíců stupňů. Kov se místně roztaví a po ztuhnutí tvoří spoj.",
+      "Oblouk se zapálí krátkým dotykem elektrod a jejich oddálením. Vydává i ultrafialové záření, a proto je nutná svářecí kukla."
+    ],
+    "memory": "Oblouk = velký proud, velký žár."
+  },
+  {
+    "id": 695,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 277",
+    "sourcePages": "277",
+    "sourceItem": "str. 277",
+    "question": "Před bouřkou se u kovového hrotu objeví slabé světélkování a praskání. O jaký výboj jde?",
+    "options": [
+      "O obloukový výboj",
+      "O elektrolýzu",
+      "O korónu",
+      "O termoemisi"
+    ],
+    "answer": 2,
+    "title": "O korónu",
+    "paragraphs": [
+      "U hrotů a tenkých drátů je pole nejsilnější. Vzduch se tam ionizuje jen v nejbližším okolí a vznikne trsovitý výboj.",
+      "Koróna se objevuje i na vedení velmi vysokého napětí a způsobuje ztráty energie."
+    ],
+    "memory": "Koróna = svítící korunka na hrotu."
+  },
+  {
+    "id": 696,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 278",
+    "sourcePages": "278",
+    "sourceItem": "str. 278",
+    "question": "Který výboj vzniká ve zředěném plynu při malém proudu a nízké teplotě elektrod, například v kontrolce s neonem?",
+    "options": [
+      "Obloukový",
+      "Jiskrový",
+      "Koróna",
+      "Doutnavý"
+    ],
+    "answer": 3,
+    "title": "Doutnavý",
+    "paragraphs": [
+      "Ve zředěném plynu mají elektrony mezi srážkami delší dráhu a snáz získají energii k ionizaci. Výboj svítí, ale téměř nehřeje.",
+      "Obloukový výboj má naopak velký proud a velmi vysokou teplotu."
+    ],
+    "memory": "Doutná = svítí potichu a chladně."
+  },
+  {
+    "id": 697,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 279",
+    "sourcePages": "279",
+    "sourceItem": "str. 279",
+    "question": "Jak se nazývá uvolňování elektronů z rozžhaveného kovu?",
+    "options": [
+      "Termoemise",
+      "Fotoelektrický jev",
+      "Rekombinace",
+      "Elektrolytická disociace"
+    ],
+    "answer": 0,
+    "title": "Termoemise",
+    "paragraphs": [
+      "Při vysoké teplotě získají některé elektrony dost energie, aby opustily povrch kovu. Tak pracuje rozžhavená katoda.",
+      "Fotoelektrický jev také uvolňuje elektrony, energii jim ale dodá světlo."
+    ],
+    "memory": "Termo = teplo, emise = vysílání."
+  },
+  {
+    "id": 698,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektrický proud v kapalinách, plynech a ve vakuu",
+    "bookRef": "Svoboda · Elektrický proud v kapalinách, plynech a ve vakuu · str. 281",
+    "sourcePages": "281",
+    "sourceItem": "str. 281",
+    "question": "K čemu slouží osciloskop?",
+    "options": [
+      "Změří hmotnost elektronu vážením",
+      "Zobrazí, jak se napětí mění v čase",
+      "Zvýší střídavé napětí v síti",
+      "Přemění teplo na elektrický proud"
+    ],
+    "answer": 1,
+    "title": "Zobrazí, jak se napětí mění v čase",
+    "paragraphs": [
+      "Osciloskop kreslí na obrazovku časový průběh napětí. Svislá výchylka odpovídá napětí, vodorovný posun času.",
+      "Na napětí lze převést i jiné veličiny, třeba zvuk mikrofonem nebo činnost srdce elektrodami."
+    ],
+    "memory": "Osciloskop kreslí graf napětí v čase."
+  },
+  {
+    "id": 699,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 282",
+    "sourcePages": "282",
+    "sourceItem": "str. 282",
+    "question": "Co ukázal Oerstedův pokus s magnetkou u drátu?",
+    "options": [
+      "Magnet vytváří proud i bez pohybu",
+      "Magnetka má elektrický náboj",
+      "Elektrický proud vytváří magnetické pole",
+      "Drát se po zapnutí proudu trvale zmagnetuje"
+    ],
+    "answer": 2,
+    "title": "Elektrický proud vytváří magnetické pole",
+    "paragraphs": [
+      "Magnetka se po zapnutí proudu vychýlila, i když se drátu nedotkla. Kolem vodiče s proudem tedy vzniká magnetické pole.",
+      "Pokus propojil elektřinu s magnetismem. Opačný jev, vznik proudu změnou magnetického pole, objevil později Faraday."
+    ],
+    "memory": "Proud pohne kompasem."
+  },
+  {
+    "id": 700,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 282",
+    "sourcePages": "282",
+    "sourceItem": "str. 282",
+    "question": "Tyčový magnet rozlomíš uprostřed. Co získáš?",
+    "options": [
+      "Jeden samostatný severní a jeden samostatný jižní pól",
+      "Dva kusy bez jakéhokoli magnetismu",
+      "Dva magnety, každý jen se severním pólem",
+      "Dva magnety, každý se severním i jižním pólem"
+    ],
+    "answer": 3,
+    "title": "Dva magnety, každý se severním i jižním pólem",
+    "paragraphs": [
+      "Magnetické vlastnosti jsou v celém objemu magnetu. Na místě lomu proto vznikne nová dvojice pólů.",
+      "Magnetické indukční čáry jsou uzavřené a nikde nezačínají ani nekončí. Tím se liší od elektrických siločar."
+    ],
+    "memory": "Zlomíš magnet, narodí se dvojče."
+  }
+]

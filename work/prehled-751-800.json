@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 751,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektromagnetické kmitání a vlnění",
+    "bookRef": "Svoboda · Elektromagnetické kmitání a vlnění · str. 350",
+    "sourcePages": "350",
+    "sourceItem": "str. 350",
+    "question": "Ze kterých tří barev světla skládá obrazovka ostatní barevné odstíny?",
+    "options": [
+      "Z červené, žluté a modré",
+      "Z azurové, purpurové a žluté",
+      "Z červené, zelené a modré",
+      "Z bílé, šedé a černé"
+    ],
+    "answer": 2,
+    "title": "Z červené, zelené a modré",
+    "paragraphs": [
+      "Míšením tří barevných světel v různém poměru vznikne téměř celá stupnice odstínů. Všechna tři naplno dají bílou.",
+      "Azurová, purpurová a žlutá jsou základem tiskových barev, které světlo naopak pohlcují."
+    ],
+    "memory": "RGB = red, green, blue."
+  },
+  {
+    "id": 752,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 351",
+    "sourcePages": "351",
+    "sourceItem": "str. 351",
+    "question": "Který jev potřebuješ k výkladu vlnovou optiku, protože přímé paprsky na něj nestačí?",
+    "options": [
+      "Obraz v rovinném zrcadle",
+      "Stín velkého sloupu",
+      "Zobrazení spojnou čočkou",
+      "Duhové barvy mýdlové bubliny"
+    ],
+    "answer": 3,
+    "title": "Duhové barvy mýdlové bubliny",
+    "paragraphs": [
+      "Barvy tenké vrstvy vznikají interferencí, tedy skládáním vln. Zrcadlo, čočku i stín velkého předmětu stačí popsat přímkami, paprsky.",
+      "Paprsková optika je zjednodušení. Platí, když jsou překážky mnohem větší než vlnová délka."
+    ],
+    "memory": "Vlny skládají barvy, paprsky kreslí obrazy."
+  },
+  {
+    "id": 753,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 353",
+    "sourcePages": "353",
+    "sourceItem": "str. 353",
+    "question": "Čím se průsvitné prostředí liší od průhledného?",
+    "options": [
+      "Světlo jím projde, ale zčásti se rozptýlí",
+      "Světlo jím vůbec neprojde",
+      "Světlo se v něm nikdy neláme",
+      "Světlo jím projde bez jakéhokoli rozptylu"
+    ],
+    "answer": 0,
+    "title": "Světlo jím projde, ale zčásti se rozptýlí",
+    "paragraphs": [
+      "Čirým sklem vidíš ostrý obraz, protože se v něm světlo téměř nerozptyluje. Přes matné sklo projde jas, ale obrysy se rozmažou.",
+      "Neprůhledné prostředí světlo pohltí nebo odrazí."
+    ],
+    "memory": "Průhledné = vidíš obraz, průsvitné = vidíš jen jas."
+  },
+  {
+    "id": 754,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 353",
+    "sourcePages": "353",
+    "sourceItem": "str. 353",
+    "question": "Dva světelné paprsky se ve vzduchu protnou. Co se stane s jejich dalším směrem?",
+    "options": [
+      "Oba se odrazí zpět",
+      "Každý pokračuje, jako by druhý neexistoval",
+      "Spojí se v jediný paprsek",
+      "Silnější paprsek slabší vychýlí"
+    ],
+    "answer": 1,
+    "title": "Každý pokračuje, jako by druhý neexistoval",
+    "paragraphs": [
+      "Tomu se říká princip nezávislosti chodu světelných paprsků. Proto se při pohledu přes místnost obrazy předmětů navzájem nepokazí.",
+      "V místě setkání se vlny mohou skládat, ale za ním běží dál beze změny."
+    ],
+    "memory": "Dvě baterky se křížem nesrazí."
+  },
+  {
+    "id": 755,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 354",
+    "sourcePages": "354",
+    "sourceItem": "str. 354",
+    "question": "Proč má stín od malého bodového zdroje ostrou hranici, ale stín od velké zářivky rozmazaný okraj?",
+    "options": [
+      "Světlo ze zářivky se šíří po kružnicích",
+      "Zářivka vyzařuje pomalejší světlo",
+      "Z různých míst zářivky dopadá světlo za předmět pod různými úhly",
+      "Bodový zdroj nevyzařuje žádné paprsky"
+    ],
+    "answer": 2,
+    "title": "Z různých míst zářivky dopadá světlo za předmět pod různými úhly",
+    "paragraphs": [
+      "Do části stínu za předmětem vidí jen kousek velkého zdroje. Vzniká tam polostín, přechod mezi světlem a tmou.",
+      "Stejně vzniká úplné a částečné zatmění Slunce."
+    ],
+    "memory": "Bod kreslí ostře, plocha rozmazaně."
+  },
+  {
+    "id": 756,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 354",
+    "sourcePages": "354",
+    "sourceItem": "str. 354",
+    "question": "Paprsek svírá se zrcadlem úhel 30°. Jak velký je úhel odrazu?",
+    "options": [
+      "30°",
+      "120°",
+      "90°",
+      "60°"
+    ],
+    "answer": 3,
+    "title": "60°",
+    "paragraphs": [
+      "Úhly dopadu a odrazu se měří od kolmice k zrcadlu, ne od jeho plochy. Úhel dopadu je 90° − 30° = 60° a úhel odrazu je stejný.",
+      "Záměna plochy a kolmice je nejčastější chyba v těchto úlohách."
+    ],
+    "memory": "Úhel vždy od kolmice."
+  },
+  {
+    "id": 757,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 355",
+    "sourcePages": "355",
+    "sourceItem": "str. 355",
+    "question": "Světlo má v průhledné látce rychlost 200 000 km/s. Jaký je její index lomu?",
+    "options": [
+      "1,5",
+      "0,67",
+      "2,0",
+      "1,33"
+    ],
+    "answer": 0,
+    "title": "1,5",
+    "paragraphs": [
+      "Index lomu je rychlost ve vakuu dělená rychlostí v látce: 300 000 : 200 000 = 1,5. Tolik má běžné sklo.",
+      "Index lomu látek je u běžného světla větší než 1, protože se v nich světlo šíří pomaleji než ve vakuu."
+    ],
+    "memory": "n říká, kolikrát je světlo pomalejší."
+  },
+  {
+    "id": 758,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 356",
+    "sourcePages": "356",
+    "sourceItem": "str. 356",
+    "question": "Proč se ryba ve vodě při pohledu ze břehu zdá blíž k hladině, než opravdu je?",
+    "options": [
+      "Světlo se při výstupu do vzduchu láme ke kolmici",
+      "Světlo se při výstupu do vzduchu láme od kolmice",
+      "Voda rybu zmenší",
+      "Světlo z ryby se ve vodě pohybuje rychleji než ve vzduchu"
+    ],
+    "answer": 1,
+    "title": "Světlo se při výstupu do vzduchu láme od kolmice",
+    "paragraphs": [
+      "Oko předpokládá, že světlo přišlo rovně. Prodlouží proto zlomené paprsky zpět a uvidí rybu výš.",
+      "Ze stejného důvodu vypadá lžička ve sklenici zlomená a dno bazénu mělčí."
+    ],
+    "memory": "Voda dělá dno mělčí. Pozor při skoku!"
+  },
+  {
+    "id": 759,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 355",
+    "sourcePages": "355",
+    "sourceItem": "str. 355",
+    "question": "Paprsek dopadá na hladinu přesně kolmo. Co se stane při přechodu do vody?",
+    "options": [
+      "Zlomí se o 90°",
+      "Úplně se odrazí",
+      "Směr se nezmění, světlo se jen zpomalí",
+      "Směr se nezmění a rychlost také ne"
+    ],
+    "answer": 2,
+    "title": "Směr se nezmění, světlo se jen zpomalí",
+    "paragraphs": [
+      "Úhel dopadu je 0°, a proto je podle zákona lomu i úhel lomu 0°. Rychlost se však ve vodě změní vždy.",
+      "Lom do strany nastane, jen když vlna dopadá šikmo."
+    ],
+    "memory": "Kolmo dovnitř, rovně dál."
+  },
+  {
+    "id": 760,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 357",
+    "sourcePages": "357",
+    "sourceItem": "str. 357",
+    "question": "Proč se světlo v optickém vlákně udrží, i když je vlákno mírně ohnuté?",
+    "options": [
+      "Jádro má menší index lomu než obal",
+      "Vlákno je uvnitř potažené stříbrným zrcadlem",
+      "Ohyb vlákna změní světlo na elektrický proud",
+      "Jádro má větší index lomu než obal, a paprsek se úplně odráží"
+    ],
+    "answer": 3,
+    "title": "Jádro má větší index lomu než obal, a paprsek se úplně odráží",
+    "paragraphs": [
+      "Úplný odraz může nastat jen na cestě z opticky hustšího do řidšího prostředí. Proto musí být obal opticky řidší.",
+      "Vlákny se přenášejí data i obraz v endoskopu."
+    ],
+    "memory": "Husté jádro, řidší kabát: světlo neuteče."
+  },
+  {
+    "id": 761,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 357",
+    "sourcePages": "357",
+    "sourceItem": "str. 357",
+    "question": "Která barva se při průchodu skleněným hranolem odchýlí nejvíce?",
+    "options": [
+      "Fialová",
+      "Červená",
+      "Žlutá",
+      "Všechny stejně"
+    ],
+    "answer": 0,
+    "title": "Fialová",
+    "paragraphs": [
+      "Index lomu skla je pro fialové světlo největší, proto se láme nejvíc. Červené se láme nejméně.",
+      "Různý lom barev se nazývá disperze. Díky němu hranol rozloží bílé světlo na spektrum."
+    ],
+    "memory": "Fialová se fikaně ohne nejvíc."
+  },
+  {
+    "id": 762,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 358",
+    "sourcePages": "358",
+    "sourceItem": "str. 358",
+    "question": "Červená koule ponořená ve vodě je pod vodou stále červená, i když se vlnová délka světla zkrátí. Proč?",
+    "options": [
+      "Vlnová délka nemá s frekvencí žádnou souvislost",
+      "Barvu určuje frekvence, a ta se při přechodu nezmění",
+      "Voda přidá světlu energii",
+      "Oko vnímá jen rychlost světla"
+    ],
+    "answer": 1,
+    "title": "Barvu určuje frekvence, a ta se při přechodu nezmění",
+    "paragraphs": [
+      "Při přechodu do vody klesne rychlost i vlnová délka ve stejném poměru. Frekvence zůstane stejná, určuje ji zdroj.",
+      "Tabulkové vlnové délky barev proto platí pro vakuum, přibližně i pro vzduch."
+    ],
+    "memory": "Frekvence je rodné číslo světla."
+  },
+  {
+    "id": 763,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 359",
+    "sourcePages": "359",
+    "sourceItem": "str. 359",
+    "question": "Dvě stejné obyčejné žárovky osvětlují stěnu. Proč na ní neuvidíš interferenční proužky?",
+    "options": [
+      "Žárovky mají příliš malý výkon",
+      "Bílé světlo není vlnění",
+      "Jejich světlo není koherentní",
+      "Interference nastává jen ve vakuu"
+    ],
+    "answer": 2,
+    "title": "Jejich světlo není koherentní",
+    "paragraphs": [
+      "Aby proužky zůstaly na místě, musí mít vlny stejnou frekvenci a stálý fázový rozdíl. Atomy ve dvou žárovkách září nezávisle a fáze se stále mění.",
+      "Proto se světlo jednoho zdroje rozdělí na dvě cesty a znovu spojí."
+    ],
+    "memory": "Koherentní = vlny kráčejí spolu v kroku."
+  },
+  {
+    "id": 764,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 361",
+    "sourcePages": "361",
+    "sourceItem": "str. 361",
+    "question": "Co prokázal Young pokusem se dvěma štěrbinami?",
+    "options": [
+      "Že má světlo nekonečnou rychlost",
+      "Že je světlo proud elektronů",
+      "Že světlo potřebuje ke šíření vzduch",
+      "Že se světlo chová jako vlnění"
+    ],
+    "answer": 3,
+    "title": "Že se světlo chová jako vlnění",
+    "paragraphs": [
+      "Za štěrbinami nevznikly jen dva světlé pruhy, ale řada světlých a tmavých. V tmavých místech se vlny z obou štěrbin zeslabily.",
+      "Takové skládání umí vlny. Částicové vlastnosti světla ukázaly až jiné pokusy."
+    ],
+    "memory": "Dvě štěrbiny, mnoho proužků = vlny."
+  },
+  {
+    "id": 765,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 360",
+    "sourcePages": "360",
+    "sourceItem": "str. 360",
+    "question": "Světlo o vlnové délce 600 nm se skládá s dráhovým rozdílem 900 nm. Zdroje kmitají ve fázi. Co v tom místě uvidíš?",
+    "options": [
+      "Tmavé místo, interferenční minimum",
+      "Světlé místo, interferenční maximum",
+      "Barevné spektrum",
+      "Místo dvakrát jasnější než každé maximum"
+    ],
+    "answer": 0,
+    "title": "Tmavé místo, interferenční minimum",
+    "paragraphs": [
+      "Rozdíl 900 nm je 1,5 vlnové délky, tedy lichý počet půlvln: 3 · 300 nm. Hřeben se potká s dolem a vlny se zeslabí.",
+      "Maximum vznikne při celém počtu vlnových délek, například 600 nebo 1 200 nm."
+    ],
+    "memory": "Celé vlny svítí, půlka navíc zhasíná."
+  },
+  {
+    "id": 766,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 364",
+    "sourcePages": "364",
+    "sourceItem": "str. 364",
+    "question": "Proč mají objektivy fotoaparátů tenkou antireflexní vrstvu?",
+    "options": [
+      "Vrstva pohltí všechno viditelné světlo",
+      "Vlny odražené od jejích dvou povrchů se zeslabí",
+      "Vrstva zvětší ohniskovou vzdálenost na nekonečno",
+      "Vrstva změní světlo na ultrazvuk"
+    ],
+    "answer": 1,
+    "title": "Vlny odražené od jejích dvou povrchů se zeslabí",
+    "paragraphs": [
+      "Tloušťka vrstvy je volená tak, aby se odražené vlny setkaly opačně. Odraz se sníží a objektivem projde víc světla.",
+      "Dokonale to platí jen pro jednu vlnovou délku, proto má objektiv často barevný nádech."
+    ],
+    "memory": "Dva odrazy se navzájem vymažou."
+  },
+  {
+    "id": 767,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 364",
+    "sourcePages": "364",
+    "sourceItem": "str. 364",
+    "question": "Čím se hologram liší od běžné fotografie?",
+    "options": [
+      "Zaznamenává jen barvu předmětu",
+      "Vzniká bez světla",
+      "Zaznamenává i fázi světla, a proto dává prostorový obraz",
+      "Zaznamenává jen jas, ale s větším rozlišením"
+    ],
+    "answer": 2,
+    "title": "Zaznamenává i fázi světla, a proto dává prostorový obraz",
+    "paragraphs": [
+      "Fotografie zachytí, kolik světla dopadlo na jednotlivá místa. Hologram zachytí interferenci světla od předmětu se srovnávacím svazkem.",
+      "Při správném osvětlení se světelné pole obnoví a předmět vidíš z více stran."
+    ],
+    "memory": "Holos = úplný: jas i fáze."
+  },
+  {
+    "id": 768,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 367",
+    "sourcePages": "367",
+    "sourceItem": "str. 367",
+    "question": "Jak se změní ohybový obrazec za štěrbinou, když ji zúžíš?",
+    "options": [
+      "Zúží se do jediného bodu",
+      "Vůbec se nezmění",
+      "Zmizí, protože úzkou štěrbinou světlo nikdy neprojde",
+      "Roztáhne se do větší šířky"
+    ],
+    "answer": 3,
+    "title": "Roztáhne se do větší šířky",
+    "paragraphs": [
+      "Pro první minimum platí a · sin α = λ. Menší šířka a tedy znamená větší úhel α.",
+      "Zní to zvláštně, ale užší otvor rozptýlí světlo víc do stran. Zároveň jím projde méně světla."
+    ],
+    "memory": "Užší škvíra, širší vějíř."
+  },
+  {
+    "id": 769,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 368",
+    "sourcePages": "368",
+    "sourceItem": "str. 368",
+    "question": "Optická mřížka má 200 vrypů na 1 mm. Jaká je její perioda?",
+    "options": [
+      "5 µm",
+      "200 µm",
+      "0,5 µm",
+      "2 µm"
+    ],
+    "answer": 0,
+    "title": "5 µm",
+    "paragraphs": [
+      "Perioda je vzdálenost sousedních štěrbin: 1 mm : 200 = 0,005 mm = 5 µm.",
+      "Čím více vrypů na milimetr, tím menší je perioda a tím dál od sebe jsou ohybová maxima."
+    ],
+    "memory": "Hustota a perioda jsou převrácené hodnoty."
+  },
+  {
+    "id": 770,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 369",
+    "sourcePages": "369",
+    "sourceItem": "str. 369",
+    "question": "Bílé světlo projde optickou mřížkou. Která barva je v prvním spektru nejdál od bílého středu?",
+    "options": [
+      "Fialová",
+      "Červená",
+      "Modrá",
+      "Zelená"
+    ],
+    "answer": 1,
+    "title": "Červená",
+    "paragraphs": [
+      "Platí b · sin α = λ, takže větší vlnová délka má větší odchylku. Červené světlo má z viditelných barev vlnovou délku největší.",
+      "U hranolu je pořadí opačné, tam se nejvíc odchýlí fialová."
+    ],
+    "memory": "Mřížka: červená venku. Hranol: fialová nejvíc."
+  },
+  {
+    "id": 771,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 369",
+    "sourcePages": "369",
+    "sourceItem": "str. 369",
+    "question": "Co znamená, že je světlo lineárně polarizované?",
+    "options": [
+      "Skládá se jen z jedné barvy",
+      "Má kladný a záporný náboj",
+      "Jeho elektrické pole kmitá stále v jedné přímce",
+      "Šíří se pouze jedním směrem"
+    ],
+    "answer": 2,
+    "title": "Jeho elektrické pole kmitá stále v jedné přímce",
+    "paragraphs": [
+      "V přirozeném světle se směr kmitání elektrického pole neustále náhodně mění, vždy však kolmo k paprsku. Polarizace vybere jediný směr.",
+      "Jednobarevnému světlu se říká monofrekvenční, to je jiná vlastnost."
+    ],
+    "memory": "Polarizace = kmitání v jednom směru."
+  },
+  {
+    "id": 772,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 370",
+    "sourcePages": "370",
+    "sourceItem": "str. 370",
+    "question": "Proč polarizační brýle potlačí odlesky od vodní hladiny?",
+    "options": [
+      "Odražené světlo je ultrafialové",
+      "Brýle zvyšují index lomu vody",
+      "Hladina vyzařuje vlastní polarizované světlo",
+      "Odražené světlo je zčásti polarizované a filtr ho zadrží"
+    ],
+    "answer": 3,
+    "title": "Odražené světlo je zčásti polarizované a filtr ho zadrží",
+    "paragraphs": [
+      "Při odrazu od vody nebo skla převládne kmitání rovnoběžné s hladinou. Filtr propouští hlavně směr na ně kolmý.",
+      "Oko samo polarizované světlo od nepolarizovaného nerozliší, pozná jen změnu jasu."
+    ],
+    "memory": "Odlesk leží, filtr propouští jen stojící."
+  },
+  {
+    "id": 773,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 371",
+    "sourcePages": "371",
+    "sourceItem": "str. 371",
+    "question": "Světlo projde prvním polaroidem a potom druhým, otočeným o 90°. Co uvidíš?",
+    "options": [
+      "Téměř tmu",
+      "Světlo dvakrát jasnější",
+      "Spektrum všech barev",
+      "Stejně jasné světlo jako za prvním"
+    ],
+    "answer": 0,
+    "title": "Téměř tmu",
+    "paragraphs": [
+      "První polaroid propustí kmitání v jednom směru. Druhý propouští jen směr kolmý, takže nezbude skoro nic.",
+      "Vložíš-li mezi ně opticky aktivní látku, například roztok cukru, stočí směr kmitání a pole se rozjasní."
+    ],
+    "memory": "Dvě mřížky křížem, neprojde nic."
+  },
+  {
+    "id": 774,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Světlo jako elektromagnetické vlnění",
+    "bookRef": "Svoboda · Světlo jako elektromagnetické vlnění · str. 372",
+    "sourcePages": "372",
+    "sourceItem": "str. 372",
+    "question": "Co se dá změřit polarimetrem u roztoku cukru?",
+    "options": [
+      "Elektrický odpor roztoku",
+      "Koncentrace cukru",
+      "Hmotnost jednoho atomu",
+      "Teplota tuhnutí roztoku"
+    ],
+    "answer": 1,
+    "title": "Koncentrace cukru",
+    "paragraphs": [
+      "Cukr stáčí rovinu polarizovaného světla. Čím vyšší je koncentrace a delší dráha v roztoku, tím větší je úhel stočení.",
+      "Úhel se zjistí otočením analyzátoru, až zorné pole znovu ztmavne."
+    ],
+    "memory": "Víc cukru, víc otočení."
+  },
+  {
+    "id": 775,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 373",
+    "sourcePages": "373",
+    "sourceItem": "str. 373",
+    "question": "Který obraz můžeš zachytit na papír nebo promítací plátno?",
+    "options": [
+      "Zdánlivý",
+      "Žádný obraz vytvořený čočkou",
+      "Skutečný",
+      "Obraz v rovinném zrcadle"
+    ],
+    "answer": 2,
+    "title": "Skutečný",
+    "paragraphs": [
+      "Ve skutečném obrazu se paprsky opravdu protínají. Na papír tam proto dopadne světlo.",
+      "U zdánlivého obrazu se protínají jen myšlená prodloužení paprsků. Vidíš ho okem, ale na stínítko nedopadne."
+    ],
+    "memory": "Skutečný chytíš, zdánlivý jen vidíš."
+  },
+  {
+    "id": 776,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 374",
+    "sourcePages": "374",
+    "sourceItem": "str. 374",
+    "question": "Proč se v bílé zdi nevidíš jako v zrcadle, i když odráží mnoho světla?",
+    "options": [
+      "Zeď odráží jen infračervené záření",
+      "Pro zeď neplatí zákon odrazu",
+      "Bílá barva světlo úplně pohlcuje",
+      "Nerovný povrch odráží paprsky do mnoha směrů"
+    ],
+    "answer": 3,
+    "title": "Nerovný povrch odráží paprsky do mnoha směrů",
+    "paragraphs": [
+      "V každém místě zákon odrazu platí. Jenže drobné plošky jsou různě natočené, takže se světlo rozptýlí a obraz nevznikne.",
+      "Díky rozptylu vidíme předměty ze všech stran."
+    ],
+    "memory": "Hladké = obraz, drsné = rozptyl."
+  },
+  {
+    "id": 777,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 375",
+    "sourcePages": "375",
+    "sourceItem": "str. 375",
+    "question": "Stojíš 2 m před rovinným zrcadlem. Jak daleko od sebe vidíš svůj obraz?",
+    "options": [
+      "4 m",
+      "2 m",
+      "1 m",
+      "8 m"
+    ],
+    "answer": 0,
+    "title": "4 m",
+    "paragraphs": [
+      "Obraz je za zrcadlem stejně daleko, jako jsi před ním. Od tebe je tedy vzdálený 2 + 2 = 4 m.",
+      "Když popojdeš o krok k zrcadlu, vzdálenost se zkrátí o dva kroky."
+    ],
+    "memory": "Zrcadlo je přesně v půli cesty."
+  },
+  {
+    "id": 778,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 376",
+    "sourcePages": "376",
+    "sourceItem": "str. 376",
+    "question": "Duté kulové zrcadlo má poloměr křivosti 40 cm. Kde leží jeho ohnisko?",
+    "options": [
+      "40 cm od vrcholu",
+      "20 cm od vrcholu",
+      "80 cm od vrcholu",
+      "10 cm od vrcholu"
+    ],
+    "answer": 1,
+    "title": "20 cm od vrcholu",
+    "paragraphs": [
+      "Ohnisková vzdálenost kulového zrcadla je polovina poloměru: f = r : 2 = 20 cm.",
+      "Platí to přesně jen pro paprsky blízko optické osy."
+    ],
+    "memory": "Ohnisko je v půli poloměru."
+  },
+  {
+    "id": 779,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 379",
+    "sourcePages": "379",
+    "sourceItem": "str. 379",
+    "question": "Kam dáš tvář před duté kosmetické zrcátko, abys ji viděl vzpřímenou a zvětšenou?",
+    "options": [
+      "Přesně do středu křivosti",
+      "Dál než do středu křivosti",
+      "Mezi ohnisko a zrcátko",
+      "Přesně do ohniska"
+    ],
+    "answer": 2,
+    "title": "Mezi ohnisko a zrcátko",
+    "paragraphs": [
+      "Předmět blíž než ohnisko vytvoří v dutém zrcadle zdánlivý, vzpřímený a zvětšený obraz.",
+      "Z větší vzdálenosti by se obraz převrátil. Je to vidět i na vnitřní straně lžíce."
+    ],
+    "memory": "Blízko = vzhůru a velký, daleko = vzhůru nohama."
+  },
+  {
+    "id": 780,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 379",
+    "sourcePages": "379",
+    "sourceItem": "str. 379",
+    "question": "Proč se do nepřehledných zatáček dávají vypuklá zrcadla?",
+    "options": [
+      "Zvětší přijíždějící auto",
+      "Soustředí sluneční světlo na vozovku",
+      "Vytvoří skutečný obraz na silnici",
+      "Ukážou širší část okolí ve zmenšeném vzpřímeném obrazu"
+    ],
+    "answer": 3,
+    "title": "Ukážou širší část okolí ve zmenšeném vzpřímeném obrazu",
+    "paragraphs": [
+      "Vypuklé zrcadlo zmenší obraz, a proto se do něj vejde větší zorné pole.",
+      "Má to háček: auta vypadají menší, a tím i dál, než skutečně jsou."
+    ],
+    "memory": "Vypuklé vidí víc, ale zmenšeně."
+  },
+  {
+    "id": 781,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 379",
+    "sourcePages": "379",
+    "sourceItem": "str. 379",
+    "question": "Proč má světlomet parabolické zrcadlo, a ne velké kulové?",
+    "options": [
+      "Ze zdroje v ohnisku vytvoří rovnoběžný svazek i na okrajích",
+      "Kulové zrcadlo světlo neodráží",
+      "Parabolické zrcadlo mění barvu světla",
+      "Parabolické zrcadlo nemá ohnisko"
+    ],
+    "answer": 0,
+    "title": "Ze zdroje v ohnisku vytvoří rovnoběžný svazek i na okrajích",
+    "paragraphs": [
+      "U širokého kulového zrcadla se okrajové paprsky neodrazí stejně jako paprsky u osy. Tomu říkáme kulová vada.",
+      "Parabola tuto vadu pro bod v ohnisku nemá. Opačně funguje satelitní anténa, která rovnoběžné vlny soustředí do ohniska."
+    ],
+    "memory": "Parabola srovná paprsky do řady."
+  },
+  {
+    "id": 782,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 381",
+    "sourcePages": "381",
+    "sourceItem": "str. 381",
+    "question": "Paprsek prochází optickým středem tenké čočky. Jak pokračuje?",
+    "options": [
+      "Vždy rovnoběžně s optickou osou",
+      "Prakticky bez změny směru",
+      "Vždy ohniskem",
+      "Odrazí se zpět"
+    ],
+    "answer": 1,
+    "title": "Prakticky bez změny směru",
+    "paragraphs": [
+      "Při kreslení obrazu stačí dva snadné paprsky. Jeden jde středem rovně, druhý rovnoběžný s osou se zlomí do ohniska.",
+      "Tam, kde se za čočkou protnou, vznikne obraz bodu."
+    ],
+    "memory": "Středem rovně, rovnoběžný přes ohnisko."
+  },
+  {
+    "id": 783,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 382",
+    "sourcePages": "382",
+    "sourceItem": "str. 382",
+    "question": "Předmět je 30 cm od spojky s ohniskovou vzdáleností 20 cm. Kde vznikne obraz?",
+    "options": [
+      "50 cm za čočkou",
+      "12 cm za čočkou",
+      "60 cm za čočkou",
+      "10 cm před čočkou"
+    ],
+    "answer": 2,
+    "title": "60 cm za čočkou",
+    "paragraphs": [
+      "Ze zobrazovací rovnice plyne 1/a′ = 1/20 − 1/30 = 1/60, tedy a′ = 60 cm.",
+      "Obraz je dvakrát větší než předmět, protože 60 : 30 = 2. Je skutečný a převrácený."
+    ],
+    "memory": "Převrácené hodnoty nejdřív odečti, pak obrať."
+  },
+  {
+    "id": 784,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 384",
+    "sourcePages": "384",
+    "sourceItem": "str. 384",
+    "question": "Proč jednoduchá skleněná čočka vytváří kolem obrazu barevné okraje?",
+    "options": [
+      "Sklo samo vyzařuje barevné světlo",
+      "Čočka mění frekvenci světla",
+      "Oko nevidí bílou barvu",
+      "Různé barvy láme různě silně"
+    ],
+    "answer": 3,
+    "title": "Různé barvy láme různě silně",
+    "paragraphs": [
+      "Index lomu závisí na barvě, a tak má fialové světlo ohnisko blíž než červené. To je barevná vada čočky.",
+      "Zmenší se spojením čoček z různých druhů skla. Zrcadlo barevnou vadu nemá, protože odráží všechny barvy stejně."
+    ],
+    "memory": "Čočka je tak trochu hranol."
+  },
+  {
+    "id": 785,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 385",
+    "sourcePages": "385",
+    "sourceItem": "str. 385",
+    "question": "Krátkozraké oko tvoří ostrý obraz vzdáleného předmětu před sítnicí. Jaká čočka pomůže?",
+    "options": [
+      "Rozptylka",
+      "Spojka",
+      "Rovinné sklo",
+      "Lupa"
+    ],
+    "answer": 0,
+    "title": "Rozptylka",
+    "paragraphs": [
+      "Rozptylka paprsky před vstupem do oka trochu rozevře. Setkají se pak o něco dál, přímo na sítnici.",
+      "Dalekozraké oko by obraz vytvořilo až za sítnicí a potřebuje spojku."
+    ],
+    "memory": "Krátkozraký = krátký dosah = minus = rozptylka."
+  },
+  {
+    "id": 786,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 386",
+    "sourcePages": "386",
+    "sourceItem": "str. 386",
+    "question": "Proč film složený z jednotlivých obrázků vnímáme jako plynulý pohyb?",
+    "options": [
+      "Obrázky se na plátně fyzicky spojí",
+      "Zrakový vjem na krátkou chvíli přetrvá",
+      "Oko vidí jen každý desátý obrázek",
+      "Projektor promítá všechny obrázky najednou"
+    ],
+    "answer": 1,
+    "title": "Zrakový vjem na krátkou chvíli přetrvá",
+    "paragraphs": [
+      "Oko a mozek nestihnou rychle po sobě jdoucí obrázky oddělit. Podle knihy trvá doznění vjemu asi 0,1 s.",
+      "Kino promítá obvykle 24 snímků za sekundu, a pohyb proto působí spojitě."
+    ],
+    "memory": "Oko chvíli dobíhá."
+  },
+  {
+    "id": 787,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 387",
+    "sourcePages": "387",
+    "sourceItem": "str. 387",
+    "question": "Lupa má ohniskovou vzdálenost 5 cm a předmět leží v jejím ohnisku. Jaké je úhlové zvětšení? (Konvenční zraková vzdálenost je 25 cm.)",
+    "options": [
+      "125",
+      "0,2",
+      "5",
+      "30"
+    ],
+    "answer": 2,
+    "title": "5",
+    "paragraphs": [
+      "Pro předmět v ohnisku platí γ = d : f = 25 : 5 = 5.",
+      "Lupa s kratší ohniskovou vzdáleností zvětšuje víc. Oko přitom hledí uvolněně jako do dálky."
+    ],
+    "memory": "Silná lupa má krátké ohnisko."
+  },
+  {
+    "id": 788,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 388",
+    "sourcePages": "388",
+    "sourceItem": "str. 388",
+    "question": "Proč ani dokonalý světelný mikroskop neukáže jednotlivé atomy?",
+    "options": [
+      "Atomy se pohybují rychleji než světlo",
+      "Atomy nemají žádnou hmotnost",
+      "Skleněné čočky světlo nepropouštějí",
+      "Atomy jsou mnohem menší než vlnová délka světla"
+    ],
+    "answer": 3,
+    "title": "Atomy jsou mnohem menší než vlnová délka světla",
+    "paragraphs": [
+      "Viditelné světlo má vlnovou délku stovky nanometrů, atom měří desetiny nanometru. Ohyb světla tak malé podrobnosti rozmaže.",
+      "Elektronový mikroskop používá elektrony s mnohem kratší vlnovou délkou. Povrchové atomy zobrazí i tunelový mikroskop."
+    ],
+    "memory": "Tlustým štětcem jemnou čárku nenamaluješ."
+  },
+  {
+    "id": 789,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 389",
+    "sourcePages": "389",
+    "sourceItem": "str. 389",
+    "question": "Hvězdářský dalekohled má objektiv s ohniskovou vzdáleností 1 000 mm. Který okulár dá větší zvětšení?",
+    "options": [
+      "S ohniskovou vzdáleností 10 mm",
+      "S ohniskovou vzdáleností 25 mm",
+      "Oba stejné, rozhoduje jen objektiv",
+      "Žádný, dalekohled obraz vždy zmenší"
+    ],
+    "answer": 0,
+    "title": "S ohniskovou vzdáleností 10 mm",
+    "paragraphs": [
+      "Úhlové zvětšení je f objektivu dělené f okuláru. Okulár 10 mm dá 1 000 : 10 = 100, okulár 25 mm jen 40.",
+      "Velké zvětšení však nepomůže, když je obraz tmavý nebo se chvěje vzduch."
+    ],
+    "memory": "Dlouhý objektiv, krátký okulár."
+  },
+  {
+    "id": 790,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 389",
+    "sourcePages": "389",
+    "sourceItem": "str. 389",
+    "question": "Jakou část má Newtonův dalekohled místo objektivu z čočky?",
+    "options": [
+      "Vypuklou rozptylku",
+      "Duté zrcadlo",
+      "Optickou mřížku",
+      "Hranolové spektrum"
+    ],
+    "answer": 1,
+    "title": "Duté zrcadlo",
+    "paragraphs": [
+      "Zrcadlový dalekohled, reflektor, soustředí světlo dutým parabolickým zrcadlem. Obraz pak pozorujeme okulárem.",
+      "Nemá barevnou vadu objektivu a velké zrcadlo se vyrobí snáze než velká čočka. Čočkový dalekohled je refraktor."
+    ],
+    "memory": "Reflektor reflektuje = odráží."
+  },
+  {
+    "id": 791,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Optické zobrazení a optické soustavy",
+    "bookRef": "Svoboda · Optické zobrazení a optické soustavy · str. 391",
+    "sourcePages": "391",
+    "sourceItem": "str. 391",
+    "question": "Fotograf změní clonu z f/4 na f/8 při stejné ohniskové vzdálenosti. Co se stane s průměrem otvoru?",
+    "options": [
+      "Zdvojnásobí se",
+      "Nezmění se",
+      "Zmenší se na polovinu",
+      "Vzroste čtyřikrát"
+    ],
+    "answer": 2,
+    "title": "Zmenší se na polovinu",
+    "paragraphs": [
+      "Clonové číslo je ohnisková vzdálenost dělená průměrem otvoru. Dvojnásobné číslo proto znamená poloviční průměr.",
+      "Plocha otvoru klesne na čtvrtinu, takže objektivem projde čtyřikrát méně světla."
+    ],
+    "memory": "Velké číslo, malá dírka."
+  },
+  {
+    "id": 792,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Základní radiometrické a fotometrické veličiny",
+    "bookRef": "Svoboda · Základní radiometrické a fotometrické veličiny · str. 393",
+    "sourcePages": "393",
+    "sourceItem": "str. 393",
+    "question": "LED a klasická žárovka mají oba výkon 10 W, LED však svítí mnohem jasněji. Která veličina to nejlépe vyjádří?",
+    "options": [
+      "Elektrický příkon ve wattech",
+      "Vlnová délka v nanometrech",
+      "Hmotnost v gramech",
+      "Světelný tok v lumenech"
+    ],
+    "answer": 3,
+    "title": "Světelný tok v lumenech",
+    "paragraphs": [
+      "Příkon říká, kolik energie zdroj odebírá. Světelný tok říká, kolik světla z toho zachytí lidské oko.",
+      "Žárovka většinu energie vyzáří jako neviditelné infračervené záření, tedy teplo."
+    ],
+    "memory": "Watty platíš, lumeny vidíš."
+  },
+  {
+    "id": 793,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Základní radiometrické a fotometrické veličiny",
+    "bookRef": "Svoboda · Základní radiometrické a fotometrické veličiny · str. 394",
+    "sourcePages": "394",
+    "sourceItem": "str. 394",
+    "question": "Na stůl o ploše 2 m² dopadá rovnoměrně světelný tok 600 lm. Jaké je jeho osvětlení?",
+    "options": [
+      "300 lx",
+      "1 200 lx",
+      "600 lx",
+      "150 lx"
+    ],
+    "answer": 0,
+    "title": "300 lx",
+    "paragraphs": [
+      "Osvětlení je světelný tok dělený osvětlenou plochou: 600 : 2 = 300 lx.",
+      "Kniha pro čtení doporučuje aspoň 100 lx, slunný den dává až kolem 100 000 lx."
+    ],
+    "memory": "Lux = lumen na metr čtvereční."
+  },
+  {
+    "id": 794,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Elektromagnetické záření",
+    "bookRef": "Svoboda · Elektromagnetické záření · str. 395",
+    "sourcePages": "395",
+    "sourceItem": "str. 395",
+    "question": "Které pořadí je správně od nejdelší vlnové délky po nejkratší?",
+    "options": [
+      "Gama, rentgenové, ultrafialové, viditelné, infračervené, rádiové",
+      "Rádiové, infračervené, viditelné, ultrafialové, rentgenové, gama",
+      "Rádiové, ultrafialové, viditelné, infračervené, gama, rentgenové",
+      "Viditelné, infračervené, rádiové, gama, rentgenové, ultrafialové"
+    ],
+    "answer": 1,
+    "title": "Rádiové, infračervené, viditelné, ultrafialové, rentgenové, gama",
+    "paragraphs": [
+      "Směrem od rádiových vln ke gama se vlnová délka zkracuje. Frekvence a energie jednotlivých fotonů rostou.",
+      "Ve vakuu se všechny tyto druhy šíří stejnou rychlostí. Hranice mezi nimi nejsou ostré."
+    ],
+    "memory": "Rádio má nejdelší vlny, gama nejkratší."
+  },
+  {
+    "id": 795,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Elektromagnetické záření",
+    "bookRef": "Svoboda · Elektromagnetické záření · str. 395",
+    "sourcePages": "395",
+    "sourceItem": "str. 395",
+    "question": "Proč termokamera vidí člověka i v úplné tmě?",
+    "options": [
+      "Tělo ve tmě odráží světlo hvězd",
+      "Tělo vyzařuje ultrafialové světlo",
+      "Tělo vyzařuje infračervené záření",
+      "Kamera vysílá světlo a zachytí jeho odraz"
+    ],
+    "answer": 2,
+    "title": "Tělo vyzařuje infračervené záření",
+    "paragraphs": [
+      "Každé těleso vyzařuje záření podle své teploty. U lidského těla je to hlavně neviditelné infračervené.",
+      "Teplejší místa září víc a kamera jim přiřadí jinou barvu. Barvy v obrazu jsou tedy umělé."
+    ],
+    "memory": "Teplé tělo svítí infračerveně."
+  },
+  {
+    "id": 796,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Elektromagnetické záření",
+    "bookRef": "Svoboda · Elektromagnetické záření · str. 396",
+    "sourcePages": "396",
+    "sourceItem": "str. 396",
+    "question": "Proč se baňka rtuťové lampy, která má dávat UV záření, vyrábí z křemenného skla?",
+    "options": [
+      "Křemenné sklo mění světlo na rentgenové záření",
+      "Obyčejné sklo je pro světlo neprůhledné",
+      "Křemenné sklo samo září",
+      "Obyčejné sklo ultrafialové záření silně pohlcuje"
+    ],
+    "answer": 3,
+    "title": "Obyčejné sklo ultrafialové záření silně pohlcuje",
+    "paragraphs": [
+      "Křemenné sklo UV propouští, běžné sklo jeho velkou část zadrží.",
+      "Proto se za běžným oknem opálíš mnohem méně. Část dlouhovlnného UVA však oknem projít může."
+    ],
+    "memory": "Křemen UV pustí, okno brzdí."
+  },
+  {
+    "id": 797,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Elektromagnetické záření",
+    "bookRef": "Svoboda · Elektromagnetické záření · str. 397",
+    "sourcePages": "397",
+    "sourceItem": "str. 397",
+    "question": "Teplota černého tělesa vzroste z 300 K na 600 K. Kolikrát se zvětší jeho celkový vyzařovaný výkon z jednotky plochy?",
+    "options": [
+      "16krát",
+      "2krát",
+      "4krát",
+      "8krát"
+    ],
+    "answer": 0,
+    "title": "16krát",
+    "paragraphs": [
+      "Podle Stefanova-Boltzmannova zákona závisí vyzařování na čtvrté mocnině termodynamické teploty: 2⁴ = 16.",
+      "Dosazují se kelviny. Zdvojnásobení čísla ve stupních Celsia by tento poměr nedalo."
+    ],
+    "memory": "T na čtvrtou: dvojnásobek dá šestnáct."
+  },
+  {
+    "id": 798,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Elektromagnetické záření",
+    "bookRef": "Svoboda · Elektromagnetické záření · str. 398",
+    "sourcePages": "398",
+    "sourceItem": "str. 398",
+    "question": "Jedna hvězda svítí červeně, druhá modrobíle. Která má teplejší povrch?",
+    "options": [
+      "Červená",
+      "Modrobílá",
+      "Obě musí mít stejnou teplotu",
+      "Z barvy se to nedá vůbec odhadnout"
+    ],
+    "answer": 1,
+    "title": "Modrobílá",
+    "paragraphs": [
+      "S rostoucí teplotou se maximum vyzařování posouvá ke kratším vlnovým délkám, tedy k modré. Říká to Wienův posunovací zákon.",
+      "Na vodovodním kohoutku je to naopak, tam modrá znamená studenou."
+    ],
+    "memory": "U hvězd je modrá žhavější než červená."
+  },
+  {
+    "id": 799,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Elektromagnetické záření",
+    "bookRef": "Svoboda · Elektromagnetické záření · str. 399",
+    "sourcePages": "399",
+    "sourceItem": "str. 399",
+    "question": "Jak vzniká viditelné světlo ve zářivce?",
+    "options": [
+      "Rozžhavený kov ohřeje sklo doběla",
+      "Elektrony se přemění na atomy skla",
+      "Ultrafialové záření výboje rozsvítí vrstvu na stěně trubice",
+      "Rtuťové páry odrážejí denní světlo"
+    ],
+    "answer": 2,
+    "title": "Ultrafialové záření výboje rozsvítí vrstvu na stěně trubice",
+    "paragraphs": [
+      "Výboj ve rtuťových parách vydává hlavně UV záření. Luminofor uvnitř trubice ho pohltí a vyzáří viditelné světlo s delší vlnovou délkou.",
+      "Tomuto „studenému“ svícení se říká luminiscence."
+    ],
+    "memory": "UV dovnitř, viditelné ven."
+  },
+  {
+    "id": 800,
+    "section": "fy-optika",
+    "subject": "Optika a záření",
+    "category": "Optika a záření · Elektromagnetické záření",
+    "bookRef": "Svoboda · Elektromagnetické záření · str. 400",
+    "sourcePages": "400",
+    "sourceItem": "str. 400",
+    "question": "Jak z hvězdného světla zjistíme, které prvky jsou v její atmosféře?",
+    "options": [
+      "Podle hmotnosti dopadajícího světla",
+      "Podle rychlosti světla ve vakuu",
+      "Podle velikosti hvězdy na fotografii",
+      "Podle polohy tmavých čar ve spektru"
+    ],
+    "answer": 3,
+    "title": "Podle polohy tmavých čar ve spektru",
+    "paragraphs": [
+      "Atomy chladnější vnější vrstvy pohlcují ze spojitého spektra své typické vlnové délky. V těch místech vzniknou tmavé čáry.",
+      "Každý prvek má jinou sadu čar. Tak bylo ve slunečním spektru objeveno helium dřív než na Zemi."
+    ],
+    "memory": "Spektrum je čárový kód prvku."
+  }
+]

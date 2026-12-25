@@ -1,8 +1,8 @@
 # Studijní kvízy
 
-Verze 2.114.0 • 25. 12. 2026
+Verze 2.115.0 • 25. 12. 2026
 
-Somatologie (630), Biologie (900), České Budějovice (683), Modelové testové otázky k přijímacím zkouškám na LF MU (786), Modelové otázky 2. LF UK – Univerzita Karlova (1 566), Biologie člověka pro učitele (981) a Přehled středoškolských (450, chemie; fyzika se připravuje). Samostatný soubor HTML funguje offline. Všechny předměty mají chytré procvičování, opakování chyb a tipů a test celé sady.
+Somatologie (630), Biologie (900), České Budějovice (683), Modelové testové otázky k přijímacím zkouškám na LF MU (786), Modelové otázky 2. LF UK – Univerzita Karlova (1 566), Biologie člověka pro učitele (981) a Přehled středoškolských (900, chemie a fyzika). Samostatný soubor HTML funguje offline. Všechny předměty mají chytré procvičování, opakování chyb a tipů a test celé sady.
 
 ## Formát odpovědí podle zkoušky
 
@@ -131,4 +131,4 @@ Pátá záložka (od verze 2.44.0) obsahuje 1 566 vlastních otázek podle model
 
 ## Přehled středoškolských (chemie a fyzika)
 
-Sedmá záložka „Přehled středoškolských“ (od verze 2.114.0) obsahuje vlastní otázky podle dvou knih: Jiří Vacík a kol. *Přehled středoškolské chemie* (SPN, 1995) a Emanuel Svoboda a kol. *Přehled středoškolské fyziky* (Prometheus, 2001). V rozbalovacím seznamu lze vybrat celou knihu (Chemie – Vacík, Fyzika – Svoboda) nebo jedno téma. Každá otázka má jednu správnou odpověď, jednoduché vysvětlení, paměťovou pomůcku a odkaz na knihu, kapitolu a tištěnou stranu. Verze 2.114.0 přináší celou chemii (450 otázek, tištěné strany 14–348). Poznatky, které už procvičují ostatní záložky, se nepřidávají a zastaralé údaje se netestují. Pokrok se ukládá pod klíčem `prehled-learning-v2` a volba knihy nebo tématu pod `prehled-section`, stávající klíče se nemění. Záloha zahrnuje i tento kvíz a starší zálohy bez něj se dál načítají; přechod z verze 2.113.0 ověřuje `work/check.cjs` (fixture `work/fixtures/2.113.0.html.gz`). Na širokém displeji jsou záložky ve dvou řadách (4 + 3), na telefonu ve třech. Evidence zdrojů a pokrytí je v [mapě Přehledu](work/PREHLED-POKRYTI.md).
+Sedmá záložka „Přehled středoškolských“ (od verze 2.114.0) obsahuje vlastní otázky podle dvou knih: Jiří Vacík a kol. *Přehled středoškolské chemie* (SPN, 1995) a Emanuel Svoboda a kol. *Přehled středoškolské fyziky* (Prometheus, 2001). V rozbalovacím seznamu lze vybrat celou knihu (Chemie – Vacík, Fyzika – Svoboda) nebo jedno téma. Každá otázka má jednu správnou odpověď, jednoduché vysvětlení, paměťovou pomůcku a odkaz na knihu, kapitolu a tištěnou stranu. Chemie má 450 otázek (tištěné strany 14–348) a od verze 2.115.0 je doplněná celá fyzika, dalších 450 otázek (tištěné strany 8–484). Každá kniha má sedm témat. Poznatky, které už procvičují ostatní záložky, se nepřidávají a zastaralé údaje se netestují. Pokrok se ukládá pod klíčem `prehled-learning-v2` a volba knihy nebo tématu pod `prehled-section`, stávající klíče se nemění. Záloha zahrnuje i tento kvíz a starší zálohy bez něj se dál načítají; přechod z verze 2.113.0 ověřuje `work/check.cjs` (fixture `work/fixtures/2.113.0.html.gz`). Na širokém displeji jsou záložky ve dvou řadách (4 + 3), na telefonu ve třech. Evidence zdrojů a pokrytí je v [mapě Přehledu](work/PREHLED-POKRYTI.md).

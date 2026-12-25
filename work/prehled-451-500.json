@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 451,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Metody fyziky",
+    "bookRef": "Svoboda · Metody fyziky · str. 11",
+    "sourcePages": "11",
+    "sourceItem": "str. 11",
+    "question": "Co odlišuje fyzikální experiment od pouhého pozorování?",
+    "options": [
+      "Děj sledujeme v přírodě bez zásahu",
+      "Výsledky se nikdy neměří",
+      "Děj vyvoláme sami a řídíme jeho podmínky",
+      "Provádí se jen v počítači"
+    ],
+    "answer": 2,
+    "title": "Děj vyvoláme sami a řídíme jeho podmínky",
+    "paragraphs": [
+      "Pozorovatel čeká, co mu příroda ukáže, třeba zatmění Slunce. Při experimentu naopak děj sám spustí a může ho opakovat za jiných podmínek. Je to otázka položená přírodě.",
+      "Měřit lze při pozorování i při pokusu, takže samotné měření rozdílem není."
+    ],
+    "memory": "Pozoruji = dívám se, experimentuji = zkouším."
+  },
+  {
+    "id": 452,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Metody fyziky",
+    "bookRef": "Svoboda · Metody fyziky · str. 12",
+    "sourcePages": "12",
+    "sourceItem": "str. 12",
+    "question": "Proč fyzik nahrazuje skutečné věci modely, například hmotným bodem?",
+    "options": [
+      "Model je vždy přesnější než skutečnost",
+      "Skutečná tělesa nemají hmotnost",
+      "Model platí pro všechny děje bez omezení",
+      "Ponechá jen podstatné vlastnosti a výpočet se zjednoduší"
+    ],
+    "answer": 3,
+    "title": "Ponechá jen podstatné vlastnosti a výpočet se zjednoduší",
+    "paragraphs": [
+      "Mapa města také neukazuje každý kámen, a přesto podle ní dojdeš. Model vynechá to, co na výsledek nemá vliv, například tvar auta při výpočtu doby jízdy.",
+      "Každý model má proto meze. U otáčení nebo deformace už tvar tělesa důležitý je a hmotný bod nestačí."
+    ],
+    "memory": "Model = mapa: jednodušší, ale užitečná."
+  },
+  {
+    "id": 453,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Fyzikální veličiny a jednotky",
+    "bookRef": "Svoboda · Fyzikální veličiny a jednotky · str. 13",
+    "sourcePages": "13",
+    "sourceItem": "str. 13",
+    "question": "Co se stane s číselnou hodnotou délky, když ji místo v centimetrech vyjádříme v milimetrech?",
+    "options": [
+      "Desetkrát se zvětší, délka sama se nezmění",
+      "Desetkrát se zmenší, délka sama se nezmění",
+      "Nezmění se číslo ani délka",
+      "Desetkrát se zvětší číslo i délka"
+    ],
+    "answer": 0,
+    "title": "Desetkrát se zvětší, délka sama se nezmění",
+    "paragraphs": [
+      "Menší jednotka se do stejné délky vejde vícekrát. Tužka má 15 cm nebo 150 mm, ale je to pořád tatáž tužka.",
+      "Proto údaj bez jednotky nic neříká. Číslo 15 může znamenat milimetry i kilometry."
+    ],
+    "memory": "Menší dílek, větší číslo."
+  },
+  {
+    "id": 454,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Fyzikální veličiny a jednotky",
+    "bookRef": "Svoboda · Fyzikální veličiny a jednotky · str. 14",
+    "sourcePages": "14",
+    "sourceItem": "str. 14",
+    "question": "U které základní jednotky se násobky a díly netvoří z ní samé, ale z jiné jednotky?",
+    "options": [
+      "U metru, vychází se z kilometru",
+      "U kilogramu, vychází se z gramu",
+      "U sekundy, vychází se z minuty",
+      "U ampéru, vychází se z voltu"
+    ],
+    "answer": 1,
+    "title": "U kilogramu, vychází se z gramu",
+    "paragraphs": [
+      "Kilogram už předponu kilo má, a dvě předpony za sebou se nepoužívají. Proto říkáme miligram, a ne mikrokilogram. Tisíc kilogramů je správně megagram, běžně tuna.",
+      "Ostatní základní jednotky předponu nemají, takže jim ji stačí přidat, třeba milimetr nebo mikrosekunda."
+    ],
+    "memory": "KILOgram už jedno KILO nese."
+  },
+  {
+    "id": 455,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Fyzikální veličiny a jednotky",
+    "bookRef": "Svoboda · Fyzikální veličiny a jednotky · str. 14",
+    "sourcePages": "14",
+    "sourceItem": "str. 14",
+    "question": "Mezi jaké jednotky patří radián a steradián?",
+    "options": [
+      "Mezi základní jednotky SI",
+      "Mezi zakázané jednotky",
+      "Mezi bezrozměrové odvozené jednotky SI",
+      "Mezi násobky metru"
+    ],
+    "answer": 2,
+    "title": "Mezi bezrozměrové odvozené jednotky SI",
+    "paragraphs": [
+      "Radián udává poměr délky oblouku a poloměru. Dělíme tedy metry metry a jednotky se zkrátí. Podobně steradián porovnává plochu na kouli s druhou mocninou poloměru.",
+      "Dříve tvořily zvláštní skupinu doplňkových jednotek, dnes se řadí k odvozeným."
+    ],
+    "memory": "RADián = oblouk děleno RADius."
+  },
+  {
+    "id": 456,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Měření fyzikálních veličin",
+    "bookRef": "Svoboda · Měření fyzikálních veličin · str. 16",
+    "sourcePages": "16",
+    "sourceItem": "str. 16",
+    "question": "Hustotu kamene zjistíme zvážením, změřením objemu a výpočtem. O jakou metodu měření jde?",
+    "options": [
+      "O přímou",
+      "O substituční",
+      "O kompenzační",
+      "O nepřímou"
+    ],
+    "answer": 3,
+    "title": "O nepřímou",
+    "paragraphs": [
+      "Hustotu jsme na žádné stupnici nepřečetli, spočítali jsme ji ze dvou jiných změřených veličin. Přímá metoda by byla například délka na pravítku nebo teplota na teploměru.",
+      "Substituční metoda nahrazuje měřený předmět známým normálem, kompenzační vyrovnává jeho účinek opačným účinkem."
+    ],
+    "memory": "Musím počítat? Metoda je NEpřímá."
+  },
+  {
+    "id": 457,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Měření fyzikálních veličin",
+    "bookRef": "Svoboda · Měření fyzikálních veličin · str. 17",
+    "sourcePages": "17",
+    "sourceItem": "str. 17",
+    "question": "Který postup je příkladem kompenzační metody měření?",
+    "options": [
+      "Vážení na rovnoramenných vahách pomocí závaží",
+      "Odečtení času na hodinkách",
+      "Měření délky pravítkem",
+      "Odhad hmotnosti v ruce"
+    ],
+    "answer": 0,
+    "title": "Vážení na rovnoramenných vahách pomocí závaží",
+    "paragraphs": [
+      "Předmět táhne jednu misku dolů a my přidáváme závaží na druhou, až se účinky vyrovnají. Hmotnost pak čteme ze závaží, ne z výchylky.",
+      "Podobně se v elektrotechnice vyrovnává neznámé napětí známým, dokud proud neklesne na nulu."
+    ],
+    "memory": "KOMPENZACE = vyrovnat misky."
+  },
+  {
+    "id": 458,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Chyby měření",
+    "bookRef": "Svoboda · Chyby měření · str. 17",
+    "sourcePages": "17",
+    "sourceItem": "str. 17",
+    "question": "Pravítko má ulomený začátek a všechny délky vycházejí o 2 mm větší. O jaký druh chyby jde?",
+    "options": [
+      "O náhodnou",
+      "O systematickou",
+      "O hrubou z únavy",
+      "O zaokrouhlovací"
+    ],
+    "answer": 1,
+    "title": "O systematickou",
+    "paragraphs": [
+      "Chyba se opakuje pokaždé stejně a stejným směrem. Zprůměrovat sto měření nepomůže, protože všechna jsou posunutá. Pomůže výměna pravítka nebo oprava výsledku.",
+      "Náhodná chyba by výsledky rozházela na obě strany. Hrubá chyba je ojedinělý omyl, třeba přehlédnutá číslice."
+    ],
+    "memory": "SYSTÉM chybuje pořád stejně."
+  },
+  {
+    "id": 459,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Chyby měření",
+    "bookRef": "Svoboda · Chyby měření · str. 18",
+    "sourcePages": "18",
+    "sourceItem": "str. 18",
+    "question": "Proč stejnou délku měříme vícekrát a počítáme průměr?",
+    "options": [
+      "Odstraní se tím systematická chyba přístroje",
+      "Průměr je vždy přesně skutečná hodnota",
+      "Náhodné odchylky na obě strany se z velké části vyruší",
+      "Zvětší se tím počet dílků stupnice"
+    ],
+    "answer": 2,
+    "title": "Náhodné odchylky na obě strany se z velké části vyruší",
+    "paragraphs": [
+      "Jednou odečteš trochu víc, podruhé trochu míň. V průměru se tyto odchylky navzájem zmenšují, takže výsledek je spolehlivější.",
+      "Úplně přesnou hodnotu však nezískáš nikdy. A špatně nastavený přístroj průměr neopraví, protože chybuje stále stejně."
+    ],
+    "memory": "Víc pokusů, menší náhoda."
+  },
+  {
+    "id": 460,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Chyby měření",
+    "bookRef": "Svoboda · Chyby měření · str. 19",
+    "sourcePages": "19",
+    "sourceItem": "str. 19",
+    "question": "Kolik platných míst má údaj 0,0021?",
+    "options": [
+      "Čtyři",
+      "Pět",
+      "Jedno",
+      "Dvě"
+    ],
+    "answer": 3,
+    "title": "Dvě",
+    "paragraphs": [
+      "Nuly na začátku jen ukazují, kde leží desetinná čárka. Počítat začínáme od první nenulové číslice, tedy 2 a 1. Totéž číslo lze zapsat jako 2,1 · 10⁻³.",
+      "Naopak nula na konci desetinného čísla se počítá, protože říká, že jsme na toto místo opravdu měřili: 13,0 má tři platná místa."
+    ],
+    "memory": "Přední nuly nepočítej, zadní ano."
+  },
+  {
+    "id": 461,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Chyby měření",
+    "bookRef": "Svoboda · Chyby měření · str. 20",
+    "sourcePages": "20",
+    "sourceItem": "str. 20",
+    "question": "Výsledek měření je d = (51,6 ± 0,3) mm. Jaká je přibližně relativní chyba?",
+    "options": [
+      "0,6 %",
+      "0,3 %",
+      "6 %",
+      "30 %"
+    ],
+    "answer": 0,
+    "title": "0,6 %",
+    "paragraphs": [
+      "Relativní chyba říká, jak velká část hodnoty je nejistá: 0,3 : 51,6 ≈ 0,006, tedy 0,6 %. Údaj 0,3 mm je absolutní chyba.",
+      "Relativní chyba dovolí srovnávat různá měření. Tři desetiny milimetru jsou u tyče nic, u vlasu by byly celá jeho tloušťka."
+    ],
+    "memory": "Relativní = chyba děleno hodnotou."
+  },
+  {
+    "id": 462,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Chyby měření",
+    "bookRef": "Svoboda · Chyby měření · str. 21",
+    "sourcePages": "21",
+    "sourceItem": "str. 21",
+    "question": "Voltmetr má rozsah 100 V a třídu přesnosti 1. Jaká je dovolená chyba při naměřených 20 V?",
+    "options": [
+      "0,2 V, tedy 1 % naměřené hodnoty",
+      "1 V, tedy 5 % naměřené hodnoty",
+      "1 V, tedy 1 % naměřené hodnoty",
+      "20 V, tedy 100 % naměřené hodnoty"
+    ],
+    "answer": 1,
+    "title": "1 V, tedy 5 % naměřené hodnoty",
+    "paragraphs": [
+      "Třída přesnosti udává procenta z celého rozsahu, ne z odečtené hodnoty. Jedno procento ze 100 V je 1 V všude na stupnici. U 20 V je to 1 : 20, tedy 5 %.",
+      "Proto volíme rozsah tak, aby ručička ukazovala ke konci stupnice, kde je relativní chyba nejmenší."
+    ],
+    "memory": "Měř na konci stupnice."
+  },
+  {
+    "id": 463,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Skalární a vektorové veličiny",
+    "bookRef": "Svoboda · Skalární a vektorové veličiny · str. 23",
+    "sourcePages": "23",
+    "sourceItem": "str. 23",
+    "question": "Dvě síly mají stejnou velikost 5 N, ale jedna míří doprava a druhá nahoru. Co o nich platí?",
+    "options": [
+      "Jsou to stejné vektory",
+      "Jedna z nich je skalár",
+      "Jako vektory se nerovnají",
+      "Jejich součet je vždy nulový"
+    ],
+    "answer": 2,
+    "title": "Jako vektory se nerovnají",
+    "paragraphs": [
+      "Dva vektory jsou si rovny, jen když mají stejnou velikost i směr. Jít pět kroků doprava a pět kroků dopředu tě také dovede jinam.",
+      "Nulový součet by daly jen tehdy, kdyby mířily přesně proti sobě. Tady je výslednice asi 7,1 N šikmo vzhůru."
+    ],
+    "memory": "Vektor = velikost + směr, musí sedět oboje."
+  },
+  {
+    "id": 464,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Skalární a vektorové veličiny",
+    "bookRef": "Svoboda · Skalární a vektorové veličiny · str. 24",
+    "sourcePages": "24",
+    "sourceItem": "str. 24",
+    "question": "Vektor vynásobíme číslem −2. Co se s ním stane?",
+    "options": [
+      "Zdvojnásobí se a směr zůstane",
+      "Zmenší se na polovinu a obrátí směr",
+      "Změní se na skalár",
+      "Zdvojnásobí se a obrátí směr"
+    ],
+    "answer": 3,
+    "title": "Zdvojnásobí se a obrátí směr",
+    "paragraphs": [
+      "Dvojka natáhne šipku na dvojnásobek a minus ji otočí o 180°. Je to jako povel „dvakrát tak daleko, ale zpátky“.",
+      "Součin vektoru a čísla je vždy zase vektor. Kladné číslo by směr zachovalo."
+    ],
+    "memory": "Číslo natahuje, minus otáčí."
+  },
+  {
+    "id": 465,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Skalární a vektorové veličiny",
+    "bookRef": "Svoboda · Skalární a vektorové veličiny · str. 25",
+    "sourcePages": "25",
+    "sourceItem": "str. 25",
+    "question": "Dvě síly 3 N a 4 N působí v jednom bodě kolmo na sebe. Jak velká je jejich výslednice?",
+    "options": [
+      "5 N",
+      "7 N",
+      "1 N",
+      "12 N"
+    ],
+    "answer": 0,
+    "title": "5 N",
+    "paragraphs": [
+      "Kolmé síly tvoří odvěsny pravoúhlého trojúhelníku a výslednice je přepona: √(3² + 4²) = √25 = 5 N.",
+      "Součet 7 N by vyšel jen pro síly stejného směru a rozdíl 1 N pro síly opačné. Všechny ostatní případy leží mezi těmito mezemi."
+    ],
+    "memory": "Trojúhelník 3–4–5."
+  },
+  {
+    "id": 466,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Skalární a vektorové veličiny",
+    "bookRef": "Svoboda · Skalární a vektorové veličiny · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Kdy je skalární součin dvou nenulových vektorů roven nule?",
+    "options": [
+      "Když mají stejný směr",
+      "Když jsou na sebe kolmé",
+      "Když mají opačný směr",
+      "Když mají stejnou velikost"
+    ],
+    "answer": 1,
+    "title": "Když jsou na sebe kolmé",
+    "paragraphs": [
+      "Skalární součin obsahuje kosinus úhlu a cos 90° = 0. Proto kolmá síla nekoná práci: neseš-li tašku vodorovně, síla ruky směřující vzhůru v tomto smyslu práci nekoná.",
+      "U stejného směru je součin naopak největší, u opačného největší záporný."
+    ],
+    "memory": "SKALÁRNÍ s KOSinem: kolmo = nula."
+  },
+  {
+    "id": 467,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Skalární a vektorové veličiny",
+    "bookRef": "Svoboda · Skalární a vektorové veličiny · str. 28",
+    "sourcePages": "28",
+    "sourceItem": "str. 28",
+    "question": "Co platí o vektorovém součinu dvou různoběžných vektorů?",
+    "options": [
+      "Je to číslo bez směru",
+      "Leží v rovině obou vektorů",
+      "Je to vektor kolmý k oběma z nich",
+      "Nezáleží na pořadí činitelů"
+    ],
+    "answer": 2,
+    "title": "Je to vektor kolmý k oběma z nich",
+    "paragraphs": [
+      "Směr najdeš pravou rukou: první vektor vstupuje do dlaně, prsty míří podle druhého a palec ukáže výsledek. Palec trčí z roviny ven.",
+      "Číslo bez směru dává skalární součin. Prohodíš-li pořadí, výsledek vektorového součinu se otočí na opačnou stranu."
+    ],
+    "memory": "VEKTOROVÝ součin = palec z roviny."
+  },
+  {
+    "id": 468,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Kinematika hmotného bodu",
+    "bookRef": "Svoboda · Kinematika hmotného bodu · str. 29",
+    "sourcePages": "29",
+    "sourceItem": "str. 29",
+    "question": "Kterou otázkou se zabývá kinematika?",
+    "options": [
+      "Proč se těleso pohybuje",
+      "Z čeho je těleso složené",
+      "Jak se těleso zahřívá",
+      "Jak se těleso pohybuje"
+    ],
+    "answer": 3,
+    "title": "Jak se těleso pohybuje",
+    "paragraphs": [
+      "Kinematika popisuje pohyb jako komentátor závodu: kde těleso je, jak rychle jede a kam zrychluje. Na síly se neptá.",
+      "Příčinami pohybu, tedy silami, se zabývá dynamika. Obě jsou části mechaniky."
+    ],
+    "memory": "KINematika jako KINo: jen se dívá na pohyb."
+  },
+  {
+    "id": 469,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Kinematika hmotného bodu",
+    "bookRef": "Svoboda · Kinematika hmotného bodu · str. 32",
+    "sourcePages": "32",
+    "sourceItem": "str. 32",
+    "question": "Míček pustíme na podlahu ve vagonu, který jede stálou rychlostí. Jakou trajektorii uvidí člověk stojící u trati?",
+    "options": [
+      "Část paraboly",
+      "Svislou úsečku",
+      "Část kružnice",
+      "Vodorovnou přímku"
+    ],
+    "answer": 0,
+    "title": "Část paraboly",
+    "paragraphs": [
+      "Cestující vidí míček padat přímo dolů, protože jede s ním. Pro člověka venku se míček zároveň posouvá dopředu s vlakem, a tak se pád rozloží do oblouku.",
+      "Oba mají pravdu. Tvar trajektorie závisí na vztažné soustavě, z níž se díváme."
+    ],
+    "memory": "Uvnitř rovně, zvenku obloukem."
+  },
+  {
+    "id": 470,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Kinematika hmotného bodu",
+    "bookRef": "Svoboda · Kinematika hmotného bodu · str. 33",
+    "sourcePages": "33",
+    "sourceItem": "str. 33",
+    "question": "Běžec oběhl jednou celý kruh dlouhý 400 m a skončil na startu. Jaká je jeho dráha a změna polohy?",
+    "options": [
+      "Dráha nulová, změna polohy 400 m",
+      "Dráha 400 m, změna polohy nulová",
+      "Obojí 400 m",
+      "Obojí nulové"
+    ],
+    "answer": 1,
+    "title": "Dráha 400 m, změna polohy nulová",
+    "paragraphs": [
+      "Dráha je délka celé čáry, kterou proběhl. Změna polohy je přímá spojnice začátku a konce, a ta je tady nulová.",
+      "Proto by průměrná rychlost počítaná z dráhy vyšla kladná, i když běžec skončil tam, kde začal."
+    ],
+    "memory": "Dráha = tachometr, poloha = mapa."
+  },
+  {
+    "id": 471,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Kinematika hmotného bodu",
+    "bookRef": "Svoboda · Kinematika hmotného bodu · str. 34",
+    "sourcePages": "34",
+    "sourceItem": "str. 34",
+    "question": "Jaký směr má okamžitá rychlost při pohybu po zakřivené trajektorii?",
+    "options": [
+      "Směr do středu zakřivení",
+      "Směr ke konečnému bodu cesty",
+      "Směr tečny v daném bodě",
+      "Směr kolmý k trajektorii"
+    ],
+    "answer": 2,
+    "title": "Směr tečny v daném bodě",
+    "paragraphs": [
+      "Kdyby v tom okamžiku všechny síly zmizely, těleso by pokračovalo rovně, tedy po tečně. Vidíš to na jiskrách odletujících od brusky.",
+      "Do středu míří dostředivé zrychlení, které rychlost stáčí. Rychlost sama je k němu kolmá."
+    ],
+    "memory": "Jiskry od brusky letí po tečně."
+  },
+  {
+    "id": 472,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Kinematika hmotného bodu",
+    "bookRef": "Svoboda · Kinematika hmotného bodu · str. 37",
+    "sourcePages": "37",
+    "sourceItem": "str. 37",
+    "question": "Auto projíždí zatáčkou a tachometr stále ukazuje 50 km/h. Které zrychlení je nenulové?",
+    "options": [
+      "Tečné",
+      "Obě",
+      "Žádné",
+      "Normálové"
+    ],
+    "answer": 3,
+    "title": "Normálové",
+    "paragraphs": [
+      "Tečné zrychlení mění velikost rychlosti a ta je stálá. Normálové mění směr, a protože auto zatáčí, je nenulové.",
+      "Na rovině s plynem na podlaze by to bylo naopak: tečné nenulové, normálové nulové."
+    ],
+    "memory": "Tečné = Tachometr, Normálové = volaNt."
+  },
+  {
+    "id": 473,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Kinematika hmotného bodu",
+    "bookRef": "Svoboda · Kinematika hmotného bodu · str. 37",
+    "sourcePages": "37",
+    "sourceItem": "str. 37",
+    "question": "Co v grafu závislosti rychlosti na čase udává obsah plochy pod čárou?",
+    "options": [
+      "Uraženou dráhu",
+      "Zrychlení",
+      "Dobu pohybu",
+      "Hmotnost tělesa"
+    ],
+    "answer": 0,
+    "title": "Uraženou dráhu",
+    "paragraphs": [
+      "U stálé rychlosti je plocha obdélník se stranami rychlost a čas a jejich součin je dráha. Funguje to i u trojúhelníku při rozjezdu.",
+      "Zrychlení udává sklon čáry. Čím strmější je, tím rychleji rychlost roste."
+    ],
+    "memory": "Plocha = dráha, sklon = zrychlení."
+  },
+  {
+    "id": 474,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Kinematika hmotného bodu",
+    "bookRef": "Svoboda · Kinematika hmotného bodu · str. 39",
+    "sourcePages": "39",
+    "sourceItem": "str. 39",
+    "question": "Dva cyklisté mají v grafu dráhy na čase dvě rovnoběžné přímky. Co z toho plyne?",
+    "options": [
+      "Jeden jede rychleji a dožene druhého",
+      "Jedou stejnou rychlostí, ale jeden má náskok",
+      "Oba stojí na místě",
+      "Oba stejně zrychlují"
+    ],
+    "answer": 1,
+    "title": "Jedou stejnou rychlostí, ale jeden má náskok",
+    "paragraphs": [
+      "Sklon přímky je rychlost, takže rovnoběžky znamenají stejnou rychlost. Posunutí nahoru ukazuje náskok, který se nemění.",
+      "Kdyby byl jeden rychlejší, přímky by se protnuly. Zrychlený pohyb by dal křivku a klid vodorovnou čáru."
+    ],
+    "memory": "Rovnoběžně = stejně rychle."
+  },
+  {
+    "id": 475,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Kinematika hmotného bodu",
+    "bookRef": "Svoboda · Kinematika hmotného bodu · str. 41",
+    "sourcePages": "41",
+    "sourceItem": "str. 41",
+    "question": "Auto brzdí z 20 m·s⁻¹ do zastavení se stálým zpomalením 5 m·s⁻². Jakou dráhu ujede?",
+    "options": [
+      "80 m",
+      "100 m",
+      "40 m",
+      "4 m"
+    ],
+    "answer": 2,
+    "title": "40 m",
+    "paragraphs": [
+      "Brzdí 20 : 5 = 4 s. Průměrná rychlost je polovina z počáteční, tedy 10 m·s⁻¹, a dráha 10 · 4 = 40 m.",
+      "Hodnota 80 m by platila, kdyby auto celé 4 s jelo naplno. Číslo 4 je doba v sekundách, ne dráha."
+    ],
+    "memory": "Brzdění = půlka rychlosti krát čas."
+  },
+  {
+    "id": 476,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Kinematika hmotného bodu",
+    "bookRef": "Svoboda · Kinematika hmotného bodu · str. 41",
+    "sourcePages": "41",
+    "sourceItem": "str. 41",
+    "question": "Řidič jede dvakrát rychleji. Kolikrát delší bude jeho brzdná dráha při stejném zpomalení?",
+    "options": [
+      "Dvakrát",
+      "Osmkrát",
+      "Stejná",
+      "Čtyřikrát"
+    ],
+    "answer": 3,
+    "title": "Čtyřikrát",
+    "paragraphs": [
+      "Brzdí dvakrát déle a ještě má po celou dobu dvakrát větší průměrnou rychlost. Dva krát dva jsou čtyři. Brzdná dráha roste s druhou mocninou rychlosti.",
+      "Proto je rozdíl mezi 50 a 100 km/h tak nebezpečný. K brzdné dráze se navíc přičte dráha ujetá během reakce řidiče."
+    ],
+    "memory": "Dvojnásob rychle, čtyřnásob daleko."
+  },
+  {
+    "id": 477,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Volný pád",
+    "bookRef": "Svoboda · Volný pád · str. 43",
+    "sourcePages": "43",
+    "sourceItem": "str. 43",
+    "question": "Kámen spadl do studny za 2 s. Jak hluboko je hladina (g ≈ 10 m·s⁻², odpor vzduchu zanedbej)?",
+    "options": [
+      "Asi 20 m",
+      "Asi 40 m",
+      "Asi 10 m",
+      "Asi 5 m"
+    ],
+    "answer": 0,
+    "title": "Asi 20 m",
+    "paragraphs": [
+      "Dráha volného pádu je ½·g·t² = ½ · 10 · 4 = 20 m. Za první sekundu spadne 5 m, za druhou dalších 15 m.",
+      "Hodnota 40 m vznikne, když zapomeneš na polovinu, a 10 m, když neumocníš čas."
+    ],
+    "memory": "Pět krát čas na druhou."
+  },
+  {
+    "id": 478,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Volný pád",
+    "bookRef": "Svoboda · Volný pád · str. 43",
+    "sourcePages": "43",
+    "sourceItem": "str. 43",
+    "question": "Z kolikrát větší výšky musí těleso padat, aby dopadlo dvojnásobnou rychlostí?",
+    "options": [
+      "Ze dvakrát větší",
+      "Ze čtyřikrát větší",
+      "Z osmkrát větší",
+      "Ze stejné, jen těžší těleso"
+    ],
+    "answer": 1,
+    "title": "Ze čtyřikrát větší",
+    "paragraphs": [
+      "Rychlost dopadu je √(2gh), roste tedy jen s odmocninou výšky. Aby se zdvojnásobila, musí být pod odmocninou čtyřnásobek.",
+      "Hmotnost ve vzorci není. Ve vakuu dopadnou pírko i kladivo z téže výšky stejnou rychlostí."
+    ],
+    "memory": "Rychlost 2× = výška 4×."
+  },
+  {
+    "id": 479,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Pohyb po kružnici",
+    "bookRef": "Svoboda · Pohyb po kružnici · str. 44",
+    "sourcePages": "44",
+    "sourceItem": "str. 44",
+    "question": "Kolik stupňů má přibližně jeden radián?",
+    "options": [
+      "90°",
+      "180°",
+      "57°",
+      "1°"
+    ],
+    "answer": 2,
+    "title": "57°",
+    "paragraphs": [
+      "Vezmi provázek dlouhý jako poloměr a polož ho na obvod kružnice. Úhel, který z obvodu vykrojí, je jeden radián. Na celý kruh se jich vejde 2π, tedy 360° : 6,28 ≈ 57°.",
+      "Úhel 180° odpovídá π radiánů a 90° polovině, tedy π/2."
+    ],
+    "memory": "Poloměr po obvodu = 1 rad ≈ 57°."
+  },
+  {
+    "id": 480,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Pohyb po kružnici",
+    "bookRef": "Svoboda · Pohyb po kružnici · str. 44",
+    "sourcePages": "44",
+    "sourceItem": "str. 44",
+    "question": "Dvě děti sedí na kolotoči, jedno u středu a druhé na okraji. Co mají společné?",
+    "options": [
+      "Obvodovou rychlost",
+      "Dostředivé zrychlení",
+      "Dráhu ujetou za minutu",
+      "Úhlovou rychlost"
+    ],
+    "answer": 3,
+    "title": "Úhlovou rychlost",
+    "paragraphs": [
+      "Obě se za stejnou dobu otočí o stejný úhel, protože kolotoč je tuhý. Dítě na okraji ale za tu dobu opíše delší kružnici, takže jede rychleji.",
+      "Také dostředivé zrychlení ω²r roste s vzdáleností od osy. Proto je jízda na kraji divočejší."
+    ],
+    "memory": "Úhel stejný, kraj letí rychleji."
+  },
+  {
+    "id": 481,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 48",
+    "sourcePages": "48",
+    "sourceItem": "str. 48",
+    "question": "Parašutista padá s otevřeným padákem stálou rychlostí. Jaká je výslednice sil, které na něj působí?",
+    "options": [
+      "Nulová",
+      "Rovná se jeho tíhové síle",
+      "Směřuje dolů a pomalu roste",
+      "Směřuje vzhůru"
+    ],
+    "answer": 0,
+    "title": "Nulová",
+    "paragraphs": [
+      "Tíhová síla táhne dolů a odpor vzduchu stejně velkou silou vzhůru. Účinky se vyruší, a proto se rychlost nemění.",
+      "Pohyb tedy sílu nepotřebuje, sílu potřebuje jen jeho změna. Výslednice vzhůru by parašutistu zpomalovala."
+    ],
+    "memory": "Stálá rychlost = síly v rovnováze."
+  },
+  {
+    "id": 482,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 49",
+    "sourcePages": "49",
+    "sourceItem": "str. 49",
+    "question": "Která vztažná soustava je při běžných pokusech inerciální?",
+    "options": [
+      "Vagon, který prudce brzdí",
+      "Vagon jedoucí přímo stálou rychlostí",
+      "Auto v zatáčce",
+      "Roztočený kolotoč"
+    ],
+    "answer": 1,
+    "title": "Vagon jedoucí přímo stálou rychlostí",
+    "paragraphs": [
+      "V inerciální soustavě zůstane volný předmět v klidu nebo jede rovně, dokud na něj nic nepůsobí. V klidně jedoucím vlaku míček na stolku opravdu stojí.",
+      "Při brzdění, v zatáčce i na kolotoči by se míček rozjel sám od sebe. Tyto soustavy mají zrychlení, a jsou tedy neinerciální."
+    ],
+    "memory": "INERciální = netrhne to s tebou."
+  },
+  {
+    "id": 483,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 50",
+    "sourcePages": "50",
+    "sourceItem": "str. 50",
+    "question": "Proč cestující v tiše a rovnoměrně jedoucím vlaku bez pohledu z okna nepozná, že jede?",
+    "options": [
+      "Rychlost vlaku je příliš malá",
+      "Tíhová síla ve vlaku nepůsobí",
+      "Mechanické děje probíhají stejně jako v klidu",
+      "Vzduch ve vagonu stojí na místě vůči zemi"
+    ],
+    "answer": 2,
+    "title": "Mechanické děje probíhají stejně jako v klidu",
+    "paragraphs": [
+      "Káva v hrnku stojí rovně a míč padá svisle, stejně jako doma. Žádným mechanickým pokusem uvnitř nelze klid a rovnoměrný přímý pohyb rozlišit. To je Galileiho princip relativity.",
+      "Pozná se až změna: rozjezd, brzdění nebo zatáčka. Velikost rychlosti nehraje roli, stejné je to v letadle."
+    ],
+    "memory": "Klid a rovná jízda jsou dvojčata."
+  },
+  {
+    "id": 484,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 51",
+    "sourcePages": "51",
+    "sourceItem": "str. 51",
+    "question": "Jak lze zjistit hmotnost předmětu na oběžné dráze, kde váhy nefungují?",
+    "options": [
+      "Položit ho na pružinové váhy",
+      "Změřit rychlost volného pádu v kabině",
+      "Nijak, v beztíži hmotnost nemá",
+      "Změřit zrychlení, které mu udělí známá síla"
+    ],
+    "answer": 3,
+    "title": "Změřit zrychlení, které mu udělí známá síla",
+    "paragraphs": [
+      "Postrčíš-li v beztíži pírko a skříňku stejnou silou, skříňka se rozjede mnohem pomaleji. Ze vztahu m = F/a pak spočítáš hmotnost. Říká se jí setrvačná.",
+      "Hmotnost v beztíži nezmizí, zmizí jen tlak na podložku. Kvůli tomu pružinové váhy neukážou nic."
+    ],
+    "memory": "Těžké se těžko rozjíždí i v beztíži."
+  },
+  {
+    "id": 485,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 52",
+    "sourcePages": "52",
+    "sourceItem": "str. 52",
+    "question": "Čím se liší tíhová síla a tíha knihy ležící na stole?",
+    "options": [
+      "Tíhová síla působí na knihu, tíha na stůl",
+      "Tíhová síla je dvakrát větší",
+      "Tíha míří vzhůru, tíhová síla dolů",
+      "Ničím, jsou to dva názvy téže síly"
+    ],
+    "answer": 0,
+    "title": "Tíhová síla působí na knihu, tíha na stůl",
+    "paragraphs": [
+      "Tíhovou silou táhne Země knihu a její působiště je v těžišti knihy. Tíha je síla, kterou kniha tlačí na stůl, a působí ve stykové ploše.",
+      "Obě míří dolů a v klidu jsou stejně velké. Při volném pádu tíha zmizí, ale tíhová síla zůstane."
+    ],
+    "memory": "TÍHOVÁ síla tahá mě, TÍHA tlačí stůl."
+  },
+  {
+    "id": 486,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 53",
+    "sourcePages": "53",
+    "sourceItem": "str. 53",
+    "question": "Proč brankář při chytání míče ruce s míčem stáhne k sobě?",
+    "options": [
+      "Zmenší tím hybnost letícího míče před dopadem",
+      "Prodlouží dobu brzdění a síla na ruce je menší",
+      "Zvětší tím hmotnost míče",
+      "Zkrátí dobu brzdění a síla je menší"
+    ],
+    "answer": 1,
+    "title": "Prodlouží dobu brzdění a síla na ruce je menší",
+    "paragraphs": [
+      "Míč musí ztratit vždy stejnou hybnost. Impuls síly F·t je tedy daný, a když se protáhne čas, stačí menší síla.",
+      "Stejně pracuje airbag, helma nebo pokrčení kolen při doskoku. Kratší zabrzdění by naopak bolelo víc."
+    ],
+    "memory": "Delší čas, menší rána."
+  },
+  {
+    "id": 487,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 54",
+    "sourcePages": "54",
+    "sourceItem": "str. 54",
+    "question": "Proč se akce a reakce navzájem nevyruší, i když jsou stejně velké a opačné?",
+    "options": [
+      "Reakce vzniká o chvíli později",
+      "Akce je ve skutečnosti o něco větší",
+      "Každá působí na jiné těleso",
+      "Působí jen při dotyku těles"
+    ],
+    "answer": 2,
+    "title": "Každá působí na jiné těleso",
+    "paragraphs": [
+      "Vyrušit se mohou jen síly působící na totéž těleso. Když tlačíš do zdi, tvoje síla působí na zeď a zeď tlačí na tebe. Na bruslích proto odjedeš.",
+      "Obě síly vznikají i zanikají současně a zákon platí i na dálku, třeba mezi Zemí a Měsícem."
+    ],
+    "memory": "Akce na něj, reakce na mě."
+  },
+  {
+    "id": 488,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 56",
+    "sourcePages": "56",
+    "sourceItem": "str. 56",
+    "question": "Střela o hmotnosti 10 g vyletí z pušky o hmotnosti 4 kg rychlostí 800 m·s⁻¹. Jak rychle by se volná puška pohybovala dozadu?",
+    "options": [
+      "20 m·s⁻¹",
+      "0,5 m·s⁻¹",
+      "800 m·s⁻¹",
+      "2 m·s⁻¹"
+    ],
+    "answer": 3,
+    "title": "2 m·s⁻¹",
+    "paragraphs": [
+      "Před výstřelem byla celková hybnost nulová, takže obě hybnosti musí být stejně velké a opačné: 0,01 · 800 = 4 · v, tedy v = 2 m·s⁻¹.",
+      "Puška je 400krát těžší, a proto je 400krát pomalejší. Kdo ji neopře o rameno, zpětný ráz pocítí."
+    ],
+    "memory": "400× těžší = 400× pomalejší."
+  },
+  {
+    "id": 489,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 56",
+    "sourcePages": "56",
+    "sourceItem": "str. 56",
+    "question": "Proč může raketa zrychlovat i ve vakuu, kde se nemá od čeho odrazit?",
+    "options": [
+      "Vypuzuje plyny a sama získává opačnou hybnost",
+      "Tlačí se od zbytků vzduchu ve vesmíru",
+      "Ve vakuu nemá žádnou hmotnost",
+      "Přitahují ji spálené plyny za ní"
+    ],
+    "answer": 0,
+    "title": "Vypuzuje plyny a sama získává opačnou hybnost",
+    "paragraphs": [
+      "Raketa se odráží od vlastních plynů. Vyhodí je velkou rychlostí dozadu a podle zákona zachování hybnosti se sama rozjede dopředu. Podobně tě odstrčí, když z loďky hodíš těžký kámen.",
+      "Vzduch k tomu není potřeba, dokonce překáží, protože brzdí."
+    ],
+    "memory": "Plyn dozadu, raketa dopředu."
+  },
+  {
+    "id": 490,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 57",
+    "sourcePages": "57",
+    "sourceItem": "str. 57",
+    "question": "Která síla je dostředivou silou, když auto projíždí vodorovnou zatáčkou?",
+    "options": [
+      "Tíhová síla auta",
+      "Tření mezi pneumatikami a vozovkou",
+      "Tah motoru dopředu",
+      "Odpor vzduchu"
+    ],
+    "answer": 1,
+    "title": "Tření mezi pneumatikami a vozovkou",
+    "paragraphs": [
+      "Do středu zatáčky musí auto něco táhnout a to dokáže jen povrch silnice přes pneumatiky. Na ledu je tření malé, dostředivá síla nestačí a auto vyjede po tečně.",
+      "Dostředivá síla tedy není nový druh síly. U družice je to gravitace, u kuličky na niti tah nitě."
+    ],
+    "memory": "Na ledu chybí tření, auto letí rovně."
+  },
+  {
+    "id": 491,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 59",
+    "sourcePages": "59",
+    "sourceItem": "str. 59",
+    "question": "Autobus prudce zabrzdí a stojící cestující se nakloní dopředu. Jak to vysvětlí pozorovatel na chodníku?",
+    "options": [
+      "Autobus cestujícího silou postrčil dopředu",
+      "Na cestujícího působí reakce brzd",
+      "Cestující setrvačností pokračuje v původním pohybu",
+      "Tíhová síla se stočila dopředu"
+    ],
+    "answer": 2,
+    "title": "Cestující setrvačností pokračuje v původním pohybu",
+    "paragraphs": [
+      "Zvenku je vidět, že zpomalil autobus, zatímco tělo jede dál původní rychlostí. Nic ho dopředu nestrká.",
+      "Cestující uvnitř mluví o setrvačné síle. Ta se zavádí jen v brzdící soustavě, protože nemá původ v žádném jiném tělese, a proto k ní neexistuje reakce."
+    ],
+    "memory": "Brzdí autobus, ne ty."
+  },
+  {
+    "id": 492,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 60",
+    "sourcePages": "60",
+    "sourceItem": "str. 60",
+    "question": "Výtah se rozjíždí vzhůru se zrychlením 2 m·s⁻². Jak velkou silou tlačí člověk o hmotnosti 70 kg na podlahu (g ≈ 10 m·s⁻²)?",
+    "options": [
+      "700 N",
+      "560 N",
+      "140 N",
+      "840 N"
+    ],
+    "answer": 3,
+    "title": "840 N",
+    "paragraphs": [
+      "Podlaha musí člověka nejen nést, ale i zrychlovat: 70 · (10 + 2) = 840 N. V kolenou cítíme přetížení.",
+      "Při rozjezdu dolů by to bylo 560 N a při stálé rychlosti obyčejných 700 N. Hodnota 140 N je jen přídavek od zrychlení."
+    ],
+    "memory": "Rozjezd nahoru přidá, dolů ubere."
+  },
+  {
+    "id": 493,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Dynamika hmotného bodu",
+    "bookRef": "Svoboda · Dynamika hmotného bodu · str. 60",
+    "sourcePages": "60",
+    "sourceItem": "str. 60",
+    "question": "Proč se kosmonauti ve stanici na oběžné dráze vznášejí?",
+    "options": [
+      "Stanice i kosmonauti padají se stejným zrychlením",
+      "V této výšce už gravitace nepůsobí",
+      "Ve vakuu tělesa nemají hmotnost",
+      "Odstředivá síla je silnější než gravitace"
+    ],
+    "answer": 0,
+    "title": "Stanice i kosmonauti padají se stejným zrychlením",
+    "paragraphs": [
+      "Gravitace je tam jen o málo slabší než na zemi. Stanice i lidé v ní ale stále volně padají kolem Země, takže podlaha kosmonauta nepodpírá.",
+      "Totéž bys na okamžik zažil ve výtahu, kterému se utrhlo lano. Bez gravitace by stanice odletěla po přímce pryč."
+    ],
+    "memory": "Beztíže = společný pád."
+  },
+  {
+    "id": 494,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Energie a práce",
+    "bookRef": "Svoboda · Energie a práce · str. 62",
+    "sourcePages": "62",
+    "sourceItem": "str. 62",
+    "question": "Neseš kufr vodorovnou chodbou stálou rychlostí. Jakou mechanickou práci koná síla, kterou ho držíš?",
+    "options": [
+      "Kladnou, protože se unavíš",
+      "Nulovou, síla je kolmá k pohybu",
+      "Zápornou, protože kufr tíží",
+      "Rovnou součinu tíhy a délky chodby"
+    ],
+    "answer": 1,
+    "title": "Nulovou, síla je kolmá k pohybu",
+    "paragraphs": [
+      "Síla ruky míří svisle vzhůru a posun vodorovně. Kolmá síla práci ve fyzikálním smyslu nekoná, protože cos 90° = 0.",
+      "Únava pochází ze svalů, které se neustále drobně stahují a spotřebovávají energii. Součin tíhy a dráhy by platil jen při zvedání svisle vzhůru."
+    ],
+    "memory": "Kolmo nesu, práci nekonám."
+  },
+  {
+    "id": 495,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Energie a práce",
+    "bookRef": "Svoboda · Energie a práce · str. 62",
+    "sourcePages": "62",
+    "sourceItem": "str. 62",
+    "question": "Jakou část práce spotřebuje pružina na první polovině protažení, natahujeme-li ji z klidu na dvojnásobek této délky?",
+    "options": [
+      "Polovinu",
+      "Třetinu",
+      "Čtvrtinu",
+      "Tři čtvrtiny"
+    ],
+    "answer": 2,
+    "title": "Čtvrtinu",
+    "paragraphs": [
+      "Práce je ½·k·s², roste tedy s druhou mocninou protažení. Na poloviční protažení stačí (½)² = ¼ celkové práce, zbylé tři čtvrtiny připadnou na druhou polovinu.",
+      "Čím víc je pružina natažená, tím větší síla je potřeba. Proto je posledních pár centimetrů nejtěžších."
+    ],
+    "memory": "Pružina: půlka cesty, čtvrtina práce."
+  },
+  {
+    "id": 496,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Energie a práce",
+    "bookRef": "Svoboda · Energie a práce · str. 64",
+    "sourcePages": "64",
+    "sourceItem": "str. 64",
+    "question": "Cestující sedí v letadle letícím 800 km/h. Co platí o jeho kinetické energii?",
+    "options": [
+      "Je velká vzhledem ke každé soustavě",
+      "Je nulová vzhledem ke každé soustavě",
+      "Závisí jen na hmotnosti cestujícího",
+      "Vzhledem k sedadlu je nulová, vzhledem k zemi velká"
+    ],
+    "answer": 3,
+    "title": "Vzhledem k sedadlu je nulová, vzhledem k zemi velká",
+    "paragraphs": [
+      "Rychlost vždy měříme vůči něčemu, a kinetická energie se počítá z rychlosti. Vůči sedadlu cestující stojí, vůči zemi letí.",
+      "Neexistuje tedy jediná „pravá“ hodnota. Podobně tíhová potenciální energie závisí na tom, kde zvolíme nulovou výšku."
+    ],
+    "memory": "Energie pohybu: vůči komu?"
+  },
+  {
+    "id": 497,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Energie a práce",
+    "bookRef": "Svoboda · Energie a práce · str. 66",
+    "sourcePages": "66",
+    "sourceItem": "str. 66",
+    "question": "Turista vyjde na kopec přímou strmou cestou, druhý stejně těžký jde dlouhou serpentinou. Jak se liší jejich přírůstek tíhové potenciální energie?",
+    "options": [
+      "Neliší se, rozhoduje jen rozdíl výšek",
+      "Větší ho má turista na serpentině",
+      "Větší ho má turista na strmé cestě",
+      "Oba mají přírůstek nulový"
+    ],
+    "answer": 0,
+    "title": "Neliší se, rozhoduje jen rozdíl výšek",
+    "paragraphs": [
+      "Práce proti tíhové síle závisí jen na tom, o kolik výš skončíš. Delší cesta znamená menší sílu na delší dráze, součin je stejný.",
+      "Serpentina je pohodlnější, protože práci rozloží na delší dobu, takže stačí menší výkon."
+    ],
+    "memory": "Výška rozhoduje, cesta ne."
+  },
+  {
+    "id": 498,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Energie a práce",
+    "bookRef": "Svoboda · Energie a práce · str. 68",
+    "sourcePages": "68",
+    "sourceItem": "str. 68",
+    "question": "Jak se postupně mění energie pružného míče od puštění po odraz?",
+    "options": [
+      "Kinetická, tíhová, energie pružnosti, tíhová, kinetická",
+      "Tíhová, kinetická, energie pružnosti, kinetická, tíhová",
+      "Energie pružnosti, tíhová, kinetická, tíhová",
+      "Tíhová, energie pružnosti, kinetická"
+    ],
+    "answer": 1,
+    "title": "Tíhová, kinetická, energie pružnosti, kinetická, tíhová",
+    "paragraphs": [
+      "Nahoře má míč jen energii polohy. Při pádu se mění v pohybovou, při nárazu se míč zmáčkne a uloží energii jako pružina. Pak jde všechno v opačném pořadí.",
+      "Skutečný míč vyskočí o něco níž, protože část energie se změní na teplo a zvuk."
+    ],
+    "memory": "Výš, rychle, zmáčk, rychle, výš."
+  },
+  {
+    "id": 499,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Energie a práce",
+    "bookRef": "Svoboda · Energie a práce · str. 69",
+    "sourcePages": "69",
+    "sourceItem": "str. 69",
+    "question": "Kdy platí zákon zachování mechanické energie přesně?",
+    "options": [
+      "Vždy, i při brzdění auta",
+      "Jen když je těleso v klidu",
+      "Když na izolovanou soustavu nepůsobí tření ani odpor",
+      "Jen při pohybu po přímce"
+    ],
+    "answer": 2,
+    "title": "Když na izolovanou soustavu nepůsobí tření ani odpor",
+    "paragraphs": [
+      "Součet pohybové a polohové energie se nemění, dokud ji nic neodvádí. Kyvadlo ve vakuu by se kývalo velmi dlouho, na vzduchu se zastaví.",
+      "Při brzdění se mechanická energie změní na vnitřní, brzdy se zahřejí. Celková energie se zachová i tehdy, ale mechanická ne."
+    ],
+    "memory": "Tření krade mechanickou energii na teplo."
+  },
+  {
+    "id": 500,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Energie a práce",
+    "bookRef": "Svoboda · Energie a práce · str. 71",
+    "sourcePages": "71",
+    "sourceItem": "str. 71",
+    "question": "Čerpadlo odebírá ze sítě 500 W a zvedá vodu s výkonem 400 W. Kam se podělo zbylých 100 W?",
+    "options": [
+      "Zanikly, energie se tím ztratila",
+      "Uložily se do vody jako další výška",
+      "Vrátily se zpět do elektrické sítě",
+      "Změnily se hlavně ve vnitřní energii, čerpadlo hřeje"
+    ],
+    "answer": 3,
+    "title": "Změnily se hlavně ve vnitřní energii, čerpadlo hřeje",
+    "paragraphs": [
+      "Účinnost je 400 : 500 = 0,8, tedy 80 %. Zbytek nezmizel, jen se kvůli tření a odporu vinutí změnil v teplo, které nevyužijeme.",
+      "Účinnost 100 % nebo víc nemá žádný skutečný stroj. Stroj „zadarmo“ by musel energii vyrobit z ničeho."
+    ],
+    "memory": "Příkon vejde, výkon vyjde, teplo uteče."
+  }
+]
