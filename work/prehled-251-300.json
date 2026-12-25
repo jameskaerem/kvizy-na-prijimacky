@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 251,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Prvky f",
+    "bookRef": "Vacík · Prvky f · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Proč se lanthanoidy v rudách tak těžko oddělují jeden od druhého?",
+    "options": [
+      "Jsou všechny silně radioaktivní a rychle se přeměňují",
+      "Tvoří mezi sebou pevné kovalentní molekuly",
+      "Mají stejně uspořádanou vnější vrstvu, a proto velmi podobné vlastnosti",
+      "Mají každý jiné stálé oxidační číslo"
+    ],
+    "answer": 2,
+    "title": "Mají stejně uspořádanou vnější vrstvu, a proto velmi podobné vlastnosti",
+    "paragraphs": [
+      "Chemii určují hlavně vnější elektrony. Lanthanoidy se liší až elektrony schovanými hluboko uvnitř, ve slupce 4f. Zvenku proto vypadají skoro stejně, jako domy se stejnou fasádou a jiným sklepem.",
+      "Všechny mají nejstálejší oxidační číslo III. Radioaktivní je z nich jen promethium a dělí se od sebe hlavně na ionexech."
+    ],
+    "memory": "Stejná fasáda, jiný sklep."
+  },
+  {
+    "id": 252,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Prvky f",
+    "bookRef": "Vacík · Prvky f · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Co jsou transurany?",
+    "options": [
+      "Izotopy uranu s větším počtem neutronů",
+      "Sloučeniny uranu s jinými kovy",
+      "Prvky, na které se uran přeměňuje radioaktivním rozpadem",
+      "Prvky s větším protonovým číslem než uran"
+    ],
+    "answer": 3,
+    "title": "Prvky s větším protonovým číslem než uran",
+    "paragraphs": [
+      "Uran má číslo 92. Všechno, co je v tabulce za ním, tedy neptunium, plutonium a další, jsou transurany. Vznikají hlavně uměle v reaktorech a urychlovačích.",
+      "Izotopy uranu mají pořád číslo 92, proto transurany nejsou. Rozpadem uranu vznikají naopak prvky lehčí, například radium nebo olovo."
+    ],
+    "memory": "Trans = za. Za uranem."
+  },
+  {
+    "id": 253,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Jaderná energie",
+    "bookRef": "Vacík · Jaderná energie · str. 221",
+    "sourcePages": "221",
+    "sourceItem": "str. 221",
+    "question": "Jak se energie štěpení jader uranu mění v reaktoru nejprve na teplo?",
+    "options": [
+      "Odštěpky narážejí do okolních atomů a brzdí se",
+      "Uran v reaktoru hoří v čistém kyslíku",
+      "Neutrony se spojují s vodou na helium",
+      "Elektrony přeskakují mezi palivovými tyčemi"
+    ],
+    "answer": 0,
+    "title": "Odštěpky narážejí do okolních atomů a brzdí se",
+    "paragraphs": [
+      "Po rozštěpení se dvě menší jádra rozletí obrovskou rychlostí. Strkají do sousedních atomů, ty se rozkmitají a palivo se zahřeje. Je to jako když se ruce zahřejí třením.",
+      "Nejde o hoření, protože se kyslík neúčastní. Teplo pak ohřívá vodu a pára roztáčí turbínu stejně jako v uhelné elektrárně."
+    ],
+    "memory": "Štěp, naraz, zahřej."
+  },
+  {
+    "id": 254,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Základní pojmy",
+    "bookRef": "Vacík · Základní pojmy · str. 225",
+    "sourcePages": "225",
+    "sourceItem": "str. 225",
+    "question": "Které látky se přes obsah uhlíku obvykle řadí k anorganickým?",
+    "options": [
+      "Methan a ethan",
+      "Oxidy uhlíku a uhličitany",
+      "Močovina a sacharosa",
+      "Tetrachlormethan a chloroform"
+    ],
+    "answer": 1,
+    "title": "Oxidy uhlíku a uhličitany",
+    "paragraphs": [
+      "Organická chemie je chemie sloučenin uhlíku, ale několik nejjednodušších si nechala anorganika: CO, CO₂, kyselinu uhličitou a její soli, tedy i vápenec.",
+      "Tetrachlormethan CCl₄ sice nemá vodík, ale počítá se jako derivát methanu, takže je organický. Přítomnost vodíku tedy není podmínkou."
+    ],
+    "memory": "Vápenec a CO₂ patří ke kamenům, ne k organice."
+  },
+  {
+    "id": 255,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Základní pojmy",
+    "bookRef": "Vacík · Základní pojmy · str. 225",
+    "sourcePages": "225",
+    "sourceItem": "str. 225",
+    "question": "Co dokázal Friedrich Wöhler roku 1828, když zahříváním kyanatanu amonného získal močovinu?",
+    "options": [
+      "Že močovina neobsahuje žádný uhlík",
+      "Že organické látky vznikají jen v ledvinách",
+      "Že organickou látku lze připravit i mimo živé tělo",
+      "Že uhlík je v organických látkách dvojvazný"
+    ],
+    "answer": 2,
+    "title": "Že organickou látku lze připravit i mimo živé tělo",
+    "paragraphs": [
+      "Dříve se věřilo, že organické látky umí vytvořit jen živý organismus. Wöhler vzal obyčejnou sůl, zahřál ji a získal látku známou z moči, bez ledvin a bez živočicha.",
+      "Od té doby se organická látka nepozná podle původu, ale podle toho, že je to sloučenina uhlíku. Přírodní a vyrobená močovina jsou naprosto stejné."
+    ],
+    "memory": "Wöhler: močovina bez ledviny."
+  },
+  {
+    "id": 256,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Základní pojmy",
+    "bookRef": "Vacík · Základní pojmy · str. 225",
+    "sourcePages": "225",
+    "sourceItem": "str. 225",
+    "question": "Kolik vazeb v organických molekulách běžně tvoří uhlík, dusík, kyslík a vodík (v tomto pořadí)?",
+    "options": [
+      "4, 2, 3, 1",
+      "2, 3, 4, 1",
+      "4, 3, 1, 2",
+      "4, 3, 2, 1"
+    ],
+    "answer": 3,
+    "title": "4, 3, 2, 1",
+    "paragraphs": [
+      "Představ si stavebnici, kde má každá kulička daný počet háčků. Uhlík má čtyři, dusík tři, kyslík dva a vodík jeden. Všechny háčky musí být obsazené.",
+      "Stačí si vybavit nejjednodušší sloučeniny s vodíkem: CH₄, NH₃, H₂O a H₂. Dvojná vazba obsadí háčky dva."
+    ],
+    "memory": "C, N, O, H = 4, 3, 2, 1."
+  },
+  {
+    "id": 257,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Základní pojmy",
+    "bookRef": "Vacík · Základní pojmy · str. 225",
+    "sourcePages": "225",
+    "sourceItem": "str. 225",
+    "question": "Která vlastnost je typická pro většinu organických látek?",
+    "options": [
+      "Nízká teplota tání a rozklad při silném zahřátí",
+      "Vysoká teplota tání a vedení proudu v tavenině",
+      "Dobrá rozpustnost ve vodě a nehořlavost",
+      "Kovový lesk a kujnost"
+    ],
+    "answer": 0,
+    "title": "Nízká teplota tání a rozklad při silném zahřátí",
+    "paragraphs": [
+      "Molekuly organických látek drží u sebe jen slabými silami, proto se snadno taví a vypařují. Při velkém žáru se rozpadnou, cukr například zuhelnatí.",
+      "Vysoká teplota tání a vodivá tavenina patří iontovým látkám, třeba soli. Ve vodě se dobře rozpouštějí jen organické látky, které s ní tvoří vodíkové vazby."
+    ],
+    "memory": "Cukr na plotně: roztaje a zčerná. Sůl vydrží."
+  },
+  {
+    "id": 258,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Izomerie",
+    "bookRef": "Vacík · Izomerie · str. 226",
+    "sourcePages": "226",
+    "sourceItem": "str. 226",
+    "question": "Co mají všechny izomery společné?",
+    "options": [
+      "Stejnou teplotu varu",
+      "Stejný souhrnný vzorec",
+      "Stejné funkční skupiny",
+      "Stejné prostorové uspořádání atomů"
+    ],
+    "answer": 1,
+    "title": "Stejný souhrnný vzorec",
+    "paragraphs": [
+      "Izomery jsou stavby ze stejného počtu stejných kostek, jen jinak složené. Například C₂H₆O může být líh, nebo plynný dimethylether.",
+      "Protože je skládání jiné, bývají jiné i vlastnosti, někdy i funkční skupina. Stejný je jistě jen počet a druh atomů."
+    ],
+    "memory": "Izo-mer = stejné díly, jiná stavba."
+  },
+  {
+    "id": 259,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Izomerie",
+    "bookRef": "Vacík · Izomerie · str. 226",
+    "sourcePages": "226",
+    "sourceItem": "str. 226",
+    "question": "Jakými izomery jsou 1-chlorpentan a 2-chlorpentan?",
+    "options": [
+      "Řetězcovými",
+      "Skupinovými",
+      "Polohovými",
+      "Geometrickými (cis-trans)"
+    ],
+    "answer": 2,
+    "title": "Polohovými",
+    "paragraphs": [
+      "Řetězec pěti uhlíků je stejný a chlor je také stejný. Jen sedí na jiném uhlíku, tedy na jiné poloze.",
+      "Řetězcové izomery by měly jinak rozvětvenou kostru, skupinové jinou funkční skupinu. Cis-trans izomerie potřebuje dvojnou vazbu nebo cyklus."
+    ],
+    "memory": "Stejný vlak, cestující v jiném vagonu."
+  },
+  {
+    "id": 260,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Izomerie",
+    "bookRef": "Vacík · Izomerie · str. 226",
+    "sourcePages": "226",
+    "sourceItem": "str. 226",
+    "question": "Která dvojice látek tvoří skupinové izomery?",
+    "options": [
+      "Pentan a 2-methylbutan",
+      "cis-2-buten a trans-2-buten",
+      "1-chlorpentan a 2-chlorpentan",
+      "1-butanol a ethoxyethan (diethylether)"
+    ],
+    "answer": 3,
+    "title": "1-butanol a ethoxyethan (diethylether)",
+    "paragraphs": [
+      "Obě látky mají vzorec C₄H₁₀O. V butanolu ale kyslík tvoří skupinu −OH, v etheru je zapojen mezi dva uhlíky. Mění se tedy sama funkční skupina.",
+      "Pentan s 2-methylbutanem se liší větvením řetězce, chlorpentany polohou chloru a buteny jen prostorovým uspořádáním."
+    ],
+    "memory": "Alkohol ↔ ether: stejné atomy, jiná skupina."
+  },
+  {
+    "id": 261,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Izomerie",
+    "bookRef": "Vacík · Izomerie · str. 227",
+    "sourcePages": "227",
+    "sourceItem": "str. 227",
+    "question": "Čím musí být uhlíkový atom, aby byl chirální (asymetrický)?",
+    "options": [
+      "Spojen se čtyřmi různými atomy nebo skupinami",
+      "Spojen alespoň s jednou dvojnou vazbou",
+      "Součástí aromatického kruhu",
+      "Spojen se dvěma stejnými skupinami"
+    ],
+    "answer": 0,
+    "title": "Spojen se čtyřmi různými atomy nebo skupinami",
+    "paragraphs": [
+      "Jen se čtyřmi různými sousedy vzniknou dvě verze, které jsou si zrcadlovým obrazem a nedají se překrýt, stejně jako pravá a levá ruka.",
+      "Když jsou dvě skupiny stejné, obě verze lze otočením ztotožnit. Uhlík s dvojnou vazbou má jen tři sousedy, takže chirální být nemůže."
+    ],
+    "memory": "Čtyři různí sousedé = ruka pravá a levá."
+  },
+  {
+    "id": 262,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Izomerie",
+    "bookRef": "Vacík · Izomerie · str. 227",
+    "sourcePages": "227",
+    "sourceItem": "str. 227",
+    "question": "Co znamená znaménko (+) v názvu kyselina (+)-mléčná?",
+    "options": [
+      "Molekula nese kladný náboj",
+      "Látka otáčí rovinu polarizovaného světla doprava",
+      "Látka má konfiguraci D",
+      "Látka reaguje kyseleji než druhá forma"
+    ],
+    "answer": 1,
+    "title": "Látka otáčí rovinu polarizovaného světla doprava",
+    "paragraphs": [
+      "Znaménko se zjistí pokusem v polarimetru: (+) otáčí doprava, (−) doleva. S nábojem ani s kyselostí nesouvisí.",
+      "Pozor, znaménko nesouvisí ani s písmeny D a L. Právě pravotočivá kyselina mléčná má konfiguraci L. Písmena popisují stavbu, znaménka naměřené otočení."
+    ],
+    "memory": "Plus = vpravo. D a L je jiný příběh."
+  },
+  {
+    "id": 263,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Konformace",
+    "bookRef": "Vacík · Konformace · str. 228",
+    "sourcePages": "228",
+    "sourceItem": "str. 228",
+    "question": "Čím se liší zákrytová a nezákrytová konformace ethanu?",
+    "options": [
+      "Počtem vazeb mezi uhlíky",
+      "Pořadím atomů v řetězci",
+      "Natočením skupin CH₃ kolem jednoduché vazby a energií",
+      "Souhrnným vzorcem a teplotou varu"
+    ],
+    "answer": 2,
+    "title": "Natočením skupin CH₃ kolem jednoduché vazby a energií",
+    "paragraphs": [
+      "Skupiny CH₃ se kolem jednoduché vazby otáčejí jako vrtule. Když jsou vodíky přesně za sebou, překážejí si a energie je nejvyšší. Pootočené mají víc místa a jsou stálejší.",
+      "Nejde o dvě různé látky. Molekuly mezi konformacemi neustále přecházejí, aniž by se nějaká vazba přetrhla."
+    ],
+    "memory": "V zákrytu se tlačí, mimo zákryt mají klid."
+  },
+  {
+    "id": 264,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Vazby",
+    "bookRef": "Vacík · Vazby · str. 230",
+    "sourcePages": "230",
+    "sourceItem": "str. 230",
+    "question": "Který atom nese ve vazbě C−Cl částečný kladný náboj a proč?",
+    "options": [
+      "Chlor, protože je větší než uhlík",
+      "Uhlík, protože má více protonů než chlor",
+      "Žádný, protože kovalentní vazba je vždy nepolární",
+      "Uhlík, protože chlor k sobě elektrony přitahuje silněji"
+    ],
+    "answer": 3,
+    "title": "Uhlík, protože chlor k sobě elektrony přitahuje silněji",
+    "paragraphs": [
+      "Dva atomy se přetahují o společný pár elektronů. Chlor je elektronegativnější, táhne víc, a proto je u něj trochu minus a u uhlíku trochu plus.",
+      "Právě na tento kladný uhlík pak útočí nukleofilní činidla. Nepolární jsou jen vazby mezi atomy se stejnou nebo blízkou elektronegativitou, třeba C−C a C−H."
+    ],
+    "memory": "Kdo víc táhne, má minus."
+  },
+  {
+    "id": 265,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Vazby",
+    "bookRef": "Vacík · Vazby · str. 229",
+    "sourcePages": "229",
+    "sourceItem": "str. 229",
+    "question": "Které dvojné vazby nazýváme konjugované?",
+    "options": [
+      "Dvojné vazby oddělené právě jednou jednoduchou vazbou",
+      "Dvojné vazby oddělené alespoň dvěma jednoduchými vazbami",
+      "Dvojné vazby vycházející z téhož uhlíku",
+      "Dvojné vazby mezi uhlíkem a kyslíkem"
+    ],
+    "answer": 0,
+    "title": "Dvojné vazby oddělené právě jednou jednoduchou vazbou",
+    "paragraphs": [
+      "V konjugovaném systému se vazby pravidelně střídají: dvojná, jednoduchá, dvojná. Elektrony π se pak mohou roztáhnout přes celý úsek a vazby se navzájem ovlivňují.",
+      "Jsou-li od sebe dál, jde o izolované vazby a každá se chová sama za sebe. Dvě dvojné vazby z jednoho uhlíku se nazývají kumulované."
+    ],
+    "memory": "Dva, jedna, dva, jedna: pochodují spolu."
+  },
+  {
+    "id": 266,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Vazby",
+    "bookRef": "Vacík · Vazby · str. 229",
+    "sourcePages": "229",
+    "sourceItem": "str. 229",
+    "question": "Proč je barvivo z mrkve nebo rajčat barevné?",
+    "options": [
+      "Obsahuje ionty železa v bílkovině",
+      "Má dlouhou řadu konjugovaných dvojných vazeb",
+      "Má mnoho skupin −OH na krátkém řetězci",
+      "Skládá se jen z nasycených uhlovodíků"
+    ],
+    "answer": 1,
+    "title": "Má dlouhou řadu konjugovaných dvojných vazeb",
+    "paragraphs": [
+      "Dlouhý úsek, kde se střídají dvojné a jednoduché vazby, dokáže pohlcovat viditelné světlo. Zbytek světla, který se odrazí, vidíme jako oranžovou nebo červenou barvu.",
+      "Nasycené uhlovodíky viditelné světlo nepohlcují, a proto jsou bezbarvé. Železo barví krev, ne mrkev."
+    ],
+    "memory": "Dlouhé střídání = barva."
+  },
+  {
+    "id": 267,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Aromatické sloučeniny",
+    "bookRef": "Vacík · Aromatické sloučeniny · str. 230",
+    "sourcePages": "230",
+    "sourceItem": "str. 230",
+    "question": "Jaké jsou vazby mezi uhlíky v molekule benzenu?",
+    "options": [
+      "Tři krátké dvojné a tři dlouhé jednoduché",
+      "Všechny jednoduché, stejně jako v cyklohexanu",
+      "Všechny stejné, délkou mezi jednoduchou a dvojnou",
+      "Všechny dvojné, proto benzen snadno aduje brom"
+    ],
+    "answer": 2,
+    "title": "Všechny stejné, délkou mezi jednoduchou a dvojnou",
+    "paragraphs": [
+      "Šest elektronů π patří celému kruhu, ne jednotlivým dvojicím atomů. Rozdělí se rovnoměrně, takže každá vazba je taková „jeden a půl“.",
+      "Vzorec se třemi dvojnými vazbami je jen zjednodušený zápis. Lépe to ukazuje šestiúhelník s kroužkem uvnitř. Bromovou vodu benzen za běžných podmínek neodbarví."
+    ],
+    "memory": "Kroužek v šestiúhelníku = elektrony pro všechny."
+  },
+  {
+    "id": 268,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Aromatické sloučeniny",
+    "bookRef": "Vacík · Aromatické sloučeniny · str. 230",
+    "sourcePages": "230",
+    "sourceItem": "str. 230",
+    "question": "Kolik elektronů π může mít rovinný cyklus, aby byl podle pravidla 4n + 2 aromatický?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "6"
+    ],
+    "answer": 3,
+    "title": "6",
+    "paragraphs": [
+      "Za n dosazujeme 0, 1, 2 a tak dále. Vyjde 2, 6, 10, 14. Benzen má tři dvojné vazby po dvou elektronech, tedy 6, což odpovídá n = 1.",
+      "Čísla 4, 8 a 12 jsou násobky čtyř a pravidlu nevyhovují. Takové cykly zvláštní stálost benzenu nemají."
+    ],
+    "memory": "Aromatická čísla: 2, 6, 10, 14."
+  },
+  {
+    "id": 269,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Aromatické sloučeniny",
+    "bookRef": "Vacík · Aromatické sloučeniny · str. 231",
+    "sourcePages": "231",
+    "sourceItem": "str. 231",
+    "question": "Co říká delokalizační (rezonanční) energie benzenu 151 kJ · mol⁻¹?",
+    "options": [
+      "O kolik je benzen stálejší než pomyslný cyklohexatrien",
+      "Kolik tepla vznikne spálením jednoho molu benzenu",
+      "Kolik energie je potřeba k vypaření benzenu",
+      "O kolik je benzen reaktivnější než alkeny"
+    ],
+    "answer": 0,
+    "title": "O kolik je benzen stálejší než pomyslný cyklohexatrien",
+    "paragraphs": [
+      "Kdyby měl benzen tři obyčejné dvojné vazby, měl by určitou energii. Skutečný benzen je o 151 kJ · mol⁻¹ níž, tedy pohodlněji usazený, protože se elektrony rozprostřely po kruhu.",
+      "Proto se aromatického kruhu nerad vzdává a místo adice u něj převládá substituce."
+    ],
+    "memory": "Rozprostřené elektrony = spokojený benzen."
+  },
+  {
+    "id": 270,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Rozdělení",
+    "bookRef": "Vacík · Rozdělení · str. 231",
+    "sourcePages": "231",
+    "sourceItem": "str. 231",
+    "question": "Z jakých dvou částí se v představě chemiků skládá derivát uhlovodíku?",
+    "options": [
+      "Z aniontu a kationtu",
+      "Z uhlovodíkového zbytku a funkční skupiny",
+      "Z cyklu a postranního řetězce",
+      "Z monomeru a katalyzátoru"
+    ],
+    "answer": 1,
+    "title": "Z uhlovodíkového zbytku a funkční skupiny",
+    "paragraphs": [
+      "Vezmi uhlovodík, odtrhni mu vodík a na volné místo připoj skupinu s jiným prvkem, třeba −OH. Kostra je zbytek R, skupina dává látce povahu.",
+      "Proto se všechny alkoholy chovají podobně, i když mají různě dlouhé řetězce. Pokud má látka jen uhlík a vodík, je to uhlovodík, ne derivát."
+    ],
+    "memory": "R je tělo, skupina je povaha."
+  },
+  {
+    "id": 271,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Rozdělení",
+    "bookRef": "Vacík · Rozdělení · str. 232",
+    "sourcePages": "232",
+    "sourceItem": "str. 232",
+    "question": "Který popis patří alicyklickým uhlovodíkům?",
+    "options": [
+      "Mají otevřený nerozvětvený řetězec",
+      "Obsahují alespoň jedno benzenové jádro",
+      "Jsou cyklické, ale nejsou aromatické",
+      "Obsahují v kruhu dusík nebo kyslík"
+    ],
+    "answer": 2,
+    "title": "Jsou cyklické, ale nejsou aromatické",
+    "paragraphs": [
+      "Slovo spojuje alifatický a cyklický: látka je do kruhu, ale chová se jako alifatická. Příkladem je cyklohexan.",
+      "Otevřený řetězec mají uhlovodíky acyklické neboli alifatické. Kruh s jiným prvkem než uhlíkem patří heterocyklům."
+    ],
+    "memory": "ALI-CYKLICKÝ = kruh s chováním řetězce."
+  },
+  {
+    "id": 272,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 233",
+    "sourcePages": "233",
+    "sourceItem": "str. 233",
+    "question": "Která skupina patří mezi hydrogensulfidy neboli thioalkoholy?",
+    "options": [
+      "−SO₃H",
+      "−NO₂",
+      "−CN",
+      "−SH"
+    ],
+    "answer": 3,
+    "title": "−SH",
+    "paragraphs": [
+      "Thioalkohol je alkohol, ve kterém kyslík vystřídala síra. Místo −OH tedy najdeme −SH. Předpona thio vždy hlásí síru na místě kyslíku.",
+      "Skupina −SO₃H patří sulfonovým kyselinám, −NO₂ nitrosloučeninám a −CN nitrilům."
+    ],
+    "memory": "THIO = síra místo kyslíku."
+  },
+  {
+    "id": 273,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 233",
+    "sourcePages": "233",
+    "sourceItem": "str. 233",
+    "question": "Jak se nazývají sloučeniny se skupinou −C≡N připojenou k uhlovodíkovému zbytku?",
+    "options": [
+      "Nitrily",
+      "Nitrosloučeniny",
+      "Aminy",
+      "Amidy"
+    ],
+    "answer": 0,
+    "title": "Nitrily",
+    "paragraphs": [
+      "Nitril má uhlík spojený s dusíkem trojnou vazbou. Příkladem je akrylonitril, ze kterého se vyrábějí umělá vlákna.",
+      "Nitrosloučeniny mají skupinu −NO₂, aminy −NH₂ a amidy −CO−NH₂. Všechny obsahují dusík, liší se jeho sousedy."
+    ],
+    "memory": "NitrIL má trojnou vazbu C≡N."
+  },
+  {
+    "id": 274,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 234",
+    "sourcePages": "234",
+    "sourceItem": "str. 234",
+    "question": "Podle čeho se vybírá základ systematického názvu acyklického uhlovodíku?",
+    "options": [
+      "Podle nejkratšího postranního řetězce",
+      "Podle hlavního, zpravidla nejdelšího řetězce",
+      "Podle celkového počtu uhlíků v molekule",
+      "Podle počtu atomů vodíku"
+    ],
+    "answer": 1,
+    "title": "Podle hlavního, zpravidla nejdelšího řetězce",
+    "paragraphs": [
+      "Najdi nejdelší souvislou cestu po uhlících, i když je na papíře zalomená. Ta dá název, například pentan. Vše ostatní jsou připojené skupiny.",
+      "Celkový počet uhlíků by klamal: 2-methylpropan má čtyři uhlíky, ale základem názvu je propan. Je-li v molekule násobná vazba nebo hlavní skupina, musí ležet v hlavním řetězci."
+    ],
+    "memory": "Nejdelší cesta dává příjmení."
+  },
+  {
+    "id": 275,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 235",
+    "sourcePages": "235",
+    "sourceItem": "str. 235",
+    "question": "Jak se jmenuje uhlovodíkový zbytek CH₂=CH−CH₂−?",
+    "options": [
+      "Vinyl",
+      "Propyl",
+      "Allyl",
+      "Benzyl"
+    ],
+    "answer": 2,
+    "title": "Allyl",
+    "paragraphs": [
+      "Allyl má tři uhlíky, dvojná vazba je na konci a volná vazba až na třetím uhlíku. Vinyl CH₂=CH− má uhlíky jen dva.",
+      "Propyl je nasycený zbytek propanu a benzyl obsahuje aromatické jádro, C₆H₅−CH₂−. Český název allylu připomíná česnek, latinsky Allium."
+    ],
+    "memory": "Vinyl 2 uhlíky, aLLyL o kousek deLší."
+  },
+  {
+    "id": 276,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 235",
+    "sourcePages": "235",
+    "sourceItem": "str. 235",
+    "question": "Proč se benzyl C₆H₅−CH₂− neřadí mezi aryly?",
+    "options": [
+      "Neobsahuje aromatické jádro",
+      "Má méně než šest atomů uhlíku",
+      "Obsahuje v kruhu dusík",
+      "Volnou vazbu nemá na jádře, ale na skupině CH₂"
+    ],
+    "answer": 3,
+    "title": "Volnou vazbu nemá na jádře, ale na skupině CH₂",
+    "paragraphs": [
+      "Aryl je zbytek, kterému chybí vodík přímo na aromatickém kruhu. Benzyl je zbytek toluenu odtržený na bočním uhlíku, takže se navazuje přes CH₂.",
+      "Aryl je naopak fenyl C₆H₅−. Rozdíl se pozná i v reakcích: benzylchlorid je mnohem reaktivnější než chlorbenzen."
+    ],
+    "memory": "FENyl drží kruhem, BENZyl ocáskem."
+  },
+  {
+    "id": 277,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 236",
+    "sourcePages": "236",
+    "sourceItem": "str. 236",
+    "question": "Jak se systematicky jmenuje látka CH₃−CO−CH₂−CH₃?",
+    "options": [
+      "Butanon",
+      "Butanal",
+      "Butanol",
+      "Butanová kyselina"
+    ],
+    "answer": 0,
+    "title": "Butanon",
+    "paragraphs": [
+      "Řetězec má čtyři uhlíky, základ je tedy butan. Skupina C=O uvnitř řetězce znamená keton a ten má koncovku -on.",
+      "Koncovku -al má aldehyd se skupinou −CHO na konci, -ol alkohol a -ová kyselina látka se skupinou −COOH."
+    ],
+    "memory": "-ON keton, -AL aldehyd, -OL alkohol."
+  },
+  {
+    "id": 278,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 237",
+    "sourcePages": "237",
+    "sourceItem": "str. 237",
+    "question": "Jaký vzájemný odstup mají na benzenovém jádře dvě skupiny v poloze meta?",
+    "options": [
+      "Jsou na sousedních uhlících",
+      "Je mezi nimi jeden uhlík jádra",
+      "Jsou přesně naproti sobě",
+      "Jsou na témže uhlíku"
+    ],
+    "answer": 1,
+    "title": "Je mezi nimi jeden uhlík jádra",
+    "paragraphs": [
+      "Čísla kolem kruhu: ortho je 1,2, tedy hned vedle, meta je 1,3, tedy ob jeden, a para je 1,4, tedy naproti.",
+      "Na jednom uhlíku dvě skupiny být nemohou, protože uhlík benzenu má jen jeden volný háček. Předpony platí pouze pro benzenové jádro."
+    ],
+    "memory": "Ortho = vedle, meta = mezera, para = protější."
+  },
+  {
+    "id": 279,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Homologické řady",
+    "bookRef": "Vacík · Homologické řady · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "O jakou skupinu se liší dva sousední členové homologické řady?",
+    "options": [
+      "CH₃",
+      "CH₄",
+      "CH₂",
+      "C₂H₂"
+    ],
+    "answer": 2,
+    "title": "CH₂",
+    "paragraphs": [
+      "Methan CH₄, ethan C₂H₆, propan C₃H₈: každý další má o jeden uhlík a dva vodíky víc. Řetězec se prodlouží o jeden článek CH₂.",
+      "Skupina CH₃ je na konci řetězce, ale rozdíl mezi členy nedělá. Kdyby se přidávala celá, nevycházel by počet vodíků."
+    ],
+    "memory": "Další vagon vlaku = CH₂."
+  },
+  {
+    "id": 280,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Homologické řady",
+    "bookRef": "Vacík · Homologické řady · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Které uhlovodíky mají stejný obecný vzorec CₙH₂ₙ jako alkeny?",
+    "options": [
+      "Alkany",
+      "Alkiny",
+      "Alkadieny",
+      "Cykloalkany"
+    ],
+    "answer": 3,
+    "title": "Cykloalkany",
+    "paragraphs": [
+      "Dvojná vazba ubere proti alkanu dva vodíky. Stejně dva vodíky zmizí, když se konce řetězce spojí do kruhu. Propen i cyklopropan jsou proto C₃H₆.",
+      "Alkany mají CₙH₂ₙ₊₂, alkiny a alkadieny CₙH₂ₙ₋₂. Podle samotného vzorce tedy alken od cykloalkanu nepoznáš."
+    ],
+    "memory": "Kruh nebo dvojná vazba: pokaždé −2 H."
+  },
+  {
+    "id": 281,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Homologické řady",
+    "bookRef": "Vacík · Homologické řady · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Ethan vře při −89 °C, ethanol při 78 °C. Co ten velký rozdíl způsobuje?",
+    "options": [
+      "Vodíkové vazby mezi molekulami ethanolu",
+      "Silnější vazby C−C uvnitř ethanolu",
+      "Iontová stavba ethanolu",
+      "Dvojná vazba v molekule ethanolu"
+    ],
+    "answer": 0,
+    "title": "Vodíkové vazby mezi molekulami ethanolu",
+    "paragraphs": [
+      "Molekuly ethanolu se drží za ruce přes skupiny −OH. Aby odletěly do plynu, musí se nejdřív pustit, a to stojí energii. Ethan takové držení nemá.",
+      "Při varu se vazby uvnitř molekul netrhají, jejich pevnost tedy nerozhoduje. Ethanol není iontový ani nenasycený."
+    ],
+    "memory": "−OH se drží za ruce."
+  },
+  {
+    "id": 282,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkany",
+    "bookRef": "Vacík · Alkany · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Proč nasycené uhlovodíky reagují převážně radikálovým mechanismem?",
+    "options": [
+      "Obsahují volné elektronové páry, které lákají kationty",
+      "Jejich vazby jsou nepolární a nenabízejí náboj, na který by činidlo zaútočilo",
+      "Mají slabé vazby π, které se snadno štěpí",
+      "Ve vodě se rozpadají na ionty"
+    ],
+    "answer": 1,
+    "title": "Jejich vazby jsou nepolární a nenabízejí náboj, na který by činidlo zaútočilo",
+    "paragraphs": [
+      "Vazby C−C a C−H mají elektrony rozdělené skoro rovným dílem. Není tu plus ani minus, za které by se nabité činidlo chytilo. Vazba se proto roztrhne napůl a vzniknou radikály.",
+      "Volné páry mají třeba aminy, vazby π alkeny. Kvůli této netečnosti se alkanům dříve říkalo parafiny, málo slučivé."
+    ],
+    "memory": "Bez náboje se trhá napůl."
+  },
+  {
+    "id": 283,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkany",
+    "bookRef": "Vacík · Alkany · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Kolik molekul kyslíku je potřeba k dokonalému spálení jedné molekuly pentanu C₅H₁₂?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "11"
+    ],
+    "answer": 2,
+    "title": "8",
+    "paragraphs": [
+      "Pět uhlíků odejde jako 5 CO₂ (10 atomů kyslíku), dvanáct vodíků jako 6 H₂O (6 atomů). Dohromady 16 atomů, tedy 8 molekul O₂.",
+      "Rovnice zní C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O. Číslo 11 je součet molekul produktů, ne kyslíku."
+    ],
+    "memory": "Uhlíky + čtvrtina vodíků: 5 + 3 = 8."
+  },
+  {
+    "id": 284,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkany",
+    "bookRef": "Vacík · Alkany · str. 238",
+    "sourcePages": "238",
+    "sourceItem": "str. 238",
+    "question": "Jak při chloraci methanu získat ve směsi co nejvíce chlormethanu CH₃Cl?",
+    "options": [
+      "Použít velký nadbytek chloru",
+      "Vyloučit světlo i zahřívání",
+      "Přidat vodu",
+      "Použít velký nadbytek methanu"
+    ],
+    "answer": 3,
+    "title": "Použít velký nadbytek methanu",
+    "paragraphs": [
+      "Když je kolem hodně methanu, radikál chloru narazí spíš na něj než na už vzniklý CH₃Cl. Reakce se proto u prvního stupně z velké části zastaví.",
+      "Nadbytek chloru by naopak nahrazoval další vodíky až k CCl₄. Bez světla nebo tepla by reakce ani nezačala."
+    ],
+    "memory": "Hodně CH₄ = jen jeden Cl."
+  },
+  {
+    "id": 285,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkany",
+    "bookRef": "Vacík · Alkany · str. 239",
+    "sourcePages": "239",
+    "sourceItem": "str. 239",
+    "question": "Kam se naváže chlor při reakci toluenu s chlorem na slunečním světle?",
+    "options": [
+      "Na skupinu CH₃",
+      "Na jádro do polohy para",
+      "Na jádro do polohy meta",
+      "Na všechny uhlíky jádra najednou"
+    ],
+    "answer": 0,
+    "title": "Na skupinu CH₃",
+    "paragraphs": [
+      "Světlo rozštěpí chlor na radikály a ty útočí na boční řetězec, kde se vodík trhá snadno. Vznikne benzylchlorid C₆H₅−CH₂Cl.",
+      "Na jádro se chlor dostane za přítomnosti katalyzátoru, například FeCl₃, bez světla. To je elektrofilní substituce a míří do poloh ortho a para."
+    ],
+    "memory": "SSS: slunce, substituce, strana (řetězec). Katalyzátor = kruh."
+  },
+  {
+    "id": 286,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkany",
+    "bookRef": "Vacík · Alkany · str. 239",
+    "sourcePages": "239",
+    "sourceItem": "str. 239",
+    "question": "Co se děje při krakování ropných uhlovodíků?",
+    "options": [
+      "Krátké řetězce se spojují v dlouhé",
+      "Dlouhé řetězce se štěpí na kratší",
+      "Uhlovodíky se spalují na CO₂",
+      "Z uhlovodíků se vymrazí parafin"
+    ],
+    "answer": 1,
+    "title": "Dlouhé řetězce se štěpí na kratší",
+    "paragraphs": [
+      "Anglické crack znamená prasknout. Teplem dlouhé molekuly popraskají na kratší, ze kterých je benzin, a vznikne i hodně ethylenu a propylenu.",
+      "Děj probíhá bez kyslíku, jinak by směs shořela. Spojování malých molekul v dlouhé je naopak polymerace."
+    ],
+    "memory": "CRACK = řetězec praskl."
+  },
+  {
+    "id": 287,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkany",
+    "bookRef": "Vacík · Alkany · str. 239",
+    "sourcePages": "239",
+    "sourceItem": "str. 239",
+    "question": "Proč jsou cyklopropan a cyklobutan reaktivnější než cyklohexan?",
+    "options": [
+      "Obsahují dvojnou vazbu",
+      "Jsou aromatické",
+      "Mají velké vnitřní pnutí kvůli stlačeným vazebným úhlům",
+      "Mají ve svých molekulách volný elektronový pár"
+    ],
+    "answer": 2,
+    "title": "Mají velké vnitřní pnutí kvůli stlačeným vazebným úhlům",
+    "paragraphs": [
+      "Uhlík chce mezi vazbami asi 109°. V trojúhelníku je ale jen 60° a ve čtverci kolem 90°. Molekula je napjatá jako ohnutá větvička a ráda se rozevře.",
+      "Cyklohexan se poskládá do židličky, kde úhly sedí, a proto je klidný jako obyčejný alkan. Žádný z těchto kruhů dvojnou vazbu nemá."
+    ],
+    "memory": "Malý kruh = napnutá pružina."
+  },
+  {
+    "id": 288,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkany",
+    "bookRef": "Vacík · Alkany · str. 239",
+    "sourcePages": "239",
+    "sourceItem": "str. 239",
+    "question": "Který uhlovodík tvoří hlavní část bioplynu i důlního plynu?",
+    "options": [
+      "Ethylen",
+      "Butan",
+      "Acetylen",
+      "Methan"
+    ],
+    "answer": 3,
+    "title": "Methan",
+    "paragraphs": [
+      "Methan CH₄ vzniká, když mikrobi rozkládají rostlinné zbytky bez vzduchu: v bažině, v hnojišti i v bachoru krávy. Uvolňuje se také z uhelných slojí.",
+      "Se vzduchem je výbušný, proto je v dolech tak nebezpečný. Butan známe ze zapalovačů, ethylen a acetylen se vyrábějí průmyslově."
+    ],
+    "memory": "MEthan z MEčálu... močálu."
+  },
+  {
+    "id": 289,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkeny",
+    "bookRef": "Vacík · Alkeny · str. 240",
+    "sourcePages": "240",
+    "sourceItem": "str. 240",
+    "question": "Jak se dá bromovou vodou rozlišit hexan a hexen?",
+    "options": [
+      "Hexen ji odbarví, hexan ve tmě ne",
+      "Hexan ji odbarví, hexen ne",
+      "Obě látky ji odbarví stejně rychle",
+      "S hexenem se bromová voda zbarví modře"
+    ],
+    "answer": 0,
+    "title": "Hexen ji odbarví, hexan ve tmě ne",
+    "paragraphs": [
+      "Brom je hnědý. Dvojná vazba si ho okamžitě vezme na sebe a vznikne bezbarvá sloučenina. Hexan dvojnou vazbu nemá, takže barva zůstane.",
+      "Na světle by hexan s bromem reagoval také, ale jinak a pomaleji, substitucí. Proto se zkouška dělá bez ozáření. Modře se barví jod se škrobem."
+    ],
+    "memory": "Dvojná vazba spolkne hnědou."
+  },
+  {
+    "id": 290,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkeny",
+    "bookRef": "Vacík · Alkeny · str. 240",
+    "sourcePages": "240",
+    "sourceItem": "str. 240",
+    "question": "U kterého alkenu nemá Markovnikovovo pravidlo význam?",
+    "options": [
+      "U propenu",
+      "U 2-butenu",
+      "U 1-butenu",
+      "U 2-methylpropenu"
+    ],
+    "answer": 1,
+    "title": "U 2-butenu",
+    "paragraphs": [
+      "Pravidlo říká, na který uhlík dvojné vazby půjde vodík a na který zbytek. V 2-butenu CH₃−CH=CH−CH₃ jsou oba uhlíky stejné, takže je jedno, kam co přijde.",
+      "U ostatních je dvojná vazba umístěna nesouměrně, uhlíky mají různý počet vodíků, a proto jeden produkt převládne."
+    ],
+    "memory": "Souměrný alken nemá co řešit."
+  },
+  {
+    "id": 291,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkeny",
+    "bookRef": "Vacík · Alkeny · str. 240",
+    "sourcePages": "240",
+    "sourceItem": "str. 240",
+    "question": "Jak se z propenu vyrobí 2-propanol pomocí kyseliny sírové?",
+    "options": [
+      "Kyselina propen odvodní",
+      "Kyselina propen spálí na CO₂ a voda zkapalní",
+      "Kyselina se aduje a vzniklý ester se rozloží vodou",
+      "Kyselina nahradí vodík skupinou −SO₃H na jádře"
+    ],
+    "answer": 2,
+    "title": "Kyselina se aduje a vzniklý ester se rozloží vodou",
+    "paragraphs": [
+      "Nejdřív se na dvojnou vazbu připojí H a zbytek −OSO₃H. Voda pak tento zbytek vymění za −OH a kyselina se uvolní zpátky.",
+      "Výsledkem je, jako by se na propen adovala voda. Skupina −OH skončí na prostředním uhlíku podle Markovnikova, proto 2-propanol."
+    ],
+    "memory": "Kyselina přivede, voda vymění."
+  },
+  {
+    "id": 292,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkeny",
+    "bookRef": "Vacík · Alkeny · str. 241",
+    "sourcePages": "241",
+    "sourceItem": "str. 241",
+    "question": "Co vznikne z propenu studeným zředěným roztokem manganistanu draselného?",
+    "options": [
+      "Kyselina octová a mravenčí",
+      "Propan",
+      "Polypropylen",
+      "Dvojsytný alkohol propan-1,2-diol"
+    ],
+    "answer": 3,
+    "title": "Dvojsytný alkohol propan-1,2-diol",
+    "paragraphs": [
+      "Studený manganistan je šetrný. Dvojnou vazbu jen otevře a na oba uhlíky připojí −OH. Fialová barva přitom zmizí.",
+      "Teplý roztok je tvrdší, molekulu v místě dvojné vazby rozetne a vzniknou kyseliny. K propanu by byl potřeba vodík."
+    ],
+    "memory": "Studený přidá dvě OH, teplý řeže."
+  },
+  {
+    "id": 293,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkeny",
+    "bookRef": "Vacík · Alkeny · str. 241",
+    "sourcePages": "241",
+    "sourceItem": "str. 241",
+    "question": "Která surovina vzniká krakováním ropy a asi z poloviny se spotřebuje na výrobu polyethylenu?",
+    "options": [
+      "Ethylen",
+      "Ethan",
+      "Acetylen",
+      "Benzen"
+    ],
+    "answer": 0,
+    "title": "Ethylen",
+    "paragraphs": [
+      "Ethylen neboli ethen CH₂=CH₂ je nejdůležitější stavební kostka organického průmyslu. Jeho molekuly se otevřením dvojné vazby spojí do dlouhého řetězu, ze kterého jsou sáčky a láhve.",
+      "Ethan dvojnou vazbu nemá, takže polymerovat nemůže. V názvu polyethylen je surovina přímo schovaná."
+    ],
+    "memory": "POLY-ETHYLEN = mnoho ethylenů."
+  },
+  {
+    "id": 294,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkadieny",
+    "bookRef": "Vacík · Alkadieny · str. 242",
+    "sourcePages": "242",
+    "sourceItem": "str. 242",
+    "question": "Kam se při 1,4-adici bromu na 1,3-butadien přesune dvojná vazba?",
+    "options": [
+      "Na začátek řetězce",
+      "Doprostřed molekuly",
+      "Zanikne úplně",
+      "Mezi uhlík a brom"
+    ],
+    "answer": 1,
+    "title": "Doprostřed molekuly",
+    "paragraphs": [
+      "Brom se chytí obou konců řetězce. Zbylé elektrony se sejdou uprostřed a vytvoří novou dvojnou vazbu. Vznikne 1,4-dibrom-2-buten.",
+      "Je to možné jen u konjugovaných dienů, kde se vazby ovlivňují. Při adici 1,2 zůstane dvojná vazba na kraji. Úplně zanikne až po přidání druhé molekuly bromu."
+    ],
+    "memory": "Brom na kraje, vazba do středu."
+  },
+  {
+    "id": 295,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkiny",
+    "bookRef": "Vacík · Alkiny · str. 242",
+    "sourcePages": "242",
+    "sourceItem": "str. 242",
+    "question": "Co vznikne adicí vody na acetylen?",
+    "options": [
+      "Kyselina octová",
+      "Ethylenglykol",
+      "Acetaldehyd",
+      "Aceton"
+    ],
+    "answer": 2,
+    "title": "Acetaldehyd",
+    "paragraphs": [
+      "Voda se připojí na trojnou vazbu a vznikne vinylalkohol, skupina −OH na dvojné vazbě. Ten je nestálý a hned se přesmykne na acetaldehyd CH₃−CHO.",
+      "Kyselina octová z acetaldehydu vznikne až další oxidací. Reakce potřebuje kyselinu sírovou a rtuťnaté soli jako katalyzátor."
+    ],
+    "memory": "OH na dvojné vazbě nevydrží, udělá se C=O."
+  },
+  {
+    "id": 296,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Alkiny",
+    "bookRef": "Vacík · Alkiny · str. 243",
+    "sourcePages": "243",
+    "sourceItem": "str. 243",
+    "question": "Co jsou acetylidy a na co je u nich potřeba pozor?",
+    "options": [
+      "Estery kyseliny octové, silně jedovaté",
+      "Polymery acetylenu, snadno hořlavé",
+      "Acetylen rozpuštěný v acetonu, leptavý",
+      "Soli acetylenu, u těžkých kovů výbušné"
+    ],
+    "answer": 3,
+    "title": "Soli acetylenu, u těžkých kovů výbušné",
+    "paragraphs": [
+      "Vodíky u trojné vazby lze nahradit kovem, takže se acetylen chová jako velmi slabá kyselina. Acetylid stříbra nebo mědi může po vysušení vybuchnout i nárazem.",
+      "Proto se acetylen nerozvádí měděnými trubkami. Estery kyseliny octové jsou acetáty, ne acetylidy, a zpravidla voní."
+    ],
+    "memory": "AcetyLID vybuchne, aceTÁT voní."
+  },
+  {
+    "id": 297,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Areny",
+    "bookRef": "Vacík · Areny · str. 243",
+    "sourcePages": "243",
+    "sourceItem": "str. 243",
+    "question": "Která skupina na benzenovém jádře řídí další substituent do polohy meta?",
+    "options": [
+      "−NO₂",
+      "−OH",
+      "−CH₃",
+      "−NH₂"
+    ],
+    "answer": 0,
+    "title": "−NO₂",
+    "paragraphs": [
+      "Nitroskupina odsává elektrony z jádra, nejvíc z poloh ortho a para. Elektrofil, který elektrony hledá, si proto vybere meta, kde je jich ztráta nejmenší.",
+      "Skupiny −OH, −NH₂ a −CH₃ elektrony do kruhu naopak dodávají a posílají nováčka do ortho a para. K meta patří také −COOH a −SO₃H."
+    ],
+    "memory": "Kdo saje, posílá do META."
+  },
+  {
+    "id": 298,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Areny",
+    "bookRef": "Vacík · Areny · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Čím se nitruje benzen na nitrobenzen?",
+    "options": [
+      "Roztokem dusičnanu sodného",
+      "Směsí kyseliny dusičné a sírové",
+      "Plynným dusíkem za tlaku",
+      "Amoniakem s katalyzátorem"
+    ],
+    "answer": 1,
+    "title": "Směsí kyseliny dusičné a sírové",
+    "paragraphs": [
+      "Kyselina sírová pomůže z kyseliny dusičné vytvořit silně elektrofilní částici NO₂⁺. Ta se naváže na jádro a vytlačí z něj H⁺.",
+      "Samotný dusík je příliš netečný a amoniak je nukleofil, který se benzenu vyhýbá. Směs obou kyselin se nazývá nitrační směs."
+    ],
+    "memory": "Nitrační směs = dusičná + sírová."
+  },
+  {
+    "id": 299,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Areny",
+    "bookRef": "Vacík · Areny · str. 244",
+    "sourcePages": "244",
+    "sourceItem": "str. 244",
+    "question": "Co vznikne úplnou katalytickou hydrogenací benzenu?",
+    "options": [
+      "Hexan",
+      "Toluen",
+      "Cyklohexan",
+      "Hexachlorcyklohexan"
+    ],
+    "answer": 2,
+    "title": "Cyklohexan",
+    "paragraphs": [
+      "Na kruh se připojí šest atomů vodíku, na každý uhlík jeden navíc. Kruh zůstane uzavřený, jen přestane být aromatický: C₆H₆ + 3 H₂ → C₆H₁₂.",
+      "Hexan by vznikl teprve roztržením kruhu. Hexachlorcyklohexan je výsledek adice chloru za ozáření."
+    ],
+    "memory": "Kruh zůstal, aroma zmizelo."
+  },
+  {
+    "id": 300,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Areny",
+    "bookRef": "Vacík · Areny · str. 245",
+    "sourcePages": "245",
+    "sourceItem": "str. 245",
+    "question": "Na co se používá oxidace p-xylenu?",
+    "options": [
+      "Na výrobu styrenu pro polystyren",
+      "Na výrobu kumenu pro fenol a aceton",
+      "Na výrobu naftalenu proti molům",
+      "Na výrobu kyseliny tereftalové pro polyesterová vlákna"
+    ],
+    "answer": 3,
+    "title": "Na výrobu kyseliny tereftalové pro polyesterová vlákna",
+    "paragraphs": [
+      "p-Xylen je benzen se dvěma skupinami CH₃ naproti sobě. Oxidací se z obou stane −COOH a vznikne kyselina tereftalová, základ polyesteru a lahví PET.",
+      "Styren se vyrábí z ethylbenzenu a kumen z benzenu a propenu. Písmeno T ve zkratce PET patří právě tereftalátu."
+    ],
+    "memory": "PET = polyethylen-Tereftalát."
+  }
+]

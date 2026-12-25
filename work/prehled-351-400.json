@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 351,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Suroviny",
+    "bookRef": "Vacík · Suroviny · str. 273",
+    "sourcePages": "273",
+    "sourceItem": "str. 273",
+    "question": "Která dvojice obsahuje jen fosilní suroviny?",
+    "options": [
+      "Dřevo a brambory",
+      "Uhlí a dřevo",
+      "Ropa a zemní plyn",
+      "Bavlna a ropa"
+    ],
+    "answer": 2,
+    "title": "Ropa a zemní plyn",
+    "paragraphs": [
+      "Fosilní suroviny vznikaly z dávných organismů miliony let. Patří k nim uhlí, ropa a zemní plyn. Nová zásoba za lidský život nevznikne.",
+      "Dřevo, brambory a bavlna jsou recentní, tedy současné. Každý rok dorůstají díky fotosyntéze."
+    ],
+    "memory": "Fosilní = stejně staré jako zkameněliny."
+  },
+  {
+    "id": 352,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Suroviny",
+    "bookRef": "Vacík · Suroviny · str. 273",
+    "sourcePages": "273",
+    "sourceItem": "str. 273",
+    "question": "Co je syntézní plyn vyráběný ze zemního plynu a vodní páry?",
+    "options": [
+      "Směs dusíku a kyslíku",
+      "Směs methanu a oxidu uhličitého",
+      "Čistý acetylen",
+      "Směs vodíku a oxidu uhelnatého"
+    ],
+    "answer": 3,
+    "title": "Směs vodíku a oxidu uhelnatého",
+    "paragraphs": [
+      "Methan s vodní párou na horkém niklu dá CH₄ + H₂O → CO + 3 H₂. Z této směsi se pak syntetizuje například methanol, odtud název.",
+      "Dusík s kyslíkem tvoří vzduch a směs methanu s CO₂ odpovídá bioplynu."
+    ],
+    "memory": "SYNtézní = suroviny pro SYNtézu: CO + H₂."
+  },
+  {
+    "id": 353,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Suroviny",
+    "bookRef": "Vacík · Suroviny · str. 274",
+    "sourcePages": "274",
+    "sourceItem": "str. 274",
+    "question": "Podle čeho se v destilační koloně dělí ropa na benzin, petrolej a naftu?",
+    "options": [
+      "Podle teploty varu",
+      "Podle barvy",
+      "Podle rozpustnosti ve vodě",
+      "Podle elektrického náboje"
+    ],
+    "answer": 0,
+    "title": "Podle teploty varu",
+    "paragraphs": [
+      "Krátké molekuly se drží slabě, vypaří se snadno a vystoupají vysoko. Dlouhé zůstávají dole. Z kolony se tak v různých patrech odebírají různé směsi neboli frakce.",
+      "Žádná frakce není čistá látka, je to vždy směs uhlovodíků s podobným bodem varu. Dole zbude mazut."
+    ],
+    "memory": "Krátké nahoru, dlouhé dolů."
+  },
+  {
+    "id": 354,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Suroviny",
+    "bookRef": "Vacík · Suroviny · str. 274",
+    "sourcePages": "274",
+    "sourceItem": "str. 274",
+    "question": "Co je mazut?",
+    "options": [
+      "Nejtěkavější frakce ropy",
+      "Zbytek po destilaci ropy",
+      "Plyn unikající z uhlí",
+      "Druh syntetického kaučuku"
+    ],
+    "answer": 1,
+    "title": "Zbytek po destilaci ropy",
+    "paragraphs": [
+      "Když z ropy oddestilují lehčí frakce, zůstane hustý tmavý zbytek. Buď se jím topí, nebo se destiluje dál ve vakuu na oleje a zbude asfalt.",
+      "Vakuum pomáhá proto, že látky v něm vřou při nižší teplotě a nerozkládají se. Nejtěkavější jsou uhlovodíkové plyny propan a butan."
+    ],
+    "memory": "Mazut = mastný zbytek."
+  },
+  {
+    "id": 355,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Suroviny",
+    "bookRef": "Vacík · Suroviny · str. 274",
+    "sourcePages": "274",
+    "sourceItem": "str. 274",
+    "question": "Který druh uhlí je nejstarší a nejvýhřevnější?",
+    "options": [
+      "Hnědé uhlí",
+      "Lignit",
+      "Antracit",
+      "Rašelina"
+    ],
+    "answer": 2,
+    "title": "Antracit",
+    "paragraphs": [
+      "Čím déle rostlinné zbytky leží pod tlakem a teplem, tím víc ztrácejí vodu, kyslík a vodík a zbývá v nich hlavně uhlík. Antracit je na konci této cesty.",
+      "Pořadí podle stáří je rašelina, lignit a hnědé uhlí, černé uhlí, antracit. Rašelina se ještě za uhlí nepočítá."
+    ],
+    "memory": "Antracit = antický, nejstarší."
+  },
+  {
+    "id": 356,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Suroviny",
+    "bookRef": "Vacík · Suroviny · str. 274",
+    "sourcePages": "274",
+    "sourceItem": "str. 274",
+    "question": "Co vzniká, když se černé uhlí zahřívá asi na 900 °C bez přístupu vzduchu?",
+    "options": [
+      "Popel a oxid uhličitý",
+      "Grafit a voda",
+      "Benzin a nafta",
+      "Koks, dehet a karbonizační plyn"
+    ],
+    "answer": 3,
+    "title": "Koks, dehet a karbonizační plyn",
+    "paragraphs": [
+      "Bez vzduchu uhlí nemůže shořet. Rozpadne se na plyn, na hustou kapalinu dehet a pevný zbytek koks, který je skoro čistý uhlík.",
+      "Popel a CO₂ by vznikly při hoření. Benzin a nafta pocházejí z ropy."
+    ],
+    "memory": "Karbonizace: plyn, dehet, koks = g, l, s."
+  },
+  {
+    "id": 357,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Suroviny",
+    "bookRef": "Vacík · Suroviny · str. 275",
+    "sourcePages": "275",
+    "sourceItem": "str. 275",
+    "question": "Proč je svítiplyn pro domácnost nebezpečnější než zemní plyn?",
+    "options": [
+      "Obsahuje jedovatý oxid uhelnatý",
+      "Obsahuje chlor",
+      "Hoří bez kyslíku",
+      "Je radioaktivní"
+    ],
+    "answer": 0,
+    "title": "Obsahuje jedovatý oxid uhelnatý",
+    "paragraphs": [
+      "Svítiplyn se vyráběl z uhlí a obsahoval několik procent CO. I nezapálený únik proto mohl člověka otrávit.",
+      "Zemní plyn je hlavně methan, který jedovatý není. Nebezpečí výbuchu ale hrozí u obou a při špatném spalování vzniká CO i ze zemního plynu."
+    ],
+    "memory": "Svítiplyn = skrytý CO."
+  },
+  {
+    "id": 358,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 275",
+    "sourcePages": "275",
+    "sourceItem": "str. 275",
+    "question": "Jak se liší termoplast od reaktoplastu při zahřátí?",
+    "options": [
+      "Reaktoplast měkne, termoplast se hned rozloží",
+      "Termoplast měkne, reaktoplast se nakonec rozloží",
+      "Oba měknou, ale reaktoplast rychleji",
+      "Termoplast ztvrdne natrvalo, reaktoplast zkapalní"
+    ],
+    "answer": 1,
+    "title": "Termoplast měkne, reaktoplast se nakonec rozloží",
+    "paragraphs": [
+      "Termoplast je hromada volných řetězců, které po zahřátí kloužou jako špagety. Reaktoplast je jedna obří síť spojená příčkami, která povolit nemůže.",
+      "Proto se PET láhve dají roztavit a znovu použít, kdežto bakelitová zásuvka ne."
+    ],
+    "memory": "Termoplast = čokoláda, reaktoplast = vejce natvrdo."
+  },
+  {
+    "id": 359,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 275",
+    "sourcePages": "275",
+    "sourceItem": "str. 275",
+    "question": "Která vlastnost je typická pro elastomery?",
+    "options": [
+      "Teplem se natrvalo vytvrdí",
+      "Vedou elektrický proud",
+      "Po natažení se vracejí do původního tvaru",
+      "Rozpouštějí se ve vodě"
+    ],
+    "answer": 2,
+    "title": "Po natažení se vracejí do původního tvaru",
+    "paragraphs": [
+      "Elastomer má dlouhé zkroucené řetězce, které se tahem narovnají a po uvolnění zase smotají. Typickým příkladem je kaučuk.",
+      "Trvalé vytvrzení teplem je znakem reaktoplastů. Kaučuk je naopak dobrý izolant a ve vodě se nerozpouští."
+    ],
+    "memory": "ELASTomer = ELASTická gumička."
+  },
+  {
+    "id": 360,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 276",
+    "sourcePages": "276",
+    "sourceItem": "str. 276",
+    "question": "Čím se liší polykondenzace od polymerace?",
+    "options": [
+      "Probíhá jen u látek s dvojnou vazbou",
+      "Vzniká při ní vždy jen krátký řetězec",
+      "Při polymeraci se uvolňuje voda, při polykondenzaci ne",
+      "Odštěpuje se při ní malá molekula, například voda"
+    ],
+    "answer": 3,
+    "title": "Odštěpuje se při ní malá molekula, například voda",
+    "paragraphs": [
+      "Při polymeraci se molekuly spojí otevřením dvojných vazeb a nic nezbude. Při polykondenzaci spolu reagují skupiny na koncích a pokaždé vypadne třeba voda.",
+      "Takto vzniká nylon nebo polyester. Dvojná vazba je potřeba právě k polymeraci, ne k polykondenzaci."
+    ],
+    "memory": "KONDENZace = kapka vody bokem."
+  },
+  {
+    "id": 361,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 276",
+    "sourcePages": "276",
+    "sourceItem": "str. 276",
+    "question": "Kterou reakcí vznikají polyurethany (například molitan)?",
+    "options": [
+      "Polyadicí",
+      "Polykondenzací",
+      "Hydrolýzou",
+      "Krakováním"
+    ],
+    "answer": 0,
+    "title": "Polyadicí",
+    "paragraphs": [
+      "Spojují se dvě různé látky, diisokyanát a dvojsytný alkohol, a přitom se nic neodštěpí. Jen se přesune vodík. Proto adice, tedy přidávání.",
+      "Polykondenzaci připomíná tím, že jsou potřeba dva druhy molekul, liší se ale chybějícím vedlejším produktem."
+    ],
+    "memory": "Poly-ADICE: přidej, nic nevyhoď."
+  },
+  {
+    "id": 362,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 276",
+    "sourcePages": "276",
+    "sourceItem": "str. 276",
+    "question": "K čemu slouží v plastech změkčovadla?",
+    "options": [
+      "Zpomalují stárnutí vlivem kyslíku",
+      "Dodávají vláčnost a ohebnost",
+      "Barví plast",
+      "Zvětšují objem a zlevňují výrobek"
+    ],
+    "answer": 1,
+    "title": "Dodávají vláčnost a ohebnost",
+    "paragraphs": [
+      "Malé molekuly změkčovadla se vmáčknou mezi dlouhé řetězce, oddálí je a umožní jim klouzat. Tvrdé PVC na trubky se tak změní v ohebnou koženku.",
+      "Stárnutí brzdí stabilizátory, barvu dávají pigmenty a objem zvětšují plniva."
+    ],
+    "memory": "Změkčovadlo = olej mezi špagetami."
+  },
+  {
+    "id": 363,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 277",
+    "sourcePages": "277",
+    "sourceItem": "str. 277",
+    "question": "Ze kterého plastu se vyrábí organické sklo (plexisklo)?",
+    "options": [
+      "Z polystyrenu",
+      "Z polyethylenu",
+      "Z polymethylmethakrylátu",
+      "Z polyvinylchloridu"
+    ],
+    "answer": 2,
+    "title": "Z polymethylmethakrylátu",
+    "paragraphs": [
+      "Polymethylmethakrylát PMMA je průhledný, lehký a při nárazu se netříští na ostré střepy. Najdeš ho v krytech, čočkách i zubních náhradách.",
+      "Příbuzný polymer, který lépe přijímá vodu, sloužil k výrobě měkkých kontaktních čoček. Jejich vynálezcem byl Otto Wichterle."
+    ],
+    "memory": "PlexisKLO = PMMA, Průhledná MAteriál na okna."
+  },
+  {
+    "id": 364,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 278",
+    "sourcePages": "278",
+    "sourceItem": "str. 278",
+    "question": "Ze kterých dvou látek vzniká polyester PET?",
+    "options": [
+      "Z fenolu a formaldehydu",
+      "Z hexamethylendiaminu a kyseliny adipové",
+      "Z močoviny a formaldehydu",
+      "Z ethylenglykolu a kyseliny tereftalové"
+    ],
+    "answer": 3,
+    "title": "Z ethylenglykolu a kyseliny tereftalové",
+    "paragraphs": [
+      "Poly-ester musí vzniknout z alkoholu a kyseliny. Protože má řetěz růst na obě strany, alkohol má dvě skupiny −OH a kyselina dvě skupiny −COOH.",
+      "Z fenolu a formaldehydu je bakelit, z diaminu a adipové kyseliny nylon, z močoviny a formaldehydu aminoplast."
+    ],
+    "memory": "PET: Poly-Ethylen (glykol) + Tereftalová."
+  },
+  {
+    "id": 365,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 278",
+    "sourcePages": "278",
+    "sourceItem": "str. 278",
+    "question": "Co má nylon (polyamid) společného s bílkovinami?",
+    "options": [
+      "Jednotky jsou spojeny skupinou −CO−NH−",
+      "Je složen z aminokyselin s postranními řetězci",
+      "Vzniká na ribozomech",
+      "Obsahuje disulfidové můstky"
+    ],
+    "answer": 0,
+    "title": "Jednotky jsou spojeny skupinou −CO−NH−",
+    "paragraphs": [
+      "V bílkovině se vazba −CO−NH− nazývá peptidová, v nylonu amidová. Je to totéž spojení kyseliny a aminu, proto je nylon trochu podobný hedvábí.",
+      "Nylon ale nemá pestré pořadí dvaceti aminokyselin, jen pravidelně opakované stejné dílky."
+    ],
+    "memory": "Poly-AMID = −CO−NH− jako v hedvábí."
+  },
+  {
+    "id": 366,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 278",
+    "sourcePages": "278",
+    "sourceItem": "str. 278",
+    "question": "Který plast byl první synteticky vyrobený a z čeho vzniká?",
+    "options": [
+      "Teflon, z tetrafluorethenu",
+      "Bakelit, z fenolu a formaldehydu",
+      "Polystyren, ze styrenu",
+      "Silikon, z křemíku a kyslíku"
+    ],
+    "answer": 1,
+    "title": "Bakelit, z fenolu a formaldehydu",
+    "paragraphs": [
+      "Leo Baekeland ho připravil roku 1907. Je to tvrdý, tmavý reaktoplast, který nevede proud ani teplo, takže z něj byly telefony, vypínače a držadla.",
+      "Protože je zesíťovaný, nedá se po vytvrzení znovu tvarovat. Ostatní plasty přišly až později."
+    ],
+    "memory": "BAKElit = BAEKEland + pečení (bake)."
+  },
+  {
+    "id": 367,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Plasty",
+    "bookRef": "Vacík · Plasty · str. 279",
+    "sourcePages": "279",
+    "sourceItem": "str. 279",
+    "question": "Které dva prvky se střídají v hlavním řetězci silikonů?",
+    "options": [
+      "Uhlík a dusík",
+      "Křemík a uhlík",
+      "Křemík a kyslík",
+      "Uhlík a kyslík"
+    ],
+    "answer": 2,
+    "title": "Křemík a kyslík",
+    "paragraphs": [
+      "Kostra −Si−O−Si−O− připomíná křemen, proto silikony snesou teplo. Na křemíku visí uhlovodíkové zbytky, které odpuzují vodu.",
+      "Spojují tak odolnost minerálu s ohebností plastu. Používají se na těsnění, formy na pečení i mazání."
+    ],
+    "memory": "SILIkon = SILIcium + kyslík."
+  },
+  {
+    "id": 368,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Elastomery",
+    "bookRef": "Vacík · Elastomery · str. 279",
+    "sourcePages": "279",
+    "sourceItem": "str. 279",
+    "question": "Co se děje s kaučukem při vulkanizaci sírou?",
+    "options": [
+      "Řetězce se rozštěpí na isopren",
+      "Ze sloučeniny se odstraní uhlík",
+      "Dvojné vazby se spálí na oxid siřičitý",
+      "Řetězce se propojí sirnými můstky"
+    ],
+    "answer": 3,
+    "title": "Řetězce se propojí sirnými můstky",
+    "paragraphs": [
+      "Surový kaučuk je v teple lepkavý a v zimě křehký. Síra vytvoří mezi řetězci příčky, takže se po natažení vrátí zpátky. Tak vzniká pryž.",
+      "Málo můstků dá pružnou pneumatiku, hodně můstků tvrdý ebonit."
+    ],
+    "memory": "Síra = sešívačka řetězců."
+  },
+  {
+    "id": 369,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Elastomery",
+    "bookRef": "Vacík · Elastomery · str. 279",
+    "sourcePages": "279",
+    "sourceItem": "str. 279",
+    "question": "Proč se butadien-akrylonitrilový kaučuk hodí na hadice a těsnění v čerpacích stanicích?",
+    "options": [
+      "Odolává olejům a ropným látkám",
+      "Rozpouští se v benzinu",
+      "Je nehořlavý kov",
+      "Přitahuje vodu"
+    ],
+    "answer": 0,
+    "title": "Odolává olejům a ropným látkám",
+    "paragraphs": [
+      "Skupiny −CN v akrylonitrilu jsou polární. Benzin a olej jsou nepolární, takže se do takového materiálu nevsakují a nebobtnají ho.",
+      "Platí pravidlo podobné se rozpouští v podobném. Běžný butadien-styrenový kaučuk se používá hlavně na pneumatiky a podrážky."
+    ],
+    "memory": "NBR = Nitril Brání Ropě."
+  },
+  {
+    "id": 370,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Pohonné látky",
+    "bookRef": "Vacík · Pohonné látky · str. 280",
+    "sourcePages": "280",
+    "sourceItem": "str. 280",
+    "question": "Co znamená, že má benzin oktanové číslo 95?",
+    "options": [
+      "Obsahuje přesně 95 % oktanu",
+      "Klepe v motoru jako směs 95 % isooktanu a 5 % heptanu",
+      "Vře při 95 °C",
+      "Shoří z něj 95 % hmotnosti"
+    ],
+    "answer": 1,
+    "title": "Klepe v motoru jako směs 95 % isooktanu a 5 % heptanu",
+    "paragraphs": [
+      "Isooktan (2,2,4-trimethylpentan) hoří klidně a má číslo 100, heptan se samovolně vzněcuje a má 0. Benzin se s jejich směsí porovná ve zkušebním motoru.",
+      "Číslo tedy popisuje chování, ne složení. Skutečný benzin je směs stovek uhlovodíků."
+    ],
+    "memory": "Oktan = odolnost proti klepání."
+  },
+  {
+    "id": 371,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Pohonné látky",
+    "bookRef": "Vacík · Pohonné látky · str. 280",
+    "sourcePages": "280",
+    "sourceItem": "str. 280",
+    "question": "Jaký je cíl reformování benzinu?",
+    "options": [
+      "Odstranit z benzinu veškerý vodík",
+      "Přeměnit benzin na naftu",
+      "Zvýšit oktanové číslo",
+      "Zvýšit obsah olova"
+    ],
+    "answer": 2,
+    "title": "Zvýšit oktanové číslo",
+    "paragraphs": [
+      "Nerozvětvené alkany hoří v motoru prudce a klepou. Reformování je na platinovém katalyzátoru přeskládá na rozvětvené, cyklické a aromatické uhlovodíky, které hoří klidněji.",
+      "Dříve se číslo zvyšovalo tetraethylolovem, které zamořovalo okolí silnic. Dnes se proto používá bezolovnatý benzin."
+    ],
+    "memory": "RE-FORMA: přeskládat molekuly."
+  },
+  {
+    "id": 372,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Detergenty",
+    "bookRef": "Vacík · Detergenty · str. 281",
+    "sourcePages": "281",
+    "sourceItem": "str. 281",
+    "question": "Jak molekula tenzidu odstraní mastnou skvrnu?",
+    "options": [
+      "Polárním koncem se zapíchne do tuku, nepolárním ve vodě",
+      "Tuk chemicky spálí na CO₂",
+      "Tuk přemění na bílkovinu",
+      "Nepolárním koncem se zapíchne do tuku, polárním zůstane ve vodě"
+    ],
+    "answer": 3,
+    "title": "Nepolárním koncem se zapíchne do tuku, polárním zůstane ve vodě",
+    "paragraphs": [
+      "Tenzid má ocásek, který miluje tuk, a hlavičku, která miluje vodu. Molekuly kapku tuku obklopí ocásky dovnitř a voda ji pak za hlavičky odnese.",
+      "Tuk se přitom nerozkládá, jen se rozptýlí na maličké kapky. Chemicky bílkoviny a tuky štěpí až enzymy přidané do prášku."
+    ],
+    "memory": "Ocásek do tuku, hlavička do vody."
+  },
+  {
+    "id": 373,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Detergenty",
+    "bookRef": "Vacík · Detergenty · str. 281",
+    "sourcePages": "281",
+    "sourceItem": "str. 281",
+    "question": "Proč některé syntetické detergenty škodily řekám víc než mýdlo?",
+    "options": [
+      "Mají rozvětvený řetězec, který se v přírodě rozkládá velmi pomalu",
+      "Obsahují kovovou rtuť",
+      "Zvyšují teplotu vody",
+      "Jsou nerozpustné a klesají ke dnu"
+    ],
+    "answer": 0,
+    "title": "Mají rozvětvený řetězec, který se v přírodě rozkládá velmi pomalu",
+    "paragraphs": [
+      "Mikroby umějí ukusovat rovný řetězec od konce, jako u mastných kyselin. Rozvětvení jim v tom překáží, takže látka zůstává ve vodě a pění.",
+      "Mýdlo má řetězec rovný a přírodního původu, proto se rozloží rychle. Fosfáty v pracích prášcích navíc hnojí řasy."
+    ],
+    "memory": "Rovný řetěz se sní, rozvětvený zůstane."
+  },
+  {
+    "id": 374,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Léčiva",
+    "bookRef": "Vacík · Léčiva · str. 282",
+    "sourcePages": "282",
+    "sourceItem": "str. 282",
+    "question": "Který účinek má paracetamol?",
+    "options": [
+      "Ničí bakterie",
+      "Tlumí bolest",
+      "Vyvolává celkové bezvědomí",
+      "Zvyšuje krevní tlak"
+    ],
+    "answer": 1,
+    "title": "Tlumí bolest",
+    "paragraphs": [
+      "Paracetamol patří mezi analgetika, léky proti bolesti, a zároveň snižuje horečku. Vědomí přitom zůstává zachováno.",
+      "Bakterie hubí antibiotika, bezvědomí při operaci navozují celková anestetika. Pozor na předávkování, paracetamol poškozuje játra."
+    ],
+    "memory": "AN-ALGetikum: bez bolesti (algos = bolest)."
+  },
+  {
+    "id": 375,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Léčiva",
+    "bookRef": "Vacík · Léčiva · str. 281",
+    "sourcePages": "281",
+    "sourceItem": "str. 281",
+    "question": "Čím se liší lokální anestetikum od celkového?",
+    "options": [
+      "Uspí pacienta, ale bolest nechá",
+      "Působí jen na bakterie v daném místě",
+      "Znecitliví jen určité místo a pacient zůstává při vědomí",
+      "Podává se výhradně vdechováním"
+    ],
+    "answer": 2,
+    "title": "Znecitliví jen určité místo a pacient zůstává při vědomí",
+    "paragraphs": [
+      "Injekce u zubaře vypne nervy v okolí zubu, takže nic necítíš, ale mluvit můžeš. Příkladem je prokain. Celkové anestetikum utlumí mozek a člověk o sobě neví.",
+      "Vdechují se naopak některá celková anestetika, historicky diethylether."
+    ],
+    "memory": "Lokální = jen v lokalitě."
+  },
+  {
+    "id": 376,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Léčiva",
+    "bookRef": "Vacík · Léčiva · str. 283",
+    "sourcePages": "283",
+    "sourceItem": "str. 283",
+    "question": "Co mají společného sulfonamidy a antibiotika?",
+    "options": [
+      "Obojí pocházejí výhradně z plísní",
+      "Obojí slouží jen k utišení bolesti",
+      "Obojí jsou hormony",
+      "Jsou to chemoterapeutika působící proti původcům infekce"
+    ],
+    "answer": 3,
+    "title": "Jsou to chemoterapeutika působící proti původcům infekce",
+    "paragraphs": [
+      "Chemoterapeutikum škodí mikrobům a pacientovi co nejméně. Sulfonamidy jsou vyrobené uměle, antibiotika původně produkují mikroorganismy.",
+      "Slovo chemoterapie dnes většina lidí spojuje jen s rakovinou, původně ale znamenalo léčbu chemickou látkou obecně."
+    ],
+    "memory": "Sulfa z laboratoře, antibiotikum z mikroba."
+  },
+  {
+    "id": 377,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Léčiva",
+    "bookRef": "Vacík · Léčiva · str. 283",
+    "sourcePages": "283",
+    "sourceItem": "str. 283",
+    "question": "Proč se penicilin chemicky obměňuje, například na ampicilin?",
+    "options": [
+      "Bakterie si na původní látku vytvářejí odolnost",
+      "Původní penicilin je kov",
+      "Upravený penicilin působí i jako vitamin",
+      "Přírodní penicilin je výbušný"
+    ],
+    "answer": 0,
+    "title": "Bakterie si na původní látku vytvářejí odolnost",
+    "paragraphs": [
+      "Některé bakterie umějí starý penicilin rozštěpit enzymem. Chemici proto pozmění část molekuly, aby bakterii překvapili nebo zasáhli více druhů.",
+      "Základ molekuly s čtyřčlenným kruhem zůstává. Odolnost se šíří tím rychleji, čím víc se antibiotika užívají zbytečně."
+    ],
+    "memory": "Bakterie změnila zámek, chemik brousí nový klíč."
+  },
+  {
+    "id": 378,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Pesticidy",
+    "bookRef": "Vacík · Pesticidy · str. 283",
+    "sourcePages": "283",
+    "sourceItem": "str. 283",
+    "question": "Proč bylo používání DDT ve většině zemí omezeno?",
+    "options": [
+      "Vůbec nehubí hmyz",
+      "Dlouho přetrvává v přírodě a hromadí se v organismech",
+      "Okamžitě vybuchuje při styku s vodou",
+      "Rozkládá se během několika minut"
+    ],
+    "answer": 1,
+    "title": "Dlouho přetrvává v přírodě a hromadí se v organismech",
+    "paragraphs": [
+      "DDT zachránilo mnoho lidí před malárií, ale skoro se nerozkládá. Ukládá se v tuku a v potravním řetězci ho přibývá od planktonu až po dravé ptáky.",
+      "Nevýhodou tedy nebyla malá účinnost, ale přílišná stálost. Organofosfáty se rozkládají rychleji, bývají však prudčeji jedovaté."
+    ],
+    "memory": "DDT: Dlouho Drží v Tuku."
+  },
+  {
+    "id": 379,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Pesticidy",
+    "bookRef": "Vacík · Pesticidy · str. 283",
+    "sourcePages": "283",
+    "sourceItem": "str. 283",
+    "question": "Proti čemu působí herbicidy?",
+    "options": [
+      "Proti hmyzu",
+      "Proti plísním",
+      "Proti plevelům",
+      "Proti hlodavcům"
+    ],
+    "answer": 2,
+    "title": "Proti plevelům",
+    "paragraphs": [
+      "Latinské herba je bylina, přípona -cid znamená zabíjející. Herbicid tedy hubí rostliny, které na poli nechceme.",
+      "Hmyz hubí insekticidy, houby fungicidy a hlodavce rodenticidy. Všechny dohromady jsou pesticidy."
+    ],
+    "memory": "HERBicid – HERBář rostlin."
+  },
+  {
+    "id": 380,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Výbušniny",
+    "bookRef": "Vacík · Výbušniny · str. 284",
+    "sourcePages": "284",
+    "sourceItem": "str. 284",
+    "question": "Které tři látky tvoří černý střelný prach?",
+    "options": [
+      "Chlorid sodný, uhlí a železo",
+      "Dusičnan stříbrný, cukr a fosfor",
+      "Uhličitan draselný, síra a hliník",
+      "Dusičnan draselný, dřevěné uhlí a síra"
+    ],
+    "answer": 3,
+    "title": "Dusičnan draselný, dřevěné uhlí a síra",
+    "paragraphs": [
+      "Uhlí a síra jsou palivo, dusičnan neboli ledek dodává kyslík. Směs proto hoří i v uzavřené nábojnici, kam se vzduch nedostane.",
+      "Uhličitan ani chlorid sodný kyslík tímto způsobem uvolnit neumějí. Dnešní střeliviny jsou založené na nitrátech celulosy."
+    ],
+    "memory": "Ledek dýchá, uhlí a síra hoří."
+  },
+  {
+    "id": 381,
+    "section": "ch-organika",
+    "subject": "Organická chemie",
+    "category": "Organická chemie · Výbušniny",
+    "bookRef": "Vacík · Výbušniny · str. 285",
+    "sourcePages": "285",
+    "sourceItem": "str. 285",
+    "question": "Jakou úlohu mají třaskaviny v rozbušce?",
+    "options": [
+      "Snadno vybuchnou a tím odpálí méně citlivou trhavinu",
+      "Zabraňují předčasnému výbuchu",
+      "Pohlcují vzniklé plyny",
+      "Zpomalují hoření střelného prachu"
+    ],
+    "answer": 0,
+    "title": "Snadno vybuchnou a tím odpálí méně citlivou trhavinu",
+    "paragraphs": [
+      "Trhavina má být při převozu co nejklidnější. Potřebuje proto spouštěč, malé množství velmi citlivé látky, která vybuchne už nárazem nebo jiskrou.",
+      "Třaskaviny se používají jen v nepatrném množství, protože jsou tak citlivé. Náplně, které vystřelí střelu, jsou střeliviny."
+    ],
+    "memory": "Třaskavina = sirka pro trhavinu."
+  },
+  {
+    "id": 382,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Lipidy",
+    "bookRef": "Vacík · Lipidy · str. 286",
+    "sourcePages": "286",
+    "sourceItem": "str. 286",
+    "question": "Co se děje s rostlinným olejem při ztužování?",
+    "options": [
+      "Z oleje se odpaří voda",
+      "Na dvojné vazby se aduje vodík",
+      "Olej se rozloží na glycerol",
+      "Dvojné vazby přibudou"
+    ],
+    "answer": 1,
+    "title": "Na dvojné vazby se aduje vodík",
+    "paragraphs": [
+      "Nenasycené řetězce jsou zalomené a nedrží u sebe, proto je olej tekutý. S vodíkem a niklem se dvojné vazby změní na jednoduché, řetězce se narovnají a olej ztuhne.",
+      "Ztužené tuky vydrží déle, protože nemají místa, kam by útočil kyslík. Při neúplném ztužení mohou vznikat zdraví škodlivé trans-kyseliny."
+    ],
+    "memory": "Vodík narovná řetěz a olej ztuhne."
+  },
+  {
+    "id": 383,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Lipidy",
+    "bookRef": "Vacík · Lipidy · str. 286",
+    "sourcePages": "286",
+    "sourceItem": "str. 286",
+    "question": "Proč lněný olej v tenké vrstvě na vzduchu zaschne v pevný film?",
+    "options": [
+      "Vypaří se z něj voda",
+      "Změní se na mýdlo",
+      "Jeho nenasycené kyseliny se kyslíkem propojí do sítě",
+      "Dvojné vazby pohltí dusík ze vzduchu"
+    ],
+    "answer": 2,
+    "title": "Jeho nenasycené kyseliny se kyslíkem propojí do sítě",
+    "paragraphs": [
+      "Není to schnutí odpařením. Kyslík vytvoří můstky mezi dvojnými vazbami sousedních molekul a vznikne jediná pevná síť. Proto se z tohoto oleje dělají fermeže a barvy.",
+      "Olivový olej má dvojných vazeb málo, a proto takto nezatvrdne. Mýdlo by vzniklo jen s hydroxidem."
+    ],
+    "memory": "Lněný olej se neodpaří, on se zesíťuje."
+  },
+  {
+    "id": 384,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Lipidy",
+    "bookRef": "Vacík · Lipidy · str. 286",
+    "sourcePages": "286",
+    "sourceItem": "str. 286",
+    "question": "Čím se vosky liší od tuků?",
+    "options": [
+      "Neobsahují žádné mastné kyseliny",
+      "Jsou rozpustné ve vodě",
+      "Obsahují kyselinu fosforečnou",
+      "Místo glycerolu obsahují vyšší jednosytný alkohol"
+    ],
+    "answer": 3,
+    "title": "Místo glycerolu obsahují vyšší jednosytný alkohol",
+    "paragraphs": [
+      "Tuk i vosk jsou estery mastných kyselin. V tuku je kyselina navázaná na malý glycerol, ve vosku na dlouhý alkohol. Vznikne velmi dlouhá, vodu odpuzující molekula.",
+      "Příkladem je včelí vosk. Kyselinu fosforečnou obsahují fosfolipidy."
+    ],
+    "memory": "Vosk = dlouhá kyselina + dlouhý alkohol."
+  },
+  {
+    "id": 385,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Isoprenoidy",
+    "bookRef": "Vacík · Isoprenoidy · str. 287",
+    "sourcePages": "287",
+    "sourceItem": "str. 287",
+    "question": "Čím se liší gutaperča od přírodního kaučuku, když mají stejné složení?",
+    "options": [
+      "Uspořádáním trans na dvojných vazbách místo cis",
+      "Počtem uhlíků v jednotce",
+      "Přítomností síry",
+      "Tím, že obsahuje dusík"
+    ],
+    "answer": 0,
+    "title": "Uspořádáním trans na dvojných vazbách místo cis",
+    "paragraphs": [
+      "Obě látky jsou řetězy z isoprenu. V kaučuku jsou navazující konce na stejné straně dvojné vazby, řetězec se kroutí a pruží. V gutaperče jsou na opačných stranách, řetězec je rovný a látka tvrdá.",
+      "Je to pěkný důkaz, že na vlastnosti stačí i pouhá změna tvaru. Síra se přidává až při vulkanizaci."
+    ],
+    "memory": "Cis se Cuká (pruží), Trans je Tvrdý."
+  },
+  {
+    "id": 386,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Isoprenoidy",
+    "bookRef": "Vacík · Isoprenoidy · str. 287",
+    "sourcePages": "287",
+    "sourceItem": "str. 287",
+    "question": "Ke kterým látkám patří menthol z máty a kafr?",
+    "options": [
+      "K alkaloidům",
+      "K monoterpenům",
+      "K polysacharidům",
+      "K tukům"
+    ],
+    "answer": 1,
+    "title": "K monoterpenům",
+    "paragraphs": [
+      "Obě látky mají deset uhlíků, tedy dvě isoprenové jednotky po pěti. Jsou těkavé, a proto je cítíme jako silici.",
+      "Alkaloidy obsahují dusík a jsou většinou hořké a jedovaté. Polysacharidy ani tuky nevoní, protože jsou málo těkavé."
+    ],
+    "memory": "Mono-terpen = 2 × 5 = 10 uhlíků, voní."
+  },
+  {
+    "id": 387,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Steroidy",
+    "bookRef": "Vacík · Steroidy · str. 288",
+    "sourcePages": "288",
+    "sourceItem": "str. 288",
+    "question": "Co vzniká z ergosterolu působením ultrafialového záření?",
+    "options": [
+      "Vitamin C",
+      "Cholesterol",
+      "Vitamin D",
+      "Testosteron"
+    ],
+    "answer": 2,
+    "title": "Vitamin D",
+    "paragraphs": [
+      "Ergosterol je rostlinný příbuzný cholesterolu, najdeš ho v kvasnicích a houbách. UV záření mu rozevře jeden kruh a vznikne vitamin D₂.",
+      "V lidské kůži vzniká podobně vitamin D₃ z příbuzné látky odvozené od cholesterolu. Bez vitaminu D dětem měknou kosti."
+    ],
+    "memory": "Slunce + sterol = Déčko."
+  },
+  {
+    "id": 388,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Steroidy",
+    "bookRef": "Vacík · Steroidy · str. 289",
+    "sourcePages": "289",
+    "sourceItem": "str. 289",
+    "question": "Které látky se stavbou steroidu a připojeným cukrem posilují činnost srdce?",
+    "options": [
+      "Námelové alkaloidy",
+      "Karotenoidy",
+      "Penicilinová antibiotika",
+      "Steroidní glykosidy, například digitoxin"
+    ],
+    "answer": 3,
+    "title": "Steroidní glykosidy, například digitoxin",
+    "paragraphs": [
+      "Digitoxin pochází z náprstníku, jehož latinské jméno je Digitalis. V malé dávce srdci pomáhá, ve větší je prudce jedovatý.",
+      "Glykosid znamená, že je na molekulu navázaný cukr. Ostatní tři skupiny stavbu steroidu nemají."
+    ],
+    "memory": "DIGITalis = náprstník na prst (digit)."
+  },
+  {
+    "id": 389,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Alkaloidy",
+    "bookRef": "Vacík · Alkaloidy · str. 289",
+    "sourcePages": "289",
+    "sourceItem": "str. 289",
+    "question": "Který alkaloid z rulíku zlomocného se používá v očním lékařství?",
+    "options": [
+      "Atropin",
+      "Morfin",
+      "Nikotin",
+      "Kofein"
+    ],
+    "answer": 0,
+    "title": "Atropin",
+    "paragraphs": [
+      "Atropin rozšíří zornici, takže lékař lépe vidí na oční pozadí. Ženy si dřív kapaly šťávu z rulíku, aby měly velké oči, odtud název belladonna.",
+      "Morfin je z makovic, nikotin z tabáku a kofein z kávy a čaje."
+    ],
+    "memory": "Rulík: velké oči krásné paní (bella donna)."
+  },
+  {
+    "id": 390,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Alkaloidy",
+    "bookRef": "Vacík · Alkaloidy · str. 289",
+    "sourcePages": "289",
+    "sourceItem": "str. 289",
+    "question": "Od které kyseliny se odvozují námelové alkaloidy i LSD?",
+    "options": [
+      "Od kyseliny octové",
+      "Od kyseliny lysergové",
+      "Od kyseliny močové",
+      "Od kyseliny citronové"
+    ],
+    "answer": 1,
+    "title": "Od kyseliny lysergové",
+    "paragraphs": [
+      "Námel tvoří houba paličkovice nachová, která cizopasí na žitě. Chléb z napadeného obilí dříve způsoboval křeče, halucinace a odumírání končetin.",
+      "LSD je uměle připravený derivát téže kyseliny, zkratka znamená diethylamid kyseliny lysergové."
+    ],
+    "memory": "LSD: L jako Lysergová."
+  },
+  {
+    "id": 391,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Sacharidy",
+    "bookRef": "Vacík · Sacharidy · str. 291",
+    "sourcePages": "291",
+    "sourceItem": "str. 291",
+    "question": "Podle čeho poznáš v lineárním vzorci, že je glukosa z řady D?",
+    "options": [
+      "Skupina −OH na prvním uhlíku je vpravo",
+      "Otáčí polarizované světlo doprava",
+      "Skupina −OH na předposledním uhlíku je vpravo",
+      "Má aldehydovou skupinu nahoře"
+    ],
+    "answer": 2,
+    "title": "Skupina −OH na předposledním uhlíku je vpravo",
+    "paragraphs": [
+      "Rozhoduje chirální uhlík nejdál od skupiny CHO, u glukosy tedy C5. Porovná se s D-glyceraldehydem, který má −OH vpravo.",
+      "Směr otáčení světla s písmenem nesouvisí: D-fruktosa patří do řady D, ale otáčí doleva. Aldehydovou skupinu má i L-glukosa."
+    ],
+    "memory": "D = dexter = vpravo dole."
+  },
+  {
+    "id": 392,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Sacharidy",
+    "bookRef": "Vacík · Sacharidy · str. 292",
+    "sourcePages": "292",
+    "sourceItem": "str. 292",
+    "question": "Který uhlík D-glukosy se cyklizací stane novým chirálním centrem?",
+    "options": [
+      "C2",
+      "C5",
+      "C6",
+      "C1"
+    ],
+    "answer": 3,
+    "title": "C1",
+    "paragraphs": [
+      "Při uzavření kruhu se skupina −OH z C5 naváže na aldehydový uhlík C1. Ten do té doby měl dvojnou vazbu na kyslík, teď má čtyři různé sousedy.",
+      "Podle toho, kam ukazuje nová skupina −OH, rozlišujeme formu α (dolů) a β (nahoru). C2 a C5 byly chirální už předtím, C6 není chirální nikdy."
+    ],
+    "memory": "Z hlavy (C1) vznikne nový střed."
+  },
+  {
+    "id": 393,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Sacharidy",
+    "bookRef": "Vacík · Sacharidy · str. 293",
+    "sourcePages": "293",
+    "sourceItem": "str. 293",
+    "question": "Co je mutarotace?",
+    "options": [
+      "Změna optické otáčivosti roztoku při ustavování rovnováhy α a β formy",
+      "Mutace genu způsobená cukrem",
+      "Otáčení molekuly kolem jednoduché vazby C−C",
+      "Přeměna glukosy na fruktosu varem"
+    ],
+    "answer": 0,
+    "title": "Změna optické otáčivosti roztoku při ustavování rovnováhy α a β formy",
+    "paragraphs": [
+      "Čerstvý roztok α-glukosy otáčí světlo jinak než za hodinu. Kruhy se totiž otevírají a zavírají, část přejde do formy β a otáčivost se ustálí na jiné hodnotě.",
+      "Látka zůstává glukosou, mění se jen poměr dvou anomerů. S genetickou mutací nemá pojem nic společného."
+    ],
+    "memory": "MUTA-ROTACE = mění se otáčení."
+  },
+  {
+    "id": 394,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Sacharidy",
+    "bookRef": "Vacík · Sacharidy · str. 293",
+    "sourcePages": "293",
+    "sourceItem": "str. 293",
+    "question": "Jak se liší nukleosid od nukleotidu?",
+    "options": [
+      "Nukleosid má navíc fosfátovou skupinu",
+      "Nukleotid má navíc fosfátovou skupinu",
+      "Nukleosid neobsahuje cukr",
+      "Nukleotid neobsahuje dusíkatou bázi"
+    ],
+    "answer": 1,
+    "title": "Nukleotid má navíc fosfátovou skupinu",
+    "paragraphs": [
+      "Nukleosid je báze a cukr. Když se na cukr připojí kyselina fosforečná, je z něj nukleotid, tedy stavební dílek DNA a RNA. ATP je také nukleotid.",
+      "Adenosin je příkladem nukleosidu, AMP nukleotidu."
+    ],
+    "memory": "nukleoTid = T jako Tři díly (báze, cukr, fosfát)."
+  },
+  {
+    "id": 395,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Sacharidy",
+    "bookRef": "Vacík · Sacharidy · str. 295",
+    "sourcePages": "295",
+    "sourceItem": "str. 295",
+    "question": "Co vznikne redukcí glukosy a používá se jako sladidlo?",
+    "options": [
+      "Glycerol",
+      "Kyselina glukonová",
+      "Sorbitol",
+      "Laktosa"
+    ],
+    "answer": 2,
+    "title": "Sorbitol",
+    "paragraphs": [
+      "Aldehydová skupina se s vodíkem změní na −OH, takže vznikne cukerný alkohol D-glucitol neboli sorbitol. Je v žvýkačkách a přirozeně v jeřabinách, latinsky Sorbus.",
+      "Kyselina glukonová by vznikla oxidací, laktosa je disacharid. Sorbitol je také výchozí látkou pro výrobu vitaminu C."
+    ],
+    "memory": "SORBitol z jeřábu SORBus."
+  },
+  {
+    "id": 396,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Sacharidy",
+    "bookRef": "Vacík · Sacharidy · str. 295",
+    "sourcePages": "295",
+    "sourceItem": "str. 295",
+    "question": "Proč má maltosa redukční účinky, ale sacharosa ne?",
+    "options": [
+      "Maltosa obsahuje víc uhlíků",
+      "Sacharosa není cukr",
+      "Sacharosa obsahuje jen glukosu",
+      "Maltose zůstal jeden volný poloacetalový hydroxyl"
+    ],
+    "answer": 3,
+    "title": "Maltose zůstal jeden volný poloacetalový hydroxyl",
+    "paragraphs": [
+      "Volný poloacetalový hydroxyl dovolí kruhu otevřít se na aldehyd a ten redukuje Fehlingovo činidlo. V maltose je do vazby zapojený jen jeden, druhý zbyl.",
+      "V sacharose se glukosa a fruktosa spojily oběma těmito hydroxyly, takže se neotevře nic. Oba cukry mají shodně dvanáct uhlíků."
+    ],
+    "memory": "Oba zámky zamčené = neredukuje."
+  },
+  {
+    "id": 397,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Sacharidy",
+    "bookRef": "Vacík · Sacharidy · str. 296",
+    "sourcePages": "296",
+    "sourceItem": "str. 296",
+    "question": "Co je invertní cukr?",
+    "options": [
+      "Směs glukosy a fruktosy vzniklá hydrolýzou sacharosy",
+      "Umělé sladidlo bez energie",
+      "Zrcadlový obraz sacharosy",
+      "Cukr vyrobený ze škrobu, tedy čistá maltosa"
+    ],
+    "answer": 0,
+    "title": "Směs glukosy a fruktosy vzniklá hydrolýzou sacharosy",
+    "paragraphs": [
+      "Sacharosa otáčí světlo doprava. Po rozštěpení převáží fruktosa, která otáčí silně doleva, takže se smysl otáčení obrátí, latinsky invertuje.",
+      "Takto vzniká i med: včely mají enzym, který sacharosu z nektaru rozloží. Zrcadlový obraz by se jmenoval L-forma."
+    ],
+    "memory": "INVERZE = světlo se otočí na druhou stranu."
+  },
+  {
+    "id": 398,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Polysacharidy",
+    "bookRef": "Vacík · Polysacharidy · str. 296",
+    "sourcePages": "296",
+    "sourceItem": "str. 296",
+    "question": "Proč člověk stráví škrob, ale celulosu ne, když jsou obě z glukosy?",
+    "options": [
+      "Celulosa obsahuje dusík",
+      "Celulosa má vazby β(1→4), na které nemáme enzym",
+      "Celulosa má příliš krátké řetězce",
+      "Škrob je složen z fruktosy"
+    ],
+    "answer": 1,
+    "title": "Celulosa má vazby β(1→4), na které nemáme enzym",
+    "paragraphs": [
+      "Škrob má vazby α, které naše amylasa umí rozstřihnout. V celulose je glukosa vázána opačně, vazbou β, a nůžky na ni nepasují.",
+      "Celulosa proto projde jako vláknina, což je střevům prospěšné. Krávě pomáhají mikrobi v bachoru, kteří potřebný enzym mají."
+    ],
+    "memory": "Alfa = pro nás, Beta = pro býka."
+  },
+  {
+    "id": 399,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Polysacharidy",
+    "bookRef": "Vacík · Polysacharidy · str. 297",
+    "sourcePages": "297",
+    "sourceItem": "str. 297",
+    "question": "Která látka ze slupek ovoce způsobí, že marmeláda ztuhne?",
+    "options": [
+      "Chitin",
+      "Glykogen",
+      "Pektin",
+      "Heparin"
+    ],
+    "answer": 2,
+    "title": "Pektin",
+    "paragraphs": [
+      "Pektiny jsou složité rostlinné polysacharidy. Při vaření s cukrem a kyselinou vytvoří síť, která zadrží vodu, a z tekutiny je rosol. Hodně jich mají jablka, rybíz a citrusy.",
+      "Glykogen je zásoba živočichů, chitin vyztužuje členovce a houby a heparin brání srážení krve. Do džemu se proto přidává želírovací cukr s pektinem."
+    ],
+    "memory": "PEKtin = zaPEKlá marmeláda drží."
+  },
+  {
+    "id": 400,
+    "section": "ch-biochemie",
+    "subject": "Přírodní látky a biochemie",
+    "category": "Přírodní látky a biochemie · Návykové látky",
+    "bookRef": "Vacík · Návykové látky · str. 298",
+    "sourcePages": "298",
+    "sourceItem": "str. 298",
+    "question": "Která z uvedených drog patří mezi halucinogeny?",
+    "options": [
+      "Nikotin",
+      "Morfin",
+      "Kokain",
+      "LSD"
+    ],
+    "answer": 3,
+    "title": "LSD",
+    "paragraphs": [
+      "Halucinogeny mění vnímání barev, zvuků, času a prostoru, takže člověk vidí věci, které neexistují. Patří k nim také psilocybin z některých hub.",
+      "Nikotin a kokain povzbuzují, morfin naopak tlumí a zbavuje bolesti. Opakované užívání všech vede k těžkým poruchám."
+    ],
+    "memory": "HALUcinogen = falešný obraz skutečnosti."
+  }
+]
