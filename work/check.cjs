@@ -542,8 +542,8 @@ const old293Restored=app(html,old293.storage).read('backupProgress()');
 for(const id of ['somatologie','biologie','budejovice','muni','uk'])assert.deepEqual(old293Restored.subjects[id],v293Backup.subjects[id],id);
 result.machovaQuestions=machBank.length;result.machovaSectionsBackupAndUpgradeFrom293=true;
 
-// Chemie a fyzika střední školy (Vacík, Svoboda): seventh subject, two whole-book sections made of topic
-// subsections; v2.113.0 progress, tips, open section rounds and old backups stay intact.
+// Přehled chemie (Vacík) and Přehled fyziky (Svoboda): two tabs over the shared stored subject 'prehled',
+// each a whole-book section made of topic subsections; v2.113.0 and v2.116.0 progress, tips, open section rounds and old backups stay intact.
 const prehledBank=fs.readdirSync('work').filter(f=>/^prehled-\d{3,4}-\d{3,4}\.json$/.test(f)).sort((a,b)=>parseInt(a.slice(8))-parseInt(b.slice(8))).flatMap(f=>JSON.parse(fs.readFileSync('work/'+f,'utf8')));
 const pre=app(html);
 assert.deepEqual(pre.read('PREHLED_QUESTIONS'),prehledBank);
@@ -557,29 +557,56 @@ const preSub=preKeys.filter(k=>/^(ch|fy)-/.test(k));
 const preIds=keys=>keys.flatMap(k=>preTopics[k].ids).sort((a,b)=>a-b);
 assert.deepEqual(preIds(preSub),prehledBank.map(q=>q.id));
 for(const [bookKey,prefix] of [['chemie','ch-'],['fyzika','fy-']])if(preTopics[bookKey])assert.deepEqual([...preTopics[bookKey].ids].sort((a,b)=>a-b),preIds(preSub.filter(k=>k.startsWith(prefix))));
-assert.ok(preTopics.chemie);
-const pickPre=(a,key)=>{const picker=a.ids.get('prehledSection');picker.value=key;picker.events.change();};
-pre.run("switchSubject('prehled');start('all');choose((byId.get(data.session.currentId).answer+1)%4);nextQuestion();$('guess').checked=true;choose(byId.get(data.session.currentId).answer);nextQuestion()");
-assert.equal(pre.run('BANK_SIZE'),prehledBank.length);
-const preAll=pre.read('data.session');
+const books=['chemie','fyzika'];
+const bookOf=key=>preTopics[key].book??key;
+assert.deepEqual(preKeys.filter(k=>!preTopics[k].book),books);
+const tabIds=['somatologie','biologie','budejovice','muni','uk','machova',...books];
+assert.deepEqual(pre.read('tabIds'),tabIds);
+const clickTab=(a,id)=>a.ids.get('tab-'+id).events.click();
+const pickPre=(a,key)=>{const book=bookOf(key);clickTab(a,book);const picker=a.ids.get(book+'Section');picker.value=key;picker.events.change();};
+const selectedTab=a=>tabIds.filter(id=>a.ids.get('tab-'+id).attributes['aria-selected']==='true');
+clickTab(pre,'chemie');
+pre.run("start('all');choose((byId.get(data.session.currentId).answer+1)%4);nextQuestion();$('guess').checked=true;choose(byId.get(data.session.currentId).answer);nextQuestion()");
+assert.equal(pre.run('BANK_SIZE'),preTopics.chemie.ids.length);
+const preChem=pre.read('data.session');
+for(const book of books){
+ clickTab(pre,book);
+ assert.deepEqual(selectedTab(pre),[book]);
+ assert.equal(pre.run('document.title'),(book==='chemie'?'Přehled chemie':'Přehled fyziky')+' · Procvičování');
+ assert.equal(pre.run('BANK_SIZE'),preTopics[book].ids.length);
+ assert.equal(pre.ids.get('chemiePicker').hidden,book!=='chemie');
+ assert.equal(pre.ids.get('fyzikaPicker').hidden,book!=='fyzika');
+ assert.deepEqual(pre.ids.get(book+'Section').children.map(o=>o.value),preKeys.filter(k=>bookOf(k)===book));
+ assert.ok(pre.ids.get('subjectSources').innerHTML.includes(book==='chemie'?'Vacík':'Svoboda'));
+ assert.ok(!pre.ids.get('subjectSources').innerHTML.includes(book==='chemie'?'Svoboda':'Vacík'));
+}
+assert.deepEqual((clickTab(pre,'chemie'),pre.read('data.session')),preChem);
 for(const key of preKeys){
+ if(key==='chemie')continue;
  pickPre(pre,key);pre.run("start('all')");
  assert.deepEqual(pre.read('[data.session.currentId,...data.session.queue]').sort((a,b)=>a-b),[...preTopics[key].ids].sort((a,b)=>a-b));
  pre.run('choose(byId.get(data.session.currentId).answer);nextQuestion()');
 }
+// Switching tabs returns to the topic last open in each book; arrow keys walk through both tabs.
+pickPre(pre,'ch-latky');clickTab(pre,'fyzika');assert.equal(pre.run('prehledSection'),preKeys.at(-1));
+clickTab(pre,'biologie');clickTab(pre,'chemie');assert.equal(pre.run('prehledSection'),'ch-latky');
+pre.ids.get('tab-chemie').events.keydown({key:'ArrowRight',preventDefault(){}});assert.equal(pre.run('activeTab()'),'fyzika');
+pre.ids.get('tab-fyzika').events.keydown({key:'ArrowRight',preventDefault(){}});assert.equal(pre.run('activeTab()'),'somatologie');
+pre.ids.get('tab-somatologie').events.keydown({key:'End',preventDefault(){}});assert.equal(pre.run('activeTab()'),'fyzika');
 const preLast=preKeys.at(-1);
 assert.equal(pre.storage.get('prehled-section'),preLast);
 const preBackup=pre.read('backupProgress()');
 assert.equal(preBackup.prehledSection,preLast);
-assert.equal(preBackup.subjects.prehled.session.attempts.filter(a=>a.good===false).length,1);
-assert.equal(preBackup.subjects.prehled.session.attempts.filter(a=>a.guessed).length,1);
+assert.equal(preBackup.subjects.prehled.session,null);
+assert.equal(preBackup.subjects.prehled.sections.chemie.attempts.filter(a=>a.good===false).length,1);
+assert.equal(preBackup.subjects.prehled.sections.chemie.attempts.filter(a=>a.guessed).length,1);
 assert.deepEqual(Object.keys(preBackup.subjects.prehled.sections).sort(),[...preKeys].sort());
 const preReload=app(html,pre.storage);
 assert.equal(preReload.run('activeSubject'),'prehled');
 assert.equal(preReload.run('prehledSection'),preLast);
 assert.deepEqual(preReload.read('backupProgress().subjects'),preBackup.subjects);
-pickPre(preReload,'all');
-assert.deepEqual(preReload.read('data.session'),preAll);
+pickPre(preReload,'chemie');
+assert.deepEqual(preReload.read('data.session'),preChem);
 const preRestored=app(html);
 assert.ok(preRestored.run(`restoreProgress(${JSON.stringify(preBackup)})`));
 assert.deepEqual(app(html,preRestored.storage).read('backupProgress().subjects'),preBackup.subjects);
@@ -590,6 +617,13 @@ const preOtherBefore=preOthers.map(k=>preReload.storage.get(k));
 preReload.run("$('reset').events.click()");
 assert.deepEqual(preOthers.map(k=>preReload.storage.get(k)),preOtherBefore);
 assert.equal(preReload.read('data.session'),null);
+// Reset clears only the open book.
+assert.ok(preReload.confirmMessage().includes('Přehled chemie (450 otázek)'));
+const preReset=preReload.read('backupProgress().subjects.prehled');
+const ofBook=(progress,book)=>Object.fromEntries(Object.entries(progress).filter(([id])=>preTopics[book].ids.includes(Number(id))));
+assert.deepEqual(preReset.progress,ofBook(preBackup.subjects.prehled.progress,'fyzika'));
+for(const key of preKeys)assert.deepEqual(preReset.sections[key],bookOf(key)==='chemie'?null:preBackup.subjects.prehled.sections[key],key);
+assert.ok(Object.keys(ofBook(preBackup.subjects.prehled.progress,'chemie')).length>0);
 // Upgrade from v2.113.0 (six subjects): real stored state with errors, tips and open section rounds.
 const v2113=app(historical('outputs/studijni-kvizy-v2.113.0/index.html','2.113.0'));
 assert.throws(()=>v2113.run('PREHLED_QUESTIONS'));
@@ -618,6 +652,35 @@ const old2113=app(html);
 assert.ok(old2113.run(`restoreProgress(${JSON.stringify(v2113Backup)})`));
 const old2113Restored=app(html,old2113.storage).read('backupProgress()');
 for(const id of sixSubjects)assert.deepEqual(old2113Restored.subjects[id],v2113Backup.subjects[id],id);
+// Upgrade from v2.116.0 (both books in one tab, whole-tab section 'all'): same storage key, nothing is lost.
+const v2116=()=>app(historical('outputs/studijni-kvizy-v2.116.0/index.html','2.116.0'));
+const pick2116=(a,key)=>{const picker=a.ids.get('prehledSection');picker.value=key;picker.events.change();};
+const wrongThenGuess="choose((byId.get(data.session.currentId).answer+1)%4);nextQuestion();$('guess').checked=true;choose(byId.get(data.session.currentId).answer);nextQuestion()";
+const one=v2116();
+assert.deepEqual(one.read('PREHLED_QUESTIONS'),prehledBank);
+one.run("switchSubject('prehled');start('all');"+wrongThenGuess);
+for(const key of ['chemie','fyzika','fy-optika']){pick2116(one,key);one.run("start('all');"+wrongThenGuess);}
+const oneBackup=one.read('backupProgress()');
+const oneOpen=app(html,new Map(one.storage));
+assert.equal(oneOpen.run('activeTab()'),'fyzika');assert.equal(oneOpen.run('prehledSection'),'fy-optika');
+assert.deepEqual(oneOpen.read('backupProgress().subjects'),oneBackup.subjects);
+for(const key of ['chemie','fyzika','fy-optika']){pickPre(oneOpen,key);assert.deepEqual(oneOpen.read('data.session'),oneBackup.subjects.prehled.sections[key],key);}
+const oneRestored=app(html);
+assert.ok(oneRestored.run(`restoreProgress(${JSON.stringify(oneBackup)})`));
+assert.deepEqual(app(html,oneRestored.storage).read('backupProgress().subjects'),oneBackup.subjects);
+// A backup from the new tabs also loads in v2.116.0 (rollback).
+assert.ok(v2116().run(`validBackup(${JSON.stringify(oneOpen.read('backupProgress()'))})`));
+// The whole-tab round of v2.114.0 covered chemistry only: it continues in the chemistry tab.
+const chemOnly=v2116();
+pick2116((chemOnly.run("switchSubject('prehled')"),chemOnly),'chemie');chemOnly.run("start('all');"+wrongThenGuess);
+const chemStored=JSON.parse(chemOnly.storage.get('prehled-learning-v2'));
+const chemRound=chemStored.sections.chemie;
+chemOnly.storage.set('prehled-learning-v2',JSON.stringify({...chemStored,session:chemRound,sections:{}}));chemOnly.storage.delete('prehled-section');
+const chemOpen=app(html,chemOnly.storage);
+assert.equal(chemOpen.run('activeTab()'),'chemie');
+assert.deepEqual(chemOpen.read('data.session'),chemRound);
+assert.deepEqual(chemOpen.read('data.progress'),chemStored.progress);
+result.prehledTabsAndUpgradeFrom2116=true;
 result.prehledQuestions=prehledBank.length;result.prehledSectionsBackupAndUpgradeFrom2113=true;
 
 fs.mkdirSync('tmp',{recursive:true});
