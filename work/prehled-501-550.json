@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 501,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Gravitační pole",
+    "bookRef": "Svoboda · Gravitační pole · str. 71",
+    "sourcePages": "71",
+    "sourceItem": "str. 71",
+    "question": "Jablko padá k Zemi. Jak velkou silou přitahuje jablko Zemi?",
+    "options": [
+      "Stejně velkou, jakou Země přitahuje jablko",
+      "Mnohem menší než Země jablko",
+      "Žádnou, přitahuje jen větší těleso",
+      "Větší, protože jablko se pohybuje"
+    ],
+    "answer": 0,
+    "title": "Stejně velkou, jakou Země přitahuje jablko",
+    "paragraphs": [
+      "Přitahování je vždy vzájemné a obě síly jsou stejně velké. Jablko se rozběhne, protože má malou hmotnost. Země má hmotnost obrovskou, takže její pohyb je neměřitelně malý.",
+      "Rozdíl tedy není v síle, ale v účinku síly na tělesa různé hmotnosti."
+    ],
+    "memory": "Síla stejná, zrychlení různé."
+  },
+  {
+    "id": 502,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Gravitační pole",
+    "bookRef": "Svoboda · Gravitační pole · str. 72",
+    "sourcePages": "72",
+    "sourceItem": "str. 72",
+    "question": "Proč nepozorujeme, že se dvě židle v místnosti přitahují gravitací?",
+    "options": [
+      "Gravitace působí jen mezi vesmírnými tělesy",
+      "Síla je při běžných hmotnostech nepatrná",
+      "Židle se odpuzují",
+      "Gravitaci odstíní vzduch"
+    ],
+    "answer": 1,
+    "title": "Síla je při běžných hmotnostech nepatrná",
+    "paragraphs": [
+      "Gravitační konstanta je velmi malé číslo, 6,67 · 10⁻¹¹. Dvě kilogramová tělesa se na metr přitahují silou menší než miliardtina newtonu, a tu tření hravě přemůže.",
+      "Gravitace přitom působí mezi všemi tělesy. Znatelná je, až když je aspoň jedno z nich obrovské jako Země."
+    ],
+    "memory": "Malá konstanta potřebuje velkou hmotnost."
+  },
+  {
+    "id": 503,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Gravitační pole",
+    "bookRef": "Svoboda · Gravitační pole · str. 73",
+    "sourcePages": "73",
+    "sourceItem": "str. 73",
+    "question": "Kdo jako první přesně změřil gravitační konstantu, zhruba sto let po objevu gravitačního zákona?",
+    "options": [
+      "Isaac Newton",
+      "Johannes Kepler",
+      "Henry Cavendish",
+      "Galileo Galilei"
+    ],
+    "answer": 2,
+    "title": "Henry Cavendish",
+    "paragraphs": [
+      "Cavendish použil jemné torzní váhy, tyčku s kuličkami zavěšenou na tenkém drátku. Velké koule ji nepatrně pootočily a z úhlu vypočítal sílu.",
+      "Newton hodnotu jen odhadl. Díky Cavendishovi bylo možné spočítat hmotnost Země, a proto se říká, že Zemi zvážil."
+    ],
+    "memory": "CAVENDISH = ten, kdo zvážil Zemi."
+  },
+  {
+    "id": 504,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Gravitační pole",
+    "bookRef": "Svoboda · Gravitační pole · str. 74",
+    "sourcePages": "74",
+    "sourceItem": "str. 74",
+    "question": "Co je typické pro centrální gravitační pole?",
+    "options": [
+      "Intenzita je všude stejně velká i stejného směru",
+      "Pole působí jen uvnitř tělesa",
+      "Intenzita roste se vzdáleností od středu",
+      "Všechny vektory intenzity míří do jednoho bodu"
+    ],
+    "answer": 3,
+    "title": "Všechny vektory intenzity míří do jednoho bodu",
+    "paragraphs": [
+      "Kolem celé Země míří pád vždy do jejího středu, v Praze i v Austrálii. S rostoucí vzdáleností pole slábne.",
+      "Stejná velikost i směr patří homogennímu poli. Za to považujeme malý kousek pole u povrchu, například v tělocvičně, protože zakřivení tam nepoznáme."
+    ],
+    "memory": "CENTRÁLNÍ = všechny šipky do CENTRA."
+  },
+  {
+    "id": 505,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Gravitační pole",
+    "bookRef": "Svoboda · Gravitační pole · str. 74",
+    "sourcePages": "74",
+    "sourceItem": "str. 74",
+    "question": "Jak velké je gravitační zrychlení ve výšce rovné jednomu poloměru Země nad povrchem?",
+    "options": [
+      "Asi čtvrtina hodnoty na povrchu",
+      "Asi polovina hodnoty na povrchu",
+      "Stejné jako na povrchu",
+      "Nulové"
+    ],
+    "answer": 0,
+    "title": "Asi čtvrtina hodnoty na povrchu",
+    "paragraphs": [
+      "Rozhoduje vzdálenost od středu Země, ne od povrchu. Na povrchu je to jeden poloměr, v této výšce dva. Dvojnásobná vzdálenost znamená čtyřikrát slabší pole, tedy asi 2,5 m·s⁻².",
+      "Nulové není nikde v konečné vzdálenosti. Častá chyba je dosadit jen výšku nad povrchem."
+    ],
+    "memory": "Měř od středu: 2× dál = 4× slabší."
+  },
+  {
+    "id": 506,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Gravitační pole",
+    "bookRef": "Svoboda · Gravitační pole · str. 77",
+    "sourcePages": "77",
+    "sourceItem": "str. 77",
+    "question": "Jak se mění tíhové zrychlení od rovníku k pólům?",
+    "options": [
+      "Mírně klesá",
+      "Mírně roste",
+      "Je všude úplně stejné",
+      "Na pólech je nulové"
+    ],
+    "answer": 1,
+    "title": "Mírně roste",
+    "paragraphs": [
+      "Na rovníku se se Zemí točíme nejrychleji a setrvačná odstředivá síla nás trochu nadlehčuje. Na pólu žádná není. Hodnota proto roste z 9,78 na 9,83 m·s⁻².",
+      "Přispívá i zploštění Země: na pólu jsme blíž jejímu středu. U nás počítáme s 9,81 m·s⁻²."
+    ],
+    "memory": "PÓL = Plná tíha, ROVník = Rotace nadlehčí."
+  },
+  {
+    "id": 507,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Vrhy",
+    "bookRef": "Svoboda · Vrhy · str. 78",
+    "sourcePages": "78",
+    "sourceItem": "str. 78",
+    "question": "Jaké zrychlení má míč vržený svisle vzhůru ve chvíli, kdy je v nejvyšším bodě?",
+    "options": [
+      "Nulové, protože tam stojí",
+      "Dvojnásobek tíhového zrychlení",
+      "Stejné tíhové zrychlení jako po celou dobu letu",
+      "Zrychlení směřující vzhůru"
+    ],
+    "answer": 2,
+    "title": "Stejné tíhové zrychlení jako po celou dobu letu",
+    "paragraphs": [
+      "Míč má nahoře na okamžik nulovou rychlost, ale tíhová síla ho táhne dál. Kdyby zrychlení zmizelo, zůstal by viset ve vzduchu.",
+      "Nulová rychlost tedy neznamená nulové zrychlení. Zrychlení míří celou dobu dolů, při stoupání míč brzdí a při klesání zrychluje."
+    ],
+    "memory": "Nahoře: v = 0, ale g táhne dál."
+  },
+  {
+    "id": 508,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Vrhy",
+    "bookRef": "Svoboda · Vrhy · str. 79",
+    "sourcePages": "79",
+    "sourceItem": "str. 79",
+    "question": "Kámen vyhodíš svisle vzhůru rychlostí 20 m·s⁻¹. Jak vysoko vyletí (g ≈ 10 m·s⁻², odpor vzduchu zanedbej)?",
+    "options": [
+      "40 m",
+      "10 m",
+      "2 m",
+      "20 m"
+    ],
+    "answer": 3,
+    "title": "20 m",
+    "paragraphs": [
+      "Stoupá 20 : 10 = 2 s a průměrnou rychlostí 10 m·s⁻¹, takže vyletí 20 m. Vzorec v²/2g dá totéž: 400 : 20 = 20.",
+      "Hodnotu 40 m bys dostal, kdyby cestou nezpomaloval. Zpět dopadne za stejnou dobu a stejnou rychlostí."
+    ],
+    "memory": "Výška = v² děleno 2g."
+  },
+  {
+    "id": 509,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Vrhy",
+    "bookRef": "Svoboda · Vrhy · str. 79",
+    "sourcePages": "79",
+    "sourceItem": "str. 79",
+    "question": "Kuličku upustíš a současně druhou z téže výšky vodorovně vystřelíš. Která dopadne na rovnou zem dřív?",
+    "options": [
+      "Obě současně",
+      "Upuštěná",
+      "Vystřelená",
+      "Těžší z nich"
+    ],
+    "answer": 0,
+    "title": "Obě současně",
+    "paragraphs": [
+      "Vodorovný pohyb a pád se neovlivňují. Vystřelená kulička urazí delší cestu, ale dolů padá úplně stejně jako upuštěná.",
+      "Doba pádu závisí jen na výšce. Rychlost výstřelu rozhodne o tom, jak daleko dopadne. Platí to bez odporu vzduchu."
+    ],
+    "memory": "Dopředu a dolů jsou dva nezávislé pohyby."
+  },
+  {
+    "id": 510,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Vrhy",
+    "bookRef": "Svoboda · Vrhy · str. 80",
+    "sourcePages": "80",
+    "sourceItem": "str. 80",
+    "question": "Pod jakým úhlem je při stejné rychlosti nejdelší vrh z vodorovné roviny ve vakuu?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 1,
+    "title": "45°",
+    "paragraphs": [
+      "Příliš plochý hod brzy spadne, příliš strmý letí hlavně nahoru. Nejlepší kompromis je přesně uprostřed, 45°.",
+      "Úhly 30° a 60° dají stejnou, ale kratší vzdálenost. Ve vzduchu se kvůli odporu nejlepší úhel zmenší přibližně na 42° a dráha se zkřiví do balistické křivky."
+    ],
+    "memory": "Půlka pravého úhlu = největší dálka."
+  },
+  {
+    "id": 511,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Družice a planety",
+    "bookRef": "Svoboda · Družice a planety · str. 81",
+    "sourcePages": "81",
+    "sourceItem": "str. 81",
+    "question": "Na čem závisí kruhová rychlost družice kolem Země?",
+    "options": [
+      "Na hmotnosti družice, ne na výšce",
+      "Na výšce i na hmotnosti družice",
+      "Na výšce, ne na hmotnosti družice",
+      "Jen na tvaru družice"
+    ],
+    "answer": 2,
+    "title": "Na výšce, ne na hmotnosti družice",
+    "paragraphs": [
+      "Těžší družici Země přitahuje víc, ale také je těžší ji stáčet. Obojí se vyruší. Proto na stejné dráze obíhají stejně rychle stanice i utržený šroub.",
+      "S výškou kruhová rychlost klesá, protože gravitace tam je slabší."
+    ],
+    "memory": "Výš = pomaleji, váha nerozhoduje."
+  },
+  {
+    "id": 512,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Družice a planety",
+    "bookRef": "Svoboda · Družice a planety · str. 82",
+    "sourcePages": "82",
+    "sourceItem": "str. 82",
+    "question": "Jak velká je první kosmická rychlost u povrchu Země?",
+    "options": [
+      "Asi 11,2 km·s⁻¹",
+      "Asi 340 m·s⁻¹",
+      "Asi 618 km·s⁻¹",
+      "Asi 7,9 km·s⁻¹"
+    ],
+    "answer": 3,
+    "title": "Asi 7,9 km·s⁻¹",
+    "paragraphs": [
+      "Při této rychlosti těleso padá kolem Země přesně tak, jak se zakřivuje její povrch, takže obíhá po kružnici.",
+      "Rychlost 11,2 km·s⁻¹ je druhá kosmická, při ní těleso Zemi opustí. Zvuk ve vzduchu letí asi 340 m·s⁻¹ a 618 km·s⁻¹ je úniková rychlost ze Slunce."
+    ],
+    "memory": "7,9 obíhá, 11,2 uniká."
+  },
+  {
+    "id": 513,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Družice a planety",
+    "bookRef": "Svoboda · Družice a planety · str. 82",
+    "sourcePages": "82",
+    "sourceItem": "str. 82",
+    "question": "Kolikrát větší je úniková rychlost než kruhová rychlost v téže výšce?",
+    "options": [
+      "√2krát, tedy asi 1,4krát",
+      "Dvakrát",
+      "Čtyřikrát",
+      "Desetkrát"
+    ],
+    "answer": 0,
+    "title": "√2krát, tedy asi 1,4krát",
+    "paragraphs": [
+      "K úniku je potřeba dvakrát větší kinetická energie než k oběhu. Protože energie roste s druhou mocninou rychlosti, stačí rychlost zvětšit √2krát: 7,9 · 1,41 ≈ 11,2.",
+      "Dvojnásobná by musela být energie, ne rychlost."
+    ],
+    "memory": "Dvojnásobná energie = √2 rychlosti."
+  },
+  {
+    "id": 514,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Družice a planety",
+    "bookRef": "Svoboda · Družice a planety · str. 82",
+    "sourcePages": "82",
+    "sourceItem": "str. 82",
+    "question": "Ve kterém bodě eliptické dráhy je družice nejdál od středu Země?",
+    "options": [
+      "V perigeu",
+      "V apogeu",
+      "V perihéliu",
+      "V aféliu"
+    ],
+    "answer": 1,
+    "title": "V apogeu",
+    "paragraphs": [
+      "Dráha je protáhlý ovál a Země neleží v jeho středu. Nejbližší bod je perigeum, nejvzdálenější apogeum.",
+      "Afélium a perihélium jsou obdobné body dráhy kolem Slunce, z řeckého hélios."
+    ],
+    "memory": "APOgeum = APAge, pryč od Země."
+  },
+  {
+    "id": 515,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Družice a planety",
+    "bookRef": "Svoboda · Družice a planety · str. 83",
+    "sourcePages": "83",
+    "sourceItem": "str. 83",
+    "question": "Kde leží Slunce podle prvního Keplerova zákona?",
+    "options": [
+      "Ve středu kruhových drah planet",
+      "V libovolném bodě uvnitř drah",
+      "Ve společném ohnisku eliptických drah planet",
+      "Na hlavní poloose vně dráhy"
+    ],
+    "answer": 2,
+    "title": "Ve společném ohnisku eliptických drah planet",
+    "paragraphs": [
+      "Dráhy planet jsou elipsy, i když velmi málo zploštělé. Elipsa má dvě ohniska a Slunce sedí v jednom z nich, tedy trochu mimo střed.",
+      "Proto je planeta jednou blíž a jindy dál. Ohnisko leží na hlavní ose, ale vždy uvnitř elipsy."
+    ],
+    "memory": "Slunce sedí v OHNIsku jako OHEŇ."
+  },
+  {
+    "id": 516,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Družice a planety",
+    "bookRef": "Svoboda · Družice a planety · str. 84",
+    "sourcePages": "84",
+    "sourceItem": "str. 84",
+    "question": "Kdy se Země pohybuje kolem Slunce nejrychleji?",
+    "options": [
+      "Když je od Slunce nejdále",
+      "Vždy stejně rychle",
+      "Když je na severu léto",
+      "Když je Slunci nejblíže"
+    ],
+    "answer": 3,
+    "title": "Když je Slunci nejblíže",
+    "paragraphs": [
+      "Spojnice planety se Sluncem opíše za stejnou dobu stejnou plochu. Když je krátká, musí se planeta posunout víc, aby plocha vyšla stejně.",
+      "Země je Slunci nejblíž začátkem ledna, tedy v naší zimě. Roční období proto nezpůsobuje vzdálenost, ale sklon zemské osy."
+    ],
+    "memory": "Blízko = rychle (jako piruetka s rukama u těla)."
+  },
+  {
+    "id": 517,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Družice a planety",
+    "bookRef": "Svoboda · Družice a planety · str. 84",
+    "sourcePages": "84",
+    "sourceItem": "str. 84",
+    "question": "Planeta obíhá Slunce ve čtyřnásobné vzdálenosti než Země. Jak dlouhý je její rok?",
+    "options": [
+      "8 pozemských let",
+      "4 pozemské roky",
+      "16 pozemských let",
+      "64 pozemských let"
+    ],
+    "answer": 0,
+    "title": "8 pozemských let",
+    "paragraphs": [
+      "Třetí Keplerův zákon říká T² = a³, když dobu počítáme v rocích a vzdálenost v astronomických jednotkách. Tedy 4³ = 64 a √64 = 8.",
+      "Číslo 64 je druhá mocnina doby, ne doba sama. Planeta má delší dráhu a navíc se pohybuje pomaleji, proto rok trvá déle než čtyřnásobek."
+    ],
+    "memory": "T na druhou, a na třetí."
+  },
+  {
+    "id": 518,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Družice a planety",
+    "bookRef": "Svoboda · Družice a planety · str. 84",
+    "sourcePages": "84",
+    "sourceItem": "str. 84",
+    "question": "Co je astronomická jednotka?",
+    "options": [
+      "Dráha, kterou světlo urazí za rok",
+      "Střední vzdálenost Země od Slunce",
+      "Vzdálenost Země od Měsíce",
+      "Průměr Slunce"
+    ],
+    "answer": 1,
+    "title": "Střední vzdálenost Země od Slunce",
+    "paragraphs": [
+      "Je to pohodlný „metr“ pro sluneční soustavu, měří asi 150 milionů km. Jupiter je pak prostě 5,2 AU daleko.",
+      "Dráha světla za rok je světelný rok, asi 63 000krát delší. Používá se pro vzdálenosti hvězd."
+    ],
+    "memory": "AU = Země až Slunce."
+  },
+  {
+    "id": 519,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Co je tuhé těleso?",
+    "options": [
+      "Každá pevná látka v přírodě",
+      "Těleso bez hmotnosti",
+      "Model, jehož tvar ani objem se silou nezmění",
+      "Těleso, které se nemůže otáčet"
+    ],
+    "answer": 2,
+    "title": "Model, jehož tvar ani objem se silou nezmění",
+    "paragraphs": [
+      "Skutečný trám se pod zátěží vždy trochu prohne. Když je prohnutí zanedbatelné, představíme si, že se neprohýbá vůbec, a počítáme jen s jeho posunem a otáčením.",
+      "Oproti hmotnému bodu má tuhé těleso rozměry, takže se otáčet může."
+    ],
+    "memory": "TUHÉ = ani milimetr se nepohne tvar."
+  },
+  {
+    "id": 520,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 85",
+    "sourcePages": "85",
+    "sourceItem": "str. 85",
+    "question": "Který pohyb je čistě posuvný?",
+    "options": [
+      "Pohyb ruského kola kolem osy",
+      "Pohyb minutové ručičky",
+      "Pohyb setrvačníku",
+      "Pohyb kabinky ruského kola, která zůstává stále svisle"
+    ],
+    "answer": 3,
+    "title": "Pohyb kabinky ruského kola, která zůstává stále svisle",
+    "paragraphs": [
+      "Při posuvném pohybu zůstává každá přímka v tělese rovnoběžná se svou původní polohou. Podlaha kabinky je stále vodorovná, i když kabinka opisuje kružnici.",
+      "Samotné kolo, ručička i setrvačník se natáčejí, konají tedy otáčivý pohyb. Posuvný neznamená přímočarý."
+    ],
+    "memory": "Posuv: podlaha zůstává podlahou."
+  },
+  {
+    "id": 521,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 86",
+    "sourcePages": "86",
+    "sourceItem": "str. 86",
+    "question": "Proč je klika u dveří co nejdál od pantů?",
+    "options": [
+      "Větší rameno síly dá stejný moment menší silou",
+      "Dveře tam mají menší hmotnost",
+      "Síla je tam kolmá, u pantů ne",
+      "Třecí síla v pantech se tím zvětší"
+    ],
+    "answer": 0,
+    "title": "Větší rameno síly dá stejný moment menší silou",
+    "paragraphs": [
+      "Otáčivý účinek je síla krát rameno. Zkus zavřít dveře zatlačením těsně u pantů: musíš tlačit mnohonásobně víc.",
+      "Kdyby síla mířila přímo do osy, rameno by bylo nulové a dveře by se nepohnuly, ani kdyby tlačil slon."
+    ],
+    "memory": "Moment = síla × rameno."
+  },
+  {
+    "id": 522,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 87",
+    "sourcePages": "87",
+    "sourceItem": "str. 87",
+    "question": "Dítě o hmotnosti 20 kg sedí 3 m od osy houpačky. Kam si má sednout dospělý o hmotnosti 60 kg, aby byla v rovnováze?",
+    "options": [
+      "3 m od osy na druhé straně",
+      "1 m od osy na druhé straně",
+      "9 m od osy na druhé straně",
+      "2 m od osy na druhé straně"
+    ],
+    "answer": 1,
+    "title": "1 m od osy na druhé straně",
+    "paragraphs": [
+      "Momenty musí být stejné: 20 · 3 = 60 · x, tedy x = 1 m. Třikrát těžší člověk sedí třikrát blíž.",
+      "Kdyby si sedl také na 3 m, houpačka by klesla na jeho stranu."
+    ],
+    "memory": "Třikrát těžší, třikrát blíž."
+  },
+  {
+    "id": 523,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 88",
+    "sourcePages": "88",
+    "sourceItem": "str. 88",
+    "question": "Tyč nesou dva lidé na koncích a břemeno visí blíž k prvnímu. Kdo nese větší část?",
+    "options": [
+      "Druhý, protože má delší rameno",
+      "Oba stejně",
+      "První, ke kterému je břemeno blíž",
+      "Ten, kdo je vyšší"
+    ],
+    "answer": 2,
+    "title": "První, ke kterému je břemeno blíž",
+    "paragraphs": [
+      "Síly se rozdělí v obráceném poměru vzdáleností. Visí-li břemeno v jedné čtvrtině délky, nese bližší člověk tři čtvrtiny tíhy a vzdálenější čtvrtinu.",
+      "Stejně by nesli jen tehdy, kdyby břemeno viselo uprostřed. Součet obou sil je vždy celá tíha."
+    ],
+    "memory": "Kdo je blíž, víc se nadře."
+  },
+  {
+    "id": 524,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 90",
+    "sourcePages": "90",
+    "sourceItem": "str. 90",
+    "question": "Oběma rukama otáčíš volantem, jedna síla míří nahoru a druhá stejně velká dolů. Co platí o této dvojici sil?",
+    "options": [
+      "Výslednice i otáčivý účinek jsou nulové",
+      "Výslednice je dvojnásobná, bez otáčivého účinku",
+      "Účinek závisí na poloze osy volantu",
+      "Výslednice je nulová, ale otáčivý účinek mají"
+    ],
+    "answer": 3,
+    "title": "Výslednice je nulová, ale otáčivý účinek mají",
+    "paragraphs": [
+      "Síly volant nikam neposunou, protože se sečtou na nulu, ale obě ho točí stejným směrem. Moment dvojice je jedna síla krát vzdálenost mezi nimi.",
+      "Na poloze osy přitom nezáleží. Dvojici sil nejde nahradit jedinou silou."
+    ],
+    "memory": "Dvojice točí, ale neposouvá."
+  },
+  {
+    "id": 525,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 91",
+    "sourcePages": "91",
+    "sourceItem": "str. 91",
+    "question": "Proč se prádelní šňůra zatížená uprostřed může přetrhnout, i když je břemeno lehké a šňůra je hodně napnutá?",
+    "options": [
+      "Téměř vodorovné části napíná mnohem větší síla než tíha břemene",
+      "Napnutá šňůra nemá žádnou pevnost",
+      "Tíha břemene se napnutím zvětší",
+      "Síly v obou částech se navzájem ruší"
+    ],
+    "answer": 0,
+    "title": "Téměř vodorovné části napíná mnohem větší síla než tíha břemene",
+    "paragraphs": [
+      "Obě části šňůry táhnou skoro vodorovně, a jen malá složka jejich tahu míří vzhůru a nese břemeno. Aby tato složka stačila, musí být celý tah obrovský.",
+      "Velikost je tíha děleno 2·sin α, kde α je sklon šňůry. Při α = 5° je to skoro šestinásobek tíhy. Prověšená šňůra je na tom lépe."
+    ],
+    "memory": "Čím rovnější šňůra, tím větší tah."
+  },
+  {
+    "id": 526,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 92",
+    "sourcePages": "92",
+    "sourceItem": "str. 92",
+    "question": "Kde může ležet těžiště tělesa?",
+    "options": [
+      "Jen uvnitř látky tělesa",
+      "I mimo látku tělesa, třeba uprostřed prstenu",
+      "Vždy v nejnižším bodě tělesa",
+      "Vždy na povrchu tělesa"
+    ],
+    "answer": 1,
+    "title": "I mimo látku tělesa, třeba uprostřed prstenu",
+    "paragraphs": [
+      "Těžiště je bod, do kterého si představujeme soustředěnou celou tíhu. U prstenu nebo prázdné nádoby vyjde do prázdného prostoru.",
+      "Skokan do výšky se prohne tak, že těžiště jeho těla může projít pod laťkou, i když on sám letí nad ní."
+    ],
+    "memory": "Prsten má těžiště v díře."
+  },
+  {
+    "id": 527,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 93",
+    "sourcePages": "93",
+    "sourceItem": "str. 93",
+    "question": "Jak pokusem najdeme těžiště nepravidelné desky?",
+    "options": [
+      "Zvážíme ji dvakrát na různých vahách",
+      "Změříme nejdelší rozměr a rozpůlíme ho",
+      "Zavěsíme ji postupně ve dvou bodech a najdeme průsečík svislic",
+      "Ponoříme ji do vody"
+    ],
+    "answer": 2,
+    "title": "Zavěsíme ji postupně ve dvou bodech a najdeme průsečík svislic",
+    "paragraphs": [
+      "Zavěšená deska se ustálí tak, že těžiště visí přímo pod závěsem. Svislice od závěsu, tedy těžnice, jím prochází. Kde se protnou dvě těžnice, tam těžiště je.",
+      "Polovina nejdelšího rozměru by vyšla jen u souměrných tvarů. Ponořením do vody zjistíš objem."
+    ],
+    "memory": "Dvě těžnice, jeden průsečík."
+  },
+  {
+    "id": 528,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 93",
+    "sourcePages": "93",
+    "sourceItem": "str. 93",
+    "question": "Jak poznáš stabilní rovnovážnou polohu?",
+    "options": [
+      "Po malém vychýlení se těleso převrátí",
+      "Po vychýlení zůstane v nové poloze",
+      "Těleso nelze vychýlit žádnou silou",
+      "Po malém vychýlení se těleso samo vrátí"
+    ],
+    "answer": 3,
+    "title": "Po malém vychýlení se těleso samo vrátí",
+    "paragraphs": [
+      "Kulička na dně misky se po šťouchnutí zase skutálí dolů. Její těžiště je nejníž a potenciální energie nejmenší.",
+      "Na vrcholu obrácené misky je poloha vratká, na rovném stole volná. Rozhoduje, zda se těžiště vychýlením zvedne, klesne, nebo zůstane stejně vysoko."
+    ],
+    "memory": "Miska = stálá, kopeček = vratká, stůl = volná."
+  },
+  {
+    "id": 529,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tuhého tělesa",
+    "bookRef": "Svoboda · Mechanika tuhého tělesa · str. 95",
+    "sourcePages": "95",
+    "sourceItem": "str. 95",
+    "question": "Co zvyšuje stabilitu stojícího tělesa?",
+    "options": [
+      "Nízké těžiště a široká podstava",
+      "Vysoké těžiště a úzká podstava",
+      "Malá hmotnost a vysoké těžiště",
+      "Hladký povrch podstavy"
+    ],
+    "answer": 0,
+    "title": "Nízké těžiště a široká podstava",
+    "paragraphs": [
+      "Stabilitu měříme prací potřebnou k převrácení. Nízké a široké těleso musíš při překlápění hodně zvednout. Závodní auto se proto převrátí hůř než dodávka s nákladem na střeše.",
+      "Pomáhá i větší hmotnost, protože práce mg·Δh s ní roste."
+    ],
+    "memory": "Nízko, široko, těžko."
+  },
+  {
+    "id": 530,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Jednoduché stroje",
+    "bookRef": "Svoboda · Jednoduché stroje · str. 96",
+    "sourcePages": "96",
+    "sourceItem": "str. 96",
+    "question": "Břemeno o tíze 600 N visí na volné kladce. Jak velkou silou musíme táhnout lano (kladku i tření zanedbej)?",
+    "options": [
+      "600 N",
+      "300 N",
+      "1 200 N",
+      "150 N"
+    ],
+    "answer": 1,
+    "title": "300 N",
+    "paragraphs": [
+      "Břemeno visí na dvou částech lana a každá nese polovinu, tedy 300 N. Zaplatíme za to delším tahem: na zvednutí o metr vytáhneme dva metry lana.",
+      "Pevná kladka by jen změnila směr síly, potřebovali bychom celých 600 N. Práce je v obou případech stejná."
+    ],
+    "memory": "Volná kladka: půl síly, dvakrát lana."
+  },
+  {
+    "id": 531,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Jednoduché stroje",
+    "bookRef": "Svoboda · Jednoduché stroje · str. 97",
+    "sourcePages": "97",
+    "sourceItem": "str. 97",
+    "question": "Sud o tíze 1 000 N valíme bez tření po prkně dlouhém 4 m na rampu vysokou 1 m. Jaká síla podél prkna stačí?",
+    "options": [
+      "1 000 N",
+      "4 000 N",
+      "250 N",
+      "500 N"
+    ],
+    "answer": 2,
+    "title": "250 N",
+    "paragraphs": [
+      "Na nakloněné rovině platí síla krát délka = tíha krát výška: F · 4 = 1 000 · 1, tedy F = 250 N. Čtyřikrát delší cesta, čtyřikrát menší síla.",
+      "Zvedat svisle bychom museli 1 000 N. Vykonaná práce 1 000 J je v obou případech stejná."
+    ],
+    "memory": "Co ušetříš na síle, zaplatíš na dráze."
+  },
+  {
+    "id": 532,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Jednoduché stroje",
+    "bookRef": "Svoboda · Jednoduché stroje · str. 97",
+    "sourcePages": "97",
+    "sourceItem": "str. 97",
+    "question": "Na kterém principu pracuje šroub?",
+    "options": [
+      "Je to páka otočená o 90°",
+      "Je to dvojice volných kladek",
+      "Je to klín s vratkou rovnováhou",
+      "Je to nakloněná rovina navinutá na válec"
+    ],
+    "answer": 3,
+    "title": "Je to nakloněná rovina navinutá na válec",
+    "paragraphs": [
+      "Vystřihni z papíru trojúhelník, naviň ho na tužku a uvidíš závit. Dlouhou cestu dokola vyměníš za malý posun dopředu, a proto stačí malá síla.",
+      "Podobně funguje serpentina na kopec. Pákou je teprve klíč, kterým šroub utahuješ."
+    ],
+    "memory": "Šroub = serpentina na válci."
+  },
+  {
+    "id": 533,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Tření a odpor",
+    "bookRef": "Svoboda · Tření a odpor · str. 98",
+    "sourcePages": "98",
+    "sourceItem": "str. 98",
+    "question": "Bednu položíme z širší strany na užší. Jak se změní třecí síla při tažení po stejné podlaze?",
+    "options": [
+      "Přibližně se nezmění",
+      "Zmenší se podle plochy",
+      "Zvětší se podle plochy",
+      "Klesne na nulu"
+    ],
+    "answer": 0,
+    "title": "Přibližně se nezmění",
+    "paragraphs": [
+      "Třecí síla závisí na tlakové síle a na materiálu ploch, ne na jejich velikosti. Menší plocha je sice stlačena víc, ale je jí méně, a tak se to vyrovná.",
+      "Výjimkou je případ, kdy se úzká hrana do podložky zaboří."
+    ],
+    "memory": "Tření: tlak a materiál, plocha ne."
+  },
+  {
+    "id": 534,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Tření a odpor",
+    "bookRef": "Svoboda · Tření a odpor · str. 99",
+    "sourcePages": "99",
+    "sourceItem": "str. 99",
+    "question": "Proč je těžší těžkou skříň rozhýbat než ji pak posouvat?",
+    "options": [
+      "Skříň se pohybem odlehčí",
+      "Klidové tření je větší než tření při pohybu",
+      "Tíhová síla po rozjetí zmizí",
+      "Pohybem se zmenší hmotnost skříně"
+    ],
+    "answer": 1,
+    "title": "Klidové tření je větší než tření při pohybu",
+    "paragraphs": [
+      "Nerovnosti ploch v klidu do sebe lépe zapadnou. Jakmile skříň klouže, nestačí se tolik zaklesnout a odpor klesne.",
+      "Proto také auto s koly zablokovanými ve smyku brzdí hůř než auto, kterému ABS nechá kola otáčet."
+    ],
+    "memory": "Nejhorší je začít."
+  },
+  {
+    "id": 535,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Tření a odpor",
+    "bookRef": "Svoboda · Tření a odpor · str. 99",
+    "sourcePages": "99",
+    "sourceItem": "str. 99",
+    "question": "Proč se kamenné bloky dříve převážely na válcích?",
+    "options": [
+      "Na válcích se zmenší hmotnost bloku",
+      "Valivý odpor roste s poloměrem válce",
+      "Valivý odpor je mnohem menší než smykové tření",
+      "Na válcích na blok nepůsobí tíha"
+    ],
+    "answer": 2,
+    "title": "Valivý odpor je mnohem menší než smykové tření",
+    "paragraphs": [
+      "Při valení se povrchy o sebe neodírají, jen se trochu promáčknou. Síla je proto mnohem menší. Stejnou myšlenku používá kuličkové ložisko.",
+      "Valivý odpor je nepřímo úměrný poloměru, takže větší kola jedou lehčeji než malá."
+    ],
+    "memory": "Válet je snazší než smýkat."
+  },
+  {
+    "id": 536,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Energie tuhého tělesa",
+    "bookRef": "Svoboda · Energie tuhého tělesa · str. 101",
+    "sourcePages": "101",
+    "sourceItem": "str. 101",
+    "question": "Krasobruslařka při piruetě přitáhne ruce k tělu. Co se stane s jejím momentem setrvačnosti?",
+    "options": [
+      "Zvětší se, hmota je blíž k ose",
+      "Nezmění se, hmotnost je stejná",
+      "Klesne na nulu",
+      "Zmenší se, hmota je blíž k ose"
+    ],
+    "answer": 3,
+    "title": "Zmenší se, hmota je blíž k ose",
+    "paragraphs": [
+      "Moment setrvačnosti sčítá hmotnosti násobené druhou mocninou vzdálenosti od osy. Ruce u těla proto přispívají mnohem méně a bruslařka se roztočí rychleji.",
+      "Celková hmotnost se nezměnila, změnilo se jen její rozložení. Naopak rozpažením se pirueta zpomalí."
+    ],
+    "memory": "Ruce k tělu, rychlejší pirueta."
+  },
+  {
+    "id": 537,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Energie tuhého tělesa",
+    "bookRef": "Svoboda · Energie tuhého tělesa · str. 101",
+    "sourcePages": "101",
+    "sourceItem": "str. 101",
+    "question": "Z nakloněné roviny se současně valí stejně těžká plná koule a tenká obruč. Proč je dole dřív koule?",
+    "options": [
+      "Obruč spotřebuje víc energie na otáčení",
+      "Obruč má menší tíhu",
+      "Koule má větší tření",
+      "Obruč ztratí energii do vzduchu"
+    ],
+    "answer": 0,
+    "title": "Obruč spotřebuje víc energie na otáčení",
+    "paragraphs": [
+      "Obě mají na začátku stejnou energii polohy a dělí ji mezi posun a otáčení. Obruč má celou hmotu daleko od osy, a tak si otáčení vezme větší díl a na rychlost zbude míň.",
+      "Hmotnost ani poloměr o pořadí nerozhodnou, jen rozložení hmoty."
+    ],
+    "memory": "Obruč točí, koule běží."
+  },
+  {
+    "id": 538,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Čím se liší ideální kapalina od ideálního plynu?",
+    "options": [
+      "Kapalina má vnitřní tření, plyn ne",
+      "Kapalina je nestlačitelná, plyn dokonale stlačitelný",
+      "Kapalina je stlačitelná, plyn ne",
+      "Plyn má stálý objem, kapalina ne"
+    ],
+    "answer": 1,
+    "title": "Kapalina je nestlačitelná, plyn dokonale stlačitelný",
+    "paragraphs": [
+      "Oba modely jsou dokonale tekuté a bez vnitřního tření. Rozdíl je v objemu: vodu v injekční stříkačce nestlačíš, vzduch ano.",
+      "Skutečné kapaliny vnitřní tření mají a nepatrně stlačit je lze. Pro většinu výpočtů to ale nevadí."
+    ],
+    "memory": "Voda drží objem, vzduch ustoupí."
+  },
+  {
+    "id": 539,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Proč ostrý nůž krájí snáz než tupý, když tlačíme stejnou silou?",
+    "options": [
+      "Ostrý nůž má větší hmotnost",
+      "Tupý nůž působí větším tlakem do stran",
+      "Síla působí na menší plochu, takže je větší tlak",
+      "Na ostří se zvětší velikost síly"
+    ],
+    "answer": 2,
+    "title": "Síla působí na menší plochu, takže je větší tlak",
+    "paragraphs": [
+      "Tlak je síla dělená plochou. Tenké ostří má plochu nepatrnou, a proto i malá síla vyvolá tlak, který materiál rozdělí.",
+      "Opačně fungují sněžnice nebo pásy traktoru: velká plocha tlak zmenší a neboříme se. Velikost síly se přitom nemění."
+    ],
+    "memory": "Malá plocha, velký tlak."
+  },
+  {
+    "id": 540,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 105",
+    "sourcePages": "105",
+    "sourceItem": "str. 105",
+    "question": "Hydraulický zvedák má písty o obsahu 5 cm² a 500 cm². Jakou silou na malý píst zvedneme auto o tíze 12 000 N?",
+    "options": [
+      "1 200 N",
+      "12 N",
+      "24 N",
+      "120 N"
+    ],
+    "answer": 3,
+    "title": "120 N",
+    "paragraphs": [
+      "Tlak je v obou válcích stejný, takže síly jsou v poměru ploch: 500 : 5 = 100. Stačí 12 000 : 100 = 120 N, jako když zvedáš 12 kg.",
+      "Práci tím nezískáš: aby se auto zvedlo o centimetr, musí malý píst sjet o metr."
+    ],
+    "memory": "Stokrát větší plocha, stokrát větší síla."
+  },
+  {
+    "id": 541,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 106",
+    "sourcePages": "106",
+    "sourceItem": "str. 106",
+    "question": "Dvě nádoby mají stejné dno i výšku vody, ale jedna se nahoru rozšiřuje. Co platí o tlakové síle vody na dno?",
+    "options": [
+      "Je v obou stejná",
+      "Je větší v rozšířené nádobě",
+      "Je menší v rozšířené nádobě",
+      "Závisí na hmotnosti nádoby"
+    ],
+    "answer": 0,
+    "title": "Je v obou stejná",
+    "paragraphs": [
+      "Tlak u dna určuje jen hustota kapaliny a hloubka. Při stejném dně je proto stejná i síla. Vodu navíc nesou šikmé stěny.",
+      "Jev se jmenuje hydrostatické paradoxon, protože na první pohled čekáme, že víc vody bude tlačit víc."
+    ],
+    "memory": "Na dno tlačí hloubka, ne množství."
+  },
+  {
+    "id": 542,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 107",
+    "sourcePages": "107",
+    "sourceItem": "str. 107",
+    "question": "Ve spojených nádobách je na jedné straně voda a na druhé olej o hustotě 800 kg·m⁻³. Olej sahá 10 cm nad rozhraní. Jak vysoko nad ním je voda?",
+    "options": [
+      "10 cm",
+      "8 cm",
+      "12,5 cm",
+      "2 cm"
+    ],
+    "answer": 1,
+    "title": "8 cm",
+    "paragraphs": [
+      "Na rozhraní musí být stejný tlak z obou stran: 1 000 · h = 800 · 10, tedy h = 8 cm. Řidší kapaliny je potřeba vyšší sloupec.",
+      "Stejně vysoko by hladiny byly jen s jednou kapalinou. Hodnota 12,5 cm vznikne při obráceném poměru."
+    ],
+    "memory": "Lehčí kapalina stojí výš."
+  },
+  {
+    "id": 543,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Jaký tlak vzduchu lze čekat na kopci 300 m nad údolím, kde barometr ukazuje 1 000 hPa?",
+    "options": [
+      "Asi 1 040 hPa",
+      "Asi 700 hPa",
+      "Asi 960 hPa",
+      "Asi 997 hPa"
+    ],
+    "answer": 2,
+    "title": "Asi 960 hPa",
+    "paragraphs": [
+      "Nízko nad zemí klesá tlak přibližně o 13 hPa na každých 100 m. Na 300 m je to asi 39 hPa, tedy zhruba 960 hPa.",
+      "S výškou je nad námi méně vzduchu, a proto tlak klesá. Na tom je založen výškoměr. U velkých výšek už pokles není rovnoměrný."
+    ],
+    "memory": "Sto metrů = 13 hektopascalů."
+  },
+  {
+    "id": 544,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Co by se stalo s výškou rtuti v Torricelliho trubici na Měsíci, kde není atmosféra?",
+    "options": [
+      "Rtuť by vystoupila šestkrát výš",
+      "Výška by zůstala 75 cm",
+      "Rtuť by vyplnila celou trubici",
+      "Rtuť by celá klesla k hladině v nádobce"
+    ],
+    "answer": 3,
+    "title": "Rtuť by celá klesla k hladině v nádobce",
+    "paragraphs": [
+      "Rtuť v trubici nedrží vakuum nahoře, ale vzduch, který tlačí na hladinu v nádobce. Bez vzduchu nemá sloupec co podepřít.",
+      "Šestkrát slabší tíha na Měsíci by nepomohla, protože tlak zvenku je nulový. Na Zemi rtuť stojí ve výšce asi 75 cm."
+    ],
+    "memory": "Sloupec drží vzduch zvenku."
+  },
+  {
+    "id": 545,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 110",
+    "sourcePages": "110",
+    "sourceItem": "str. 110",
+    "question": "Led má hustotu asi 917 kg·m⁻³ a mořská voda asi 1 025 kg·m⁻³. Jaká část plovoucího ledovce je pod hladinou?",
+    "options": [
+      "Asi 90 %",
+      "Asi 10 %",
+      "Asi 50 %",
+      "Celý"
+    ],
+    "answer": 0,
+    "title": "Asi 90 %",
+    "paragraphs": [
+      "Poměr ponořené části se rovná poměru hustot: 917 : 1 025 ≈ 0,89. Vidíme tedy jen asi desetinu ledovce.",
+      "Čím blíž je hustota tělesa hustotě kapaliny, tím hlouběji se ponoří. Kdyby se rovnaly, vznášel by se celý pod hladinou."
+    ],
+    "memory": "Špička ledovce = desetina."
+  },
+  {
+    "id": 546,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 111",
+    "sourcePages": "111",
+    "sourceItem": "str. 111",
+    "question": "Proč se hustoměr ponoří v lihu hlouběji než ve vodě?",
+    "options": [
+      "Líh má větší hustotu než voda",
+      "Líh má menší hustotu, a tak ho musí vytlačit víc",
+      "V lihu na hustoměr působí větší tíha",
+      "Líh hustoměr rozpouští"
+    ],
+    "answer": 1,
+    "title": "Líh má menší hustotu, a tak ho musí vytlačit víc",
+    "paragraphs": [
+      "Hustoměr plove, takže vytlačí vždy kapalinu o stejné tíze, jakou má sám. Řidší kapaliny musí vytlačit větší objem, proto klesne hloub.",
+      "Stupnice má proto menší hodnoty hustoty nahoře. Tíha hustoměru je v obou kapalinách stejná."
+    ],
+    "memory": "Řidší kapalina, hlubší ponor."
+  },
+  {
+    "id": 547,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 112",
+    "sourcePages": "112",
+    "sourceItem": "str. 112",
+    "question": "Potrubí má průřez 6 cm² a voda v něm teče rychlostí 1 m·s⁻¹. Jak rychle poteče zúžením o průřezu 2 cm²?",
+    "options": [
+      "1 m·s⁻¹",
+      "0,33 m·s⁻¹",
+      "3 m·s⁻¹",
+      "12 m·s⁻¹"
+    ],
+    "answer": 2,
+    "title": "3 m·s⁻¹",
+    "paragraphs": [
+      "Voda se nemůže nikde hromadit, takže každým místem proteče za sekundu stejný objem: 6 · 1 = 2 · v, tedy v = 3 m·s⁻¹.",
+      "Je-li dán poměr poloměrů místo průřezů, musíš ho umocnit na druhou."
+    ],
+    "memory": "Užší místo, rychlejší voda."
+  },
+  {
+    "id": 548,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Foukneš-li mezi dva svisle zavěšené listy papíru, co udělají?",
+    "options": [
+      "Odtáhnou se od sebe",
+      "Zůstanou bez pohybu",
+      "Vyletí nahoru",
+      "Přiblíží se k sobě"
+    ],
+    "answer": 3,
+    "title": "Přiblíží se k sobě",
+    "paragraphs": [
+      "V rychle proudícím vzduchu mezi listy klesne tlak. Okolní vzduch má tlak větší a listy k sobě přitlačí. Jev se jmenuje aerodynamické paradoxon.",
+      "Stejný podtlak nasává kapalinu v rozprašovači voňavky a vzduch ve vodní vývěvě."
+    ],
+    "memory": "Rychlý proud = nízký tlak = přisaje."
+  },
+  {
+    "id": 549,
+    "section": "fy-mechanika",
+    "subject": "Veličiny a mechanika",
+    "category": "Veličiny a mechanika · Mechanika tekutin",
+    "bookRef": "Svoboda · Mechanika tekutin · str. 117",
+    "sourcePages": "117",
+    "sourceItem": "str. 117",
+    "question": "Cyklista zdvojnásobí rychlost v bezvětří. Jak se změní odporová síla vzduchu?",
+    "options": [
+      "Asi čtyřikrát vzroste",
+      "Asi dvakrát vzroste",
+      "Nezmění se",
+      "Asi na polovinu klesne"
+    ],
+    "answer": 0,
+    "title": "Asi čtyřikrát vzroste",
+    "paragraphs": [
+      "Při běžných rychlostech se za tělesem tvoří víry a odpor roste s druhou mocninou rychlosti. Výkon potřebný k jeho překonání roste dokonce osmkrát.",
+      "Jen při velmi pomalém obtékání bez vírů je síla přímo úměrná rychlosti. Pomůže přikrčení, protože zmenší průřez i součinitel odporu."
+    ],
+    "memory": "Dvakrát rychleji, čtyřikrát větší vítr."
+  },
+  {
+    "id": 550,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Kinetická teorie látek",
+    "bookRef": "Svoboda · Kinetická teorie látek · str. 119",
+    "sourcePages": "119",
+    "sourceItem": "str. 119",
+    "question": "Čím se liší statistická metoda od termodynamické?",
+    "options": [
+      "Statistická měří teplotu, termodynamická čas",
+      "Statistická vychází z pohybu částic, termodynamická popisuje děje bez nich",
+      "Statistická platí pro plyny, termodynamická pro kapaliny",
+      "Ničím, jsou to dva názvy pro totéž"
+    ],
+    "answer": 1,
+    "title": "Statistická vychází z pohybu částic, termodynamická popisuje děje bez nich",
+    "paragraphs": [
+      "Teplo v hrnci můžeš popsat dvěma způsoby. Buď sleduješ miliardy molekul a jejich průměrné chování, nebo jen měříš teplotu, tlak a energii.",
+      "Obě metody se doplňují a dají stejné výsledky. Žádná není omezená jen na jedno skupenství."
+    ],
+    "memory": "STATISTIKA počítá molekuly, TERMOdynamika čte teploměr."
+  }
+]

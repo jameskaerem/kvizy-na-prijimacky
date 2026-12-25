@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 701,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 286",
+    "sourcePages": "286",
+    "sourceItem": "str. 286",
+    "question": "Vodič s proudem 5 A má v poli o magnetické indukci 0,2 T kolmo k indukčním čarám úsek dlouhý 0,3 m. Jaká síla na něj působí?",
+    "options": [
+      "0,3 N",
+      "3 N",
+      "0,03 N",
+      "7,5 N"
+    ],
+    "answer": 0,
+    "title": "0,3 N",
+    "paragraphs": [
+      "Pro kolmý vodič platí F = B · I · l = 0,2 · 5 · 0,3 = 0,3 N.",
+      "Kdyby vodič s čarami svíral jiný úhel, síla by byla menší. Při rovnoběžném směru by vymizela."
+    ],
+    "memory": "F = BIl: „bil“ magnet do drátu."
+  },
+  {
+    "id": 702,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 287",
+    "sourcePages": "287",
+    "sourceItem": "str. 287",
+    "question": "Podle Flemingova pravidla levé ruky vstupují indukční čáry do dlaně a prsty míří ve směru proudu. Co ukazuje palec?",
+    "options": [
+      "Směr magnetické indukce",
+      "Směr síly na vodič",
+      "Směr pohybu elektronů",
+      "Severní pól magnetu"
+    ],
+    "answer": 1,
+    "title": "Směr síly na vodič",
+    "paragraphs": [
+      "Magnetická síla je kolmá na proud i na magnetické pole. Palec odtažený od prstů proto ukáže její směr.",
+      "Na tomto silovém působení stojí elektromotory. Když obrátíš proud, obrátí se i síla."
+    ],
+    "memory": "Levá ruka: prsty proud, palec pohyb."
+  },
+  {
+    "id": 703,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 288",
+    "sourcePages": "288",
+    "sourceItem": "str. 288",
+    "question": "Jak musíš natočit rovinný závit v homogenním poli, aby jím procházel nulový magnetický indukční tok?",
+    "options": [
+      "Rovina závitu je kolmá k indukčním čarám",
+      "Rovina závitu svírá s čarami úhel 45°",
+      "Rovina závitu je rovnoběžná s indukčními čarami",
+      "Nulový tok není možný"
+    ],
+    "answer": 2,
+    "title": "Rovina závitu je rovnoběžná s indukčními čarami",
+    "paragraphs": [
+      "Tok vyjadřuje, kolik indukčních čar plochou projde. Když plocha leží podél nich, žádná jí neprojde.",
+      "Největší tok má závit postavený čarám kolmo do cesty. Pak platí Φ = B · S."
+    ],
+    "memory": "Síť na motýly podél větru nic nechytí."
+  },
+  {
+    "id": 704,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 291",
+    "sourcePages": "291",
+    "sourceItem": "str. 291",
+    "question": "Elektron krouží v homogenním magnetickém poli. Jak se změní poloměr jeho dráhy, když vletí dvakrát rychleji?",
+    "options": [
+      "Klesne na polovinu",
+      "Nezmění se",
+      "Vzroste čtyřikrát",
+      "Zdvojnásobí se"
+    ],
+    "answer": 3,
+    "title": "Zdvojnásobí se",
+    "paragraphs": [
+      "Magnetická síla je zde dostředivou silou: Bev = mv² : r. Odtud r = mv : (eB), takže poloměr roste přímo úměrně s rychlostí.",
+      "Silnější pole by naopak dráhu více zakřivilo a poloměr zmenšilo."
+    ],
+    "memory": "Rychlejší auto potřebuje větší zatáčku."
+  },
+  {
+    "id": 705,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 292",
+    "sourcePages": "292",
+    "sourceItem": "str. 292",
+    "question": "Destičkou z polovodiče teče proud a kolmo na ni působí magnetické pole. Na bočních stěnách vznikne napětí. O jaký jev jde?",
+    "options": [
+      "O Hallův jev",
+      "O fotoelektrický jev",
+      "O termoelektrický jev",
+      "O vlastní indukci"
+    ],
+    "answer": 0,
+    "title": "O Hallův jev",
+    "paragraphs": [
+      "Magnetická síla tlačí pohybující se nosiče náboje k jedné boční stěně. Tím vznikne mezi stěnami malé Hallovo napětí.",
+      "Napětí závisí na magnetické indukci, a proto se jev využívá k jejímu měření."
+    ],
+    "memory": "Hall: náboje se v chodbě tlačí ke stěně."
+  },
+  {
+    "id": 706,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 293",
+    "sourcePages": "293",
+    "sourceItem": "str. 293",
+    "question": "Co jsou magnetické domény ve feromagnetické látce?",
+    "options": [
+      "Jednotlivé volné elektrony mimo krystal",
+      "Malé oblasti se souhlasně uspořádaným magnetismem",
+      "Vzduchové mezery mezi póly",
+      "Místa, kde je látka elektricky nabitá"
+    ],
+    "answer": 1,
+    "title": "Malé oblasti se souhlasně uspořádaným magnetismem",
+    "paragraphs": [
+      "Uvnitř každé domény míří magnetická pole atomů stejným směrem. V nezmagnetovaném železe jsou ale domény natočené různě a navenek se vyruší.",
+      "Vnější pole je srovná a železo se zmagnetuje."
+    ],
+    "memory": "Domény jsou party: když se dohodnou, vznikne magnet."
+  },
+  {
+    "id": 707,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 294",
+    "sourcePages": "294",
+    "sourceItem": "str. 294",
+    "question": "Železný hřebík rozžhavíš na 900 °C. Proč ho magnet přestane silně přitahovat?",
+    "options": [
+      "Získal kladný náboj a magnet ho odpuzuje",
+      "Zmenšil se počet atomů železa",
+      "Překročil Curieovu teplotu a není feromagnetický",
+      "Magnet působí jen na studené elektrony"
+    ],
+    "answer": 2,
+    "title": "Překročil Curieovu teplotu a není feromagnetický",
+    "paragraphs": [
+      "Nad Curieovou teplotou tepelný pohyb zruší uspořádání domén. Železo ji má asi 770 °C.",
+      "Látka je pak jen paramagnetická a magnet ji přitahuje velmi slabě. Po vychladnutí se feromagnetismus vrátí."
+    ],
+    "memory": "Horko rozhází domény."
+  },
+  {
+    "id": 708,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Magnetické pole",
+    "bookRef": "Svoboda · Magnetické pole · str. 295",
+    "sourcePages": "295",
+    "sourceItem": "str. 295",
+    "question": "Jaký materiál se hodí na jádro elektromagnetu, který má po vypnutí břemeno pustit?",
+    "options": [
+      "Magneticky tvrdá ocel",
+      "Měď",
+      "Trvale zmagnetovaný ferit",
+      "Magneticky měkká ocel"
+    ],
+    "answer": 3,
+    "title": "Magneticky měkká ocel",
+    "paragraphs": [
+      "Magneticky měkký materiál po vypnutí proudu ztratí téměř všechen magnetismus. Jeřáb proto břemeno uvolní.",
+      "Magneticky tvrdý materiál zůstane zmagnetovaný. Hodí se na trvalé magnety."
+    ],
+    "memory": "Měkký zapomíná, tvrdý si pamatuje."
+  },
+  {
+    "id": 709,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Nestacionární magnetické pole",
+    "bookRef": "Svoboda · Nestacionární magnetické pole · str. 296",
+    "sourcePages": "296",
+    "sourceItem": "str. 296",
+    "question": "Silný magnet leží v klidu uvnitř cívky připojené k voltmetru. Co voltmetr ukáže?",
+    "options": [
+      "Nulu",
+      "Stálé kladné napětí",
+      "Stálé záporné napětí",
+      "Napětí rostoucí s časem"
+    ],
+    "answer": 0,
+    "title": "Nulu",
+    "paragraphs": [
+      "Napětí se indukuje jen tehdy, když se mění magnetický indukční tok cívkou. Nehybný magnet ho nemění, i kdyby byl velmi silný.",
+      "Při zasouvání nebo vytahování magnetu se ručička vychýlí."
+    ],
+    "memory": "Bez změny není indukce."
+  },
+  {
+    "id": 710,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Nestacionární magnetické pole",
+    "bookRef": "Svoboda · Nestacionární magnetické pole · str. 297",
+    "sourcePages": "297",
+    "sourceItem": "str. 297",
+    "question": "Magnetický tok jedním závitem se rovnoměrně změní o 0,06 Wb za 0,2 s. Jak velké napětí se v závitu indukuje?",
+    "options": [
+      "0,012 V",
+      "0,3 V",
+      "3,3 V",
+      "0,26 V"
+    ],
+    "answer": 1,
+    "title": "0,3 V",
+    "paragraphs": [
+      "Velikost indukovaného napětí je změna toku dělená časem: 0,06 : 0,2 = 0,3 V.",
+      "Stejná změna za kratší dobu by dala větší napětí. Cívka se 100 závity by dala stokrát víc, tedy 30 V."
+    ],
+    "memory": "Čím rychlejší změna, tím větší napětí."
+  },
+  {
+    "id": 711,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Nestacionární magnetické pole",
+    "bookRef": "Svoboda · Nestacionární magnetické pole · str. 298",
+    "sourcePages": "298",
+    "sourceItem": "str. 298",
+    "question": "Proč magnet padá měděnou trubkou pomalu, i když ho měď nepřitahuje?",
+    "options": [
+      "Měď se při pádu trvale zmagnetuje",
+      "V trubce je větší hustota vzduchu",
+      "Indukované proudy působí proti jeho pohybu",
+      "Na magnet v trubce nepůsobí tíha"
+    ],
+    "answer": 2,
+    "title": "Indukované proudy působí proti jeho pohybu",
+    "paragraphs": [
+      "Pohyb magnetu mění magnetické pole ve stěně trubky a vznikají v ní proudy. Podle Lenzova zákona působí proti změně, která je vyvolala.",
+      "Magnet proto brzdí, dokud nepadá téměř stálou rychlostí. Podobně pracují indukční brzdy."
+    ],
+    "memory": "Lenz je odpůrce změn."
+  },
+  {
+    "id": 712,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Nestacionární magnetické pole",
+    "bookRef": "Svoboda · Nestacionární magnetické pole · str. 299",
+    "sourcePages": "299",
+    "sourceItem": "str. 299",
+    "question": "Proč se jádro transformátoru skládá z tenkých navzájem izolovaných plechů?",
+    "options": [
+      "Zvýší se hmotnost jádra",
+      "Zabrání se vzniku magnetického pole",
+      "Střídavý proud se změní na stejnosměrný",
+      "Omezí se ztráty vířivými proudy"
+    ],
+    "answer": 3,
+    "title": "Omezí se ztráty vířivými proudy",
+    "paragraphs": [
+      "Proměnné magnetické pole by v plném kusu kovu vyvolalo velké vířivé proudy. Ty by jádro zbytečně zahřívaly.",
+      "Izolace mezi plechy cestu proudům přeruší. Magnetickému toku přitom příliš nepřekáží."
+    ],
+    "memory": "Rozkrájené jádro, víry nemají kde kroužit."
+  },
+  {
+    "id": 713,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Nestacionární magnetické pole",
+    "bookRef": "Svoboda · Nestacionární magnetické pole · str. 299",
+    "sourcePages": "299",
+    "sourceItem": "str. 299",
+    "question": "Jak se ohřívá hrnec na indukční varné desce?",
+    "options": [
+      "Vířivými proudy, které vznikají přímo v jeho dnu",
+      "Plamenem pod sklem",
+      "Jen teplem rozžhavené skleněné desky",
+      "Mikrovlnami, které rozkmitají vodu"
+    ],
+    "answer": 0,
+    "title": "Vířivými proudy, které vznikají přímo v jeho dnu",
+    "paragraphs": [
+      "Cívka pod deskou vytváří rychle proměnné magnetické pole. To indukuje ve dnu hrnce proudy a kov se zahřívá.",
+      "Sklo se ohřeje hlavně zpětně od hrnce. Dno musí být z vhodného, obvykle feromagnetického kovu."
+    ],
+    "memory": "Hrnec si topí sám."
+  },
+  {
+    "id": 714,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Nestacionární magnetické pole",
+    "bookRef": "Svoboda · Nestacionární magnetické pole · str. 300",
+    "sourcePages": "300",
+    "sourceItem": "str. 300",
+    "question": "Proč při vypnutí obvodu s velkou cívkou přeskočí na spínači jiskra?",
+    "options": [
+      "Odpor cívky klesne na nulu",
+      "Rychlý zánik proudu indukuje v cívce velké napětí",
+      "Cívka získá statický náboj ze vzduchu",
+      "Zdroj při vypnutí zvýší své napětí"
+    ],
+    "answer": 1,
+    "title": "Rychlý zánik proudu indukuje v cívce velké napětí",
+    "paragraphs": [
+      "Cívka se změně proudu brání. Když proud náhle klesá, vlastní indukcí vznikne napětí, které se ho snaží udržet.",
+      "Napětí může být mnohem větší než napětí zdroje a prorazí vzduch mezi kontakty."
+    ],
+    "memory": "Cívka nerada pouští proud."
+  },
+  {
+    "id": 715,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Nestacionární magnetické pole",
+    "bookRef": "Svoboda · Nestacionární magnetické pole · str. 301",
+    "sourcePages": "301",
+    "sourceItem": "str. 301",
+    "question": "Žárovka v sérii s velkou cívkou se po připojení ke stejnosměrnému zdroji rozsvěcuje postupně. Proč?",
+    "options": [
+      "Cívka nejdřív proud usměrní",
+      "Odpor žárovky je na začátku nekonečný",
+      "Indukované napětí zpomaluje nárůst proudu",
+      "Elektrony musí nejprve proběhnout celý drát cívky"
+    ],
+    "answer": 2,
+    "title": "Indukované napětí zpomaluje nárůst proudu",
+    "paragraphs": [
+      "Rostoucí proud mění magnetické pole cívky a indukuje napětí opačné polarity. Proud se proto ustálí až po chvíli.",
+      "Indukčnost se v obvodu chová podobně jako hmotnost v mechanice: vyjadřuje „setrvačnost“ proudu."
+    ],
+    "memory": "L jako líná: cívka se rozjíždí pomalu."
+  },
+  {
+    "id": 716,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Nestacionární magnetické pole",
+    "bookRef": "Svoboda · Nestacionární magnetické pole · str. 302",
+    "sourcePages": "302",
+    "sourceItem": "str. 302",
+    "question": "Cívkou o indukčnosti 2 H prochází proud 3 A. Jakou energii má její magnetické pole?",
+    "options": [
+      "18 J",
+      "6 J",
+      "3 J",
+      "9 J"
+    ],
+    "answer": 3,
+    "title": "9 J",
+    "paragraphs": [
+      "Energie je E = ½ · L · I² = ½ · 2 · 3² = 9 J.",
+      "Vztah se podobá kinetické energii ½ · m · v². Indukčnost má roli hmotnosti a proud roli rychlosti."
+    ],
+    "memory": "Půl L krát I na druhou, jako půl m v na druhou."
+  },
+  {
+    "id": 717,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Nestacionární magnetické pole",
+    "bookRef": "Svoboda · Nestacionární magnetické pole · str. 302",
+    "sourcePages": "302",
+    "sourceItem": "str. 302",
+    "question": "Jakou novou myšlenku přidal Maxwell k Faradayově indukci?",
+    "options": [
+      "Měnící se elektrické pole vytváří magnetické pole",
+      "Magnetické pole existuje jen u trvalých magnetů",
+      "Elektrické pole se nikdy nemění",
+      "Světlo je proud elektronů"
+    ],
+    "answer": 0,
+    "title": "Měnící se elektrické pole vytváří magnetické pole",
+    "paragraphs": [
+      "Faraday ukázal, že změna magnetického pole budí elektrické pole. Maxwell předpověděl i opačný děj.",
+      "Obě pole se tak mohou navzájem obnovovat a šířit prostorem jako elektromagnetické vlnění. Pokusem ho později prokázal Hertz."
+    ],
+    "memory": "Jedno pole budí druhé, a tak putují světem."
+  },
+  {
+    "id": 718,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 307",
+    "sourcePages": "307",
+    "sourceItem": "str. 307",
+    "question": "Ve kterém ideálním prvku střídavý proud předbíhá napětí o čtvrtinu periody?",
+    "options": [
+      "V cívce",
+      "V kondenzátoru",
+      "V rezistoru",
+      "Ve všech třech"
+    ],
+    "answer": 1,
+    "title": "V kondenzátoru",
+    "paragraphs": [
+      "Proud nejdřív přináší náboj na desky, a teprve tím roste napětí. Proto je proud napřed.",
+      "U ideální cívky je to obráceně, proud se za napětím zpožďuje. U rezistoru jdou obě veličiny současně."
+    ],
+    "memory": "Kondenzátor: nejdřív proud, pak napětí. Cívka naopak."
+  },
+  {
+    "id": 719,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 307",
+    "sourcePages": "307",
+    "sourceItem": "str. 307",
+    "question": "Jakou induktanci má cívka 0,1 H při frekvenci 50 Hz?",
+    "options": [
+      "Asi 5 Ω",
+      "Asi 314 Ω",
+      "Asi 31 Ω",
+      "Asi 0,002 Ω"
+    ],
+    "answer": 2,
+    "title": "Asi 31 Ω",
+    "paragraphs": [
+      "Induktance je X = 2π · f · L = 6,28 · 50 · 0,1 ≈ 31,4 Ω.",
+      "Při vyšší frekvenci by cívka kladla větší odpor. Stejnosměrnému proudu ideální cívka po ustálení nepřekáží."
+    ],
+    "memory": "Rychlejší střídání, větší odpor cívky."
+  },
+  {
+    "id": 720,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 308",
+    "sourcePages": "308",
+    "sourceItem": "str. 308",
+    "question": "Proč kondenzátor trvale nepropustí stejnosměrný proud, ale střídavý proud v jeho obvodu teče?",
+    "options": [
+      "Střídavý proud prorazí dielektrikum v každé periodě",
+      "Stejnosměrný proud má vždy menší napětí",
+      "Elektrony střídavého proudu jsou rychlejší a izolantem proletí",
+      "Při střídavém napětí se neustále nabíjí a vybíjí"
+    ],
+    "answer": 3,
+    "title": "Při střídavém napětí se neustále nabíjí a vybíjí",
+    "paragraphs": [
+      "Mezi deskami je izolant, elektrony jím neprocházejí ani v jednom případě. Po nabití stejnosměrným zdrojem proto proud ustane.",
+      "Střídavé napětí mění polaritu, a tak přívody stále teče nabíjecí a vybíjecí proud. S vyšší frekvencí je větší."
+    ],
+    "memory": "Kondenzátor dýchá: nádech, výdech."
+  },
+  {
+    "id": 721,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 309",
+    "sourcePages": "309",
+    "sourceItem": "str. 309",
+    "question": "Sériový obvod má R = 30 Ω, induktanci 70 Ω a kapacitanci 30 Ω. Jaká je jeho impedance?",
+    "options": [
+      "50 Ω",
+      "130 Ω",
+      "70 Ω",
+      "100 Ω"
+    ],
+    "answer": 0,
+    "title": "50 Ω",
+    "paragraphs": [
+      "Nejprve odečti induktanci a kapacitanci: 70 − 30 = 40 Ω. Pak použij Pythagorovu větu: √(30² + 40²) = 50 Ω.",
+      "Přímý součet 130 Ω je chybný, protože napětí na jednotlivých prvcích nemají stejnou fázi."
+    ],
+    "memory": "Trojúhelník 3–4–5 i v elektrice."
+  },
+  {
+    "id": 722,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 310",
+    "sourcePages": "310",
+    "sourceItem": "str. 310",
+    "question": "Jaký je proud v sériovém obvodu RLC při rezonanci, když napětí zdroje zůstává stejné?",
+    "options": [
+      "Nejmenší, téměř nulový",
+      "Největší, omezuje ho jen odpor R",
+      "Předbíhá napětí o čtvrt periody",
+      "Stejný jako při všech ostatních frekvencích"
+    ],
+    "answer": 1,
+    "title": "Největší, omezuje ho jen odpor R",
+    "paragraphs": [
+      "Při rezonanci se induktance a kapacitance vyrovnají a navzájem vyruší. Impedance je pak nejmenší, Z = R.",
+      "Napětí a proud mají zároveň stejnou fázi. Mimo rezonanci je impedance větší a proud menší."
+    ],
+    "memory": "Rezonance: L a C se vyruší, zbude R."
+  },
+  {
+    "id": 723,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 312",
+    "sourcePages": "312",
+    "sourceItem": "str. 312",
+    "question": "Co znamená, že síťové napětí má efektivní hodnotu 230 V?",
+    "options": [
+      "Je to nejvyšší okamžitá hodnota napětí",
+      "Je to obyčejný průměr okamžitých hodnot",
+      "V rezistoru dá stejný výkon jako stejnosměrné napětí 230 V",
+      "Napětí se nikdy nedostane nad 230 V"
+    ],
+    "answer": 2,
+    "title": "V rezistoru dá stejný výkon jako stejnosměrné napětí 230 V",
+    "paragraphs": [
+      "Efektivní hodnota porovnává střídavý proud se stejnosměrným podle tepelného účinku.",
+      "Okamžité napětí kolísá až k přibližně 325 V a jeho průměr za celou periodu je nula."
+    ],
+    "memory": "Efektivní = podle efektu, tedy podle tepla."
+  },
+  {
+    "id": 724,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 312",
+    "sourcePages": "312",
+    "sourceItem": "str. 312",
+    "question": "Spotřebič odebírá při 230 V proud 2 A a má účiník 0,5. Jaký je jeho činný výkon?",
+    "options": [
+      "460 W",
+      "920 W",
+      "115 W",
+      "230 W"
+    ],
+    "answer": 3,
+    "title": "230 W",
+    "paragraphs": [
+      "Činný výkon je P = U · I · cos φ = 230 · 2 · 0,5 = 230 W.",
+      "Součin 460 V·A je zdánlivý výkon. Rozdíl vzniká tím, že část energie se jen přelévá mezi zdrojem a spotřebičem."
+    ],
+    "memory": "Účiník říká, jaká část opravdu pracuje."
+  },
+  {
+    "id": 725,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 315",
+    "sourcePages": "315",
+    "sourceItem": "str. 315",
+    "question": "Stejný trojfázový motor zapojíš místo do hvězdy do trojúhelníku ve stejné síti. Co se stane s napětím na jeho vinutích?",
+    "options": [
+      "Vzroste asi 1,73krát",
+      "Klesne asi 1,73krát",
+      "Nezmění se",
+      "Klesne na nulu"
+    ],
+    "answer": 0,
+    "title": "Vzroste asi 1,73krát",
+    "paragraphs": [
+      "Ve hvězdě má každé vinutí fázové napětí, například 230 V. V trojúhelníku má sdružené napětí, asi 400 V, tedy √3krát větší.",
+      "Motor proto odebere větší výkon. Velké motory se často rozbíhají do hvězdy a pak se přepnou."
+    ],
+    "memory": "Hvězda šetří, trojúhelník táhne."
+  },
+  {
+    "id": 726,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 316",
+    "sourcePages": "316",
+    "sourceItem": "str. 316",
+    "question": "Proč se rotor asynchronního motoru nemůže trvale otáčet přesně stejně rychle jako točivé magnetické pole?",
+    "options": [
+      "Rotor by musel mít víc závitů než stator",
+      "Ve vinutí by se přestal indukovat proud a zanikla by síla",
+      "Magnetické pole by změnilo směr",
+      "Rotor by se nabil statickou elektřinou"
+    ],
+    "answer": 1,
+    "title": "Ve vinutí by se přestal indukovat proud a zanikla by síla",
+    "paragraphs": [
+      "Proud v rotoru vzniká jen tehdy, když se magnetický tok vůči němu mění. Při stejné rychlosti by změna zmizela.",
+      "Rotor proto za polem trochu zaostává. Tomuto rozdílu říkáme skluz a při zatížení se zvětší."
+    ],
+    "memory": "A-synchronní = ne současně, vždy kousek pozadu."
+  },
+  {
+    "id": 727,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 318",
+    "sourcePages": "318",
+    "sourceItem": "str. 318",
+    "question": "Transformátor má na vstupu 230 V a 1 000 závitů, na výstupu 50 závitů. Jaké je výstupní napětí naprázdno?",
+    "options": [
+      "4 600 V",
+      "46 V",
+      "11,5 V",
+      "115 V"
+    ],
+    "answer": 2,
+    "title": "11,5 V",
+    "paragraphs": [
+      "Napětí se dělí ve stejném poměru jako závity: 230 · 50 : 1 000 = 11,5 V.",
+      "Méně závitů na výstupu znamená nižší napětí. Proud se u ideálního transformátoru mění v obráceném poměru."
+    ],
+    "memory": "Kolikrát méně závitů, tolikrát méně voltů."
+  },
+  {
+    "id": 728,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 317",
+    "sourcePages": "317",
+    "sourceItem": "str. 317",
+    "question": "Proč transformátor nepracuje se stálým stejnosměrným napětím?",
+    "options": [
+      "Stejnosměrný proud neprochází měděným drátem",
+      "Stejnosměrné napětí je vždy příliš malé",
+      "Jádro propouští jen kladné náboje",
+      "Stálý proud nevytváří proměnné magnetické pole"
+    ],
+    "answer": 3,
+    "title": "Stálý proud nevytváří proměnné magnetické pole",
+    "paragraphs": [
+      "Na sekundární cívce vznikne napětí pouze při změně magnetického toku. Ustálený proud vytvoří stálé pole a nic neindukuje.",
+      "Primární cívka by se navíc mohla velkým proudem přehřát, protože jí chybí induktance."
+    ],
+    "memory": "Trafo potřebuje střídání."
+  },
+  {
+    "id": 729,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 319",
+    "sourcePages": "319",
+    "sourceItem": "str. 319",
+    "question": "Stejný výkon přeneseš vedením při desetkrát vyšším napětí. Jak se změní tepelné ztráty ve vodičích?",
+    "options": [
+      "Klesnou stokrát",
+      "Klesnou desetkrát",
+      "Vzrostou desetkrát",
+      "Nezmění se"
+    ],
+    "answer": 0,
+    "title": "Klesnou stokrát",
+    "paragraphs": [
+      "Při desetkrát vyšším napětí stačí desetkrát menší proud. Ztráty jsou R · I², takže klesnou 10² = 100krát.",
+      "Proto se elektřina na velké vzdálenosti přenáší při stovkách kilovoltů a blízko domů se transformuje dolů."
+    ],
+    "memory": "Napětí nahoru, proud dolů, ztráty na druhou dolů."
+  },
+  {
+    "id": 730,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Střídavý proud",
+    "bookRef": "Svoboda · Střídavý proud · str. 320",
+    "sourcePages": "320",
+    "sourceItem": "str. 320",
+    "question": "Čím se v zásadě liší jaderná elektrárna od uhelné?",
+    "options": [
+      "Tím, že nemá turbínu",
+      "Zdrojem tepla pro výrobu páry",
+      "Tím, že nemá alternátor",
+      "Tím, že proud vzniká přímo v uranu"
+    ],
+    "answer": 1,
+    "title": "Zdrojem tepla pro výrobu páry",
+    "paragraphs": [
+      "V obou se voda mění v páru, pára roztáčí turbínu a ta alternátor. V uhelné elektrárně dodá teplo hoření, v jaderné štěpení uranu.",
+      "Pára pro turbínu je u běžných tlakovodních reaktorů oddělena od radioaktivního okruhu výměníkem."
+    ],
+    "memory": "Jiná „kamna“, zbytek podobný."
+  },
+  {
+    "id": 731,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 322",
+    "sourcePages": "322",
+    "sourceItem": "str. 322",
+    "question": "Odpor termistoru při zahřátí výrazně klesne. K čemu se to hodí?",
+    "options": [
+      "K výrobě trvalých magnetů",
+      "K oddělení střídavého napětí od stejnosměrného",
+      "K měření a řízení teploty",
+      "K měření hmotnosti"
+    ],
+    "answer": 2,
+    "title": "K měření a řízení teploty",
+    "paragraphs": [
+      "V zahřátém polovodiči se uvolní více elektronů a děr, takže lépe vede proud. Změnu odporu lze snadno změřit a převést na teplotu.",
+      "Kov se chová opačně, jeho odpor při zahřátí roste."
+    ],
+    "memory": "Termistor = tepelný rezistor."
+  },
+  {
+    "id": 732,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 321",
+    "sourcePages": "321",
+    "sourceItem": "str. 321",
+    "question": "Co je „díra“ v polovodiči?",
+    "options": [
+      "Místo v mřížce, kde chybí celý atom",
+      "Proton putující krystalem",
+      "Volný neutron v mřížce",
+      "Místo ve vazbě, kde chybí elektron"
+    ],
+    "answer": 3,
+    "title": "Místo ve vazbě, kde chybí elektron",
+    "paragraphs": [
+      "Když se elektron z vazby uvolní, zbude po něm neobsazené místo. Chová se jako kladný náboj.",
+      "Sousední elektron může díru zaplnit a prázdné místo se tím posune. Díry tak putují krystalem opačně než elektrony."
+    ],
+    "memory": "Volná židle v řadě: lidé se posouvají, židle jde opačně."
+  },
+  {
+    "id": 733,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 323",
+    "sourcePages": "323",
+    "sourceItem": "str. 323",
+    "question": "Křemík obohatíš malým množstvím fosforu, který má pět valenčních elektronů. Jaký polovodič vznikne?",
+    "options": [
+      "Typu N, většinu tvoří volné elektrony",
+      "Typu P, většinu tvoří díry",
+      "Typu N, většinu tvoří díry",
+      "Izolant bez volných nosičů"
+    ],
+    "answer": 0,
+    "title": "Typu N, většinu tvoří volné elektrony",
+    "paragraphs": [
+      "Čtyři elektrony fosforu se zapojí do vazeb s křemíkem. Pátý je vázaný slabě a snadno se uvolní.",
+      "Krystal jako celek zůstává elektricky neutrální. Písmeno N označuje záporné (negativní) nosiče."
+    ],
+    "memory": "Fosfor má pět = jeden navíc = N."
+  },
+  {
+    "id": 734,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 323",
+    "sourcePages": "323",
+    "sourceItem": "str. 323",
+    "question": "Proč bor vytvoří v křemíku polovodič typu P?",
+    "options": [
+      "Má pět valenčních elektronů a jeden přebývá",
+      "Má tři valenční elektrony a jeden ve vazbě chybí",
+      "Má kladně nabité elektrony",
+      "Vytlačí z krystalu všechny atomy křemíku"
+    ],
+    "answer": 1,
+    "title": "Má tři valenční elektrony a jeden ve vazbě chybí",
+    "paragraphs": [
+      "Křemík potřebuje do vazeb čtyři elektrony, bor dodá jen tři. Na chybějícím místě vznikne díra.",
+      "Díry jsou zde většinovými nosiči. Písmeno P znamená pozitivní, tedy kladné nosiče."
+    ],
+    "memory": "Bor má tři = chybí jeden = P jako prázdno."
+  },
+  {
+    "id": 735,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 324",
+    "sourcePages": "324",
+    "sourceItem": "str. 324",
+    "question": "Proč má přechod PN bez vnějšího napětí ve svém okolí málo volných nosičů?",
+    "options": [
+      "Je tam nejvyšší teplota krystalu",
+      "Přechod je vyplněný vzduchem",
+      "Elektrony a díry se tam navzájem spojily",
+      "Krystal je tam složený jen z příměsí"
+    ],
+    "answer": 2,
+    "title": "Elektrony a díry se tam navzájem spojily",
+    "paragraphs": [
+      "Elektrony přecházejí z části N do P, díry opačně a u rozhraní rekombinují. Zůstanou tam nepohyblivé ionty a jejich pole zastaví další přechod.",
+      "Vzniklá hradlová vrstva má velký odpor. Napětí v propustném směru ji zeslabí, v závěrném rozšíří."
+    ],
+    "memory": "Na hranici se páry našly a území zůstalo prázdné."
+  },
+  {
+    "id": 736,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 326",
+    "sourcePages": "326",
+    "sourceItem": "str. 326",
+    "question": "Křemíkovou diodu připojíš v propustném směru na 0,2 V. Proč jí téměř neteče proud?",
+    "options": [
+      "Dioda je při malém napětí vždy zničená",
+      "V propustném směru proud nikdy neteče",
+      "Napětí překročilo průraznou hodnotu",
+      "Napětí nedosáhlo prahové hodnoty asi 0,6 V"
+    ],
+    "answer": 3,
+    "title": "Napětí nedosáhlo prahové hodnoty asi 0,6 V",
+    "paragraphs": [
+      "Vnější napětí musí nejprve překonat pole hradlové vrstvy. U křemíku k tomu potřebuje přibližně 0,6 V.",
+      "Potom proud prudce roste. Proto se k diodě přidává rezistor, který ho omezí."
+    ],
+    "memory": "Práh 0,6 V: přes nižší krok dveře neotevřeš."
+  },
+  {
+    "id": 737,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 326",
+    "sourcePages": "326",
+    "sourceItem": "str. 326",
+    "question": "Která dioda se záměrně provozuje v závěrném směru a udržuje téměř stálé napětí?",
+    "options": [
+      "Zenerova (stabilizační)",
+      "Běžná usměrňovací",
+      "Každá svítivá",
+      "Žádná, vždy by se zničila"
+    ],
+    "answer": 0,
+    "title": "Zenerova (stabilizační)",
+    "paragraphs": [
+      "Po dosažení Zenerova napětí začne diodou v závěrném směru téct proud, ale napětí na ní se skoro nemění.",
+      "Používá se ve stabilizátorech. Běžnou usměrňovací diodu by průraz mohl zničit."
+    ],
+    "memory": "Zener drží napětí na uzdě."
+  },
+  {
+    "id": 738,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 326",
+    "sourcePages": "326",
+    "sourceItem": "str. 326",
+    "question": "Proč se za usměrňovač připojuje kondenzátor s velkou kapacitou?",
+    "options": [
+      "Změní stejnosměrný proud zpět na střídavý",
+      "Vyhladí kolísání usměrněného napětí",
+      "Zvýší frekvenci sítě",
+      "Oddělí kladné a záporné elektrony"
+    ],
+    "answer": 1,
+    "title": "Vyhladí kolísání usměrněného napětí",
+    "paragraphs": [
+      "Kondenzátor se nabije při vrcholu napětí a mezi vrcholy energii vydává. Mezery se tak zaplní.",
+      "Čím větší má kapacitu a čím menší proud odebíráme, tím je napětí hladší."
+    ],
+    "memory": "Kondenzátor = přehrada, která vyrovná průtok."
+  },
+  {
+    "id": 739,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 327",
+    "sourcePages": "327",
+    "sourceItem": "str. 327",
+    "question": "Jakou výhodu má můstkový (Graetzův) usměrňovač se čtyřmi diodami proti jediné diodě?",
+    "options": [
+      "Nepotřebuje žádné střídavé napětí",
+      "Zvýší efektivní napětí čtyřikrát",
+      "Využije obě půlperiody střídavého napětí",
+      "Nevznikají v něm žádné ztráty"
+    ],
+    "answer": 2,
+    "title": "Využije obě půlperiody střídavého napětí",
+    "paragraphs": [
+      "Jedna dioda propustí jen polovinu každé periody. V můstku se dvojice diod střídají a rezistorem teče proud stále stejným směrem.",
+      "Výstup kolísá s dvojnásobnou frekvencí, a proto se snáze vyhladí."
+    ],
+    "memory": "Čtyři diody, obě půlvlny."
+  },
+  {
+    "id": 740,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 330",
+    "sourcePages": "330",
+    "sourceItem": "str. 330",
+    "question": "Proud báze tranzistoru vzroste o 0,02 mA a kolektorový proud o 2 mA při stálém napětí U_CE. Jaký je proudový zesilovací činitel?",
+    "options": [
+      "0,01",
+      "40",
+      "1 000",
+      "100"
+    ],
+    "answer": 3,
+    "title": "100",
+    "paragraphs": [
+      "Zesilovací činitel je podíl změn: 2 : 0,02 = 100.",
+      "Malá změna proudu báze tedy řídí stokrát větší změnu proudu kolektoru. Energii dodává napájecí zdroj, ne samotný tranzistor."
+    ],
+    "memory": "Báze šeptá, kolektor křičí."
+  },
+  {
+    "id": 741,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 330",
+    "sourcePages": "330",
+    "sourceItem": "str. 330",
+    "question": "Čím se řídí proud v unipolárním tranzistoru (FET)?",
+    "options": [
+      "Elektrickým polem vytvořeným napětím na hradle",
+      "Velkým proudem báze",
+      "Teplotou žhaveného vlákna",
+      "Mechanickým pohybem kontaktu"
+    ],
+    "answer": 0,
+    "title": "Elektrickým polem vytvořeným napětím na hradle",
+    "paragraphs": [
+      "Napětí na hradle vytvoří pole, které ovlivní šířku vodivého kanálu. Vstupem přitom téměř neteče proud.",
+      "Bipolární tranzistor řídí proud báze. FET proto zatěžuje předchozí obvod mnohem méně."
+    ],
+    "memory": "FET = field effect, řídí ho pole."
+  },
+  {
+    "id": 742,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Fyzikální základy elektroniky",
+    "bookRef": "Svoboda · Fyzikální základy elektroniky · str. 333",
+    "sourcePages": "333",
+    "sourceItem": "str. 333",
+    "question": "Čím se číslicový signál liší od analogového?",
+    "options": [
+      "Mění se vždy zcela plynule",
+      "Nabývá jen vymezených úrovní, například 0 a 1",
+      "Přenáší se vždy jen světlem",
+      "Nemůže nést zvuk ani obraz"
+    ],
+    "answer": 1,
+    "title": "Nabývá jen vymezených úrovní, například 0 a 1",
+    "paragraphs": [
+      "Analogový signál se může měnit spojitě. Číslicový přechází mezi úrovněmi, obvykle nízkou a vysokou hodnotou napětí.",
+      "Menší rušení úrovně nezmění, takže zprávu lze přesně obnovit. I zvuk se dá zapsat jako řada čísel."
+    ],
+    "memory": "Analog = plynulá rampa, digitál = schody."
+  },
+  {
+    "id": 743,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektromagnetické kmitání a vlnění",
+    "bookRef": "Svoboda · Elektromagnetické kmitání a vlnění · str. 338",
+    "sourcePages": "338",
+    "sourceItem": "str. 338",
+    "question": "Co se děje v rádiu, když ladíš jinou stanici změnou kapacity kondenzátoru?",
+    "options": [
+      "Vysílač změní svou frekvenci podle rádia",
+      "Změní se rychlost světla",
+      "Vlastní frekvence obvodu se nastaví na frekvenci stanice",
+      "Anténa začne vysílat zvuk"
+    ],
+    "answer": 2,
+    "title": "Vlastní frekvence obvodu se nastaví na frekvenci stanice",
+    "paragraphs": [
+      "Anténa přijímá mnoho signálů současně. Oscilační obvod nejvíc zesílí ten, s nímž je v rezonanci.",
+      "Změnou kapacity nebo indukčnosti posuneme vlastní frekvenci obvodu a vybereme jinou stanici."
+    ],
+    "memory": "Ladit = najít společný rytmus."
+  },
+  {
+    "id": 744,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektromagnetické kmitání a vlnění",
+    "bookRef": "Svoboda · Elektromagnetické kmitání a vlnění · str. 339",
+    "sourcePages": "339",
+    "sourceItem": "str. 339",
+    "question": "Který náboj vyzařuje elektromagnetické vlnění?",
+    "options": [
+      "Náboj, který je v klidu",
+      "Náboj v rovnoměrném přímočarém pohybu ve vakuu",
+      "Jen náboj v trvalém magnetu",
+      "Náboj, který se pohybuje se zrychlením"
+    ],
+    "answer": 3,
+    "title": "Náboj, který se pohybuje se zrychlením",
+    "paragraphs": [
+      "Náboj v klidu vytváří stálé elektrické pole, při rovnoměrném pohybu i magnetické. Vlnění vznikne, až když se jeho pohyb mění.",
+      "V anténě elektrony kmitají sem a tam, a proto mají stále se měnící zrychlení."
+    ],
+    "memory": "Kdo zrychluje, ten září."
+  },
+  {
+    "id": 745,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektromagnetické kmitání a vlnění",
+    "bookRef": "Svoboda · Elektromagnetické kmitání a vlnění · str. 341",
+    "sourcePages": "341",
+    "sourceItem": "str. 341",
+    "question": "Jak dlouhý má být půlvlnný dipól pro příjem stanice na 100 MHz?",
+    "options": [
+      "Asi 1,5 m",
+      "Asi 3 m",
+      "Asi 0,75 m",
+      "Asi 30 m"
+    ],
+    "answer": 0,
+    "title": "Asi 1,5 m",
+    "paragraphs": [
+      "Vlnová délka je λ = c : f = 3 · 10⁸ : 10⁸ = 3 m. Půlvlnný dipól má polovinu, tedy 1,5 m.",
+      "Vyšší frekvence znamená kratší vlnu, a tím i kratší anténu. Proto má mobil anténu schovanou uvnitř."
+    ],
+    "memory": "300 děleno megahertzy = vlnová délka v metrech."
+  },
+  {
+    "id": 746,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektromagnetické kmitání a vlnění",
+    "bookRef": "Svoboda · Elektromagnetické kmitání a vlnění · str. 344",
+    "sourcePages": "344",
+    "sourceItem": "str. 344",
+    "question": "Proč dlouhé rozhlasové vlny zachytíš i za kopcem, ale televizní signál často ne?",
+    "options": [
+      "Dlouhé vlny mají vyšší frekvenci",
+      "Dlouhé vlny se více ohýbají kolem překážek",
+      "Televizní signál se šíří pomaleji",
+      "Televizní signál nemůže procházet vzduchem"
+    ],
+    "answer": 1,
+    "title": "Dlouhé vlny se více ohýbají kolem překážek",
+    "paragraphs": [
+      "Ohyb je výrazný, když vlnová délka odpovídá velikosti překážky. Dlouhé vlny mají stovky metrů až kilometry.",
+      "Televizní signál má vlny desítky centimetrů, takže potřebuje téměř přímou viditelnost na vysílač."
+    ],
+    "memory": "Dlouhá vlna kopec obejme, krátká narazí."
+  },
+  {
+    "id": 747,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektromagnetické kmitání a vlnění",
+    "bookRef": "Svoboda · Elektromagnetické kmitání a vlnění · str. 344",
+    "sourcePages": "344",
+    "sourceItem": "str. 344",
+    "question": "Jak se krátké rozhlasové vlny dostanou na velmi vzdálené místo za obzorem?",
+    "options": [
+      "Šíří se jen vodou v oceánu",
+      "Šíří se přímočaře skrz Zemi",
+      "Odrážejí se od ionosféry",
+      "Jejich frekvence cestou klesne na nulu"
+    ],
+    "answer": 2,
+    "title": "Odrážejí se od ionosféry",
+    "paragraphs": [
+      "Ionosféra obsahuje volné elektrony a ionty, takže se vůči krátkým vlnám chová podobně jako vodivá plocha.",
+      "Její stav ovlivňuje Slunce. Proto se dálkový příjem ve dne a v noci liší."
+    ],
+    "memory": "Ionosféra = zrcadlo pro krátké vlny."
+  },
+  {
+    "id": 748,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektromagnetické kmitání a vlnění",
+    "bookRef": "Svoboda · Elektromagnetické kmitání a vlnění · str. 344",
+    "sourcePages": "344",
+    "sourceItem": "str. 344",
+    "question": "Radarový impulz se od letadla vrátí za 20 µs. Jak daleko letadlo je?",
+    "options": [
+      "6 km",
+      "30 km",
+      "1,5 km",
+      "3 km"
+    ],
+    "answer": 3,
+    "title": "3 km",
+    "paragraphs": [
+      "Vlna urazí 3 · 10⁸ m·s⁻¹ · 20 · 10⁻⁶ s = 6 000 m. To je cesta tam i zpět, takže letadlo je vzdálené 3 km.",
+      "Stejná úvaha platí pro ozvěnu, jen rychlost zvuku je mnohem menší."
+    ],
+    "memory": "Tam a zpět: nakonec děl dvěma."
+  },
+  {
+    "id": 749,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektromagnetické kmitání a vlnění",
+    "bookRef": "Svoboda · Elektromagnetické kmitání a vlnění · str. 347",
+    "sourcePages": "347",
+    "sourceItem": "str. 347",
+    "question": "Co se při amplitudové modulaci mění podle přenášeného zvuku?",
+    "options": [
+      "Amplituda vysokofrekvenční nosné vlny",
+      "Frekvence nosné vlny",
+      "Rychlost šíření vlny",
+      "Poloha vysílače"
+    ],
+    "answer": 0,
+    "title": "Amplituda vysokofrekvenční nosné vlny",
+    "paragraphs": [
+      "Zvuková frekvence se na dálku přímo nevysílá. „Naloží“ se na vysokofrekvenční nosnou vlnu, u AM změnami její výšky.",
+      "U frekvenční modulace zůstává amplituda stálá a mění se frekvence."
+    ],
+    "memory": "AM = amplituda, FM = frekvence."
+  },
+  {
+    "id": 750,
+    "section": "fy-elektrina",
+    "subject": "Elektřina a magnetismus",
+    "category": "Elektřina a magnetismus · Elektromagnetické kmitání a vlnění",
+    "bookRef": "Svoboda · Elektromagnetické kmitání a vlnění · str. 346",
+    "sourcePages": "346",
+    "sourceItem": "str. 346",
+    "question": "Jak vzniká zvuk v elektrodynamickém reproduktoru?",
+    "options": [
+      "Zvuk indukuje v cívce napětí",
+      "Proud v cívce rozkmitá cívku s membránou v poli magnetu",
+      "Membrána se rozkmitá teplem rozžhaveného drátu",
+      "Magnet se otáčí a naráží do vzduchu"
+    ],
+    "answer": 1,
+    "title": "Proud v cívce rozkmitá cívku s membránou v poli magnetu",
+    "paragraphs": [
+      "Na cívku s proměnným proudem působí v magnetickém poli proměnná síla. Cívka rozkmitá membránu a ta okolní vzduch.",
+      "Elektrodynamický mikrofon pracuje opačně: zvuk pohne cívkou a v ní se indukuje napětí."
+    ],
+    "memory": "Mikrofon a reproduktor jsou tatáž cesta opačným směrem."
+  }
+]

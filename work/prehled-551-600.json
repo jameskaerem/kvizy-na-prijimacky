@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 551,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Kinetická teorie látek",
+    "bookRef": "Svoboda · Kinetická teorie látek · str. 121",
+    "sourcePages": "121",
+    "sourceItem": "str. 121",
+    "question": "Co přímo rozkmitává pylové zrnko při Brownově pohybu?",
+    "options": [
+      "Vlastní životní pohyb pylového zrnka",
+      "Proudění kapaliny způsobené mikroskopem",
+      "Nevyrovnané nárazy molekul kapaliny",
+      "Přitahování zrnek k sobě navzájem"
+    ],
+    "answer": 2,
+    "title": "Nevyrovnané nárazy molekul kapaliny",
+    "paragraphs": [
+      "Na zrnko narážejí ze všech stran molekuly kapaliny. Nárazy se v každém okamžiku úplně nevyruší, a tak zrnko poskakuje sem a tam.",
+      "Vidíme tedy zrnko, ne molekuly. Jeho neklid ale prozrazuje, že se molekuly neustále a neuspořádaně pohybují."
+    ],
+    "memory": "Zrnko je balon v davu: strkají do něj neviditelní lidé."
+  },
+  {
+    "id": 552,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Kinetická teorie látek",
+    "bookRef": "Svoboda · Kinetická teorie látek · str. 123",
+    "sourcePages": "123",
+    "sourceItem": "str. 123",
+    "question": "Jak na sebe působí dvě částice látky, když je stlačíme blíž, než je jejich rovnovážná vzdálenost?",
+    "options": [
+      "Převládne přitažlivá síla",
+      "Přestanou na sebe působit",
+      "Přitažlivá a odpudivá síla se vyruší",
+      "Převládne odpudivá síla"
+    ],
+    "answer": 3,
+    "title": "Převládne odpudivá síla",
+    "paragraphs": [
+      "V rovnovážné vzdálenosti jsou obě síly stejně velké. Při přiblížení roste odpudivá síla rychleji, proto se částice odtlačují.",
+      "Když je naopak trochu oddálíme, převládne přitažlivá síla. Proto tyč klade odpor stlačení i natažení."
+    ],
+    "memory": "Blízko se strkají, dál se přitahují. Jako pružina."
+  },
+  {
+    "id": 553,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Kinetická teorie látek",
+    "bookRef": "Svoboda · Kinetická teorie látek · str. 124",
+    "sourcePages": "124",
+    "sourceItem": "str. 124",
+    "question": "Které skupenství poznáš podle toho, že je potenciální energie vzájemného působení částic v absolutní hodnotě mnohem větší než jejich kinetická energie?",
+    "options": [
+      "Pevné",
+      "Plynné",
+      "Kapalné",
+      "Plazma"
+    ],
+    "answer": 0,
+    "title": "Pevné",
+    "paragraphs": [
+      "Vazby v pevné látce výrazně převažují nad pohybem. Částice proto jen kmitají kolem stálých poloh a těleso drží tvar.",
+      "U plynu je to opačně: převládá pohyb a částice se rozletí do celé nádoby. U kapaliny jsou obě energie srovnatelné."
+    ],
+    "memory": "Pevná látka = vazby vítězí. Plyn = pohyb vítězí."
+  },
+  {
+    "id": 554,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Kinetická teorie látek",
+    "bookRef": "Svoboda · Kinetická teorie látek · str. 125",
+    "sourcePages": "125",
+    "sourceItem": "str. 125",
+    "question": "Proč se plazma chová jinak než obyčejný plyn a dá se ovládat magnetickým polem?",
+    "options": [
+      "Jeho částice se vůbec nepohybují",
+      "Obsahuje volné ionty a elektrony",
+      "Je tvořeno jen neutrálními molekulami",
+      "Má vždy velmi nízkou teplotu"
+    ],
+    "answer": 1,
+    "title": "Obsahuje volné ionty a elektrony",
+    "paragraphs": [
+      "Plazma je silně ionizovaný plyn. Jsou v něm volné kladné i záporné částice, a proto vede proud a reaguje na elektrické i magnetické pole.",
+      "Navenek bývá přibližně neutrální. Najdeme ho ve hvězdách, v blesku nebo ve výbojce."
+    ],
+    "memory": "Plazma je plyn s volnými náboji."
+  },
+  {
+    "id": 555,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Kinetická teorie látek",
+    "bookRef": "Svoboda · Kinetická teorie látek · str. 127",
+    "sourcePages": "127",
+    "sourceItem": "str. 127",
+    "question": "Kolik látky je asi v 11,2 litru plynu za normálních podmínek (molární objem 22,4 l·mol⁻¹)?",
+    "options": [
+      "2 mol",
+      "11,2 mol",
+      "0,5 mol",
+      "0,25 mol"
+    ],
+    "answer": 2,
+    "title": "0,5 mol",
+    "paragraphs": [
+      "Látkové množství je objem dělený molárním objemem: n = 11,2 : 22,4 = 0,5 mol.",
+      "Za normálních podmínek (0 °C a 101,325 kPa) nezáleží na druhu plynu. Molární objem 22,4 l platí přibližně pro kyslík, dusík i helium."
+    ],
+    "memory": "22,4 litru = jeden mol plynu. Polovina litrů, polovina molu."
+  },
+  {
+    "id": 556,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 128",
+    "sourcePages": "128",
+    "sourceItem": "str. 128",
+    "question": "Čaj v dokonalé uzavřené termosce si s okolím nevyměňuje ani částice, ani energii. Jaká je to soustava?",
+    "options": [
+      "Otevřená",
+      "Uzavřená, ale tepelně propojená",
+      "Nerovnovážná",
+      "Izolovaná"
+    ],
+    "answer": 3,
+    "title": "Izolovaná",
+    "paragraphs": [
+      "Izolovaná soustava si s okolím nevymění nic. Uzavřená soustava nepropouští částice, ale energii předávat může.",
+      "Otevřená soustava vyměňuje obojí, třeba hrnek čaje, ze kterého stoupá pára a teplo. Skutečná termoska se izolované soustavě jen blíží."
+    ],
+    "memory": "Izolovaná = nic dovnitř, nic ven."
+  },
+  {
+    "id": 557,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 129",
+    "sourcePages": "129",
+    "sourceItem": "str. 129",
+    "question": "Horké a studené těleso se spolu samy vyrovnají na stejnou teplotu. Proč je to nevratný děj?",
+    "options": [
+      "Samovolně neproběhne opačným směrem",
+      "Celková energie se při něm ztratí",
+      "Probíhá nekonečně pomalu",
+      "Teplo při něm nepřechází"
+    ],
+    "answer": 0,
+    "title": "Samovolně neproběhne opačným směrem",
+    "paragraphs": [
+      "Vlažná tělesa se sama znovu nerozdělí na horké a studené. K tomu by byl nutný zásah zvenčí.",
+      "Energie se neztrácí, jen se rozdělí rovnoměrněji. Nevratné jsou všechny skutečné děje v přírodě. Vratný děj je zjednodušený model."
+    ],
+    "memory": "Míchaná vejce už zpět nerozmícháš."
+  },
+  {
+    "id": 558,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 132",
+    "sourcePages": "132",
+    "sourceItem": "str. 132",
+    "question": "Proč není přesné říct, že „v horké vodě je hodně tepla“?",
+    "options": [
+      "Teplo mají jen pevná tělesa",
+      "Teplo popisuje energii předanou při tepelné výměně",
+      "Horká voda nemá žádnou energii",
+      "Teplo je jen jiné slovo pro teplotu"
+    ],
+    "answer": 1,
+    "title": "Teplo popisuje energii předanou při tepelné výměně",
+    "paragraphs": [
+      "Voda má vnitřní energii. Teplem nazýváme až tu část energie, kterou při tepelné výměně odevzdá chladnějšímu tělesu.",
+      "Je to podobné jako s penězi: na účtu máš zůstatek, slovo platba popisuje jen přesun. Teplota zase neříká množství energie, ale tepelný stav."
+    ],
+    "memory": "Vnitřní energie = zůstatek, teplo = převod."
+  },
+  {
+    "id": 559,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 131",
+    "sourcePages": "131",
+    "sourceItem": "str. 131",
+    "question": "Při huštění kola se spodek pumpičky zahřeje. Čím hlavně vzrostla vnitřní energie vzduchu v ní?",
+    "options": [
+      "Tepelnou výměnou s pneumatikou",
+      "Zvětšením objemu vzduchu",
+      "Konáním práce při stlačení",
+      "Vypařením vody z hadičky"
+    ],
+    "answer": 2,
+    "title": "Konáním práce při stlačení",
+    "paragraphs": [
+      "Tlačíme píst, konáme práci a energie přechází na molekuly vzduchu. Vzduch se zahřeje, i když jsme ho neohřívali plamenem.",
+      "Vnitřní energii lze změnit dvěma cestami: konáním práce nebo tepelnou výměnou. Třeba drát ohříváme i opakovaným ohýbáním."
+    ],
+    "memory": "Pumpuješ, pracuješ, vzduch se zahřeje."
+  },
+  {
+    "id": 560,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 133",
+    "sourcePages": "133",
+    "sourceItem": "str. 133",
+    "question": "Ideální plyn přijal teplo 400 J, ale jeho teplota se nezměnila. Kam se energie poděla?",
+    "options": [
+      "Uložila se jako vyšší vnitřní energie",
+      "Energie zanikla",
+      "Okolí vykonalo na plynu práci 400 J",
+      "Plyn vykonal práci 400 J"
+    ],
+    "answer": 3,
+    "title": "Plyn vykonal práci 400 J",
+    "paragraphs": [
+      "Vnitřní energie stálého množství ideálního plynu závisí jen na teplotě. Teplota se nezměnila, proto ΔU = 0.",
+      "Z prvního termodynamického zákona pak plyne, že všechno přijaté teplo plyn vydal jako práci při rozpínání. Jde o izotermický děj."
+    ],
+    "memory": "Izoterma: co teplem přijde, prací odejde."
+  },
+  {
+    "id": 561,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 133",
+    "sourcePages": "133",
+    "sourceItem": "str. 133",
+    "question": "Proč nemůže fungovat perpetuum mobile prvního druhu?",
+    "options": [
+      "Konalo by práci bez dodávání energie",
+      "Měnilo by veškeré přijaté teplo na práci",
+      "Pracovalo by s příliš malým třením",
+      "Potřebovalo by dva ohřívače"
+    ],
+    "answer": 0,
+    "title": "Konalo by práci bez dodávání energie",
+    "paragraphs": [
+      "Stroj, který trvale koná práci a energii odnikud nebere, porušuje zákon zachování energie, tedy první termodynamický zákon.",
+      "Druhý druh by energii bral z jediného ohřívače a celou ji měnil na práci. Ten zakazuje až druhý termodynamický zákon."
+    ],
+    "memory": "První druh: práce zadarmo. To nejde."
+  },
+  {
+    "id": 562,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 134",
+    "sourcePages": "134",
+    "sourceItem": "str. 134",
+    "question": "Proč musíš lékařský teploměr chvíli podržet v podpaží, než odečteš teplotu?",
+    "options": [
+      "Rtuť nebo líh se musí vypařit",
+      "Musí nastat tepelná rovnováha s tělem",
+      "Tělo se musí ochladit na teplotu místnosti",
+      "Stupnice se musí mechanicky srovnat"
+    ],
+    "answer": 1,
+    "title": "Musí nastat tepelná rovnováha s tělem",
+    "paragraphs": [
+      "Teploměr ukazuje svou vlastní teplotu. Teprve když se vyrovná s teplotou těla, odpovídá údaj skutečnosti.",
+      "Po dosažení tepelné rovnováhy už mezi tělesy žádné teplo nepřechází. Stejná teplota je její znak."
+    ],
+    "memory": "Teploměr měří sám sebe. Dej mu čas."
+  },
+  {
+    "id": 563,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 135",
+    "sourcePages": "135",
+    "sourceItem": "str. 135",
+    "question": "Potřebuješ změřit teplotu −80 °C kapalinovým teploměrem. Který z těchto dvou zvolíš a proč?",
+    "options": [
+      "Rtuťový, protože rtuť nikdy netuhne",
+      "Rtuťový, protože líh při této teplotě vře",
+      "Lihový, protože líh tuhne až při mnohem nižší teplotě",
+      "Lihový, protože líh má vyšší teplotu varu než rtuť"
+    ],
+    "answer": 2,
+    "title": "Lihový, protože líh tuhne až při mnohem nižší teplotě",
+    "paragraphs": [
+      "Rtuť tuhne asi při −39 °C, takže by při −80 °C teploměr nefungoval. Líh tuhne až kolem −114 °C.",
+      "Pro vysoké teploty je to naopak. Líh vře už při 78 °C, zatímco rtuťový teploměr měří i několik set stupňů."
+    ],
+    "memory": "Líh do mrazu, rtuť do horka."
+  },
+  {
+    "id": 564,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 135",
+    "sourcePages": "135",
+    "sourceItem": "str. 135",
+    "question": "Čím změříš teplotu roztaveného železa na dálku, bez dotyku?",
+    "options": [
+      "Lihovým teploměrem",
+      "Vlasovým vlhkoměrem",
+      "Směšovacím kalorimetrem",
+      "Pyrometrem podle tepelného záření"
+    ],
+    "answer": 3,
+    "title": "Pyrometrem podle tepelného záření",
+    "paragraphs": [
+      "Rozžhavené těleso září. Pyrometr z jeho záření určí teplotu, a proto se ho nemusí dotknout.",
+      "Ostatní teploměry využívají jinou vlastnost, která se mění s teplotou: objem kapaliny, tlak plynu, odpor vodiče nebo termoelektrické napětí."
+    ],
+    "memory": "Pyro = oheň. Pyrometr měří žhavé věci zdálky."
+  },
+  {
+    "id": 565,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 135",
+    "sourcePages": "135",
+    "sourceItem": "str. 135",
+    "question": "Americká předpověď hlásí 86 °F. Kolik je to stupňů Celsia (t = 5/9 · (F − 32))?",
+    "options": [
+      "30 °C",
+      "54 °C",
+      "22 °C",
+      "48 °C"
+    ],
+    "answer": 0,
+    "title": "30 °C",
+    "paragraphs": [
+      "Nejdřív odečti 32: 86 − 32 = 54. Pak vynásob pěti devítinami: 54 · 5/9 = 30 °C.",
+      "Voda na Fahrenheitově stupnici za normálního tlaku tuhne při 32 °F a vře při 212 °F."
+    ],
+    "memory": "Minus 32, děleno devíti, krát pět."
+  },
+  {
+    "id": 566,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 137",
+    "sourcePages": "137",
+    "sourceItem": "str. 137",
+    "question": "Voda se ohřála o 25 °C. O kolik kelvinů vzrostla její termodynamická teplota?",
+    "options": [
+      "O 298,15 K",
+      "O 25 K",
+      "O 248,15 K",
+      "O 2,5 K"
+    ],
+    "answer": 1,
+    "title": "O 25 K",
+    "paragraphs": [
+      "Dílek na Celsiově i Kelvinově stupnici je stejně velký. Rozdíl teplot má proto stejné číslo v obou jednotkách.",
+      "Číslo 273,15 přičítáme jen při převodu konkrétní teploty, třeba 25 °C = 298,15 K. Rozdílu se posun počátku netýká."
+    ],
+    "memory": "Posunuté pravítko měří stejné délky."
+  },
+  {
+    "id": 567,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 138",
+    "sourcePages": "138",
+    "sourceItem": "str. 138",
+    "question": "Kolik tepla potřebuješ na ohřátí 2 kg vody o 50 °C (c = 4,2 kJ·kg⁻¹·K⁻¹)?",
+    "options": [
+      "210 kJ",
+      "42 kJ",
+      "420 kJ",
+      "105 kJ"
+    ],
+    "answer": 2,
+    "title": "420 kJ",
+    "paragraphs": [
+      "Použij Q = c · m · Δt. Dosadíme 4,2 · 2 · 50 = 420 kJ.",
+      "Měrná tepelná kapacita říká, kolik tepla ohřeje jeden kilogram o jeden stupeň. Více kilogramů i více stupňů znamená úměrně více tepla."
+    ],
+    "memory": "Q = cmt: „cement“ bez samohlásek."
+  },
+  {
+    "id": 568,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 138",
+    "sourcePages": "138",
+    "sourceItem": "str. 138",
+    "question": "Dva hrnce mají stejně velkou hmotnost náplně: v jednom je voda, ve druhém písek s asi pětkrát menší měrnou tepelnou kapacitou. Oba dostanou stejné teplo. Co se stane?",
+    "options": [
+      "Voda se ohřeje asi o pětkrát více stupňů",
+      "Oba se ohřejí o stejný počet stupňů",
+      "Písek se neohřeje vůbec",
+      "Písek se ohřeje asi o pětkrát více stupňů"
+    ],
+    "answer": 3,
+    "title": "Písek se ohřeje asi o pětkrát více stupňů",
+    "paragraphs": [
+      "Ze vztahu Δt = Q / (c · m) plyne, že menší měrná tepelná kapacita znamená větší ohřátí při stejném teple a hmotnosti.",
+      "Proto je na pláži v poledne písek horký a moře chladné. Voda se také pomaleji ochlazuje."
+    ],
+    "memory": "Malé c, rychlá změna teploty."
+  },
+  {
+    "id": 569,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 140",
+    "sourcePages": "140",
+    "sourceItem": "str. 140",
+    "question": "Do 1 kg vody o teplotě 20 °C vložíš 1 kg železa o teplotě 100 °C. Jaká bude asi výsledná teplota bez ztrát (c vody 4,2 a c železa 0,45 kJ·kg⁻¹·K⁻¹)?",
+    "options": [
+      "Asi 28 °C",
+      "60 °C",
+      "Asi 92 °C",
+      "Asi 40 °C"
+    ],
+    "answer": 0,
+    "title": "Asi 28 °C",
+    "paragraphs": [
+      "Teplo odevzdané železem se rovná teplu přijatému vodou: 0,45 · (100 − t) = 4,2 · (t − 20). Odtud t = 129 : 4,65 ≈ 28 °C.",
+      "Průměr 60 °C by platil jen pro látky se stejnou tepelnou kapacitou. Voda jí má víc, a proto si teplotu skoro udrží."
+    ],
+    "memory": "Voda je tvrdohlavá, teplotu mění nerada."
+  },
+  {
+    "id": 570,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 139",
+    "sourcePages": "139",
+    "sourceItem": "str. 139",
+    "question": "Proč má termoska mezi dvojitými stěnami vakuum?",
+    "options": [
+      "Zvýší se tepelné záření nápoje",
+      "Omezí se přenos tepla vedením a prouděním",
+      "Nápoj má uvnitř nižší tlak",
+      "Vakuum teplo pohlcuje a ukládá"
+    ],
+    "answer": 1,
+    "title": "Omezí se přenos tepla vedením a prouděním",
+    "paragraphs": [
+      "Vedení i proudění potřebují částice, které energii předají. Ve vakuu skoro žádné nejsou.",
+      "Zářením teplo prochází i prázdným prostorem. Proto bývají stěny Dewarovy nádoby ještě lesklé, aby záření odrážely."
+    ],
+    "memory": "Ve vakuu není kdo by teplo podal dál."
+  },
+  {
+    "id": 571,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 141",
+    "sourcePages": "141",
+    "sourceItem": "str. 141",
+    "question": "Co udává výhřevnost paliva?",
+    "options": [
+      "Nejvyšší teplotu, kterou má plamen",
+      "Teplotu, při níž palivo začne hořet",
+      "Teplo uvolněné dokonalým spálením jednotkové hmotnosti",
+      "Teplo potřebné k zapálení paliva"
+    ],
+    "answer": 2,
+    "title": "Teplo uvolněné dokonalým spálením jednotkové hmotnosti",
+    "paragraphs": [
+      "Výhřevnost H je podíl uvolněného tepla a hmotnosti paliva, H = Q : m. Jednotkou je J·kg⁻¹.",
+      "Díky ní můžeme porovnat, kolik energie získáme z kilogramu dřeva, uhlí nebo benzinu. Teplotu vznícení neurčuje."
+    ],
+    "memory": "Kolik joulů dá jeden kilogram."
+  },
+  {
+    "id": 572,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 141",
+    "sourcePages": "141",
+    "sourceItem": "str. 141",
+    "question": "Co v kovu nejvíc přenáší teplo z horkého konce na studený?",
+    "options": [
+      "Proudění celých částí kovu",
+      "Protony putující mezi atomy",
+      "Molekuly vzduchu uvnitř kovu",
+      "Volné elektrony"
+    ],
+    "answer": 3,
+    "title": "Volné elektrony",
+    "paragraphs": [
+      "Volné elektrony se v kovu snadno pohybují a rychle rozdávají energii dál. Proto kovy dobře vedou teplo i elektrický proud.",
+      "V izolantech volné elektrony téměř chybějí. Energii si tam předávají jen sousední částice svým kmitáním, a to jde pomaleji."
+    ],
+    "memory": "Elektrony jsou kurýři tepla i proudu."
+  },
+  {
+    "id": 573,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vnitřní energie, teplo, teplota",
+    "bookRef": "Svoboda · Vnitřní energie, teplo, teplota · str. 142",
+    "sourcePages": "142",
+    "sourceItem": "str. 142",
+    "question": "Proč dáváme radiátor dolů a ne ke stropu?",
+    "options": [
+      "Teplý vzduch stoupá a rozproudí vzduch v místnosti",
+      "Teplo se vedením šíří jen vzhůru",
+      "U podlahy je vyšší atmosférický tlak, který radiátor ohřívá",
+      "Studený vzduch má menší hustotu a stoupá"
+    ],
+    "answer": 0,
+    "title": "Teplý vzduch stoupá a rozproudí vzduch v místnosti",
+    "paragraphs": [
+      "Vzduch se u radiátoru ohřeje, má menší hustotu a stoupá. Na jeho místo klesá chladnější vzduch a proudění se opakuje.",
+      "Kdyby byl zdroj u stropu, teplý vzduch by zůstal nahoře a dole by bylo chladno."
+    ],
+    "memory": "Teplé nahoru, studené dolů, a dokola."
+  },
+  {
+    "id": 574,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 143",
+    "sourcePages": "143",
+    "sourceItem": "str. 143",
+    "question": "Který předpoklad patří k modelu ideálního plynu?",
+    "options": [
+      "Molekuly jsou těsně u sebe",
+      "Molekuly na sebe mezi srážkami nepůsobí silami",
+      "Molekuly mají všechny stejnou rychlost",
+      "Molekuly se při srážkách spojují"
+    ],
+    "answer": 1,
+    "title": "Molekuly na sebe mezi srážkami nepůsobí silami",
+    "paragraphs": [
+      "V modelu jsou molekuly proti svým vzdálenostem velmi malé, srážejí se dokonale pružně a mimo srážky na sebe nepůsobí.",
+      "Rychlosti molekul jsou přesto různé. Skutečné plyny se modelu blíží při nízkém tlaku a dost vysoké teplotě."
+    ],
+    "memory": "Ideální molekuly se ignorují, dokud se nesrazí."
+  },
+  {
+    "id": 575,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 145",
+    "sourcePages": "145",
+    "sourceItem": "str. 145",
+    "question": "Jak se změní graf rozdělení rychlostí molekul, když plyn zahřejeme?",
+    "options": [
+      "Vrchol se posune k nižším rychlostem",
+      "Všechny molekuly získají stejnou rychlost",
+      "Vrchol se posune k vyšším rychlostem a křivka se zploští",
+      "Vrchol zůstane na místě a jen se zvýší"
+    ],
+    "answer": 2,
+    "title": "Vrchol se posune k vyšším rychlostem a křivka se zploští",
+    "paragraphs": [
+      "Při vyšší teplotě přibude rychlých molekul, proto se nejpravděpodobnější rychlost zvětší. Rychlosti se zároveň více rozptýlí.",
+      "Počet molekul se nezmění, proto se plocha pod křivkou zachová. Širší křivka tedy musí být nižší."
+    ],
+    "memory": "Teplo křivku rozmázne doprava."
+  },
+  {
+    "id": 576,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 146",
+    "sourcePages": "146",
+    "sourceItem": "str. 146",
+    "question": "Termodynamická teplota plynu vzroste čtyřikrát. Jak se změní střední kvadratická rychlost jeho molekul?",
+    "options": [
+      "Vzroste čtyřikrát",
+      "Vzroste šestnáctkrát",
+      "Nezmění se",
+      "Vzroste dvakrát"
+    ],
+    "answer": 3,
+    "title": "Vzroste dvakrát",
+    "paragraphs": [
+      "Střední kinetická energie molekuly je úměrná teplotě T a zároveň druhé mocnině rychlosti. Rychlost proto roste s odmocninou z T a √4 = 2.",
+      "Pozor, teplota musí být v kelvinech. Zvýšení z 10 °C na 40 °C čtyřnásobek není."
+    ],
+    "memory": "Teplota ×4, rychlost jen ×2."
+  },
+  {
+    "id": 577,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 146",
+    "sourcePages": "146",
+    "sourceItem": "str. 146",
+    "question": "Kyslík a vodík mají stejnou teplotu. Které molekuly se v průměru pohybují rychleji?",
+    "options": [
+      "Molekuly vodíku, protože jsou lehčí",
+      "Molekuly kyslíku, protože jsou těžší",
+      "Obě stejně, protože mají stejnou teplotu",
+      "Molekuly kyslíku, protože mají větší energii"
+    ],
+    "answer": 0,
+    "title": "Molekuly vodíku, protože jsou lehčí",
+    "paragraphs": [
+      "Stejná teplota znamená stejnou střední kinetickou energii posuvného pohybu. Lehčí molekula musí být k dosažení téže energie rychlejší.",
+      "Molekula vodíku je asi 16krát lehčí než molekula kyslíku, a proto má asi čtyřikrát větší střední kvadratickou rychlost."
+    ],
+    "memory": "Stejná energie: lehký běží, těžký kráčí."
+  },
+  {
+    "id": 578,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Plyn ve válci má dvojnásobný tlak a dvojnásobnou termodynamickou teplotu než na začátku. Množství plynu je stejné. Jak se změnil objem?",
+    "options": [
+      "Zdvojnásobil se",
+      "Nezměnil se",
+      "Klesl na polovinu",
+      "Vzrostl čtyřikrát"
+    ],
+    "answer": 1,
+    "title": "Nezměnil se",
+    "paragraphs": [
+      "Podíl p · V / T zůstává stejný. Tlak i teplota se zdvojnásobily, takže se jejich vliv vyrovná a objem je stejný.",
+      "Tak se chová plyn zahřívaný v pevné uzavřené nádobě. Jde o izochorický děj."
+    ],
+    "memory": "pV/T se nemění. Dvakrát nahoře, dvakrát dole."
+  },
+  {
+    "id": 579,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 149",
+    "sourcePages": "149",
+    "sourceItem": "str. 149",
+    "question": "Co opravuje van der Waalsova rovnice oproti stavové rovnici ideálního plynu?",
+    "options": [
+      "Hmotnost nádoby a její tření",
+      "Elektrický náboj všech molekul",
+      "Vlastní objem molekul a jejich přitahování",
+      "Rychlost světla v plynu"
+    ],
+    "answer": 2,
+    "title": "Vlastní objem molekul a jejich přitahování",
+    "paragraphs": [
+      "Skutečné molekuly zabírají místo a slabě se přitahují. Při vysokém tlaku nebo nízké teplotě už to nejde zanedbat.",
+      "Rovnice proto přidává dvě opravy: jednu k objemu a druhou k tlaku. Popisuje tak reálný plyn přesněji než pV = nRT."
+    ],
+    "memory": "Dvě opravy: molekuly mají tělo a mají se rády."
+  },
+  {
+    "id": 580,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Bublina stálé teploty stoupá z hloubky, kde je tlak 200 kPa, k hladině s tlakem 100 kPa. Jak se změní její objem?",
+    "options": [
+      "Klesne na polovinu",
+      "Zůstane stejný",
+      "Zvětší se čtyřikrát",
+      "Zdvojnásobí se"
+    ],
+    "answer": 3,
+    "title": "Zdvojnásobí se",
+    "paragraphs": [
+      "Při stálé teplotě a stejném množství plynu platí Boyleův–Mariottův zákon p · V = konst. Tlak klesl na polovinu, objem proto vzrostl dvakrát.",
+      "Proto potápěč při výstupu nesmí zadržovat dech. Vzduch v plicích by se nebezpečně rozepnul."
+    ],
+    "memory": "Poloviční tlak, dvojnásobná bublina."
+  },
+  {
+    "id": 581,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "V uzavřené tlakové láhvi je při 27 °C tlak 2,0 MPa. Jaký bude tlak při 57 °C, když se objem nezmění?",
+    "options": [
+      "2,2 MPa",
+      "4,2 MPa",
+      "2,0 MPa",
+      "1,8 MPa"
+    ],
+    "answer": 0,
+    "title": "2,2 MPa",
+    "paragraphs": [
+      "Převeď teploty na kelviny: 27 °C ≈ 300 K a 57 °C ≈ 330 K. Při stálém objemu je tlak úměrný teplotě T, takže p = 2,0 · 330 : 300 = 2,2 MPa.",
+      "Se stupni Celsia by poměr vyšel špatně, více než dvojnásobek."
+    ],
+    "memory": "U plynů vždy nejdřív kelviny."
+  },
+  {
+    "id": 582,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 151",
+    "sourcePages": "151",
+    "sourceItem": "str. 151",
+    "question": "Plyn se při stálém tlaku ohřeje z 27 °C na 127 °C. Kolikrát se zvětší jeho objem?",
+    "options": [
+      "Asi 4,7krát",
+      "Asi 1,33krát",
+      "Dvakrát",
+      "Nezmění se"
+    ],
+    "answer": 1,
+    "title": "Asi 1,33krát",
+    "paragraphs": [
+      "V kelvinech jde o ohřátí z 300 K na 400 K. Při stálém tlaku je objem úměrný teplotě T, tedy V₂ : V₁ = 400 : 300 ≈ 1,33.",
+      "Poměr 127 : 27 ≈ 4,7 je častá past. Celsiova stupnice nemá nulu v místě, kde by nulový byl i objem."
+    ],
+    "memory": "127 °C a 27 °C jsou 400 a 300: čtyři třetiny."
+  },
+  {
+    "id": 583,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 151",
+    "sourcePages": "151",
+    "sourceItem": "str. 151",
+    "question": "Proč potřebuje plyn na stejné ohřátí více tepla při stálém tlaku než při stálém objemu?",
+    "options": [
+      "Při stálém tlaku má plyn větší hmotnost",
+      "Při stálém objemu se teplo ztrácí",
+      "Při stálém tlaku se rozpíná a koná práci",
+      "Při stálém tlaku se zvyšuje počet molekul"
+    ],
+    "answer": 2,
+    "title": "Při stálém tlaku se rozpíná a koná práci",
+    "paragraphs": [
+      "Ohřátí o stejnou teplotu zvýší vnitřní energii ideálního plynu stejně. Při stálém tlaku ale plyn navíc odtlačuje píst, a to také stojí energii.",
+      "Proto je měrná tepelná kapacita při stálém tlaku větší než při stálém objemu: c_p > c_V."
+    ],
+    "memory": "Kdo se při topení ještě tlačí s pístem, sní víc."
+  },
+  {
+    "id": 584,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti plynů",
+    "bookRef": "Svoboda · Struktura a vlastnosti plynů · str. 153",
+    "sourcePages": "153",
+    "sourceItem": "str. 153",
+    "question": "V diagramu p–V vycházejí z jednoho bodu izoterma a adiabata. Jak se liší?",
+    "options": [
+      "Izoterma je strmější",
+      "Obě křivky splývají",
+      "Adiabata je vodorovná přímka",
+      "Adiabata je strmější"
+    ],
+    "answer": 3,
+    "title": "Adiabata je strmější",
+    "paragraphs": [
+      "Při adiabatickém rozpínání nepřichází teplo a plyn se ochlazuje. Tlak proto klesá kvůli většímu objemu i nižší teplotě.",
+      "Při izotermickém ději teplota neklesá, a tak tlak klesá pomaleji. Vodorovná přímka patří izobarickému ději."
+    ],
+    "memory": "Adiabata = strmá: tlak srážejí dva důvody."
+  },
+  {
+    "id": 585,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 154",
+    "sourcePages": "154",
+    "sourceItem": "str. 154",
+    "question": "Slída se v jednom směru snadno štípe na lístky, v jiných směrech ne. Jak se tato vlastnost nazývá?",
+    "options": [
+      "Anizotropie",
+      "Izotropie",
+      "Amorfnost",
+      "Polymorfie"
+    ],
+    "answer": 0,
+    "title": "Anizotropie",
+    "paragraphs": [
+      "Anizotropní látka má v různých směrech různé vlastnosti. Příčinou je různé uspořádání a vazby částic v krystalu.",
+      "Izotropní látka se chová ve všech směrech stejně, například sklo nebo běžný kov složený z mnoha náhodně otočených zrn."
+    ],
+    "memory": "Izo = stejně. An-izo = ne stejně."
+  },
+  {
+    "id": 586,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 154",
+    "sourcePages": "154",
+    "sourceItem": "str. 154",
+    "question": "Jednotlivé krystalky železa mají v různých směrech různé vlastnosti. Proč se železná tyč obvykle chová ve všech směrech stejně?",
+    "options": [
+      "Železo nemá krystalovou mřížku",
+      "Obsahuje mnoho náhodně otočených zrn",
+      "Celá tyč je jediný krystal",
+      "Zrna se v tyči neustále otáčejí"
+    ],
+    "answer": 1,
+    "title": "Obsahuje mnoho náhodně otočených zrn",
+    "paragraphs": [
+      "Běžný kov je polykrystal. Skládá se z velkého počtu drobných zrn, z nichž každé je natočené jinam, takže se rozdíly navenek vyrovnají.",
+      "Monokrystal má jednu orientaci v celém objemu, a proto se u něj rozdíly mezi směry projeví."
+    ],
+    "memory": "Dav lidí hledí všude, jeden člověk jen jedním směrem."
+  },
+  {
+    "id": 587,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 155",
+    "sourcePages": "155",
+    "sourceItem": "str. 155",
+    "question": "Kolik atomů připadá na jednu základní buňku prosté krychlové mřížky, která má atomy jen ve vrcholech?",
+    "options": [
+      "8",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": 2,
+    "title": "1",
+    "paragraphs": [
+      "Krychle má osm vrcholů, ale atom ve vrcholu sdílí osm sousedních krychlí. Na jednu připadá 8 · 1/8 = 1 atom.",
+      "Prostorově centrovaná buňka má navíc celý atom uprostřed, tedy 2. Plošně centrovaná má šest polovin na stěnách, tedy celkem 4."
+    ],
+    "memory": "Osm rohů po osmině je jedna."
+  },
+  {
+    "id": 588,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 156",
+    "sourcePages": "156",
+    "sourceItem": "str. 156",
+    "question": "V krystalu na jednom místě mřížky chybí atom. Jak se tato porucha nazývá?",
+    "options": [
+      "Intersticiální poloha",
+      "Příměs",
+      "Zrno",
+      "Vakance"
+    ],
+    "answer": 3,
+    "title": "Vakance",
+    "paragraphs": [
+      "Vakance znamená prázdné místo. Vzniká třeba tepelným kmitáním, kdy částice získá dost energie a své místo opustí.",
+      "Intersticiální částice je naopak navíc v mezeře mřížky. Příměs je cizí částice."
+    ],
+    "memory": "Vakance jako volný pokoj v hotelu."
+  },
+  {
+    "id": 589,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 157",
+    "sourcePages": "157",
+    "sourceItem": "str. 157",
+    "question": "Proč je rubín červený, když je čistý oxid hlinitý bezbarvý?",
+    "options": [
+      "Část iontů hliníku nahradily ionty chromu",
+      "V krystalu chybí všechen kyslík",
+      "Krystal obsahuje bublinky vzduchu",
+      "Krystal se změnil v amorfní látku"
+    ],
+    "answer": 0,
+    "title": "Část iontů hliníku nahradily ionty chromu",
+    "paragraphs": [
+      "Stačí nahradit asi půl procenta iontů hliníku ionty chromu a krystal pohlcuje světlo jinak. Vidíme ho červeně.",
+      "Je to ukázka příměsové poruchy: malé množství cizích částic výrazně změní vlastnosti. Podobně bor nebo fosfor mění vodivost křemíku."
+    ],
+    "memory": "Chrom barví: chroma = barva."
+  },
+  {
+    "id": 590,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 158",
+    "sourcePages": "158",
+    "sourceItem": "str. 158",
+    "question": "Kovář vykoval z tyče podkovu a ta si tvar ponechala. Jaká deformace nastala?",
+    "options": [
+      "Pružná (elastická)",
+      "Plastická (tvárná)",
+      "Jen teplotní roztažnost",
+      "Žádná deformace"
+    ],
+    "answer": 1,
+    "title": "Plastická (tvárná)",
+    "paragraphs": [
+      "Deformace, která zůstane i po odstranění sil, je trvalá neboli plastická. Částice si v látce našly nové polohy.",
+      "U pružné deformace se těleso vrátí do původního tvaru, například mírně natažená pružina."
+    ],
+    "memory": "Plastelína drží nový tvar, guma se vrátí."
+  },
+  {
+    "id": 591,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 158",
+    "sourcePages": "158",
+    "sourceItem": "str. 158",
+    "question": "Nůžky na plech posouvají sousední vrstvy materiálu proti sobě. Který druh deformace převládá?",
+    "options": [
+      "Tahem",
+      "Kroucením",
+      "Smykem",
+      "Tlakem ze všech stran"
+    ],
+    "answer": 2,
+    "title": "Smykem",
+    "paragraphs": [
+      "Při smyku působí síly rovnoběžně s vrstvami a snaží se je posunout po sobě. Tak namáháme i nýt nebo šroub mezi dvěma deskami.",
+      "Tah těleso prodlužuje, tlak zkracuje, ohyb prohýbá a kroucení otáčí jednu část vůči druhé."
+    ],
+    "memory": "Smyk = vrstvy sklouznou jako karty v balíčku."
+  },
+  {
+    "id": 592,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 159",
+    "sourcePages": "159",
+    "sourceItem": "str. 159",
+    "question": "Lano o průřezu 2 cm² napíná síla 10 kN. Jaké je v něm normálové napětí?",
+    "options": [
+      "5 MPa",
+      "20 MPa",
+      "500 MPa",
+      "50 MPa"
+    ],
+    "answer": 3,
+    "title": "50 MPa",
+    "paragraphs": [
+      "Napětí je síla dělená průřezem. Plocha 2 cm² je 2 · 10⁻⁴ m², takže 10 000 : 0,0002 = 50 000 000 Pa = 50 MPa.",
+      "Pomůže i rychlý převod: 1 MPa je 1 N na 1 mm². Zde 10 000 N na 200 mm² dá 50 N/mm²."
+    ],
+    "memory": "MPa = newton na milimetr čtvereční."
+  },
+  {
+    "id": 593,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 159",
+    "sourcePages": "159",
+    "sourceItem": "str. 159",
+    "question": "Co se stane s drátem, když napětí překročí mez pružnosti, ale ne mez pevnosti?",
+    "options": [
+      "Po odlehčení zůstane trvale prodloužený",
+      "Okamžitě se přetrhne",
+      "Vrátí se přesně na původní délku",
+      "Zkrátí se pod původní délku"
+    ],
+    "answer": 0,
+    "title": "Po odlehčení zůstane trvale prodloužený",
+    "paragraphs": [
+      "Do meze pružnosti se drát po odlehčení vrátí. Nad ní už zůstane trvalé protažení.",
+      "Přetrhne se až po překročení meze pevnosti. Mez pevnosti bývá větší než mez pružnosti."
+    ],
+    "memory": "Nejdřív se vytahá, pak teprve praskne."
+  },
+  {
+    "id": 594,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 160",
+    "sourcePages": "160",
+    "sourceItem": "str. 160",
+    "question": "Materiál má mez pevnosti 600 MPa a konstruktér zvolí součinitel bezpečnosti 5. Jaké napětí smí v provozu připustit?",
+    "options": [
+      "3 000 MPa",
+      "120 MPa",
+      "600 MPa",
+      "595 MPa"
+    ],
+    "answer": 1,
+    "title": "120 MPa",
+    "paragraphs": [
+      "Dovolené napětí je mez pevnosti dělená součinitelem bezpečnosti: 600 : 5 = 120 MPa.",
+      "Rezerva počítá s vadami materiálu, nárazy a opotřebením. Proto výtah nevisí na laně, které by sotva vydrželo."
+    ],
+    "memory": "Bezpečnost dělí, nenásobí."
+  },
+  {
+    "id": 595,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 160",
+    "sourcePages": "160",
+    "sourceItem": "str. 160",
+    "question": "Dvě tyče ze stejné oceli a stejného průřezu táhne stejná síla. Druhá je dvakrát delší. Jak se liší jejich pružné prodloužení?",
+    "options": [
+      "Delší se prodlouží dvakrát méně",
+      "Obě se prodlouží stejně",
+      "Delší se prodlouží dvakrát více",
+      "Delší se prodlouží čtyřikrát více"
+    ],
+    "answer": 2,
+    "title": "Delší se prodlouží dvakrát více",
+    "paragraphs": [
+      "Stejná síla a průřez dávají stejné napětí. Podle Hookova zákona je proto stejné i poměrné prodloužení ε.",
+      "Skutečné prodloužení je Δl = ε · l. U dvojnásobné délky tedy vyjde dvojnásobek."
+    ],
+    "memory": "Stejné procento z delší tyče je víc milimetrů."
+  },
+  {
+    "id": 596,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 161",
+    "sourcePages": "161",
+    "sourceItem": "str. 161",
+    "question": "Co vyjadřuje velký modul pružnosti v tahu E?",
+    "options": [
+      "Materiál se velmi snadno natahuje",
+      "Materiál má vysokou teplotu tání",
+      "Materiál se roztrhne při malém napětí",
+      "Materiál se při daném napětí málo prodlouží"
+    ],
+    "answer": 3,
+    "title": "Materiál se při daném napětí málo prodlouží",
+    "paragraphs": [
+      "Z Hookova zákona σ = E · ε plyne ε = σ : E. Čím větší E, tím menší poměrné prodloužení při stejném napětí.",
+      "Ocel má E asi 220 GPa a měď asi 120 GPa. Ocel je tedy tužší. Pevnost je jiná vlastnost, ta říká, kdy materiál praskne."
+    ],
+    "memory": "Velké E = tuhé, nerado se tahá."
+  },
+  {
+    "id": 597,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 162",
+    "sourcePages": "162",
+    "sourceItem": "str. 162",
+    "question": "Kovový kroužek s otvorem rovnoměrně zahřejeme. Co se stane s otvorem?",
+    "options": [
+      "Zvětší se",
+      "Zmenší se",
+      "Nezmění se",
+      "Uzavře se od okrajů"
+    ],
+    "answer": 0,
+    "title": "Zvětší se",
+    "paragraphs": [
+      "Při ohřátí se všechny rozměry zvětší ve stejném poměru, tedy i průměr otvoru. Otvor se chová, jako by byl vyplněn stejným kovem.",
+      "Proto se dá ztuhlé kovové víčko povolit teplou vodou nebo nahřátá obruč nasadit na kolo."
+    ],
+    "memory": "Otvor roste s kovem, jako když zvětšíš fotku."
+  },
+  {
+    "id": 598,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Jak zvýšení vnějšího tlaku ovlivní teplotu tání ledu?",
+    "options": [
+      "Výrazně ji zvýší",
+      "Mírně ji sníží",
+      "Nijak ji neovlivní",
+      "Zvýší ji na 4 °C"
+    ],
+    "answer": 1,
+    "title": "Mírně ji sníží",
+    "paragraphs": [
+      "Led při tání zmenšuje objem. Vyšší tlak podporuje stav s menším objemem, tedy vodu, a led proto taje při nepatrně nižší teplotě.",
+      "Většina látek objem při tání zvětšuje, a tak u nich teplota tání s tlakem naopak roste."
+    ],
+    "memory": "Tlak nahrává tomu, kdo zabírá méně místa."
+  },
+  {
+    "id": 599,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Směs ledu a vody pomalu zahříváš za normálního tlaku. Proč se teplota drží na 0 °C, dokud všechen led neroztaje?",
+    "options": [
+      "Voda žádné teplo nepřijímá",
+      "Led přijaté teplo vrací do plamene",
+      "Teplo se spotřebuje na rozrušení krystalové mřížky",
+      "Molekuly se přestanou pohybovat"
+    ],
+    "answer": 2,
+    "title": "Teplo se spotřebuje na rozrušení krystalové mřížky",
+    "paragraphs": [
+      "Při tání dodané teplo uvolňuje částice z mřížky. Zvyšuje hlavně jejich potenciální energii, ne střední kinetickou energii, a proto teplota neroste.",
+      "Tomuto teplu říkáme skupenské teplo tání. Teprve potom se voda začne ohřívat."
+    ],
+    "memory": "Nejdřív rozbít mřížku, pak teprve ohřívat."
+  },
+  {
+    "id": 600,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti pevných látek",
+    "bookRef": "Svoboda · Struktura a vlastnosti pevných látek · str. 164",
+    "sourcePages": "164",
+    "sourceItem": "str. 164",
+    "question": "Kdy z chladnoucí taveniny vznikne monokrystal, a ne shluk mnoha zrn?",
+    "options": [
+      "Když tavenina ztuhne okamžitě v celém objemu",
+      "Když se v tavenině vytvoří velmi mnoho zárodků",
+      "Když se tavenina při tuhnutí stále drtí",
+      "Když krystal roste jen z jednoho zárodku"
+    ],
+    "answer": 3,
+    "title": "Když krystal roste jen z jednoho zárodku",
+    "paragraphs": [
+      "Tuhnutí začíná v krystalizačních jádrech, ke kterým se přidávají další částice. Jediné jádro dá jediný souvislý krystal.",
+      "Z mnoha jader rostou krystalky současně, až do sebe narazí. Vzniknou zrna, tedy polykrystal, jako u běžných kovů."
+    ],
+    "memory": "Mono = jeden zárodek. Poly = mnoho."
+  }
+]

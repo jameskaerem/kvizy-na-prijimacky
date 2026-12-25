@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 601,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 166",
+    "sourcePages": "166",
+    "sourceItem": "str. 166",
+    "question": "Proč se vodoměrka udrží na hladině, i když má větší hustotu než voda?",
+    "options": [
+      "Povrchová vrstva se chová jako pružná blána",
+      "Vztlaková síla je větší než celá její tíha",
+      "Vodoměrka je nabitá stejně jako voda",
+      "Voda pod jejíma nohama zmrzne"
+    ],
+    "answer": 0,
+    "title": "Povrchová vrstva se chová jako pružná blána",
+    "paragraphs": [
+      "Molekuly na povrchu jsou přitahovány dovnitř kapaliny a hladina se snaží mít co nejmenší plochu. Lehký hmyz ji jen prohne.",
+      "Nejde o běžné plování. Když povrchové napětí zmenšíme mýdlem, stejné tělísko se může potopit."
+    ],
+    "memory": "Hladina drží jako napnutá trampolína."
+  },
+  {
+    "id": 602,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 168",
+    "sourcePages": "168",
+    "sourceItem": "str. 168",
+    "question": "Teplá voda lépe pronikne do vláken prádla než studená. Která vlastnost k tomu přispívá?",
+    "options": [
+      "S teplotou roste povrchové napětí vody",
+      "S teplotou klesá povrchové napětí vody",
+      "Teplá voda má nulovou hustotu",
+      "Teplá voda ztratí všechny přitažlivé síly"
+    ],
+    "answer": 1,
+    "title": "S teplotou klesá povrchové napětí vody",
+    "paragraphs": [
+      "Molekuly teplé vody se více pohybují a soudržnost povrchu klesá. Voda se proto snáz rozprostře a vnikne do malých mezer.",
+      "Prací prostředek povrchové napětí sníží ještě výrazněji."
+    ],
+    "memory": "Teplo a mýdlo „změkčí“ hladinu."
+  },
+  {
+    "id": 603,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 169",
+    "sourcePages": "169",
+    "sourceItem": "str. 169",
+    "question": "Rtuť tvoří na čistém skle kuličky, voda se rozteče. Co z toho plyne?",
+    "options": [
+      "Rtuť sklo smáčí, voda ne",
+      "Obě kapaliny sklo dokonale smáčejí",
+      "Rtuť sklo nesmáčí, voda ano",
+      "Rtuť nemá povrchové napětí"
+    ],
+    "answer": 2,
+    "title": "Rtuť sklo nesmáčí, voda ano",
+    "paragraphs": [
+      "U rtuti převažují síly mezi částicemi rtuti nad přitahováním ke sklu. Kapka se proto stáhne do kuličky.",
+      "Voda je ke sklu přitahována silněji a rozteče se. Na mastném skle by se i voda sbalila do kapek."
+    ],
+    "memory": "Kulička = kapalina má raději sebe než podložku."
+  },
+  {
+    "id": 604,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 170",
+    "sourcePages": "170",
+    "sourceItem": "str. 170",
+    "question": "Dvě mýdlové bubliny, malou a velkou, spojíš trubičkou. Co se stane?",
+    "options": [
+      "Velká se zmenší a malá naroste",
+      "Obě se vyrovnají na stejnou velikost",
+      "Nic, vzduch se nepohne",
+      "Malá se zmenší a velká naroste"
+    ],
+    "answer": 3,
+    "title": "Malá se zmenší a velká naroste",
+    "paragraphs": [
+      "Kapilární tlak je nepřímo úměrný poloměru, takže v malé bublině je větší přetlak. Vzduch proto proudí z malé do velké.",
+      "Bývá to překvapivé, protože čekáme vyrovnání velikostí. Vyrovnává se však tlak, ne rozměr."
+    ],
+    "memory": "Malá bublina víc tlačí, a proto se vyfoukne."
+  },
+  {
+    "id": 605,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 171",
+    "sourcePages": "171",
+    "sourceItem": "str. 171",
+    "question": "Proč okopávání záhonu omezí vysychání půdy?",
+    "options": [
+      "Přeruší kapiláry, kterými voda vzlíná k povrchu",
+      "Zvýší povrchové napětí vody v půdě",
+      "Zahřeje spodní vrstvy půdy",
+      "Vytvoří nové úzké kapiláry až na povrch"
+    ],
+    "answer": 0,
+    "title": "Přeruší kapiláry, kterými voda vzlíná k povrchu",
+    "paragraphs": [
+      "V úzkých půdních kapilárách voda vzlíná vzhůru a na povrchu se vypařuje. Rozrušením půdy tyto cesty přerušíme.",
+      "Válcování má opačný účinek. Kapiláry vytváří, a tak přivádí vodu blíž k zasetým semenům."
+    ],
+    "memory": "Rozkopaná brčka už vodu nenasají."
+  },
+  {
+    "id": 606,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 172",
+    "sourcePages": "172",
+    "sourceItem": "str. 172",
+    "question": "Rybník v zimě zamrzá od hladiny a u dna mívá asi 4 °C. Proč?",
+    "options": [
+      "Dno trvale ohřívá vodu na 4 °C",
+      "Voda má při 4 °C největší hustotu a klesá ke dnu",
+      "Voda má při 0 °C největší hustotu",
+      "Led je těžší než voda a drží se nahoře jen třením"
+    ],
+    "answer": 1,
+    "title": "Voda má při 4 °C největší hustotu a klesá ke dnu",
+    "paragraphs": [
+      "Ochlazovaná voda klesá, dokud nemá asi 4 °C. Ještě chladnější voda je řidší, zůstane nahoře a tam zmrzne.",
+      "Led navíc plave a špatně vede teplo. Pod ním proto mohou ryby přežít zimu."
+    ],
+    "memory": "Čtyřka jde ke dnu, nula plave nahoře."
+  },
+  {
+    "id": 607,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 173",
+    "sourcePages": "173",
+    "sourceItem": "str. 173",
+    "question": "Proč se jídlo v tlakovém hrnci uvaří rychleji?",
+    "options": [
+      "Voda vře při nižší teplotě než 100 °C",
+      "Voda se vůbec nemění v páru",
+      "Voda vře při vyšší teplotě než 100 °C",
+      "Pod tlakem se zmenší hmotnost jídla"
+    ],
+    "answer": 2,
+    "title": "Voda vře při vyšší teplotě než 100 °C",
+    "paragraphs": [
+      "Var nastane, až se tlak syté páry vyrovná vnějšímu tlaku. Ve větším tlaku je k tomu třeba vyšší teplota, při 0,2 MPa asi 120 °C.",
+      "Na vysoké hoře je tlak menší. Voda tam vře při nižší teplotě a vaření trvá déle."
+    ],
+    "memory": "Větší tlak, vyšší var, rychlejší oběd."
+  },
+  {
+    "id": 608,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 174",
+    "sourcePages": "174",
+    "sourceItem": "str. 174",
+    "question": "Proč popálí pára o teplotě 100 °C víc než stejně hmotná voda o teplotě 100 °C?",
+    "options": [
+      "Pára má vyšší teplotu než voda",
+      "Pára má mnohem větší hustotu",
+      "Voda při 100 °C nemá vnitřní energii",
+      "Při zkapalnění odevzdá navíc skupenské teplo"
+    ],
+    "answer": 3,
+    "title": "Při zkapalnění odevzdá navíc skupenské teplo",
+    "paragraphs": [
+      "Pára na kůži nejdřív zkapalní a uvolní asi 2,26 MJ na kilogram. Teprve potom chladne jako obyčejná voda.",
+      "Stejná teplota tedy neznamená stejnou energii. Skupenství rozhoduje."
+    ],
+    "memory": "Pára platí dvakrát: za zkapalnění i za chladnutí."
+  },
+  {
+    "id": 609,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 174",
+    "sourcePages": "174",
+    "sourceItem": "str. 174",
+    "question": "V nádobě s pístem je voda a nad ní její sytá pára. Píst pomalu stlačíš, teplota se nezmění. Co se stane s tlakem páry?",
+    "options": [
+      "Zůstane stejný a část páry zkapalní",
+      "Vzroste nepřímo úměrně objemu",
+      "Klesne na nulu",
+      "Vzroste, protože se kapalina vypaří"
+    ],
+    "answer": 0,
+    "title": "Zůstane stejný a část páry zkapalní",
+    "paragraphs": [
+      "Tlak syté páry závisí při dané látce jen na teplotě. Když zmenšíme objem, přebytečná pára zkapalní a tlak se nezmění.",
+      "Tím se sytá pára liší od ideálního plynu, u něhož při stálé teplotě platí pV = konst."
+    ],
+    "memory": "Plno je plno: kdo se nevejde, zkapalní."
+  },
+  {
+    "id": 610,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 175",
+    "sourcePages": "175",
+    "sourceItem": "str. 175",
+    "question": "Plyn má teplotu vyšší, než je jeho kritická teplota. Lze ho zkapalnit pouhým stlačením?",
+    "options": [
+      "Ano, stačí libovolně malý tlak",
+      "Ne, nejdřív ho musíme ochladit",
+      "Ano, pokud ho zároveň ohřejeme",
+      "Ne, látka nad ní existuje jen jako pevná"
+    ],
+    "answer": 1,
+    "title": "Ne, nejdřív ho musíme ochladit",
+    "paragraphs": [
+      "Nad kritickou teplotou látka neexistuje jako kapalina. Zmizí rozhraní mezi kapalinou a její párou.",
+      "Proto se například dusík musí před zkapalněním výrazně ochladit. Samotný tlak při pokojové teplotě nestačí."
+    ],
+    "memory": "Nad kritickou teplotou tlačíš marně."
+  },
+  {
+    "id": 611,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 176",
+    "sourcePages": "176",
+    "sourceItem": "str. 176",
+    "question": "Čím se liší přehřátá pára od syté páry téže teploty?",
+    "options": [
+      "Má vyšší tlak a hustotu",
+      "Je v rovnováze s kapalinou",
+      "Má nižší tlak a hustotu",
+      "Obsahuje kapičky vody"
+    ],
+    "answer": 2,
+    "title": "Má nižší tlak a hustotu",
+    "paragraphs": [
+      "Přehřátá pára vznikne, když sytá pára bez přítomnosti kapaliny zvětší objem nebo se zahřeje. Při stejné teplotě má pak menší tlak i hustotu než pára sytá.",
+      "Dost daleko od stavu nasycení se chová přibližně jako ideální plyn."
+    ],
+    "memory": "Přehřátá = řidší, má ještě místo."
+  },
+  {
+    "id": 612,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vodní pára v atmosféře",
+    "bookRef": "Svoboda · Vodní pára v atmosféře · str. 177",
+    "sourcePages": "177",
+    "sourceItem": "str. 177",
+    "question": "Ve vzduchu je 6 g vodní páry na m³. Při stejné teplotě by jí tam mohlo být nejvýše 12 g na m³. Jaká je relativní vlhkost?",
+    "options": [
+      "6 %",
+      "72 %",
+      "200 %",
+      "50 %"
+    ],
+    "answer": 3,
+    "title": "50 %",
+    "paragraphs": [
+      "Relativní vlhkost porovnává skutečné množství páry s největším možným při stejné teplotě: 6 : 12 = 0,5 = 50 %.",
+      "Absolutní vlhkost je samotných 6 g·m⁻³. Pro člověka bývá příjemná relativní vlhkost asi 50 až 70 %."
+    ],
+    "memory": "Relativní = kolik z plna."
+  },
+  {
+    "id": 613,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Vodní pára v atmosféře",
+    "bookRef": "Svoboda · Vodní pára v atmosféře · str. 178",
+    "sourcePages": "178",
+    "sourceItem": "str. 178",
+    "question": "Proč se ti orosí studené brýle, když v zimě vejdeš do teplé místnosti?",
+    "options": [
+      "Vzduch se u skel ochladí pod teplotu rosného bodu",
+      "Brýle vypouštějí vodu ze skla",
+      "Vzduch u skel se zahřeje a vyschne",
+      "Relativní vlhkost u skel klesne k nule"
+    ],
+    "answer": 0,
+    "title": "Vzduch se u skel ochladí pod teplotu rosného bodu",
+    "paragraphs": [
+      "Chladné sklo ochladí vzduch ve své blízkosti. Pára v něm se stane sytou a přebytek zkapalní na kapičky.",
+      "Stejně vzniká rosa na trávě. Je-li rosný bod pod 0 °C, vytvoří se místo rosy jinovatka."
+    ],
+    "memory": "Rosný bod = teplota, kdy vzduch začne „plakat“."
+  },
+  {
+    "id": 614,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Co znázorňuje plocha uzavřená křivkou kruhového děje v diagramu p–V?",
+    "options": [
+      "Celkovou změnu vnitřní energie",
+      "Celkovou práci plynu za jeden cyklus",
+      "Nejvyšší teplotu plynu",
+      "Hmotnost pracovní látky"
+    ],
+    "answer": 1,
+    "title": "Celkovou práci plynu za jeden cyklus",
+    "paragraphs": [
+      "Při rozpínání plyn práci koná, při stlačování ji koná okolí. Rozdíl obou ploch je právě plocha uvnitř smyčky.",
+      "Čím je smyčka větší, tím více práce stroj za jeden cyklus získá."
+    ],
+    "memory": "Práce bydlí uvnitř smyčky."
+  },
+  {
+    "id": 615,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 182",
+    "sourcePages": "182",
+    "sourceItem": "str. 182",
+    "question": "Vynálezce chce loď pohánět jen teplem odebraným z moře, bez jakéhokoli chladnějšího tělesa. Proč to trvale nepůjde?",
+    "options": [
+      "Moře nemá žádnou vnitřní energii",
+      "Voda nesmí předávat teplo pevným tělesům",
+      "Cyklický stroj musí část tepla odevzdat chladiči",
+      "Stroj by vyrobil energii z ničeho"
+    ],
+    "answer": 2,
+    "title": "Cyklický stroj musí část tepla odevzdat chladiči",
+    "paragraphs": [
+      "Energie v moři je obrovská a zákon zachování energie by nápad neporušil. Brání mu druhý termodynamický zákon.",
+      "Trvale pracující tepelný stroj potřebuje teplejší ohřívač i chladnější chladič. Rozdíl přijatého a odevzdaného tepla teprve dá práci."
+    ],
+    "memory": "Bez teplotního spádu se mlýnek netočí."
+  },
+  {
+    "id": 616,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 181",
+    "sourcePages": "181",
+    "sourceItem": "str. 181",
+    "question": "Motor přijme z paliva 80 MJ tepla a má účinnost 25 %. Kolik tepla odevzdá okolí?",
+    "options": [
+      "20 MJ",
+      "25 MJ",
+      "105 MJ",
+      "60 MJ"
+    ],
+    "answer": 3,
+    "title": "60 MJ",
+    "paragraphs": [
+      "Užitečná práce je 25 % z 80 MJ, tedy 20 MJ. Zbývá 80 − 20 = 60 MJ, které odejdou do okolí.",
+      "Žádný cyklicky pracující tepelný motor nepřemění všechno přijaté teplo na práci. Část tepla vždy odevzdá chladiči."
+    ],
+    "memory": "Čtvrtina pracuje, tři čtvrtiny jen hřejí."
+  },
+  {
+    "id": 617,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 183",
+    "sourcePages": "183",
+    "sourceItem": "str. 183",
+    "question": "Jak se dá zvýšit nejvyšší možná účinnost tepelného motoru?",
+    "options": [
+      "Zvýšit teplotu ohřívače nebo snížit teplotu chladiče",
+      "Snížit teplotu ohřívače i zvýšit teplotu chladiče",
+      "Vyrovnat teploty ohřívače a chladiče",
+      "Zvětšit jen velikost nádrže na palivo"
+    ],
+    "answer": 0,
+    "title": "Zvýšit teplotu ohřívače nebo snížit teplotu chladiče",
+    "paragraphs": [
+      "Horní mez účinnosti je η = 1 − T₂ : T₁. Čím větší je rozdíl mezi horkým ohřívačem a chladným chladičem, tím je mez vyšší.",
+      "Při stejných teplotách vyjde nula. Teploty musíme dosazovat v kelvinech."
+    ],
+    "memory": "Čím větší spád teplot, tím víc práce."
+  },
+  {
+    "id": 618,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 183",
+    "sourcePages": "183",
+    "sourceItem": "str. 183",
+    "question": "Co roztáčí oběžné kolo parní turbíny?",
+    "options": [
+      "Výbuchy směsi benzinu a vzduchu",
+      "Proud páry tlačící na lopatky",
+      "Píst pohybující se ve válci",
+      "Přitahování magnetů v rotoru"
+    ],
+    "answer": 1,
+    "title": "Proud páry tlačící na lopatky",
+    "paragraphs": [
+      "Pára z kotle proudí velkou rychlostí na lopatky a její síla roztáčí kolo. Vnitřní energie páry se tak mění na pohybovou.",
+      "V elektrárně turbína pohání generátor. Píst patří k parnímu stroji, směs benzinu a vzduchu k zážehovému motoru."
+    ],
+    "memory": "Turbína je větrník na páru."
+  },
+  {
+    "id": 619,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Ve kterém taktu čtyřdobého zážehového motoru konají plyny práci a pohánějí píst?",
+    "options": [
+      "Při sání",
+      "Při stlačování",
+      "Při expanzi",
+      "Při výfuku"
+    ],
+    "answer": 2,
+    "title": "Při expanzi",
+    "paragraphs": [
+      "Po zážehu směs rychle shoří a horké plyny stlačí píst dolů. Jen tento ze čtyř taktů je pracovní.",
+      "Ostatní takty připraví nebo odstraní náplň. Píst při nich pohání setrvačnost a práce ostatních válců."
+    ],
+    "memory": "Sát, stlačit, bouchnout, vyfouknout. Pracuje to bouchnutí."
+  },
+  {
+    "id": 620,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 186",
+    "sourcePages": "186",
+    "sourceItem": "str. 186",
+    "question": "Proč běžný vznětový (Dieselův) motor nepotřebuje zapalovací svíčku?",
+    "options": [
+      "Nafta hoří i bez kyslíku",
+      "Nafta se zapálí od výfukových plynů venku",
+      "Motor pracuje bez hoření",
+      "Nafta se vznítí v horkém silně stlačeném vzduchu"
+    ],
+    "answer": 3,
+    "title": "Nafta se vznítí v horkém silně stlačeném vzduchu",
+    "paragraphs": [
+      "Vzduch se prudkým stlačením ohřeje asi na 600 °C. Vstříknutá nafta se v něm sama vznítí.",
+      "Zážehový motor stlačuje směs méně a zapálí ji elektrická jiskra ve správném okamžiku."
+    ],
+    "memory": "Diesel = vznítí se. Benzin = zažehne se."
+  },
+  {
+    "id": 621,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "Proč může raketový motor pracovat ve vesmíru, ale běžný proudový motor ne?",
+    "options": [
+      "Raketa si veze i okysličovadlo",
+      "Raketa se odráží od prázdného prostoru",
+      "Raketa žádné palivo nespaluje",
+      "Proudový motor je ve vakuu příliš těžký"
+    ],
+    "answer": 0,
+    "title": "Raketa si veze i okysličovadlo",
+    "paragraphs": [
+      "K hoření je potřeba okysličovadlo. Proudový motor bere kyslík z okolního vzduchu, kdežto raketa má vlastní zásobu v nádrži.",
+      "Oba využívají reaktivní sílu: vyvrhují plyny jedním směrem a jsou poháněny opačným. O vzduch se při tom opírat nemusí."
+    ],
+    "memory": "Raketa si nese svůj vzduch s sebou."
+  },
+  {
+    "id": 622,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Tepelné čerpadlo odebere z venkovního vzduchu 3 kWh a spotřebuje 1 kWh elektrické energie. Kolik tepla bez ztrát předá domu?",
+    "options": [
+      "3 kWh",
+      "4 kWh",
+      "2 kWh",
+      "1 kWh"
+    ],
+    "answer": 1,
+    "title": "4 kWh",
+    "paragraphs": [
+      "Energie se sčítá: do domu přejde teplo zvenku i energie dodaná kompresorem, tedy 3 + 1 = 4 kWh.",
+      "Teplo zde jde z chladnějšího místa na teplejší. Děje se to jen díky práci kompresoru, ne samovolně."
+    ],
+    "memory": "Čerpadlo teplo nevyrábí, ale stěhuje."
+  },
+  {
+    "id": 623,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Co se v chladničce děje s chladivem ve výparníku?",
+    "options": [
+      "Kapalní a odevzdává teplo potravinám",
+      "Hoří a tím odebírá kyslík",
+      "Vypařuje se a odebírá teplo potravinám",
+      "Tuhne a zvyšuje teplotu uvnitř"
+    ],
+    "answer": 2,
+    "title": "Vypařuje se a odebírá teplo potravinám",
+    "paragraphs": [
+      "Na vypaření potřebuje chladivo skupenské teplo a bere ho z vnitřku chladničky. Tím se potraviny ochlazují.",
+      "Pára se potom stlačí a v kondenzátoru zkapalní. Teplo přitom předá místnosti, a proto je zadní nebo boční stěna teplá."
+    ],
+    "memory": "Výparník saje teplo, kondenzátor ho vydá."
+  },
+  {
+    "id": 624,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Struktura a vlastnosti kapalin",
+    "bookRef": "Svoboda · Struktura a vlastnosti kapalin · str. 165",
+    "sourcePages": "165",
+    "sourceItem": "str. 165",
+    "question": "Jak se pohybuje molekula v kapalině?",
+    "options": [
+      "Volně letí přes celou nádobu bez srážek",
+      "Kmitá trvale kolem jediné stálé polohy",
+      "Stojí na místě, dokud kapalina neproudí",
+      "Kmitá kolem dočasné polohy a občas přeskočí jinam"
+    ],
+    "answer": 3,
+    "title": "Kmitá kolem dočasné polohy a občas přeskočí jinam",
+    "paragraphs": [
+      "Molekuly kapaliny jsou blízko sebe, ale nemají stálá místa v mřížce. Po velmi krátké době, asi miliardtině sekundy, přeskočí do nové polohy.",
+      "Proto kapalina teče a přizpůsobí se nádobě, ale svůj objem si téměř udrží."
+    ],
+    "memory": "Kapalina = tanečníci, kteří si občas vymění místo."
+  },
+  {
+    "id": 625,
+    "section": "fy-termika",
+    "subject": "Molekulová fyzika a termika",
+    "category": "Molekulová fyzika a termika · Tepelné motory a chladicí stroje",
+    "bookRef": "Svoboda · Tepelné motory a chladicí stroje · str. 180",
+    "sourcePages": "180",
+    "sourceItem": "str. 180",
+    "question": "Proč se píst tepelného stroje musí po rozepnutí plynu zase vrátit?",
+    "options": [
+      "Aby se děj mohl opakovat a stroj pracoval trvale",
+      "Aby se zničila zbylá energie plynu",
+      "Aby plyn získal nulovou teplotu",
+      "Aby plyn nemusel odevzdat žádné teplo"
+    ],
+    "answer": 0,
+    "title": "Aby se děj mohl opakovat a stroj pracoval trvale",
+    "paragraphs": [
+      "Při jediném rozepnutí vykoná plyn jen omezenou práci, protože válec není nekonečný. Stroj proto musí pracovat v cyklech.",
+      "Užitek vznikne, když plyn při rozpínání vykoná víc práce, než kolik jí spotřebujeme na jeho stlačení."
+    ],
+    "memory": "Jeden krok nestačí, motor musí šlapat dokola."
+  },
+  {
+    "id": 626,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "Kde má závaží kmitající na pružině největší zrychlení?",
+    "options": [
+      "V rovnovážné poloze",
+      "V krajních polohách",
+      "Všude stejné",
+      "Uprostřed mezi krajní a rovnovážnou polohou"
+    ],
+    "answer": 1,
+    "title": "V krajních polohách",
+    "paragraphs": [
+      "Zrychlení harmonického kmitání je přímo úměrné výchylce. Největší je tedy tam, kde je největší výchylka.",
+      "V krajní poloze se závaží na okamžik zastaví, ale pružina ho nejsilněji táhne zpět. V rovnovážné poloze je to naopak: rychlost je největší a zrychlení nulové."
+    ],
+    "memory": "Na kraji stojí, ale nejvíc ho to táhne zpátky."
+  },
+  {
+    "id": 627,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 194",
+    "sourcePages": "194",
+    "sourceItem": "str. 194",
+    "question": "Závaží kmitá s amplitudou 0,1 m a úhlovou frekvencí 4 rad·s⁻¹. Jaká je jeho největší rychlost?",
+    "options": [
+      "0,025 m·s⁻¹",
+      "1,6 m·s⁻¹",
+      "0,4 m·s⁻¹",
+      "40 m·s⁻¹"
+    ],
+    "answer": 2,
+    "title": "0,4 m·s⁻¹",
+    "paragraphs": [
+      "Největší rychlost je součin úhlové frekvence a amplitudy: v = ω · y = 4 · 0,1 = 0,4 m·s⁻¹.",
+      "Hodnota 1,6 patří amplitudě zrychlení, protože tam se úhlová frekvence násobí dvakrát: 4² · 0,1 = 1,6 m·s⁻²."
+    ],
+    "memory": "Rychlost: jednou ω. Zrychlení: dvakrát ω."
+  },
+  {
+    "id": 628,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 198",
+    "sourcePages": "198",
+    "sourceItem": "str. 198",
+    "question": "Dvě kmitání stejné frekvence i směru mají amplitudy 5 cm a 3 cm a opačnou fázi. Jaká je výsledná amplituda?",
+    "options": [
+      "8 cm",
+      "4 cm",
+      "15 cm",
+      "2 cm"
+    ],
+    "answer": 3,
+    "title": "2 cm",
+    "paragraphs": [
+      "Při opačné fázi jdou výchylky vždy proti sobě, proto se amplitudy odečtou: 5 − 3 = 2 cm.",
+      "Kdyby měla kmitání stejnou fázi, sečetla by se na 8 cm. Při jiných fázových rozdílech je výsledek někde mezi těmito krajními hodnotami."
+    ],
+    "memory": "Spolu se sčítá, proti sobě se odčítá."
+  },
+  {
+    "id": 629,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 199",
+    "sourcePages": "199",
+    "sourceItem": "str. 199",
+    "question": "Dvě ladičky zní současně s frekvencemi 440 Hz a 443 Hz. Co uslyšíš?",
+    "options": [
+      "Zvuk, který třikrát za sekundu zesílí a zeslábne",
+      "Tón o frekvenci 883 Hz",
+      "Dva tóny vzdálené o oktávu",
+      "Úplné ticho"
+    ],
+    "answer": 0,
+    "title": "Zvuk, který třikrát za sekundu zesílí a zeslábne",
+    "paragraphs": [
+      "Blízké frekvence se střídavě zesilují a zeslabují. Vznikají rázy, u zvuku zvané zázněje, s frekvencí 443 − 440 = 3 Hz.",
+      "Hudebníci podle nich ladí nástroje. Když zázněje zmizí, jsou frekvence stejné."
+    ],
+    "memory": "Frekvence rázů = rozdíl frekvencí."
+  },
+  {
+    "id": 630,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 202",
+    "sourcePages": "202",
+    "sourceItem": "str. 202",
+    "question": "Co umožňuje Fourierova (harmonická) analýza?",
+    "options": [
+      "Změnit příčné vlnění na podélné",
+      "Rozložit složité periodické kmitání na jednoduché harmonické složky",
+      "Úplně odstranit tlumení oscilátoru",
+      "Určit hmotnost oscilátoru z jeho barvy"
+    ],
+    "answer": 1,
+    "title": "Rozložit složité periodické kmitání na jednoduché harmonické složky",
+    "paragraphs": [
+      "Každé periodické kmitání lze složit ze sinusových kmitů. Jejich frekvence jsou celočíselné násobky základní frekvence.",
+      "Díky tomu lze třeba zvuk houslí popsat jako základní tón a řadu vyšších harmonických tónů."
+    ],
+    "memory": "Fourier rozebere složitý zvuk na jednoduché tóny."
+  },
+  {
+    "id": 631,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 204",
+    "sourcePages": "204",
+    "sourceItem": "str. 204",
+    "question": "Na stejnou pružinu zavěsíš místo závaží o hmotnosti 100 g závaží 400 g. Jak se změní doba kmitu?",
+    "options": [
+      "Čtyřikrát vzroste",
+      "Zkrátí se na polovinu",
+      "Zdvojnásobí se",
+      "Nezmění se"
+    ],
+    "answer": 2,
+    "title": "Zdvojnásobí se",
+    "paragraphs": [
+      "Pro pružinový oscilátor platí T = 2π · √(m : k). Hmotnost vzrostla čtyřikrát a √4 = 2.",
+      "Pozor na záměnu s kyvadlem. U malých výchylek kyvadla doba kmitu na hmotnosti nezávisí."
+    ],
+    "memory": "Pružina hmotnost cítí, kyvadlo ne."
+  },
+  {
+    "id": 632,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 206",
+    "sourcePages": "206",
+    "sourceItem": "str. 206",
+    "question": "Amplituda netlumeného oscilátoru se při stejné frekvenci zdvojnásobí. Kolikrát vzroste energie kmitání?",
+    "options": [
+      "Dvakrát",
+      "Osmkrát",
+      "Nezmění se",
+      "Čtyřikrát"
+    ],
+    "answer": 3,
+    "title": "Čtyřikrát",
+    "paragraphs": [
+      "Energie kmitání je úměrná druhé mocnině amplitudy. Dvojnásobná amplituda proto znamená 2² = 4krát více energie.",
+      "Stejně se chová i energie stlačené pružiny: Eₚ = ½ · k · y²."
+    ],
+    "memory": "Amplituda ×2, energie ×4."
+  },
+  {
+    "id": 633,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 205",
+    "sourcePages": "205",
+    "sourceItem": "str. 205",
+    "question": "Jaké přeměny energie probíhají při volném kmitání závaží na pružině bez tlumení?",
+    "options": [
+      "Kinetická a potenciální energie se střídají",
+      "Potenciální energie se trvale ztrácí",
+      "Kinetická energie zůstává stálá",
+      "Energie se neustále tvoří z ničeho"
+    ],
+    "answer": 0,
+    "title": "Kinetická a potenciální energie se střídají",
+    "paragraphs": [
+      "V krajní poloze je energie uložena jako potenciální. Při průchodu rovnovážnou polohou je kinetická energie největší.",
+      "Součet obou se bez tlumení nemění. U skutečného oscilátoru část energie postupně přechází do okolí."
+    ],
+    "memory": "Na kraji zásoba, uprostřed pohyb."
+  },
+  {
+    "id": 634,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 207",
+    "sourcePages": "207",
+    "sourceItem": "str. 207",
+    "question": "Jak má být nastavený zavírač dveří, aby se dveře vrátily co nejrychleji a přitom se nerozkmitaly?",
+    "options": [
+      "Bez jakéhokoli tlumení",
+      "Na kritické tlumení",
+      "Na velmi slabé tlumení",
+      "Na rezonanci"
+    ],
+    "answer": 1,
+    "title": "Na kritické tlumení",
+    "paragraphs": [
+      "Při kritickém tlumení se soustava vrátí do rovnovážné polohy v nejkratší době a nepřekmitne.",
+      "Při slabším tlumení by dveře kmitaly kolem zavřené polohy. Při silnějším by se vracely zbytečně pomalu."
+    ],
+    "memory": "Kritické = nejrychleji a bez kývání."
+  },
+  {
+    "id": 635,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 209",
+    "sourcePages": "209",
+    "sourceItem": "str. 209",
+    "question": "Oscilátor s vlastní frekvencí 5 Hz trvale rozkmitává síla o frekvenci 8 Hz. S jakou frekvencí kmitá po ustálení?",
+    "options": [
+      "5 Hz",
+      "13 Hz",
+      "8 Hz",
+      "3 Hz"
+    ],
+    "answer": 2,
+    "title": "8 Hz",
+    "paragraphs": [
+      "Nucené kmitání přebírá frekvenci působící síly. Vlastnosti oscilátoru ovlivní amplitudu a fázi, ne frekvenci.",
+      "Kdyby síla měla také 5 Hz, nastala by rezonance a amplituda by byla velká."
+    ],
+    "memory": "Kdo tlačí, určuje rytmus."
+  },
+  {
+    "id": 636,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 210",
+    "sourcePages": "210",
+    "sourceItem": "str. 210",
+    "question": "Proč houpačku vysoko rozhoupeš i malou silou, když do ní strkáš ve správném rytmu?",
+    "options": [
+      "Houpačka při každém kmitu ztrácí hmotnost",
+      "Malá síla překoná gravitaci úplně",
+      "Houpačka při tom nemá žádné tlumení",
+      "Frekvence strkání odpovídá její vlastní frekvenci"
+    ],
+    "answer": 3,
+    "title": "Frekvence strkání odpovídá její vlastní frekvenci",
+    "paragraphs": [
+      "Každé postrčení dodá energii ve chvíli, kdy pohyb podporuje. Energie se postupně hromadí a amplituda roste.",
+      "Tomu říkáme rezonance. Při špatném rytmu by některá postrčení houpačku naopak brzdila."
+    ],
+    "memory": "Rezonance = strkat ve správný okamžik."
+  },
+  {
+    "id": 637,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 211",
+    "sourcePages": "211",
+    "sourceItem": "str. 211",
+    "question": "Stroj při určitých otáčkách silně rozechvívá podlahu. Které opatření jde přímo proti rezonanci?",
+    "options": [
+      "Změnit vlastní frekvenci podlahy nebo uložení stroje",
+      "Nastavit otáčky přesně na vlastní frekvenci podlahy",
+      "Odstranit všechny tlumiče",
+      "Zmenšit tření v uložení na nulu"
+    ],
+    "answer": 0,
+    "title": "Změnit vlastní frekvenci podlahy nebo uložení stroje",
+    "paragraphs": [
+      "Rezonance nastává, když se frekvence otáček a vlastní frekvence soustavy téměř shodují. Pomůže je od sebe oddálit.",
+      "Další možností je přidat tlumiče nebo zvětšit tření. Odebrání tlumičů by kmity naopak zesílilo."
+    ],
+    "memory": "Rozlaď to, nebo to ztlum."
+  },
+  {
+    "id": 638,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Kmitání mechanického oscilátoru",
+    "bookRef": "Svoboda · Kmitání mechanického oscilátoru · str. 210",
+    "sourcePages": "210",
+    "sourceItem": "str. 210",
+    "question": "Dvě stejná kyvadla spojíš slabou pružinkou a rozkmitáš jen první. Co se bude dít?",
+    "options": [
+      "Druhé kyvadlo zůstane stále v klidu",
+      "Energie bude střídavě přecházet mezi kyvadly",
+      "První kyvadlo se zastaví natrvalo",
+      "Obě začnou okamžitě kmitat se stejnou amplitudou"
+    ],
+    "answer": 1,
+    "title": "Energie bude střídavě přecházet mezi kyvadly",
+    "paragraphs": [
+      "Pružinka tvoří vazbu, kterou se energie přenáší. První kyvadlo se postupně uklidní, zatímco druhé se rozkmitá, a pak se to obrátí.",
+      "Čím těsnější je vazba, tím rychleji se energie předává."
+    ],
+    "memory": "Kyvadla si energii přehazují jako míč."
+  },
+  {
+    "id": 639,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Mechanické vlnění",
+    "bookRef": "Svoboda · Mechanické vlnění · str. 211",
+    "sourcePages": "211",
+    "sourceItem": "str. 211",
+    "question": "Vlna na jezeře projde pod korkem daleko od břehu. Co korek hlavně udělá?",
+    "options": [
+      "Odcestuje s vlnou až ke břehu",
+      "Klesne trvale na dno",
+      "Zakmitá přibližně na místě",
+      "Zrychlí na rychlost vlny"
+    ],
+    "answer": 2,
+    "title": "Zakmitá přibližně na místě",
+    "paragraphs": [
+      "Vlnění přenáší energii a kmitání, ale ne samotnou látku. Voda pod korkem se vrací přibližně na své místo.",
+      "Posouvat korek může vítr nebo proud. To už je jiný děj než samotné vlnění."
+    ],
+    "memory": "Mexická vlna: vlna oběhne stadion, lidé zůstanou."
+  },
+  {
+    "id": 640,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Mechanické vlnění",
+    "bookRef": "Svoboda · Mechanické vlnění · str. 216",
+    "sourcePages": "216",
+    "sourceItem": "str. 216",
+    "question": "Dvě stejná vlnění ze zdrojů se stejnou fází mají vlnovou délku 0,8 m. V bodě M je dráhový rozdíl 1,2 m. Co tam nastane?",
+    "options": [
+      "Interferenční maximum",
+      "Zdvojnásobení frekvence",
+      "Lom vlnění",
+      "Interferenční minimum"
+    ],
+    "answer": 3,
+    "title": "Interferenční minimum",
+    "paragraphs": [
+      "Dráhový rozdíl porovnej s půlvlnou 0,4 m: 1,2 : 0,4 = 3. Lichý počet půlvln znamená opačnou fázi a vlnění se zeslabí.",
+      "Při sudém počtu půlvln, například 1,6 m, by se vlnění zesílilo."
+    ],
+    "memory": "Lichý počet půlvln = ruší se. Sudý = zesílí."
+  },
+  {
+    "id": 641,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Mechanické vlnění",
+    "bookRef": "Svoboda · Mechanické vlnění · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Čím se liší stojaté vlnění od postupného z hlediska energie?",
+    "options": [
+      "Stojaté energii prostředím nepřenáší",
+      "Stojaté přenáší energii dvakrát rychleji",
+      "Postupné energii nepřenáší",
+      "Ani jedno nemá žádnou energii"
+    ],
+    "answer": 0,
+    "title": "Stojaté energii prostředím nepřenáší",
+    "paragraphs": [
+      "Stojaté vlnění vznikne složením dvou stejných vln, které jdou proti sobě. Tok energie oběma směry se vyrovná.",
+      "Mezi uzly se jen střídá potenciální a kinetická energie. Postupná vlna energii odnáší od zdroje dál."
+    ],
+    "memory": "Stojatá stojí, postupná nese."
+  },
+  {
+    "id": 642,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Mechanické vlnění",
+    "bookRef": "Svoboda · Mechanické vlnění · str. 218",
+    "sourcePages": "218",
+    "sourceItem": "str. 218",
+    "question": "Ve stojatém vlnění jsou dva sousední uzly vzdálené 20 cm. Jaká je vlnová délka?",
+    "options": [
+      "20 cm",
+      "40 cm",
+      "10 cm",
+      "80 cm"
+    ],
+    "answer": 1,
+    "title": "40 cm",
+    "paragraphs": [
+      "Sousední uzly dělí polovina vlnové délky. Celá vlnová délka je proto 2 · 20 = 40 cm.",
+      "Mezi dvěma uzly leží jedna kmitna. Od uzlu ke kmitně je jen čtvrtina vlnové délky, zde 10 cm."
+    ],
+    "memory": "Uzel–uzel půl vlny, uzel–kmitna čtvrt."
+  },
+  {
+    "id": 643,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Mechanické vlnění",
+    "bookRef": "Svoboda · Mechanické vlnění · str. 220",
+    "sourcePages": "220",
+    "sourceItem": "str. 220",
+    "question": "Struna upevněná na obou koncích má délku 0,6 m. Jaká je vlnová délka jejího základního kmitání?",
+    "options": [
+      "0,6 m",
+      "0,3 m",
+      "1,2 m",
+      "2,4 m"
+    ],
+    "answer": 2,
+    "title": "1,2 m",
+    "paragraphs": [
+      "Na upevněných koncích musí být uzly. V nejjednodušším případě se na strunu vejde jediná půlvlna, takže λ = 2 · 0,6 = 1,2 m.",
+      "Zkrácením struny prstem se vlnová délka zmenší, frekvence vzroste a tón je vyšší."
+    ],
+    "memory": "Struna = půl vlny."
+  },
+  {
+    "id": 644,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Mechanické vlnění",
+    "bookRef": "Svoboda · Mechanické vlnění · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Vlnový hrbolek běží po laně ke konci, který je pevně přivázaný. Jak se odrazí?",
+    "options": [
+      "Nepřevrácený, se stejnou fází",
+      "Neodrazí se vůbec",
+      "S dvojnásobnou frekvencí",
+      "Převrácený, s opačnou fází"
+    ],
+    "answer": 3,
+    "title": "Převrácený, s opačnou fází",
+    "paragraphs": [
+      "Pevný konec se nemůže pohnout a na lano působí opačnou silou. Hrbolek se proto vrací jako prohlubeň.",
+      "Na volném konci lano kmitat může. Tam se vlna odrazí se stejnou fází."
+    ],
+    "memory": "Pevný konec převrací, volný ne."
+  },
+  {
+    "id": 645,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Zvukové vlnění",
+    "bookRef": "Svoboda · Zvukové vlnění · str. 230",
+    "sourcePages": "230",
+    "sourceItem": "str. 230",
+    "question": "Jeden stroj vydává v místě měření hluk 80 dB. Jakou hladinu změříš, když vedle něj poběží druhý stejný?",
+    "options": [
+      "Asi 83 dB",
+      "160 dB",
+      "Asi 90 dB",
+      "80 dB"
+    ],
+    "answer": 0,
+    "title": "Asi 83 dB",
+    "paragraphs": [
+      "Decibely se nesčítají přímo. Sčítají se intenzity, a dvojnásobná intenzita zvýší hladinu o 10 · log 2 ≈ 3 dB.",
+      "O 10 dB by hladina vzrostla až při desetinásobné intenzitě, tedy u deseti stejných strojů."
+    ],
+    "memory": "Dvakrát víc strojů = +3 dB, desetkrát = +10 dB."
+  },
+  {
+    "id": 646,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Mechanické vlnění",
+    "bookRef": "Svoboda · Mechanické vlnění · str. 226",
+    "sourcePages": "226",
+    "sourceItem": "str. 226",
+    "question": "Proč člověka za rohem domu slyšíš, ale nevidíš?",
+    "options": [
+      "Zvuk se šíří rychleji než světlo",
+      "Zvuk má mnohem větší vlnovou délku a více se ohýbá",
+      "Světlo se na rozdíl od zvuku nikdy neohýbá",
+      "Zvuk má kratší vlnovou délku než světlo"
+    ],
+    "answer": 1,
+    "title": "Zvuk má mnohem větší vlnovou délku a více se ohýbá",
+    "paragraphs": [
+      "Ohyb je výrazný, když je vlnová délka srovnatelná s rozměry překážky. Zvuk řeči má vlnovou délku v desetinách metru až metrech.",
+      "Světlo má méně než tisícinu milimetru. Ohýbá se také, ale za rohem domu to nepostřehneme."
+    ],
+    "memory": "Dlouhá vlna roh obejde, krátká udělá stín."
+  },
+  {
+    "id": 647,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Zvukové vlnění",
+    "bookRef": "Svoboda · Zvukové vlnění · str. 228",
+    "sourcePages": "228",
+    "sourceItem": "str. 228",
+    "question": "Jak daleko musí být nejméně stěna, abys uslyšel samostatnou ozvěnu krátkého zvuku (rychlost zvuku 340 m·s⁻¹)?",
+    "options": [
+      "Asi 34 m",
+      "Asi 3,4 m",
+      "Asi 17 m",
+      "Asi 340 m"
+    ],
+    "answer": 2,
+    "title": "Asi 17 m",
+    "paragraphs": [
+      "Ucho rozliší dva zvuky, když mezi nimi uplyne aspoň asi 0,1 s. Za tu dobu zvuk urazí 340 · 0,1 = 34 m.",
+      "Musí ale doběhnout ke stěně a zase zpět, proto stačí polovina, tedy 17 m."
+    ],
+    "memory": "Ozvěna: 34 metrů tam i zpět, 17 jen tam."
+  },
+  {
+    "id": 648,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Zvukové vlnění",
+    "bookRef": "Svoboda · Zvukové vlnění · str. 228",
+    "sourcePages": "228",
+    "sourceItem": "str. 228",
+    "question": "Hrom uslyšíš 6 sekund po záblesku. Jak daleko asi blesk udeřil?",
+    "options": [
+      "Asi 6 km",
+      "Asi 600 m",
+      "Asi 20 km",
+      "Asi 2 km"
+    ],
+    "answer": 3,
+    "title": "Asi 2 km",
+    "paragraphs": [
+      "Světlo dorazí prakticky ihned, zvuk letí asi 340 m za sekundu. Vzdálenost je proto 340 · 6 = 2 040 m, tedy asi 2 km.",
+      "Rychlý odhad: počet sekund vyděl třemi a dostaneš kilometry."
+    ],
+    "memory": "Každé 3 sekundy = 1 kilometr."
+  },
+  {
+    "id": 649,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Zvukové vlnění",
+    "bookRef": "Svoboda · Zvukové vlnění · str. 228",
+    "sourcePages": "228",
+    "sourceItem": "str. 228",
+    "question": "Která změna nejvíc ovlivní rychlost zvuku ve vzduchu?",
+    "options": [
+      "Změna teploty vzduchu",
+      "Změna hlasitosti zvuku",
+      "Změna frekvence tónu",
+      "Změna tlaku vzduchu při stálé teplotě"
+    ],
+    "answer": 0,
+    "title": "Změna teploty vzduchu",
+    "paragraphs": [
+      "V teplejším vzduchu se zvuk šíří rychleji, přibližně o 0,6 m·s⁻¹ na každý stupeň Celsia.",
+      "Hluboké i vysoké tóny běží stejně rychle. Kdyby neběžely, hudba by z dálky zněla rozházeně."
+    ],
+    "memory": "Teplo zvuk popohání."
+  },
+  {
+    "id": 650,
+    "section": "fy-vlneni",
+    "subject": "Kmitání, vlnění a zvuk",
+    "category": "Kmitání, vlnění a zvuk · Zvukové vlnění",
+    "bookRef": "Svoboda · Zvukové vlnění · str. 230",
+    "sourcePages": "230",
+    "sourceItem": "str. 230",
+    "question": "Housle a flétna zahrají stejně vysoký a stejně hlasitý tón. Podle čeho je rozeznáš?",
+    "options": [
+      "Podle základní frekvence",
+      "Podle barvy tónu dané vyššími harmonickými tóny",
+      "Podle rychlosti zvuku",
+      "Podle hladiny intenzity zvuku"
+    ],
+    "answer": 1,
+    "title": "Podle barvy tónu dané vyššími harmonickými tóny",
+    "paragraphs": [
+      "Základní frekvence určuje výšku a je u obou stejná. Nástroje ale k základnímu tónu přidávají různě silné vyšší harmonické tóny.",
+      "Tato směs tvoří barvu tónu. Díky ní poznáš i hlasy lidí."
+    ],
+    "memory": "Výška = frekvence, barva = příměs vyšších tónů."
+  }
+]

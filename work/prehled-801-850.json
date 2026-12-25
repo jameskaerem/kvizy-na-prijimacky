@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 801,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 404",
+    "sourcePages": "404",
+    "sourceItem": "str. 404",
+    "question": "Jedeš v zavřeném vagonu stálou rychlostí po rovné trati a upustíš míček. Jak ho uvidíš padat?",
+    "options": [
+      "Svisle dolů, stejně jako ve stojícím vagonu",
+      "Šikmo proti směru jízdy",
+      "Šikmo ve směru jízdy",
+      "Zůstane viset ve vzduchu"
+    ],
+    "answer": 0,
+    "title": "Svisle dolů, stejně jako ve stojícím vagonu",
+    "paragraphs": [
+      "Míček má už před upuštěním stejnou vodorovnou rychlost jako vagon. Mechanické pokusy v něm proto dopadnou stejně jako v klidu.",
+      "Je to Galileiho princip relativity. Při brzdění nebo v zatáčce už by se dráha odchýlila."
+    ],
+    "memory": "Rovnoměrná jízda se v pokusu neprozradí."
+  },
+  {
+    "id": 802,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 404",
+    "sourcePages": "404",
+    "sourceItem": "str. 404",
+    "question": "K čemu fyzikové 19. století potřebovali představu světelného éteru?",
+    "options": [
+      "Vysvětlovali jím barvu oblohy",
+      "Mysleli si, že světlo potřebuje prostředí, ve kterém se vlní",
+      "Vysvětlovali jím vznik tepla při tření",
+      "Považovali ho za zdroj elektrického proudu"
+    ],
+    "answer": 1,
+    "title": "Mysleli si, že světlo potřebuje prostředí, ve kterém se vlní",
+    "paragraphs": [
+      "Zvuk se šíří vzduchem, a tak čekali podobné prostředí i pro světlo. Pokusy však pohyb Země vůči éteru neodhalily.",
+      "Einstein ukázal, že éter není potřeba. Světlo se šíří i prázdným prostorem."
+    ],
+    "memory": "Éter hledali, nenašli, nechybí."
+  },
+  {
+    "id": 803,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 405",
+    "sourcePages": "405",
+    "sourceItem": "str. 405",
+    "question": "Raketa letí polovinou rychlosti světla a rozsvítí přední reflektor. Jak rychle se jeho světlo pohybuje podle pozorovatele na Zemi?",
+    "options": [
+      "Rychlostí 1,5 c",
+      "Rychlostí 0,5 c",
+      "Rychlostí c",
+      "Rychlostí 2 c"
+    ],
+    "answer": 2,
+    "title": "Rychlostí c",
+    "paragraphs": [
+      "Rychlost světla ve vakuu je ve všech inerciálních soustavách stejná. Nezávisí na pohybu zdroje ani pozorovatele.",
+      "To je druhý Einsteinův postulát. Z něj plynou neobvyklé vlastnosti času a délek."
+    ],
+    "memory": "Světlo nesčítá rychlosti, vždy c."
+  },
+  {
+    "id": 804,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 405",
+    "sourcePages": "405",
+    "sourceItem": "str. 405",
+    "question": "Který výrok platí pro dvě události na různých místech, současné pro jednoho pozorovatele?",
+    "options": [
+      "Musí být současné pro všechny",
+      "Nemohou se ve skutečnosti stát",
+      "Jedna z nich musela způsobit druhou",
+      "Pro pozorovatele v jiné soustavě současné být nemusí"
+    ],
+    "answer": 3,
+    "title": "Pro pozorovatele v jiné soustavě současné být nemusí",
+    "paragraphs": [
+      "V teorii relativity nemají různě se pohybující pozorovatelé společné „teď“ pro vzdálená místa.",
+      "V běžném životě si toho nevšimneme, protože rychlosti kolem nás jsou proti světlu nepatrné."
+    ],
+    "memory": "„Současně“ potřebuje dodat: pro koho?"
+  },
+  {
+    "id": 805,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 406",
+    "sourcePages": "406",
+    "sourceItem": "str. 406",
+    "question": "Hodiny v lodi letící rychlostí 0,6 c odměří 1 hodinu. Kolik času uplyne podle soustavy, vůči které loď letí?",
+    "options": [
+      "1,25 hodiny",
+      "0,8 hodiny",
+      "1 hodina",
+      "1,6 hodiny"
+    ],
+    "answer": 0,
+    "title": "1,25 hodiny",
+    "paragraphs": [
+      "Čas vlastních hodin dělíme výrazem √(1 − v²/c²) = √(1 − 0,36) = 0,8. Vyjde 1 : 0,8 = 1,25 hodiny.",
+      "Posádka na svých hodinách nic zvláštního nepozoruje. Pohybující se hodiny jdou pomaleji z hlediska druhé soustavy."
+    ],
+    "memory": "Pohybující se hodiny se loudají."
+  },
+  {
+    "id": 806,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 406",
+    "sourcePages": "406",
+    "sourceItem": "str. 406",
+    "question": "Miony z horních vrstev atmosféry žijí jen asi 2 µs, a přesto jich mnoho dopadne na zem. Proč?",
+    "options": [
+      "Letí rychleji než světlo",
+      "Při velké rychlosti se jejich život z našeho pohledu prodlouží",
+      "Vzduch jim dodává nové miony",
+      "Jejich poločas závisí na počasí"
+    ],
+    "answer": 1,
+    "title": "Při velké rychlosti se jejich život z našeho pohledu prodlouží",
+    "paragraphs": [
+      "I rychlostí světla by částice za 2 µs urazila jen asi 600 m. Miony však vznikají kilometry vysoko.",
+      "Díky dilataci času stihnou v naší soustavě mnohem delší cestu. Je to jeden z důkazů teorie relativity."
+    ],
+    "memory": "Rychlý mion „stárne“ pomaleji."
+  },
+  {
+    "id": 807,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 408",
+    "sourcePages": "408",
+    "sourceItem": "str. 408",
+    "question": "Tyč má v klidu délku 10 m. Jakou délku naměříš, když kolem tebe podélně letí rychlostí 0,8 c?",
+    "options": [
+      "8 m",
+      "10 m",
+      "6 m",
+      "16,7 m"
+    ],
+    "answer": 2,
+    "title": "6 m",
+    "paragraphs": [
+      "Délka se násobí výrazem √(1 − 0,8²) = √0,36 = 0,6. Vyjde 10 · 0,6 = 6 m.",
+      "Zkracuje se jen rozměr ve směru pohybu. Šířka tyče zůstane stejná a v její vlastní soustavě má tyč stále 10 m."
+    ],
+    "memory": "Délka v pohybu je kratší, čas delší."
+  },
+  {
+    "id": 808,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 408",
+    "sourcePages": "408",
+    "sourceItem": "str. 408",
+    "question": "Loď letí vůči Zemi rychlostí 0,5 c a vystřelí vpřed sondu rychlostí 0,5 c vůči lodi. Jakou rychlost má sonda vůči Zemi?",
+    "options": [
+      "1,0 c",
+      "0,25 c",
+      "0,5 c",
+      "0,8 c"
+    ],
+    "answer": 3,
+    "title": "0,8 c",
+    "paragraphs": [
+      "Relativistický vztah je u = (u′ + v) : (1 + u′v/c²) = 1 c : (1 + 0,25) = 0,8 c.",
+      "Prostý součet dává dobré výsledky jen při rychlostech mnohem menších než c, třeba u člověka jdoucího ve vlaku."
+    ],
+    "memory": "Ani dvě půlky nedají celé c."
+  },
+  {
+    "id": 809,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 409",
+    "sourcePages": "409",
+    "sourceItem": "str. 409",
+    "question": "Proč ani nejsilnější urychlovač nedostane proton přesně na rychlost světla?",
+    "options": [
+      "Potřeboval by k tomu nekonečně velkou energii",
+      "Protony nemají elektrický náboj",
+      "Magnety by ho zpomalily na nulu",
+      "Proton by se vypařil teplem"
+    ],
+    "answer": 0,
+    "title": "Potřeboval by k tomu nekonečně velkou energii",
+    "paragraphs": [
+      "S rostoucí rychlostí přináší další energie stále menší zvýšení rychlosti. K hodnotě c se proton jen přibližuje.",
+      "Rychlostí c se ve vakuu pohybují částice s nulovou klidovou hmotností, například fotony."
+    ],
+    "memory": "Hmota se k c blíží, ale nedojde."
+  },
+  {
+    "id": 810,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 410",
+    "sourcePages": "410",
+    "sourceItem": "str. 410",
+    "question": "Jaká klidová energie odpovídá hmotnosti 1 g?",
+    "options": [
+      "3 · 10⁵ J",
+      "9 · 10¹³ J",
+      "9 · 10¹⁶ J",
+      "3 · 10⁸ J"
+    ],
+    "answer": 1,
+    "title": "9 · 10¹³ J",
+    "paragraphs": [
+      "Hmotnost převeď na kilogramy: E = m · c² = 10⁻³ · (3 · 10⁸)² = 9 · 10¹³ J.",
+      "Jaderné reakce uvolní jen malou část klidové energie látky, i tak je to nesrovnatelně víc než při hoření."
+    ],
+    "memory": "c na druhou udělá z gramu obra."
+  },
+  {
+    "id": 811,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Speciální teorie relativity",
+    "bookRef": "Svoboda · Speciální teorie relativity · str. 410",
+    "sourcePages": "410",
+    "sourceItem": "str. 410",
+    "question": "Zahřeješ kus železa. Co se podle vztahu E = mc² stane s jeho hmotností?",
+    "options": [
+      "Nepatrně klesne",
+      "Nezmění se, vztah platí jen pro uran",
+      "Nepatrně vzroste",
+      "Zdvojnásobí se"
+    ],
+    "answer": 2,
+    "title": "Nepatrně vzroste",
+    "paragraphs": [
+      "Zahřáté těleso má více vnitřní energie, a proto i nepatrně větší hmotnost. Změna je ΔE dělené obrovským číslem c², takže ji běžná váha nezachytí.",
+      "Vztah platí pro všechny děje, nejen pro jaderné."
+    ],
+    "memory": "Víc energie = o chlup víc hmotnosti."
+  },
+  {
+    "id": 812,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 412",
+    "sourcePages": "412",
+    "sourceItem": "str. 412",
+    "question": "Výstupní práce kovu je 2,3 eV a dopadne na něj foton s energií 3,0 eV. Jakou největší kinetickou energii má uvolněný elektron?",
+    "options": [
+      "5,3 eV",
+      "3,0 eV",
+      "2,3 eV",
+      "0,7 eV"
+    ],
+    "answer": 3,
+    "title": "0,7 eV",
+    "paragraphs": [
+      "Část energie fotonu se spotřebuje na uvolnění elektronu z kovu. Zbytek mu zůstane: 3,0 − 2,3 = 0,7 eV.",
+      "Je to Einsteinova rovnice fotoelektrického jevu, tedy zákon zachování energie."
+    ],
+    "memory": "Foton zaplatí vstupné, zbytek je na rychlost."
+  },
+  {
+    "id": 813,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 413",
+    "sourcePages": "413",
+    "sourceItem": "str. 413",
+    "question": "Co přesně je jeden elektronvolt?",
+    "options": [
+      "Energie, kterou elektron získá při průchodu napětím 1 V",
+      "Náboj jednoho elektronu",
+      "Napětí mezi elektronem a protonem",
+      "Rychlost elektronu v poli 1 V/m"
+    ],
+    "answer": 0,
+    "title": "Energie, kterou elektron získá při průchodu napětím 1 V",
+    "paragraphs": [
+      "Energie je náboj krát napětí: 1,6 · 10⁻¹⁹ C · 1 V = 1,6 · 10⁻¹⁹ J.",
+      "Joule je pro jednotlivé atomy zbytečně velký. V obalu atomu jde o elektronvolty, v jádře o miliony elektronvoltů."
+    ],
+    "memory": "eV má v názvu volt, ale měří energii."
+  },
+  {
+    "id": 814,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 414",
+    "sourcePages": "414",
+    "sourceItem": "str. 414",
+    "question": "Pouliční lampu má spínat součástka, jejíž odpor při osvětlení klesá. Kterou použiješ?",
+    "options": [
+      "Termistor",
+      "Fotorezistor",
+      "Kondenzátor",
+      "Transformátor"
+    ],
+    "answer": 1,
+    "title": "Fotorezistor",
+    "paragraphs": [
+      "Světlo ve fotorezistoru uvolní elektrony a díry, takže lépe vede. Za tmy jeho odpor vzroste a obvod lampu rozsvítí.",
+      "Využívá se tu vnitřní fotoelektrický jev: elektrony zůstávají uvnitř látky."
+    ],
+    "memory": "Foto-rezistor: odpor řízený světlem."
+  },
+  {
+    "id": 815,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 414",
+    "sourcePages": "414",
+    "sourceItem": "str. 414",
+    "question": "Co se děje ve slunečním článku s přechodem PN?",
+    "options": [
+      "Světlo ohřeje vodu a pára roztočí rotor",
+      "Světlo rozštěpí jádra křemíku",
+      "Světlo vytvoří dvojice elektron a díra a pole přechodu je rozdělí",
+      "Světlo se přemění na chemickou energii jako v rostlině"
+    ],
+    "answer": 2,
+    "title": "Světlo vytvoří dvojice elektron a díra a pole přechodu je rozdělí",
+    "paragraphs": [
+      "Oddělené elektrony a díry se nahromadí na opačných stranách. Mezi elektrodami tak vznikne stejnosměrné napětí.",
+      "Osvětlená fotodioda pracuje stejně. Proto potřebuje solární elektrárna pro síť střídač."
+    ],
+    "memory": "Foton rozdělí pár, přechod pošle každého jinam."
+  },
+  {
+    "id": 816,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 415",
+    "sourcePages": "415",
+    "sourceItem": "str. 415",
+    "question": "Které vlastnosti mají ve vakuu všechny fotony společné?",
+    "options": [
+      "Stejnou energii",
+      "Stejnou vlnovou délku",
+      "Kladný elektrický náboj",
+      "Rychlost c a nulovou klidovou hmotnost"
+    ],
+    "answer": 3,
+    "title": "Rychlost c a nulovou klidovou hmotnost",
+    "paragraphs": [
+      "Foton nikdy nestojí, ve vakuu se vždy pohybuje rychlostí světla. Elektrický náboj nemá.",
+      "Energie jednotlivých fotonů se liší podle frekvence: E = h · f. Foton gama jí má mnohem víc než foton rádiový."
+    ],
+    "memory": "Fotony: stejně rychlé, různě silné."
+  },
+  {
+    "id": 817,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 416",
+    "sourcePages": "416",
+    "sourceItem": "str. 416",
+    "question": "Dvojštěrbinou posíláš fotony po jednom. Co se časem objeví na stínítku?",
+    "options": [
+      "Z jednotlivých bodů se postupně složí interferenční proužky",
+      "Jen dva ostré body",
+      "Jediný rovnoměrně šedý obdélník",
+      "Vůbec nic, jediný foton nedopadne"
+    ],
+    "answer": 0,
+    "title": "Z jednotlivých bodů se postupně složí interferenční proužky",
+    "paragraphs": [
+      "Každý foton zasáhne jedno místo a předem nevíš které. Vlna však určuje, kam dopadá častěji.",
+      "Teprve velký počet zásahů ukáže proužky. Světlo má tedy vlnové i částicové vlastnosti současně."
+    ],
+    "memory": "Jeden foton = tečka, mnoho fotonů = proužky."
+  },
+  {
+    "id": 818,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 418",
+    "sourcePages": "418",
+    "sourceItem": "str. 418",
+    "question": "Hybnost elektronu se zdvojnásobí. Jak se změní jeho de Broglieova vlnová délka?",
+    "options": [
+      "Zdvojnásobí se",
+      "Klesne na polovinu",
+      "Nezmění se",
+      "Klesne na čtvrtinu"
+    ],
+    "answer": 1,
+    "title": "Klesne na polovinu",
+    "paragraphs": [
+      "Platí λ = h : p. Vlnová délka je hybnosti nepřímo úměrná.",
+      "Rychlé elektrony mají velmi krátkou vlnu, a proto elektronový mikroskop rozliší menší podrobnosti než světelný."
+    ],
+    "memory": "Větší hybnost, kratší vlna."
+  },
+  {
+    "id": 819,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 418",
+    "sourcePages": "418",
+    "sourceItem": "str. 418",
+    "question": "Proč u letícího tenisového míčku nepozorujeme vlnové vlastnosti?",
+    "options": [
+      "Míček má elektrický náboj",
+      "Vlnové vlastnosti má jen světlo",
+      "Jeho vlnová délka je nepředstavitelně malá",
+      "Míček letí příliš pomalu vůči vzduchu"
+    ],
+    "answer": 2,
+    "title": "Jeho vlnová délka je nepředstavitelně malá",
+    "paragraphs": [
+      "Vlnová délka je h dělené hybností. Pro míček vychází kolem 10⁻³⁴ m, mnohem méně než velikost jádra atomu.",
+      "Žádná štěrbina není dost úzká, aby ohyb ukázala. U elektronu odpovídá vlna rozestupům atomů v krystalu."
+    ],
+    "memory": "Těžké věci mají neviditelně drobné vlny."
+  },
+  {
+    "id": 820,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 419",
+    "sourcePages": "419",
+    "sourceItem": "str. 419",
+    "question": "Který pokus potvrdil vlnové vlastnosti elektronů?",
+    "options": [
+      "Pád elektronů ve vakuu",
+      "Vážení elektronů",
+      "Zahřívání vodiče proudem",
+      "Ohyb elektronů na krystalu"
+    ],
+    "answer": 3,
+    "title": "Ohyb elektronů na krystalu",
+    "paragraphs": [
+      "Atomy v krystalu tvoří pravidelnou mřížku. Elektrony po odrazu nebo průchodu vytvořily maxima a minima, jaká známe od vlnění.",
+      "Provedli to Davisson s Germerem a nezávisle G. P. Thomson roku 1927."
+    ],
+    "memory": "Kdo se ohýbá na mřížce, ten se vlní."
+  },
+  {
+    "id": 821,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 421",
+    "sourcePages": "421",
+    "sourceItem": "str. 421",
+    "question": "Které dvě veličiny elektronu nelze současně určit s libovolnou přesností?",
+    "options": [
+      "Polohu a hybnost ve stejném směru",
+      "Náboj a klidovou hmotnost",
+      "Náboj a spin",
+      "Hmotnost a protonové číslo atomu"
+    ],
+    "answer": 0,
+    "title": "Polohu a hybnost ve stejném směru",
+    "paragraphs": [
+      "Heisenbergův vztah neurčitosti říká, že čím přesněji je určena poloha, tím neurčitější je hybnost.",
+      "Nejde o špatný měřicí přístroj. Je to vlastnost samotných mikročástic."
+    ],
+    "memory": "Víš přesně kde, nevíš přesně jak rychle."
+  },
+  {
+    "id": 822,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 420",
+    "sourcePages": "420",
+    "sourceItem": "str. 420",
+    "question": "Co se dozvíš z druhé mocniny velikosti vlnové funkce elektronu?",
+    "options": [
+      "Přesnou dráhu elektronu",
+      "Kde se elektron vyskytuje s jakou pravděpodobností",
+      "Elektrický náboj elektronu",
+      "Teplotu elektronu"
+    ],
+    "answer": 1,
+    "title": "Kde se elektron vyskytuje s jakou pravděpodobností",
+    "paragraphs": [
+      "Kvantová mechanika nepopisuje elektron jako kuličku na přesné dráze. Umí určit, kde ho při měření nejspíš najdeme.",
+      "Místa s velkou pravděpodobností výskytu v atomu znázorňuje orbital."
+    ],
+    "memory": "Vlnová funkce je mapa šancí."
+  },
+  {
+    "id": 823,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Kvantová fyzika",
+    "bookRef": "Svoboda · Kvantová fyzika · str. 423",
+    "sourcePages": "423",
+    "sourceItem": "str. 423",
+    "question": "Proč může mít elektron vázaný v atomu jen určité hodnoty energie?",
+    "options": [
+      "Elektron nemá žádnou kinetickou energii",
+      "Jádro ho každou sekundu zastaví",
+      "Jeho vlna musí v omezeném prostoru vytvořit vhodný ustálený tvar",
+      "Energie se v přírodě nikdy nemění"
+    ],
+    "answer": 2,
+    "title": "Jeho vlna musí v omezeném prostoru vytvořit vhodný ustálený tvar",
+    "paragraphs": [
+      "Podobá se to struně: upevněná na obou koncích zní jen určitými tóny. Na úsečku se vejde celý počet půlvln.",
+      "Volný elektron takto omezený není, a jeho energie se může měnit plynule."
+    ],
+    "memory": "Vázaný elektron je struna s danými tóny."
+  },
+  {
+    "id": 824,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika elektronového obalu atomu",
+    "bookRef": "Svoboda · Fyzika elektronového obalu atomu · str. 424",
+    "sourcePages": "424",
+    "sourceItem": "str. 424",
+    "question": "Většina částic alfa prošla v Rutherfordově pokusu zlatou fólií téměř rovně. Co z toho plyne?",
+    "options": [
+      "Atomy zlata nemají elektrony",
+      "Částice alfa nemají náboj",
+      "Kladný náboj vyplňuje celý atom rovnoměrně",
+      "Většina objemu atomu nemá téměř žádnou hmotnost"
+    ],
+    "answer": 3,
+    "title": "Většina objemu atomu nemá téměř žádnou hmotnost",
+    "paragraphs": [
+      "Kdyby byla hmota v atomu rozprostřená jako v plné kouli, výsledky by vypadaly jinak. Těžké částice většinou nic velkého nepotkaly.",
+      "Několik se jich však prudce odchýlilo, a to prozradilo malé jádro."
+    ],
+    "memory": "Atom je skoro samé prázdno."
+  },
+  {
+    "id": 825,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika elektronového obalu atomu",
+    "bookRef": "Svoboda · Fyzika elektronového obalu atomu · str. 424",
+    "sourcePages": "424",
+    "sourceItem": "str. 424",
+    "question": "Proč se některé částice alfa odrazily od zlaté fólie téměř zpět?",
+    "options": [
+      "Odpudilo je malé těžké kladné jádro",
+      "Přitáhly je elektrony",
+      "Narazily na vzduch ve fólii",
+      "Zpomalila je gravitace Země"
+    ],
+    "answer": 0,
+    "title": "Odpudilo je malé těžké kladné jádro",
+    "paragraphs": [
+      "Částice alfa je kladná. Když letí přímo proti jádru, odpudí se od jeho soustředěného kladného náboje.",
+      "Jádro je asi 10 000krát až 100 000krát menší než atom. Přesto obsahuje téměř celou jeho hmotnost."
+    ],
+    "memory": "Plus proti plus: zpátky!"
+  },
+  {
+    "id": 826,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika elektronového obalu atomu",
+    "bookRef": "Svoboda · Fyzika elektronového obalu atomu · str. 426",
+    "sourcePages": "426",
+    "sourceItem": "str. 426",
+    "question": "Atom vodíku má v základním stavu energii −13,6 eV. Kolik energie je nejméně potřeba k jeho ionizaci?",
+    "options": [
+      "3,4 eV",
+      "13,6 eV",
+      "27,2 eV",
+      "1,6 · 10⁻¹⁹ eV"
+    ],
+    "answer": 1,
+    "title": "13,6 eV",
+    "paragraphs": [
+      "Uvolněný klidný elektron má energii 0 eV. Ze záporné hodnoty −13,6 eV se na nulu dostane dodáním 13,6 eV.",
+      "Záporné znaménko znamená, že je elektron vázaný. Kniha uvádí starší hodnotu 13,53 eV."
+    ],
+    "memory": "Elektron je v jámě, zaplať cestu ven."
+  },
+  {
+    "id": 827,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika elektronového obalu atomu",
+    "bookRef": "Svoboda · Fyzika elektronového obalu atomu · str. 426",
+    "sourcePages": "426",
+    "sourceItem": "str. 426",
+    "question": "Který přechod elektronu ve vodíku vyzáří foton s největší energií?",
+    "options": [
+      "Z hladiny 3 na hladinu 2",
+      "Z hladiny 4 na hladinu 3",
+      "Z hladiny 2 na hladinu 1",
+      "Z hladiny 5 na hladinu 4"
+    ],
+    "answer": 2,
+    "title": "Z hladiny 2 na hladinu 1",
+    "paragraphs": [
+      "Hladiny jsou dole daleko od sebe a směrem nahoru se zhušťují. Mezi 2 a 1 je rozdíl asi 10,2 eV, mezi 3 a 2 jen 1,9 eV.",
+      "Přechody na hladinu 1 proto dávají ultrafialové záření. Přechod 3 na 2 dává červenou čáru."
+    ],
+    "memory": "Nejvyšší schod je hned u země."
+  },
+  {
+    "id": 828,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika elektronového obalu atomu",
+    "bookRef": "Svoboda · Fyzika elektronového obalu atomu · str. 432",
+    "sourcePages": "432",
+    "sourceItem": "str. 432",
+    "question": "Co je nutné, aby v laseru převládlo zesilování světla nad pohlcováním?",
+    "options": [
+      "Všechny atomy v základním stavu",
+      "Úplná tma v okolí laseru",
+      "Teplota nad milion stupňů",
+      "Více atomů ve vyšší hladině než v nižší"
+    ],
+    "answer": 3,
+    "title": "Více atomů ve vyšší hladině než v nižší",
+    "paragraphs": [
+      "Foton může u vzbuzeného atomu vyvolat vyzáření dalšího stejného fotonu. Atom v nižší hladině by ho naopak pohltil.",
+      "Převaze vzbuzených atomů se říká inverzní obsazení. Je třeba ji udržovat dodáváním energie."
+    ],
+    "memory": "Inverze = pyramida vzhůru nohama."
+  },
+  {
+    "id": 829,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika elektronového obalu atomu",
+    "bookRef": "Svoboda · Fyzika elektronového obalu atomu · str. 433",
+    "sourcePages": "433",
+    "sourceItem": "str. 433",
+    "question": "K čemu jsou v laseru dvě zrcadla?",
+    "options": [
+      "Vracejí světlo látkou, aby se opakovaně zesílilo",
+      "Rozkládají světlo na barvy",
+      "Chrání obsluhu před teplem",
+      "Mění fotony na elektrony"
+    ],
+    "answer": 0,
+    "title": "Vracejí světlo látkou, aby se opakovaně zesílilo",
+    "paragraphs": [
+      "Foton letící podél osy vyvolává další stejné fotony při každém průchodu. Jedno zrcadlo je částečně propustné a část světla pustí ven.",
+      "Fotony v jiných směrech uniknou stranou. Proto je paprsek úzký a málo se rozbíhá."
+    ],
+    "memory": "Ping-pong se světlem, část vyletí ven."
+  },
+  {
+    "id": 830,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika elektronového obalu atomu",
+    "bookRef": "Svoboda · Fyzika elektronového obalu atomu · str. 435",
+    "sourcePages": "435",
+    "sourceItem": "str. 435",
+    "question": "Jak v rentgence vznikne foton charakteristického záření?",
+    "options": [
+      "Jádro kovu se rozštěpí",
+      "Elektron z vyšší slupky zaplní uvolněné místo ve vnitřní slupce",
+      "Neutron se změní na proton",
+      "Celý atom se zahřeje a začne červeně žhnout"
+    ],
+    "answer": 1,
+    "title": "Elektron z vyšší slupky zaplní uvolněné místo ve vnitřní slupce",
+    "paragraphs": [
+      "Rychlý elektron nejprve vyrazí jiný elektron z hloubky obalu. Na prázdné místo přeskočí elektron s vyšší energií a rozdíl vyzáří.",
+      "Rozdíly vnitřních hladin jsou typické pro daný kov, proto je spektrum čárové."
+    ],
+    "memory": "Dole se uvolní místo, shora někdo spadne."
+  },
+  {
+    "id": 831,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 436",
+    "sourcePages": "436",
+    "sourceItem": "str. 436",
+    "question": "Na co se rozpadá volný neutron?",
+    "options": [
+      "Na dva protony",
+      "Na proton a pozitron",
+      "Na proton, elektron a antineutrino",
+      "Na dva elektrony a neutrino"
+    ],
+    "answer": 2,
+    "title": "Na proton, elektron a antineutrino",
+    "paragraphs": [
+      "Neutron je bez náboje, a tak musí mít produkty dohromady také nulový náboj: +1 − 1 + 0 = 0.",
+      "Mimo jádro neutron vydrží v průměru asi 15 minut. Ve stabilním jádře se nerozpadá."
+    ],
+    "memory": "N → p + e⁻ + anti-ν, náboj sedí."
+  },
+  {
+    "id": 832,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 437",
+    "sourcePages": "437",
+    "sourceItem": "str. 437",
+    "question": "Proč má jádro menší hmotnost než jeho volné protony a neutrony dohromady?",
+    "options": [
+      "Část nukleonů se při spojení ztratila",
+      "Neutrony v jádře nemají hmotnost",
+      "Elektrony hmotnost jádra odčítají",
+      "Při jejich spojení se uvolnila energie"
+    ],
+    "answer": 3,
+    "title": "Při jejich spojení se uvolnila energie",
+    "paragraphs": [
+      "Uvolněné energii odpovídá podle E = mc² úbytek hmotnosti, hmotnostní schodek. Počet nukleonů se nezmění.",
+      "Stejnou energii bys musel dodat, abys jádro znovu rozebral. Říká se jí vazebná."
+    ],
+    "memory": "Pevnější parta je o něco lehčí."
+  },
+  {
+    "id": 833,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 438",
+    "sourcePages": "438",
+    "sourceItem": "str. 438",
+    "question": "Proč mají těžká stabilní jádra víc neutronů než protonů?",
+    "options": [
+      "Neutrony přidají jadernou přitažlivost bez elektrického odpuzování",
+      "Neutrony jsou mnohem lehčí než protony",
+      "Neutrony mají záporný náboj",
+      "Protony se v těžkém jádře nemohou vyskytovat"
+    ],
+    "answer": 0,
+    "title": "Neutrony přidají jadernou přitažlivost bez elektrického odpuzování",
+    "paragraphs": [
+      "Protony se odpuzují přes celé jádro. Silná jaderná síla drží pohromadě jen blízké sousedy.",
+      "Neutrony proto pomáhají jako „lepidlo“. U lehkých jader bývá počet obou nukleonů podobný."
+    ],
+    "memory": "Neutron lepí a neodpuzuje."
+  },
+  {
+    "id": 834,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 439",
+    "sourcePages": "439",
+    "sourceItem": "str. 439",
+    "question": "Záření alfa, beta minus a gama vletí kolmo do magnetického pole. Které se neodchýlí?",
+    "options": [
+      "Alfa",
+      "Gama",
+      "Beta minus",
+      "Odchýlí se všechna stejně"
+    ],
+    "answer": 1,
+    "title": "Gama",
+    "paragraphs": [
+      "Magnetické pole vychyluje jen pohybující se náboje. Záření gama je elektromagnetické vlnění bez náboje.",
+      "Alfa je kladné a beta minus záporné, a proto se stáčejí na opačné strany."
+    ],
+    "memory": "Gama náboj nemá, magnet ji nezajímá."
+  },
+  {
+    "id": 835,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 440",
+    "sourcePages": "440",
+    "sourceItem": "str. 440",
+    "question": "Které vnější záření zastaví už list papíru nebo vrchní vrstva kůže?",
+    "options": [
+      "Gama",
+      "Beta minus",
+      "Alfa",
+      "Neutronové"
+    ],
+    "answer": 2,
+    "title": "Alfa",
+    "paragraphs": [
+      "Částice alfa jsou velké a mají dvojnásobný náboj, a tak rychle ztrácejí energii. Doletí jen několik centimetrů vzduchem.",
+      "Velmi nebezpečný je však zářič alfa vdechnutý nebo spolknutý. Proti záření gama se staví silné vrstvy olova nebo betonu."
+    ],
+    "memory": "Alfa: silná rána, krátký dolet."
+  },
+  {
+    "id": 836,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 440",
+    "sourcePages": "440",
+    "sourceItem": "str. 440",
+    "question": "Proč uranové rudy obsahují izotopy olova vzniklé z uranu?",
+    "options": [
+      "Uran se chemicky sloučí na olovo",
+      "Olovo se do rudy dostalo jen z ovzduší",
+      "Uran vzniká z olova hořením",
+      "Olovem končí přeměnová řada uranu"
+    ],
+    "answer": 3,
+    "title": "Olovem končí přeměnová řada uranu",
+    "paragraphs": [
+      "Uran se mění přes mnoho radioaktivních prvků, mimo jiné radium a radon. Řada se zastaví až u stabilního olova.",
+      "Poměr uranu a olova pomáhá určovat stáří hornin."
+    ],
+    "memory": "Dlouhé schody z uranu, dole olovo."
+  },
+  {
+    "id": 837,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 441",
+    "sourcePages": "441",
+    "sourceItem": "str. 441",
+    "question": "Ve vzorku se za 1 minutu přeměnilo 3 000 jader. Jaká je jeho průměrná aktivita?",
+    "options": [
+      "50 Bq",
+      "3 000 Bq",
+      "180 000 Bq",
+      "0,02 Bq"
+    ],
+    "answer": 0,
+    "title": "50 Bq",
+    "paragraphs": [
+      "Becquerel je jedna přeměna za sekundu: 3 000 : 60 = 50 Bq.",
+      "Aktivita říká, kolik jader se mění. Sama ještě neurčuje, jak velké bude poškození tkáně, záleží i na druhu a energii záření."
+    ],
+    "memory": "Bq = přeměny za sekundu."
+  },
+  {
+    "id": 838,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 441",
+    "sourcePages": "441",
+    "sourceItem": "str. 441",
+    "question": "Dva vzorky mají stejný počet radioaktivních jader. Který má větší aktivitu?",
+    "options": [
+      "Ten s delším poločasem přeměny",
+      "Ten s kratším poločasem přeměny",
+      "Oba stejnou, rozhoduje jen počet jader",
+      "Ten s nižší teplotou"
+    ],
+    "answer": 1,
+    "title": "Ten s kratším poločasem přeměny",
+    "paragraphs": [
+      "Krátký poločas znamená, že se jádra mění rychleji. Každou sekundu jich proto ubude víc.",
+      "Vzorek s krátkým poločasem září silně, ale krátce. Uran s poločasem miliard let září slabě, zato velmi dlouho."
+    ],
+    "memory": "Rychle hoří, brzy dohoří."
+  },
+  {
+    "id": 839,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 443",
+    "sourcePages": "443",
+    "sourceItem": "str. 443",
+    "question": "Rutherford ostřeloval dusík: ¹⁴₇N + ⁴₂He → ¹⁷₈O + X. Která částice je X?",
+    "options": [
+      "Neutron ¹₀n",
+      "Elektron ⁰₋₁e",
+      "Proton ¹₁H",
+      "Deuteron ²₁H"
+    ],
+    "answer": 2,
+    "title": "Proton ¹₁H",
+    "paragraphs": [
+      "Součet horních i dolních čísel musí na obou stranách souhlasit. Nahoře 14 + 4 − 17 = 1, dole 7 + 2 − 8 = 1.",
+      "Byla to první umělá přeměna jednoho prvku v jiný, rok 1919."
+    ],
+    "memory": "Nahoře počítej nukleony, dole náboj."
+  },
+  {
+    "id": 840,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 444",
+    "sourcePages": "444",
+    "sourceItem": "str. 444",
+    "question": "Proč lze jádro snáze zasáhnout pomalým neutronem než pomalým protonem?",
+    "options": [
+      "Neutron je mnohem těžší než proton",
+      "Neutron se pohybuje vždy rychlostí světla",
+      "Proton se v jádře nemůže udržet",
+      "Neutron nemá náboj a jádro ho neodpuzuje"
+    ],
+    "answer": 3,
+    "title": "Neutron nemá náboj a jádro ho neodpuzuje",
+    "paragraphs": [
+      "Kladný proton musí překonat elektrické odpuzování kladného jádra. Neutron se dostane až k jádru i s malou energií.",
+      "Zachycením neutronu se vyrábějí radionuklidy pro medicínu a spouští se štěpení uranu."
+    ],
+    "memory": "Neutron projde neutrálně kolem stráže."
+  },
+  {
+    "id": 841,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 444",
+    "sourcePages": "444",
+    "sourceItem": "str. 444",
+    "question": "Proč jaderná syntéza potřebuje teplotu mnoha milionů stupňů?",
+    "options": [
+      "Jádra se musí přes odpuzování přiblížit na dosah jaderné síly",
+      "Lehká jádra musí nejdříve zkapalnět",
+      "Vysoká teplota zruší hmotnost jader",
+      "Elektrony se musí změnit na protony"
+    ],
+    "answer": 0,
+    "title": "Jádra se musí přes odpuzování přiblížit na dosah jaderné síly",
+    "paragraphs": [
+      "Obě jádra jsou kladná a odpuzují se. Při vysoké teplotě se srážejí tak rychle, že se některá dostanou dost blízko.",
+      "Látka je přitom ve stavu plazmatu. Tak získávají energii hvězdy včetně Slunce."
+    ],
+    "memory": "Musí se rozběhnout, aby se mohli obejmout."
+  },
+  {
+    "id": 842,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 445",
+    "sourcePages": "445",
+    "sourceItem": "str. 445",
+    "question": "Každé štěpení uranu vyvolá v průměru přesně jedno další štěpení. Jak se vyvíjí výkon reaktoru?",
+    "options": [
+      "Lavinovitě roste",
+      "Zůstává stálý",
+      "Rychle klesá k nule",
+      "Každou sekundu se zdvojnásobí"
+    ],
+    "answer": 1,
+    "title": "Zůstává stálý",
+    "paragraphs": [
+      "Tomuto stavu odpovídá činitel k = 1. Při k menším než 1 reakce ustává, při k větším než 1 se zrychluje.",
+      "Reaktor se při spouštění velmi opatrně drží těsně nad 1 a po dosažení výkonu na 1."
+    ],
+    "memory": "Jeden za jednoho = klid."
+  },
+  {
+    "id": 843,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 446",
+    "sourcePages": "446",
+    "sourceItem": "str. 446",
+    "question": "Jak regulační tyče v reaktoru zpomalí štěpnou reakci?",
+    "options": [
+      "Dodávají další uran",
+      "Zrychlují neutrony",
+      "Pohlcují neutrony",
+      "Odvádějí z paliva elektrony"
+    ],
+    "answer": 2,
+    "title": "Pohlcují neutrony",
+    "paragraphs": [
+      "Tyče obsahují například bor nebo kadmium. Když se zasunou hlouběji, zbude méně neutronů pro další štěpení.",
+      "Nepleť si je s moderátorem, který neutrony zpomaluje, a tím štěpení uranu 235 naopak usnadňuje."
+    ],
+    "memory": "Tyč neutrony polyká, moderátor je brzdí."
+  },
+  {
+    "id": 844,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 446",
+    "sourcePages": "446",
+    "sourceItem": "str. 446",
+    "question": "Proč má tlakovodní jaderná elektrárna oddělený primární a sekundární okruh?",
+    "options": [
+      "Voda se v reaktoru nesmí vůbec ohřát",
+      "Každý okruh vyrábí jiný druh proudu",
+      "Sekundární okruh je jen záloha pro případ poruchy",
+      "Voda z reaktoru se nedostane do turbíny"
+    ],
+    "answer": 3,
+    "title": "Voda z reaktoru se nedostane do turbíny",
+    "paragraphs": [
+      "Voda primárního okruhu ohřívá v parogenerátoru vodu druhého okruhu přes stěny trubek. Vody se přitom nemísí.",
+      "Pára pro turbínu tak za běžného provozu není radioaktivní."
+    ],
+    "memory": "Teplo projde, voda ne."
+  },
+  {
+    "id": 845,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 447",
+    "sourcePages": "447",
+    "sourceItem": "str. 447",
+    "question": "Co způsobí cvaknutí Geigerova-Müllerova počítače?",
+    "options": [
+      "Záření ionizuje plyn a trubicí projde proudový impulz",
+      "Záření rozbije skleněnou stěnu",
+      "Částice zahřeje drát a ten se prudce roztáhne",
+      "Trubice se zahřeje a praskne vzduchová bublina"
+    ],
+    "answer": 0,
+    "title": "Záření ionizuje plyn a trubicí projde proudový impulz",
+    "paragraphs": [
+      "Vysoké napětí uvolněné elektrony urychlí a ty ionizují další molekuly. Vznikne krátká lavina náboje.",
+      "Počet impulzů za čas ukazuje, jak často záření trubici zasáhlo."
+    ],
+    "memory": "Jedna částice, jedno cvaknutí."
+  },
+  {
+    "id": 846,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 447",
+    "sourcePages": "447",
+    "sourceItem": "str. 447",
+    "question": "Co vlastně vidíš jako stopu částice v mlžné komoře?",
+    "options": [
+      "Samotnou svítící částici",
+      "Řadu kapiček, které se vysrážely na iontech",
+      "Světlo, které se od částice odráží",
+      "Bublinky v přehřáté kapalině"
+    ],
+    "answer": 1,
+    "title": "Řadu kapiček, které se vysrážely na iontech",
+    "paragraphs": [
+      "Částice cestou ionizuje molekuly. Na iontech se z přesycené páry sráží drobné kapky a vyznačí dráhu.",
+      "Podobně se na obloze kreslí čára za letadlem. V bublinkové komoře stopu tvoří bublinky v přehřáté kapalině."
+    ],
+    "memory": "Mlžná = kapky, bublinková = bublinky."
+  },
+  {
+    "id": 847,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 448",
+    "sourcePages": "448",
+    "sourceItem": "str. 448",
+    "question": "K čemu slouží v cyklotronu elektrické a k čemu magnetické pole?",
+    "options": [
+      "Magnetické urychluje, elektrické zakřivuje její dráhu",
+      "Obě pole částici jen brzdí",
+      "Elektrické částici urychluje, magnetické zakřivuje její dráhu",
+      "Elektrické odebírá náboj, magnetické hmotnost"
+    ],
+    "answer": 2,
+    "title": "Elektrické částici urychluje, magnetické zakřivuje její dráhu",
+    "paragraphs": [
+      "Magnetická síla je kolmá k rychlosti, takže její velikost nemění. Jen vrací částici znovu k mezeře s elektrickým polem.",
+      "Při každém průchodu mezerou se rychlost zvýší a poloměr dráhy vzroste."
+    ],
+    "memory": "Elektrické kopne, magnetické zatočí."
+  },
+  {
+    "id": 848,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 449",
+    "sourcePages": "449",
+    "sourceItem": "str. 449",
+    "question": "Proč elektrony nedrží v jádře spolu s protony a neutrony?",
+    "options": [
+      "Elektrony mají příliš velkou hmotnost",
+      "Elektrony nemají elektrický náboj",
+      "Protony elektrony elektricky odpuzují",
+      "Silná interakce na elektrony nepůsobí"
+    ],
+    "answer": 3,
+    "title": "Silná interakce na elektrony nepůsobí",
+    "paragraphs": [
+      "Elektron patří mezi leptony, které silnou interakci nepociťují. Protony a neutrony jsou hadrony a ta je v jádře váže.",
+      "Elektron k jádru přitahuje jen elektrická síla a zůstává v obalu. Elektron přeměny beta vzniká až při samotné přeměně."
+    ],
+    "memory": "Hadrony drží silná, leptony ji neznají."
+  },
+  {
+    "id": 849,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 450",
+    "sourcePages": "450",
+    "sourceItem": "str. 450",
+    "question": "Kvark u má náboj +⅔ e a kvark d −⅓ e. Které složení odpovídá protonu?",
+    "options": [
+      "uud",
+      "udd",
+      "uuu",
+      "ddd"
+    ],
+    "answer": 0,
+    "title": "uud",
+    "paragraphs": [
+      "Sečti náboje: ⅔ + ⅔ − ⅓ = 1, tedy náboj protonu +e.",
+      "Složení udd dá ⅔ − ⅓ − ⅓ = 0, a to je neutron. Samostatné volné kvarky se nepozorují."
+    ],
+    "memory": "Proton = dvě u, neutron = dvě d."
+  },
+  {
+    "id": 850,
+    "section": "fy-mikrosvet",
+    "subject": "Relativita a mikrosvět",
+    "category": "Relativita a mikrosvět · Fyzika atomového jádra",
+    "bookRef": "Svoboda · Fyzika atomového jádra · str. 449",
+    "sourcePages": "449",
+    "sourceItem": "str. 449",
+    "question": "Co se stane, když se pomalý elektron setká s pozitronem?",
+    "options": [
+      "Vznikne jeden těžší elektron",
+      "Obě částice zaniknou a vzniknou fotony gama",
+      "Vznikne proton",
+      "Odpudí se a nic se nezmění"
+    ],
+    "answer": 1,
+    "title": "Obě částice zaniknou a vzniknou fotony gama",
+    "paragraphs": [
+      "Pozitron je antičástice elektronu: má stejnou hmotnost, ale opačný náboj. Při setkání dojde k anihilaci a hmotnost se změní v energii záření.",
+      "Využívá to vyšetření PET, které zachytí dvojice fotonů letících opačnými směry."
+    ],
+    "memory": "Částice + antičástice = záblesk."
+  }
+]
