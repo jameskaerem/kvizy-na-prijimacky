@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 1,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Chemie a životní prostředí",
+    "bookRef": "Vacík · Chemie a životní prostředí · str. 14",
+    "sourcePages": "14",
+    "sourceItem": "str. 14",
+    "question": "Která látka patří mezi mutageny?",
+    "options": [
+      "Látka, která mění genetické vybavení organismu",
+      "Látka, která vyvolává pouze okamžitou otravu",
+      "Látka, která chrání buňky před zářením",
+      "Látka, bez níž organismus nemůže žít"
+    ],
+    "answer": 0,
+    "title": "Látka, která mění genetické vybavení organismu",
+    "paragraphs": [
+      "Mutagen zasahuje do genetické informace, jako když někdo potají přepíše písmena v návodu. Následek se často neukáže hned, ale až po letech, proto mutageny patří ke škodlivinám s pozdními účinky.",
+      "Pozor na záměnu s karcinogenem: ten vyvolává zhoubné bujení. Mnoho karcinogenů je zároveň mutagenních, ale pojmy neznamenají totéž. Látka nezbytná pro život se nazývá esenciální."
+    ],
+    "memory": "Mutagen = mutace, karcinogen = karcinom (nádor)."
+  },
+  {
+    "id": 2,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Chemie a životní prostředí",
+    "bookRef": "Vacík · Chemie a životní prostředí · str. 15",
+    "sourcePages": "15",
+    "sourceItem": "str. 15",
+    "question": "Jaký je rozdíl mezi emisí a imisí škodliviny?",
+    "options": [
+      "Emise je znečištění v místě příjemce, imise je vypouštění u zdroje",
+      "Emise je vypouštění u zdroje, imise je znečištění v místě příjemce",
+      "Emise se týká jen ovzduší, imise jen povrchových a podzemních vod",
+      "Emise je přirozené znečištění, imise je znečištění způsobené člověkem"
+    ],
+    "answer": 1,
+    "title": "Emise je vypouštění u zdroje, imise je znečištění v místě příjemce",
+    "paragraphs": [
+      "Představ si komín a okno o několik ulic dál. To, co vychází z komína, je emise. To, co se skutečně dostane k tvému oknu, je imise.",
+      "Emisní koncentrace bývají i o několik řádů vyšší než imisní, protože se škodlivina cestou rozptýlí. Původ znečištění (příroda, nebo člověk) s těmito dvěma pojmy nesouvisí."
+    ],
+    "memory": "Emise = Exit z komína, Imise = to, co jde do mě (In)."
+  },
+  {
+    "id": 3,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Chemie a životní prostředí",
+    "bookRef": "Vacík · Chemie a životní prostředí · str. 15",
+    "sourcePages": "15",
+    "sourceItem": "str. 15",
+    "question": "Kolik procent odpovídá koncentraci 1 ppm?",
+    "options": [
+      "0,001 %",
+      "0,01 %",
+      "0,000 1 %",
+      "0,1 %"
+    ],
+    "answer": 2,
+    "title": "0,000 1 %",
+    "paragraphs": [
+      "Zkratka ppm znamená jeden díl z milionu. Procento je jeden díl ze sta. Milion je desettisíckrát větší než sto, proto je 1 ppm desettisíckrát menší než 1 %, tedy 0,000 1 %.",
+      "Obráceně platí, že 1 % je 10 000 ppm. Pro představu: 1 ppm odpovídá 1 mg látky v 1 kg vzorku."
+    ],
+    "memory": "ppm = part per million: 1 mg v 1 kg."
+  },
+  {
+    "id": 4,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Chemie a životní prostředí",
+    "bookRef": "Vacík · Chemie a životní prostředí · str. 15",
+    "sourcePages": "15",
+    "sourceItem": "str. 15",
+    "question": "Ve které vrstvě atmosféry se nachází ozonosféra, která chrání život před krátkovlnným ultrafialovým zářením?",
+    "options": [
+      "V troposféře",
+      "V mezosféře",
+      "V termosféře",
+      "Ve stratosféře"
+    ],
+    "answer": 3,
+    "title": "Ve stratosféře",
+    "paragraphs": [
+      "Ve stratosféře rozbíjí ultrafialové záření molekuly O₂ a z atomů kyslíku pak vzniká ozon O₃. Největší koncentrace je kolem 24 km. Ozon funguje jako sluneční brýle celé planety: škodlivé krátkovlnné záření pohltí.",
+      "V troposféře, kde žijeme, je ozon naopak nežádoucí škodlivina a součást smogu. Tentýž plyn tedy nahoře chrání a dole škodí."
+    ],
+    "memory": "Ozon STRAží ve STRAtosféře."
+  },
+  {
+    "id": 5,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Chemie a životní prostředí",
+    "bookRef": "Vacík · Chemie a životní prostředí · str. 15",
+    "sourcePages": "15",
+    "sourceItem": "str. 15",
+    "question": "Které oxidy jsou hlavní příčinou kyselých dešťů?",
+    "options": [
+      "Oxid siřičitý a oxidy dusíku",
+      "Oxid uhelnatý a oxid uhličitý",
+      "Oxid vápenatý a oxid hořečnatý",
+      "Oxid dusný a oxid uhelnatý"
+    ],
+    "answer": 0,
+    "title": "Oxid siřičitý a oxidy dusíku",
+    "paragraphs": [
+      "Oxid siřičitý vzniká při spalování uhlí a ropných produktů obsahujících síru. V ovzduší se oxiduje a s vodou dává kyselinu sírovou. Oxidy dusíku vznikají za vysokých teplot v motorech a kotlích a dávají kyselinu dusičnou.",
+      "Oxid uhličitý sice s vodou tvoří slabou kyselinu, ale výrazné okyselení dešťů nezpůsobuje. Oxidy vápníku a hořčíku jsou zásadité, takže by kyselost naopak snižovaly."
+    ],
+    "memory": "Kyselý déšť = SO₂ + NOₓ."
+  },
+  {
+    "id": 6,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Chemie a životní prostředí",
+    "bookRef": "Vacík · Chemie a životní prostředí · str. 16",
+    "sourcePages": "16",
+    "sourceItem": "str. 16",
+    "question": "Čím se liší londýnský smog od fotochemického (losangeleského) smogu?",
+    "options": [
+      "Londýnský vzniká hlavně v létě z výfukových plynů, losangeleský v zimě ze sazí a SO₂",
+      "Londýnský vzniká hlavně v zimě ze sazí a SO₂, losangeleský na slunci z výfukových plynů",
+      "Londýnský obsahuje hlavně ozon, losangeleský hlavně popílek a kapičky kyseliny sírové",
+      "Londýnský vzniká jen nad mořem, losangeleský pouze v průmyslových oblastech s těžbou uhlí"
+    ],
+    "answer": 1,
+    "title": "Londýnský vzniká hlavně v zimě ze sazí a SO₂, losangeleský na slunci z výfukových plynů",
+    "paragraphs": [
+      "Londýnský typ si představ jako zimní kouř z kamen uvězněný pod pokličkou teplotní inverze: saze, oxid siřičitý, kapičky kyseliny sírové. Losangeleský typ potřebuje slunce, které ve výfukových plynech spustí radikálové reakce.",
+      "Pro fotochemický smog je typický ozon, pro londýnský saze a sloučeniny síry. Slovo smog spojuje anglická slova smoke (kouř) a fog (mlha)."
+    ],
+    "memory": "Londýn = zima a kouř, Los Angeles = slunce a auta."
+  },
+  {
+    "id": 7,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Chemie a životní prostředí",
+    "bookRef": "Vacík · Chemie a životní prostředí · str. 16",
+    "sourcePages": "16",
+    "sourceItem": "str. 16",
+    "question": "Čím oxid uhličitý v atmosféře zesiluje skleníkový efekt?",
+    "options": [
+      "Zvyšuje množství slunečního záření dopadajícího na Zemi",
+      "Rozkládá ozon a propouští tak více ultrafialového záření",
+      "Pohlcuje tepelné záření Země a brání jeho úniku do vesmíru",
+      "Při rozpouštění v oceánech uvolňuje velké množství tepla"
+    ],
+    "answer": 2,
+    "title": "Pohlcuje tepelné záření Země a brání jeho úniku do vesmíru",
+    "paragraphs": [
+      "Skleníkové plyny fungují jako peřina. Viditelné světlo projde dovnitř, ale teplo, které zahřátá Země vyzařuje jako infračervené záření, se z části zachytí a vrátí.",
+      "Častá chyba je spojovat skleníkový efekt s ozonovou dírou. Jde o dva různé problémy: ozonovou vrstvu ničí hlavně chlor a brom z freonů. Ke skleníkovým plynům patří také vodní pára a methan."
+    ],
+    "memory": "CO₂ = peřina Země: světlo dovnitř, teplo špatně ven."
+  },
+  {
+    "id": 8,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Chemie a životní prostředí",
+    "bookRef": "Vacík · Chemie a životní prostředí · str. 16",
+    "sourcePages": "16",
+    "sourceItem": "str. 16",
+    "question": "Co znamená pojem antropogenní znečištění?",
+    "options": [
+      "Znečištění sopečnou činností",
+      "Znečištění radioaktivními látkami",
+      "Znečištění, které poškozuje jen člověka",
+      "Znečištění způsobené činností člověka"
+    ],
+    "answer": 3,
+    "title": "Znečištění způsobené činností člověka",
+    "paragraphs": [
+      "Řecké anthrópos znamená člověk a genesis vznik. Antropogenní je tedy to, co vzniklo přičiněním člověka: z energetiky, průmyslu, dopravy, zemědělství i domácností.",
+      "Patří sem nejen chemické látky, ale také teplo, hluk a záření. Rozhoduje původ znečištění, ne to, komu škodí."
+    ],
+    "memory": "Antropo = člověk, gen = původ."
+  },
+  {
+    "id": 9,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Chemie a životní prostředí",
+    "bookRef": "Vacík · Chemie a životní prostředí · str. 16",
+    "sourcePages": "16",
+    "sourceItem": "str. 16",
+    "question": "Proč škodí řekám i chemicky čistá teplá voda vypouštěná z chladicích okruhů?",
+    "options": [
+      "Zvyšuje teplotu toku a narušuje v něm chemické a biologické děje",
+      "Zvyšuje obsah rozpuštěného kyslíku nad únosnou mez",
+      "Vysráží z říční vody všechny rozpuštěné soli",
+      "Mění složení říční vody na těžkou vodu"
+    ],
+    "answer": 0,
+    "title": "Zvyšuje teplotu toku a narušuje v něm chemické a biologické děje",
+    "paragraphs": [
+      "Říká se tomu tepelné znečištění. V teplejší vodě se rozpouští méně kyslíku a organismy ho přitom spotřebují víc, protože jejich metabolismus běží rychleji. Je to dvojitá rána.",
+      "Rozpustnost plynů s teplotou klesá, stejně jako z teplé limonády rychleji vyprchají bublinky. Proto je nabídka se zvýšením obsahu kyslíku nesprávná."
+    ],
+    "memory": "Teplá voda = málo kyslíku pro ryby."
+  },
+  {
+    "id": 10,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Alchymie",
+    "bookRef": "Vacík · Alchymie · str. 20",
+    "sourcePages": "20",
+    "sourceItem": "str. 20",
+    "question": "Co hlásala iatrochemie, jejímž hlavním představitelem byl Paracelsus?",
+    "options": [
+      "Hlavním úkolem alchymie je výroba zlata",
+      "Hlavním úkolem alchymie je příprava léků",
+      "Všechny látky se skládají z nedělitelných atomů",
+      "Hořící látky ztrácejí zvláštní složku flogiston"
+    ],
+    "answer": 1,
+    "title": "Hlavním úkolem alchymie je příprava léků",
+    "paragraphs": [
+      "Řecké iatros znamená lékař. Paracelsus vysvětloval některé nemoci porušenou rovnováhou síry, rtuti a soli v těle a chtěl ji obnovovat chemickými preparáty. Byl to krok od honby za zlatem k farmacii.",
+      "Slovní kořen znáš z pediatrie nebo psychiatrie, kde -iatr také znamená lékař. Atomy patří k Démokritovi, flogiston ke Stahlovi."
+    ],
+    "memory": "Iatros = lékař (pediatr, psychiatr), iatrochemie = léky."
+  },
+  {
+    "id": 11,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Období formování chemie",
+    "bookRef": "Vacík · Období formování chemie · str. 20",
+    "sourcePages": "20",
+    "sourceItem": "str. 20",
+    "question": "Jak vysvětlovala hoření flogistonová teorie?",
+    "options": [
+      "Hořící látka se slučuje s kyslíkem ze vzduchu",
+      "Hořící látka přijímá ze vzduchu částice ohně",
+      "Hořící látka ztrácí těkavou složku zvanou flogiston",
+      "Hořící látka se mění na čtyři základní živly"
+    ],
+    "answer": 2,
+    "title": "Hořící látka ztrácí těkavou složku zvanou flogiston",
+    "paragraphs": [
+      "Flogiston měl být jakýsi „duch ohně“ ukrytý v látce, který při hoření unikne a zbude popel. Znělo to rozumně, protože plamen opravdu vypadá, že něco odchází.",
+      "Teorii pohřbily váhy: kovy po spálení váží víc, ne míň. Správně to vysvětlil Lavoisier: látka se při hoření slučuje s kyslíkem. Autorem flogistonové teorie byl G. E. Stahl."
+    ],
+    "memory": "Flogiston = „něco uteče“. Kyslík = „něco přibude“."
+  },
+  {
+    "id": 12,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Období formování chemie",
+    "bookRef": "Vacík · Období formování chemie · str. 21",
+    "sourcePages": "21",
+    "sourceItem": "str. 21",
+    "question": "Které měření bylo hlavním argumentem proti flogistonové teorii?",
+    "options": [
+      "Produkty hoření kovu mají menší hmotnost než kov",
+      "Produkty hoření mají vždy nižší teplotu než kov",
+      "Kov při hoření zmenšuje svůj elektrický odpor",
+      "Produkty hoření kovu mají větší hmotnost než kov"
+    ],
+    "answer": 3,
+    "title": "Produkty hoření kovu mají větší hmotnost než kov",
+    "paragraphs": [
+      "Kdyby z kovu při hoření něco unikalo, musel by být lehčí. Jenže oxid kovu je těžší, protože kov přibral kyslík. Zastánci teorie museli flogistonu dokonce připsat zápornou hmotnost.",
+      "Je to pěkná ukázka, proč je v chemii tak důležité vážení. U hoření dřeva nebo papíru úbytek vidíme jen proto, že plynné produkty odletí."
+    ],
+    "memory": "Rez i oxidy váží víc: kyslík se přidal."
+  },
+  {
+    "id": 13,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Rozvoj chemie v 19. století",
+    "bookRef": "Vacík · Rozvoj chemie v 19. století · str. 21",
+    "sourcePages": "21",
+    "sourceItem": "str. 21",
+    "question": "Co tvrdil vitalismus?",
+    "options": [
+      "Organické látky mohou vznikat jen v organismech působením životní síly",
+      "Organické látky lze snadno připravit z anorganických v laboratoři",
+      "Všechny látky se skládají z atomů spojených elektrickou silou",
+      "Vlastnosti prvků se opakují podle rostoucí atomové hmotnosti"
+    ],
+    "answer": 0,
+    "title": "Organické látky mohou vznikat jen v organismech působením životní síly",
+    "paragraphs": [
+      "Vitalisté věřili na zvláštní „životní sílu“ (vis vitalis), bez níž se organická látka nedá vytvořit. Podle nich by chemik v baňce nikdy nevyrobil to, co umí živé tělo.",
+      "Rozhodující trhlinu způsobil Wöhler, když v laboratoři připravil močovinu. Od té doby víme, že pro organické i anorganické látky platí tytéž chemické zákony."
+    ],
+    "memory": "Vita = život. Vitalismus vyvrátila močovina."
+  },
+  {
+    "id": 14,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Rozdělení chemie",
+    "bookRef": "Vacík · Rozdělení chemie · str. 24",
+    "sourcePages": "24",
+    "sourceItem": "str. 24",
+    "question": "Čím se zabývá kvalitativní chemická analýza?",
+    "options": [
+      "Zjišťuje, kolik které složky látka obsahuje",
+      "Zjišťuje, které složky látka obsahuje",
+      "Posuzuje, zda je látka vhodná k prodeji",
+      "Určuje rychlost, s jakou látka reaguje"
+    ],
+    "answer": 1,
+    "title": "Zjišťuje, které složky látka obsahuje",
+    "paragraphs": [
+      "Kvalitativní analýza odpovídá na otázku CO v látce je: které atomy, ionty nebo molekuly. Kvantitativní se ptá KOLIK toho tam je. Nejdřív zjistíš, že v polévce je sůl, a teprve potom, kolik gramů.",
+      "Slovo kvalita tu neznamená „dobrá jakost“, jak ho používáme běžně."
+    ],
+    "memory": "KvaLita = Látka (co), kvaNTita = mNožství (kolik)."
+  },
+  {
+    "id": 15,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Rozdělení chemie",
+    "bookRef": "Vacík · Rozdělení chemie · str. 24",
+    "sourcePages": "24",
+    "sourceItem": "str. 24",
+    "question": "Která disciplína zkoumá chemické složení organismů a jejich metabolismus?",
+    "options": [
+      "Geochemie",
+      "Agrochemie",
+      "Biochemie",
+      "Fyzikální chemie"
+    ],
+    "answer": 2,
+    "title": "Biochemie",
+    "paragraphs": [
+      "Biochemie je most mezi biologií a chemií: ptá se, z čeho jsou živá těla a jaké reakce v nich běží. Geochemie studuje složení Země, agrochemie řeší chemii v zemědělství.",
+      "Fyzikální chemie zkoumá fyzikálními metodami strukturu látek, rychlost, energii a rovnováhy dějů. Biotechnologie biochemické postupy využívají ve výrobě."
+    ],
+    "memory": "Bio = život, geo = Země, agro = pole."
+  },
+  {
+    "id": 16,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Izolační metody",
+    "bookRef": "Vacík · Izolační metody · str. 25",
+    "sourcePages": "25",
+    "sourceItem": "str. 25",
+    "question": "Na jakém rozdílu mezi složkami směsi je založena destilace?",
+    "options": [
+      "Na rozdílné velikosti pevných částic",
+      "Na rozdílném magnetickém chování",
+      "Na rozdílné barvě rozpuštěných látek",
+      "Na rozdílné těkavosti a teplotě varu"
+    ],
+    "answer": 3,
+    "title": "Na rozdílné těkavosti a teplotě varu",
+    "paragraphs": [
+      "Při zahřívání se přednostně odpařuje těkavější složka, tedy ta s nižší teplotou varu. Páry odvedeš, ochladíš a znovu zkapalníš. Tak se odděluje třeba ethanol od vody.",
+      "Podle velikosti částic dělí směs filtrace: kapalina projde filtrem, pevná látka zůstane."
+    ],
+    "memory": "Destilace = kdo dřív vře, ten dřív odletí."
+  },
+  {
+    "id": 17,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Izolační metody",
+    "bookRef": "Vacík · Izolační metody · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Kdy je vhodné použít vakuovou destilaci?",
+    "options": [
+      "Když látka vře při vysoké teplotě nebo se teplem rozkládá",
+      "Když látka vře už pod teplotou laboratoře a je plynná",
+      "Když chceme oddělit dvě pevné látky s různou hustotou",
+      "Když látka vůbec netvoří páry ani za sníženého tlaku"
+    ],
+    "answer": 0,
+    "title": "Když látka vře při vysoké teplotě nebo se teplem rozkládá",
+    "paragraphs": [
+      "Čím nižší je tlak, tím nižší je teplota varu. Na vysoké hoře vře voda pod 100 °C, a stejný trik používá chemik: odčerpá vzduch a citlivá látka předestiluje při šetrné teplotě.",
+      "Pro látky s velmi nízkou teplotou varu se naopak hodí destilace za zvýšeného tlaku, protože vyšší tlak teplotu varu zvýší."
+    ],
+    "memory": "Méně tlaku = nižší var = šetrná destilace."
+  },
+  {
+    "id": 18,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Izolační metody",
+    "bookRef": "Vacík · Izolační metody · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Který děj popisuje sublimaci?",
+    "options": [
+      "Kapalina přechází v páru v celém svém objemu",
+      "Pevná látka přechází přímo v páru, aniž taje",
+      "Pára přechází ochlazením v kapalinu",
+      "Pevná látka se rozpouští v kapalném rozpouštědle"
+    ],
+    "answer": 1,
+    "title": "Pevná látka přechází přímo v páru, aniž taje",
+    "paragraphs": [
+      "Při sublimaci látka přeskočí kapalný stav, jako když vyběhneš schody po dvou. Umí to jod, chlorid amonný nebo suchý led. Čistá látka se pak na chladném místě znovu usadí.",
+      "Var je přechod kapaliny v páru v celém objemu, kondenzace je opačný děj. Na sublimaci stojí i vakuové sušení potravin mrazem (lyofilizace)."
+    ],
+    "memory": "Sublimace = přeskočit kapalinu."
+  },
+  {
+    "id": 19,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Izolační metody",
+    "bookRef": "Vacík · Izolační metody · str. 25",
+    "sourcePages": "25",
+    "sourceItem": "str. 25",
+    "question": "Na čem je založena extrakce?",
+    "options": [
+      "Na rozdílné rychlosti usazování částic v klidné kapalině",
+      "Na rozdílné teplotě tání složek pevné směsi",
+      "Na rozdílné rozpustnosti složek v použitém rozpouštědle",
+      "Na rozdílné hmotnosti iontů v magnetickém poli"
+    ],
+    "answer": 2,
+    "title": "Na rozdílné rozpustnosti složek v použitém rozpouštědle",
+    "paragraphs": [
+      "Extrakci děláš pokaždé, když vaříš čaj: horká voda si z lístků vytáhne barviva, kofein a vonné látky, zbytek nechá v sáčku. Dobré rozpouštědlo rozpouští jen to, co chceme.",
+      "Extrahujeme-li z kapaliny, nesmí se s ní rozpouštědlo mísit, jinak by nevznikly dvě vrstvy, které jde oddělit."
+    ],
+    "memory": "Extrakce = čaj v sáčku."
+  },
+  {
+    "id": 20,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Izolační metody",
+    "bookRef": "Vacík · Izolační metody · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Jak se při chromatografii oddělují složky směsi?",
+    "options": [
+      "Mobilní fáze je zahřeje na různou teplotu varu, a proto se jedna po druhé odpaří",
+      "Nepohyblivá fáze je chemicky rozloží na prvky, které se usadí v různých výškách",
+      "Mobilní fáze je seřadí podle barvy, protože barevné látky mají vždy větší hustotu",
+      "Různě silně je zadržuje nepohyblivá fáze, a proto se s mobilní fází posouvají různě rychle"
+    ],
+    "answer": 3,
+    "title": "Různě silně je zadržuje nepohyblivá fáze, a proto se s mobilní fází posouvají různě rychle",
+    "paragraphs": [
+      "Představ si dav v obchodní ulici. Kdo se zastavuje u každé výlohy, dorazí na konec pozdě, kdo výlohy ignoruje, projde rychle. Výlohy jsou stacionární fáze, proud lidí je mobilní fáze.",
+      "Název sice obsahuje řecké slovo pro barvu, protože se metoda poprvé použila na rostlinná barviva, ale barva látek není pro dělení důležitá."
+    ],
+    "memory": "Stacionární stojí, mobilní běží, složky se opožďují."
+  },
+  {
+    "id": 21,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Izolační metody",
+    "bookRef": "Vacík · Izolační metody · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Podle čeho dělí látky gelová chromatografie (na molekulových sítech)?",
+    "options": [
+      "Podle velikosti molekul",
+      "Podle náboje iontů",
+      "Podle teploty varu",
+      "Podle barvy molekul"
+    ],
+    "answer": 0,
+    "title": "Podle velikosti molekul",
+    "paragraphs": [
+      "Gel je plný drobných pórů. Malé molekuly do nich zabíhají a zdrží se, velké se dovnitř nevejdou a projedou kolem. Z kolony proto překvapivě vycházejí nejdřív ty největší.",
+      "Podle náboje dělí ionexová chromatografie: katex vyměňuje kationty, anex anionty."
+    ],
+    "memory": "Velcí se nevejdou do uliček, tak jsou v cíli první."
+  },
+  {
+    "id": 22,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Izolační metody",
+    "bookRef": "Vacík · Izolační metody · str. 26",
+    "sourcePages": "26",
+    "sourceItem": "str. 26",
+    "question": "Které ionty vyměňuje katex?",
+    "options": [
+      "Anionty",
+      "Kationty",
+      "Jen hydroxidové ionty",
+      "Volné elektrony"
+    ],
+    "answer": 1,
+    "title": "Kationty",
+    "paragraphs": [
+      "Ionexy jsou pevné materiály, které umějí vyměnit své ionty za ionty z roztoku. Katex vyměňuje kationty, anex anionty. Katex ve změkčovači vody například zachytí ionty Ca²⁺ a do vody pustí Na⁺.",
+      "Když voda projde katexem i anexem, zbaví se obou druhů iontů a získáš deionizovanou vodu."
+    ],
+    "memory": "KATex = KATionty, ANex = ANionty."
+  },
+  {
+    "id": 23,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Zjišťování struktury látek",
+    "bookRef": "Vacík · Zjišťování struktury látek · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Co se děje s molekulou, když pohltí infračervené záření?",
+    "options": [
+      "Valenční elektron přeskočí do vyšší hladiny",
+      "Rozpadne se jádro některého z atomů",
+      "Mění se energie jejích vibrací a rotací",
+      "Vyrazí se elektron z vnitřní slupky atomu"
+    ],
+    "answer": 2,
+    "title": "Mění se energie jejích vibrací a rotací",
+    "paragraphs": [
+      "Infračervené fotony nesou málo energie, stačí jen na to, aby se molekula víc rozkmitala nebo roztočila. Každá skupina atomů kmitá po svém, proto z infračerveného spektra poznáme třeba skupinu C=O nebo O–H.",
+      "Na přeskok valenčních elektronů je potřeba energetičtější viditelné nebo ultrafialové záření, na vyražení vnitřního elektronu záření rentgenové."
+    ],
+    "memory": "IR = kmitá a točí se, UV a viditelné = skáčou elektrony."
+  },
+  {
+    "id": 24,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Zjišťování struktury látek",
+    "bookRef": "Vacík · Zjišťování struktury látek · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Která metoda poskytuje informace o přesné relativní molekulové hmotnosti látky?",
+    "options": [
+      "Infračervená spektroskopie",
+      "Tenkovrstvá chromatografie",
+      "Frakční krystalizace",
+      "Hmotnostní spektrometrie"
+    ],
+    "answer": 3,
+    "title": "Hmotnostní spektrometrie",
+    "paragraphs": [
+      "Molekuly se v přístroji ionizují, urychlí a proletí magnetickým polem. Lehčí ionty se ohnou víc, těžší méně, takže se roztřídí podle poměru hmotnosti a náboje.",
+      "Funguje to jako boční vítr na lodičky: papírovou odfoukne daleko, těžká skoro neuhne. Infračervená spektra vypovídají hlavně o přítomných skupinách, ne o hmotnosti."
+    ],
+    "memory": "Hmotnostní spektrometrie = váha na molekuly."
+  },
+  {
+    "id": 25,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Zjišťování struktury látek",
+    "bookRef": "Vacík · Zjišťování struktury látek · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Proč lze strukturu krystalů zkoumat právě rentgenovým zářením?",
+    "options": [
+      "Jeho vlnová délka je srovnatelná se vzdáleností atomů v krystalu",
+      "Jeho vlnová délka je mnohem větší než celý zkoumaný krystal",
+      "Jako jediné záření se v krystalu vůbec neodchyluje",
+      "Atomy krystalu vychyluje z jejich poloh a látku roztaví"
+    ],
+    "answer": 0,
+    "title": "Jeho vlnová délka je srovnatelná se vzdáleností atomů v krystalu",
+    "paragraphs": [
+      "Krystalová mřížka se pro rentgenové záření chová jako optická mřížka pro světlo: paprsky se na ní ohýbají a skládají. Aby to fungovalo, musí být mezery podobně velké jako vlnová délka, tedy řádově 10⁻¹⁰ m.",
+      "Viditelné světlo má vlnovou délku tisíckrát větší, takže by jednotlivé atomy „nevidělo“. Z rentgenové difrakce zjistíme délky vazeb i vazebné úhly."
+    ],
+    "memory": "Mřížka a vlna musí mít podobný krok."
+  },
+  {
+    "id": 26,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Zjišťování struktury látek",
+    "bookRef": "Vacík · Zjišťování struktury látek · str. 27",
+    "sourcePages": "27",
+    "sourceItem": "str. 27",
+    "question": "Čeho využívá nukleární magnetická rezonance (NMR)?",
+    "options": [
+      "Radioaktivního rozpadu jader ve zkoumané látce",
+      "Chování některých atomových jader v silném magnetickém poli",
+      "Vyrážení elektronů z povrchu kovu dopadajícím světlem",
+      "Rozdílné rychlosti molekul při průchodu porézním gelem"
+    ],
+    "answer": 1,
+    "title": "Chování některých atomových jader v silném magnetickém poli",
+    "paragraphs": [
+      "Jádra některých atomů, hlavně vodíku ¹H, se chovají jako malinkaté magnety. V silném poli je lze rádiovým zářením převracet a podle potřebné energie poznáme, v jakém okolí v molekule vodík sedí.",
+      "Slovo nukleární neznamená radioaktivní. Právě proto se u lékařské verze metody mluví jen o magnetické rezonanci, aby se lidé zbytečně nebáli."
+    ],
+    "memory": "Nukleární = jaderná magnetka, ne radiace."
+  },
+  {
+    "id": 27,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Nové materiály",
+    "bookRef": "Vacík · Nové materiály · str. 28",
+    "sourcePages": "28",
+    "sourceItem": "str. 28",
+    "question": "Co je kompozitní materiál?",
+    "options": [
+      "Chemicky čistá látka složená z jediného druhu atomů nebo molekul",
+      "Slitina, která vzniká jen z ušlechtilých kovů při vysokém tlaku",
+      "Materiál, v jehož základní složce je rozptýlena další složka, například vlákna",
+      "Roztok, v němž jsou všechny částice menší než jeden nanometr"
+    ],
+    "answer": 2,
+    "title": "Materiál, v jehož základní složce je rozptýlena další složka, například vlákna",
+    "paragraphs": [
+      "Kompozit spojuje výhody několika materiálů. V sklolaminátu drží tvar plast (matrice) a pevnost dodávají skleněná vlákna. V železobetonu je to podobné s betonem a ocelí.",
+      "Přírodním kompozitem je dřevo a na stejném principu stojí i kost: pružný kolagen vyztužený tvrdými minerály."
+    ],
+    "memory": "Kompozit = tým: matrice drží, vlákna pomáhají."
+  },
+  {
+    "id": 28,
+    "section": "ch-uvod",
+    "subject": "Vývoj chemie a životní prostředí",
+    "category": "Vývoj chemie a životní prostředí · Nové materiály",
+    "bookRef": "Vacík · Nové materiály · str. 28",
+    "sourcePages": "28",
+    "sourceItem": "str. 28",
+    "question": "Proč se do velmi čistého křemíku přidávají stopy prvků jako fosfor nebo bor?",
+    "options": [
+      "Aby se snížila jeho teplota tání pod 100 °C",
+      "Aby se křemík stal rozpustným ve vodě",
+      "Aby se z něj stal kovový magnet",
+      "Aby se cíleně změnila jeho elektrická vodivost"
+    ],
+    "answer": 3,
+    "title": "Aby se cíleně změnila jeho elektrická vodivost",
+    "paragraphs": [
+      "Přidávání stop cizích atomů se jmenuje dopování. Fosfor má o jeden valenční elektron víc než křemík, bor o jeden méně. Stačí jeden cizí atom na miliony a polovodič vede proud jinak.",
+      "Proto musí být výchozí křemík extrémně čistý: každá nechtěná příměs by vlastnosti čipu změnila také."
+    ],
+    "memory": "Špetka soli změní polévku, špetka fosforu křemík."
+  },
+  {
+    "id": 29,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Hmota, pole a látky",
+    "bookRef": "Vacík · Hmota, pole a látky · str. 31",
+    "sourcePages": "31",
+    "sourceItem": "str. 31",
+    "question": "Čím se podle fyzikálního pohledu liší látky od polí?",
+    "options": [
+      "U látek převládá částicový charakter, u polí vlnový",
+      "U látek převládá vlnový charakter, u polí částicový",
+      "Látky mají energii, pole žádnou energii nemají",
+      "Látky jsou formou hmoty, pole mezi formy hmoty nepatří"
+    ],
+    "answer": 0,
+    "title": "U látek převládá částicový charakter, u polí vlnový",
+    "paragraphs": [
+      "Hmota má dvě hlavní podoby. Látky jsou složené z částic, jako jsou atomy, ionty a molekuly. Pole (elektromagnetické, gravitační) zprostředkuje působení mezi nimi.",
+      "Ve skutečnosti má každá forma hmoty obojí povahu, vlnovou i částicovou, jen jedna převládá. Pole je také hmota a energii má: hřeje tě přece sluneční záření."
+    ],
+    "memory": "Látka = kuličky, pole = vlny."
+  },
+  {
+    "id": 30,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Hmota, pole a látky",
+    "bookRef": "Vacík · Hmota, pole a látky · str. 31",
+    "sourcePages": "31",
+    "sourceItem": "str. 31",
+    "question": "Který z dějů je chemický?",
+    "options": [
+      "Tání ledu ve sklenici",
+      "Rezavění železného hřebíku",
+      "Sublimace pevného jodu",
+      "Var destilované vody"
+    ],
+    "answer": 1,
+    "title": "Rezavění železného hřebíku",
+    "paragraphs": [
+      "U chemického děje vzniká jiná látka. Z železa se stane hydratovaný oxid, který má jinou barvu, pevnost i složení. Rez zpátky na hřebík pouhým ochlazením nepřeměníš.",
+      "Tání, sublimace a var jsou změny skupenství. Molekuly zůstávají stejné, jen se jinak uspořádají, a proto jde o děje fyzikální."
+    ],
+    "memory": "Nová látka = chemie, nové skupenství = fyzika."
+  },
+  {
+    "id": 31,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Soustava",
+    "bookRef": "Vacík · Soustava · str. 33",
+    "sourcePages": "33",
+    "sourceItem": "str. 33",
+    "question": "Která soustava si s okolím může vyměňovat záření (energii), ale ne částice?",
+    "options": [
+      "Izolovaná",
+      "Otevřená",
+      "Uzavřená",
+      "Homogenní"
+    ],
+    "answer": 2,
+    "title": "Uzavřená",
+    "paragraphs": [
+      "Uzavřená soustava je jako zavřená sklenice s čajem: pára neuteče, ale čaj vystydne, protože teplo projde stěnou.",
+      "Otevřená soustava (hrnek bez víčka) vyměňuje částice i energii. Izolovaná soustava (dokonalá termoska) nevyměňuje nic. Homogenní znamená jen to, že má všude stejné vlastnosti."
+    ],
+    "memory": "Otevřená obojí, uzavřená jen energii, izolovaná nic."
+  },
+  {
+    "id": 32,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Soustava",
+    "bookRef": "Vacík · Soustava · str. 33",
+    "sourcePages": "33",
+    "sourceItem": "str. 33",
+    "question": "Co znamená, že je soustava homogenní?",
+    "options": [
+      "Je tvořena jediným prvkem, a nemůže tedy obsahovat sloučeniny",
+      "Je tvořena několika fázemi oddělenými ostrým rozhraním",
+      "Je tvořena jen plynnými látkami za normálního tlaku a teploty",
+      "Je tvořena jedinou fází, vlastnosti má všude stejné nebo plynule proměnné"
+    ],
+    "answer": 3,
+    "title": "Je tvořena jedinou fází, vlastnosti má všude stejné nebo plynule proměnné",
+    "paragraphs": [
+      "Homogenní je třeba slaný roztok: v každé kapce chutná stejně a žádnou hranici v něm neuvidíš. Voda s olejem je heterogenní, na rozhraní se vlastnosti mění skokem.",
+      "Homogenní soustava klidně může mít mnoho složek. Vzduch je směs plynů, a přesto tvoří jedinou fázi."
+    ],
+    "memory": "Homo = stejné všude, hetero = různé fáze."
+  },
+  {
+    "id": 33,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Látkové množství",
+    "bookRef": "Vacík · Látkové množství · str. 34",
+    "sourcePages": "34",
+    "sourceItem": "str. 34",
+    "question": "Proč chemici počítají částice na moly, a ne po jednotlivých kusech?",
+    "options": [
+      "I v malém vzorku je částic nepředstavitelně mnoho",
+      "Částice látek se nedají od sebe nijak odlišit",
+      "Hmotnost částic se během vážení stále mění",
+      "Každá látka má v 1 gramu stejný počet částic"
+    ],
+    "answer": 0,
+    "title": "I v malém vzorku je částic nepředstavitelně mnoho",
+    "paragraphs": [
+      "V jediné kapce vody je přes 10²¹ molekul. Počítat je po kusech by bylo jako počítat písek po zrnkách. Mol je praktické balení, podobně jako rýži prodáváme po kilogramech.",
+      "Počet částic v 1 gramu není u různých látek stejný: v gramu lehkého vodíku jich je mnohem víc než v gramu olova. Právě proto se hodí mol, který porovnává stejné počty."
+    ],
+    "memory": "Písek neprodáváme po zrnkách, molekuly nepočítáme po kusech."
+  },
+  {
+    "id": 34,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Hmotnosti atomů a molekul",
+    "bookRef": "Vacík · Hmotnosti atomů a molekul · str. 35",
+    "sourcePages": "35",
+    "sourceItem": "str. 35",
+    "question": "Proč relativní atomová hmotnost chloru (asi 35,5) není blízká celému číslu?",
+    "options": [
+      "Atom chloru obsahuje polovinu neutronu navíc",
+      "Je to průměr pro přirozenou směs izotopů ³⁵Cl a ³⁷Cl",
+      "Do hmotnosti atomu se započítávají i všechny jeho elektrony",
+      "Chlor se v přírodě vyskytuje jen v podobě dvouatomových molekul"
+    ],
+    "answer": 1,
+    "title": "Je to průměr pro přirozenou směs izotopů ³⁵Cl a ³⁷Cl",
+    "paragraphs": [
+      "Přírodní chlor je směs lehčích a těžších atomů, asi tři čtvrtiny ³⁵Cl a čtvrtina ³⁷Cl. Tabulková hodnota je jejich vážený průměr, jako průměrná známka 2,3, kterou nikdo sám nedostal.",
+      "Žádný jednotlivý atom chloru hmotnost 35,5 nemá. Elektrony hmotnost prakticky neovlivní a polovina neutronu neexistuje."
+    ],
+    "memory": "Desetinné číslo = průměr izotopů."
+  },
+  {
+    "id": 35,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Hmotnosti atomů a molekul",
+    "bookRef": "Vacík · Hmotnosti atomů a molekul · str. 34",
+    "sourcePages": "34",
+    "sourceItem": "str. 34",
+    "question": "Kolikrát je atom hořčíku ²⁴Mg těžší než atom uhlíku ¹²C?",
+    "options": [
+      "Přibližně dvanáctkrát",
+      "Přibližně čtyřiadvacetkrát",
+      "Přibližně dvakrát",
+      "Jsou stejně těžké"
+    ],
+    "answer": 2,
+    "title": "Přibližně dvakrát",
+    "paragraphs": [
+      "Relativní hmotnosti obou atomů jsou asi 24 a 12, a protože je měříme stejným závažím, stačí je vydělit: 24 : 12 = 2.",
+      "Číslo 24 neznamená 24krát těžší než uhlík, ale 24krát těžší než dvanáctina atomu ¹²C. Dvanáctkrát by vyšel poměr uhlíku k této dvanáctině."
+    ],
+    "memory": "Porovnáváš atomy? Vyděl jejich Aᵣ."
+  },
+  {
+    "id": 36,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Hmotnosti atomů a molekul",
+    "bookRef": "Vacík · Hmotnosti atomů a molekul · str. 36",
+    "sourcePages": "36",
+    "sourceItem": "str. 36",
+    "question": "Jak určíme relativní molekulovou hmotnost ze vzorce?",
+    "options": [
+      "Sečteme protonová čísla všech atomů v molekule",
+      "Vynásobíme relativní atomové hmotnosti všech prvků",
+      "Vydělíme molární hmotnost Avogadrovou konstantou",
+      "Sečteme relativní atomové hmotnosti všech atomů v molekule"
+    ],
+    "answer": 3,
+    "title": "Sečteme relativní atomové hmotnosti všech atomů v molekule",
+    "paragraphs": [
+      "Molekula váží tolik co její součástky dohromady, jako stavebnice. Pro vodu: 2 · 1 + 16 = 18. Nezapomeň násobit počtem atomů podle dolního indexu.",
+      "Protonová čísla nestačí, protože nepočítají neutrony. Podílem molární hmotnosti a Avogadrovy konstanty dostaneš hmotnost jedné molekuly v gramech."
+    ],
+    "memory": "Sčítej jako účet v obchodě: kusy krát cena."
+  },
+  {
+    "id": 37,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Chemicky čistá látka",
+    "bookRef": "Vacík · Chemicky čistá látka · str. 36",
+    "sourcePages": "36",
+    "sourceItem": "str. 36",
+    "question": "Které dvě skupiny látek řadíme mezi chemicky čisté látky?",
+    "options": [
+      "Prvky a sloučeniny",
+      "Směsi a roztoky",
+      "Slitiny a sloučeniny",
+      "Prvky a koloidy"
+    ],
+    "answer": 0,
+    "title": "Prvky a sloučeniny",
+    "paragraphs": [
+      "Chemicky čistá látka je složena ze stejných částic a má stálé vlastnosti, například přesnou teplotu tání a varu. To splňují prvky (O₂, Fe) i sloučeniny (H₂O, NaCl).",
+      "Roztoky, slitiny i koloidy jsou směsi: jejich složení se dá plynule měnit, a s ním i vlastnosti. Slovo „čistá“ tu neznamená umytá, ale jednotná."
+    ],
+    "memory": "Čistá látka = prvek nebo sloučenina, vše ostatní je směs."
+  },
+  {
+    "id": 38,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Názvy a značky prvků",
+    "bookRef": "Vacík · Názvy a značky prvků · str. 36",
+    "sourcePages": "36",
+    "sourceItem": "str. 36",
+    "question": "Co vyjadřuje číslo 14 v zápisu ¹⁴C?",
+    "options": [
+      "Protonové číslo, tedy pořadí prvku v tabulce",
+      "Nukleonové číslo, tedy počet protonů a neutronů",
+      "Počet neutronů v jádře tohoto atomu",
+      "Počet atomů uhlíku v jedné molekule"
+    ],
+    "answer": 1,
+    "title": "Nukleonové číslo, tedy počet protonů a neutronů",
+    "paragraphs": [
+      "Vlevo nahoře se píše nukleonové číslo. Uhlík má vždy 6 protonů, takže ¹⁴C má 14 − 6 = 8 neutronů.",
+      "Protonové číslo patří vlevo dolů a počet atomů v molekule vpravo dolů, jako v O₂. Náboj iontu se píše vpravo nahoru. Každý roh značky má svůj úkol."
+    ],
+    "memory": "Vlevo nahoře = nukleony, vpravo dole = počet atomů."
+  },
+  {
+    "id": 39,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Vzorce sloučenin",
+    "bookRef": "Vacík · Vzorce sloučenin · str. 38",
+    "sourcePages": "38",
+    "sourceItem": "str. 38",
+    "question": "Empirický vzorec látky je CH₂O a její relativní molekulová hmotnost je 180. Jaký je molekulový vzorec?",
+    "options": [
+      "C₅H₁₀O₅",
+      "C₃H₆O₃",
+      "C₆H₁₂O₆",
+      "C₁₂H₂₂O₁₁"
+    ],
+    "answer": 2,
+    "title": "C₆H₁₂O₆",
+    "paragraphs": [
+      "Empirický vzorec udává jen nejmenší poměr atomů. Jednotka CH₂O má hmotnost 12 + 2 + 16 = 30. Protože 180 : 30 = 6, vynásobíme všechny počty šesti a dostaneme C₆H₁₂O₆.",
+      "C₃H₆O₃ má stejný poměr, ale hmotnost jen 90, a C₅H₁₀O₅ 150. Sacharosa C₁₂H₂₂O₁₁ poměr CH₂O vůbec nemá."
+    ],
+    "memory": "Celková hmotnost : hmotnost jednotky = násobek."
+  },
+  {
+    "id": 40,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Vzorce sloučenin",
+    "bookRef": "Vacík · Vzorce sloučenin · str. 37",
+    "sourcePages": "37",
+    "sourceItem": "str. 37",
+    "question": "Co udává stechiometrický (empirický) vzorec?",
+    "options": [
+      "Skutečný počet atomů v molekule a jejich pořadí",
+      "Prostorové uspořádání atomů a vazebné úhly",
+      "Rozložení valenčních elektronů kolem atomů",
+      "Z kterých prvků se látka skládá a v jakém poměru"
+    ],
+    "answer": 3,
+    "title": "Z kterých prvků se látka skládá a v jakém poměru",
+    "paragraphs": [
+      "Je to nejstručnější recept: jen suroviny a jejich nejmenší poměr. Peroxid vodíku má stechiometrický vzorec HO, ale molekulový H₂O₂. Benzen má CH, ale molekula je C₆H₆.",
+      "Pořadí vazeb ukazuje konstituční vzorec, prostorové uspořádání geometrický a elektrony strukturní elektronový vzorec."
+    ],
+    "memory": "Empirický = poměr, molekulový = skutečný počet."
+  },
+  {
+    "id": 41,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Vzorce sloučenin",
+    "bookRef": "Vacík · Vzorce sloučenin · str. 39",
+    "sourcePages": "39",
+    "sourceItem": "str. 39",
+    "question": "Ethanol a dimethylether mají stejný souhrnný vzorec C₂H₆O. Který typ vzorce je dokáže rozlišit?",
+    "options": [
+      "Konstituční",
+      "Stechiometrický",
+      "Empirický",
+      "Souhrnný (sumární)"
+    ],
+    "answer": 0,
+    "title": "Konstituční",
+    "paragraphs": [
+      "Obě látky jsou postavené ze stejných kostek, ale jinak spojených. Ethanol je CH₃CH₂OH, dimethylether CH₃–O–CH₃. Pořadí spojení atomů ukazuje právě konstituční vzorec.",
+      "Stechiometrický, empirický i souhrnný vzorec počítají jen kusy, a ty jsou v obou látkách stejné. Ethanol je přitom kapalina, ether plyn."
+    ],
+    "memory": "Konstituční = kdo s kým drží za ruku."
+  },
+  {
+    "id": 42,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Vzorce sloučenin",
+    "bookRef": "Vacík · Vzorce sloučenin · str. 39",
+    "sourcePages": "39",
+    "sourceItem": "str. 39",
+    "question": "Kterými vzorci odlišíme cis-but-2-en od trans-but-2-enu?",
+    "options": [
+      "Stechiometrickými",
+      "Konfiguračními",
+      "Souhrnnými",
+      "Molekulovými"
+    ],
+    "answer": 1,
+    "title": "Konfiguračními",
+    "paragraphs": [
+      "Oba buteny mají stejné atomy i stejné pořadí vazeb. Liší se jen tím, zda jsou methylové skupiny na stejné straně dvojné vazby, nebo na opačných. Dvojná vazba se netočí, takže se jeden v druhý sám nezmění.",
+      "Konformační vzorce zobrazují tvary, které vznikají volným otáčením kolem jednoduché vazby. To je jiný případ než pevná poloha u dvojné vazby."
+    ],
+    "memory": "KonFIGurace = pevná FIGura, konformace = otáčivá póza."
+  },
+  {
+    "id": 43,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Vzorce sloučenin",
+    "bookRef": "Vacík · Vzorce sloučenin · str. 39",
+    "sourcePages": "39",
+    "sourceItem": "str. 39",
+    "question": "Kolik molekul krystalové vody připadá na jednu vzorcovou jednotku sádrovce CaSO₄ · 2 H₂O a jak se to projeví v názvu?",
+    "options": [
+      "Dvě, dihydroxid síranu vápenatého",
+      "Pět, pentahydrát síranu vápenatého",
+      "Dvě, dihydrát síranu vápenatého",
+      "Půl, hemihydrát síranu vápenatého"
+    ],
+    "answer": 2,
+    "title": "Dvě, dihydrát síranu vápenatého",
+    "paragraphs": [
+      "Tečka ve vzorci odděluje vodu zabudovanou do krystalu a číslo před ní říká, kolik molekul to je. Předpona di- znamená dva, hydrát vodu.",
+      "Pentahydrát je modrá skalice CuSO₄ · 5 H₂O. Sádra, kterou zaléváme zlomeniny, je hemihydrát: při tuhnutí přijme vodu a změní se zpět na sádrovec. Hydroxid je skupina OH, ne voda."
+    ],
+    "memory": "Hydrát = voda v krystalu, předpona = kolik."
+  },
+  {
+    "id": 44,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Směsi a disperzní soustavy",
+    "bookRef": "Vacík · Směsi a disperzní soustavy · str. 42",
+    "sourcePages": "42",
+    "sourceItem": "str. 42",
+    "question": "Jaká je velikost částic v koloidních soustavách?",
+    "options": [
+      "Menší než 10⁻¹² m",
+      "Přibližně 10⁻⁵ až 10⁻³ m",
+      "Větší než 10⁻³ m",
+      "Přibližně 10⁻⁹ až 10⁻⁷ m"
+    ],
+    "answer": 3,
+    "title": "Přibližně 10⁻⁹ až 10⁻⁷ m",
+    "paragraphs": [
+      "Koloidy leží uprostřed: jejich částice jsou větší než jednotlivé malé molekuly v pravém roztoku, ale menší než zrníčka v hrubé směsi. Odpovídá to 1 až 100 nanometrům.",
+      "Pravý roztok má částice pod 1 nm, hrubé disperze (suspenze, pěna) nad 100 nm. Hranice jsou dohodnuté, vlastnosti se mění plynule."
+    ],
+    "memory": "Koloid = 1 až 100 nm, zlatý střed."
+  },
+  {
+    "id": 45,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Směsi a disperzní soustavy",
+    "bookRef": "Vacík · Směsi a disperzní soustavy · str. 41",
+    "sourcePages": "41",
+    "sourceItem": "str. 41",
+    "question": "Co je aerosol typu mlha?",
+    "options": [
+      "Kapičky kapaliny rozptýlené v plynu",
+      "Bublinky plynu rozptýlené v kapalině",
+      "Kapičky kapaliny v jiné kapalině",
+      "Částečky pevné látky v kapalině"
+    ],
+    "answer": 0,
+    "title": "Kapičky kapaliny rozptýlené v plynu",
+    "paragraphs": [
+      "Mlha i sprej z deodorantu jsou drobné kapičky ve vzduchu. Když jsou ve vzduchu rozptýlené pevné částečky, mluvíme o dýmu nebo prachu.",
+      "Bublinky v kapalině tvoří pěnu, kapičky kapaliny v jiné kapalině emulzi a pevné částečky v kapalině suspenzi. Rozhoduje vždy, co je rozptýleno a v čem."
+    ],
+    "memory": "Mlha kapky, dým prach, pěna bublinky, emulze olej."
+  },
+  {
+    "id": 46,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Směsi a disperzní soustavy",
+    "bookRef": "Vacík · Směsi a disperzní soustavy · str. 44",
+    "sourcePages": "44",
+    "sourceItem": "str. 44",
+    "question": "K čemu slouží emulgátor v emulzi?",
+    "options": [
+      "Rozloží olej na vodu a oxid uhličitý",
+      "Obalí kapičky a brání jejich slévání",
+      "Změní emulzi na pravý roztok",
+      "Zvýší teplotu varu disperzního prostředí"
+    ],
+    "answer": 1,
+    "title": "Obalí kapičky a brání jejich slévání",
+    "paragraphs": [
+      "Olej a voda se samy brzy oddělí. Emulgátor, třeba lecitin ze žloutku v majonéze nebo mýdlo, se jedním koncem chytí tuku a druhým vody. Kolem kapičky vytvoří ochranný kabátek.",
+      "Emulze přitom zůstává směsí dvou kapalin, nestane se z ní pravý roztok. Mléko je olej ve vodě, máslo voda v oleji."
+    ],
+    "memory": "Emulgátor = prostředník mezi vodou a olejem."
+  },
+  {
+    "id": 47,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Směsi a disperzní soustavy",
+    "bookRef": "Vacík · Směsi a disperzní soustavy · str. 41",
+    "sourcePages": "41",
+    "sourceItem": "str. 41",
+    "question": "Která dvojice správně spojuje disperzní soustavu s příkladem?",
+    "options": [
+      "Pěna: kapičky vody rozptýlené ve vzduchu",
+      "Emulze: kuchyňská sůl rozpuštěná ve vodě",
+      "Suspenze: jemný písek rozptýlený ve vodě",
+      "Dým: bublinky plynu rozptýlené v kapalině"
+    ],
+    "answer": 2,
+    "title": "Suspenze: jemný písek rozptýlený ve vodě",
+    "paragraphs": [
+      "Suspenze je pevná látka rozptýlená v kapalině, třeba písek ve vodě nebo vodová barva. Když ji necháš stát, částice se usadí.",
+      "Kapičky vody ve vzduchu jsou mlha, rozpuštěná sůl tvoří pravý roztok a bublinky v kapalině pěnu. Dým jsou pevné částečky v plynu."
+    ],
+    "memory": "SUSpenze = SUŠina (pevné) v kapalině."
+  },
+  {
+    "id": 48,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Rozpouštění",
+    "bookRef": "Vacík · Rozpouštění · str. 43",
+    "sourcePages": "43",
+    "sourceItem": "str. 43",
+    "question": "Kdy je roztok nasycený?",
+    "options": [
+      "Když obsahuje víc než 50 % rozpuštěné látky",
+      "Když se v něm látka rozpouští bez míchání",
+      "Když se při rozpouštění silně zahřívá",
+      "Když je v rovnováze s nerozpuštěnou látkou"
+    ],
+    "answer": 3,
+    "title": "Když je v rovnováze s nerozpuštěnou látkou",
+    "paragraphs": [
+      "Do nasyceného roztoku už se za dané teploty víc látky nevejde. Přidaný cukr zůstane na dně hrnku, protože se rozpouští a zároveň vylučuje stejně rychle.",
+      "Nasycený neznamená koncentrovaný: špatně rozpustná sádra dá nasycený roztok, který je velmi zředěný. Množství závisí na teplotě, u plynů i na tlaku."
+    ],
+    "memory": "Nasycený = plno, další už sedí na dně."
+  },
+  {
+    "id": 49,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Základní chemické zákony",
+    "bookRef": "Vacík · Základní chemické zákony · str. 44",
+    "sourcePages": "44",
+    "sourceItem": "str. 44",
+    "question": "Co říká zákon stálých poměrů slučovacích (Proust)?",
+    "options": [
+      "Hmotnostní poměr prvků v dané sloučenině je vždy stejný bez ohledu na přípravu",
+      "Hmotnost výchozích látek je vždy stejná jako hmotnost všech produktů reakce",
+      "Plyny se spolu slučují v jednoduchých poměrech objemů za stejných podmínek",
+      "Stejné objemy různých plynů obsahují vždy stejný počet částic"
+    ],
+    "answer": 0,
+    "title": "Hmotnostní poměr prvků v dané sloučenině je vždy stejný bez ohledu na přípravu",
+    "paragraphs": [
+      "Voda z řeky, z laboratoře i z komety má vždy hmotnostní poměr kyslíku a vodíku 8 : 1. Kdyby byl jiný, nešlo by o vodu, ale třeba o peroxid vodíku.",
+      "První nesprávná nabídka je zákon zachování hmotnosti, druhá zákon Gay-Lussacův a třetí zákon Avogadrův."
+    ],
+    "memory": "Proust = recept na sloučeninu se nemění."
+  },
+  {
+    "id": 50,
+    "section": "ch-latky",
+    "subject": "Látky a chemické výpočty",
+    "category": "Látky a chemické výpočty · Základní chemické zákony",
+    "bookRef": "Vacík · Základní chemické zákony · str. 44",
+    "sourcePages": "44",
+    "sourceItem": "str. 44",
+    "question": "Ve vodě připadá na 1 g vodíku 8 g kyslíku, v peroxidu vodíku 16 g kyslíku. Který zákon to dokládá?",
+    "options": [
+      "Zákon zachování energie",
+      "Zákon násobných poměrů slučovacích",
+      "Zákon stálých poměrů objemových",
+      "Zákon zachování náboje"
+    ],
+    "answer": 1,
+    "title": "Zákon násobných poměrů slučovacích",
+    "paragraphs": [
+      "Dva prvky tu tvoří dvě sloučeniny. Na stejné množství vodíku připadá kyslík v poměru 8 : 16, tedy 1 : 2, což jsou malá celá čísla. Přesně to říká Daltonův zákon násobných poměrů.",
+      "Vysvětlení je prosté: atom se nedá přidat na půl. Buď je v molekule jeden kyslík, nebo dva."
+    ],
+    "memory": "Násobné poměry = přidáváš jen celé atomy."
+  }
+]

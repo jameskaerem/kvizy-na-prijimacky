@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 201,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Kyslík",
+    "bookRef": "Vacík · Kyslík · str. 182",
+    "sourcePages": "182",
+    "sourceItem": "str. 182",
+    "question": "Proč v ovzduší neubývá kyslíku, i když ho stále spotřebovává dýchání a hoření?",
+    "options": [
+      "Doplňuje ho fotosyntéza zelených rostlin a řas",
+      "Doplňuje ho rozklad vodní páry teplem",
+      "Doplňuje ho větrání hornin v zemské kůře",
+      "Doplňuje ho unikání plynů z vesmíru"
+    ],
+    "answer": 0,
+    "title": "Doplňuje ho fotosyntéza zelených rostlin a řas",
+    "paragraphs": [
+      "Dýchání a hoření kyslík berou, fotosyntéza ho vrací. Rostliny a hlavně řasy i sinice v mořích tak drží rovnováhu, podobně jako když stejně rychle napouštíš i vypouštíš vanu.",
+      "Vodní pára se teplem při běžných podmínkách nerozkládá a oxidace hornin kyslík naopak spotřebuje."
+    ],
+    "memory": "List vyrábí to, co dýcháme."
+  },
+  {
+    "id": 202,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Kyslík",
+    "bookRef": "Vacík · Kyslík · str. 183",
+    "sourcePages": "183",
+    "sourceItem": "str. 183",
+    "question": "Jak se průmyslově získává čistý kyslík?",
+    "options": [
+      "Tepelným rozkladem manganistanu draselného",
+      "Frakční destilací zkapalněného vzduchu",
+      "Filtrací vzduchu přes aktivní uhlí",
+      "Reakcí vody s vápníkem"
+    ],
+    "answer": 1,
+    "title": "Frakční destilací zkapalněného vzduchu",
+    "paragraphs": [
+      "Vzduch se ochladí na kapalinu a pak se nechá pomalu ohřívat. Každá složka se vypaří při své teplotě: dusík při −196 °C dřív než kyslík při −183 °C.",
+      "Manganistan se hodí jen na malé množství v laboratoři. Vápník s vodou uvolňuje vodík, ne kyslík."
+    ],
+    "memory": "Vzduch zkapalni a nech „odkapat“ podle teplot."
+  },
+  {
+    "id": 203,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Oxidy",
+    "bookRef": "Vacík · Oxidy · str. 183",
+    "sourcePages": "183",
+    "sourceItem": "str. 183",
+    "question": "Proč oxid vápenatý CaO reaguje s vodou zásaditě?",
+    "options": [
+      "Vápník z vody uvolní kyslík",
+      "Vápenatý kation odevzdá proton",
+      "Oxidový ion O²⁻ si vezme z vody proton a vznikají OH⁻",
+      "Oxid se rozpadne na vápník a ozon"
+    ],
+    "answer": 2,
+    "title": "Oxidový ion O²⁻ si vezme z vody proton a vznikají OH⁻",
+    "paragraphs": [
+      "Oxidový ion je „hladový“ po protonech. Vezme si jeden z vody a z obou částic vznikne OH⁻. Proto iontové oxidy kovů dávají hydroxidy.",
+      "Oxidy nekovů, třeba SO₃, naopak vážou vodu tak, že uvolňují H⁺, a dávají kyseliny. Vápenatý kation žádný proton nemá."
+    ],
+    "memory": "Oxid kovu → hydroxid, oxid nekovu → kyselina."
+  },
+  {
+    "id": 204,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Oxidy",
+    "bookRef": "Vacík · Oxidy · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "Oxid zinečnatý se rozpouští v kyselině i v hydroxidu. Jak se takový oxid označuje?",
+    "options": [
+      "Netečný",
+      "Kyselinotvorný",
+      "Zásadotvorný",
+      "Amfoterní"
+    ],
+    "answer": 3,
+    "title": "Amfoterní",
+    "paragraphs": [
+      "Amfoterní oxid umí hrát na obě strany: s kyselinou se chová jako zásada, s hydroxidem jako kyselina. Patří sem ZnO, Al₂O₃ nebo SnO₂.",
+      "Netečné oxidy, například CO a N₂O, nereagují za běžných podmínek ani s kyselinou, ani s hydroxidem. Řecké amfoteros znamená obojí."
+    ],
+    "memory": "AMFOterní jako AMFOra: dvě ucha, dvě tváře."
+  },
+  {
+    "id": 205,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Kyslík",
+    "bookRef": "Vacík · Kyslík · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "Proč peroxid vodíku na ráně šumí?",
+    "options": [
+      "Rozkládá se a uvolňuje kyslík",
+      "Uvolňuje vodík reakcí s kůží",
+      "Mění se na oxid uhličitý",
+      "Vaří se teplem těla"
+    ],
+    "answer": 0,
+    "title": "Rozkládá se a uvolňuje kyslík",
+    "paragraphs": [
+      "V krvi a tkáních je enzym kataláza, který peroxid bleskově rozloží: 2 H₂O₂ → 2 H₂O + O₂. Bublinky jsou tedy kyslík.",
+      "Oxidační účinek ničí část mikrobů a pěna vynáší nečistoty. Stejně rozklad urychlí MnO₂ nebo platina, proto se peroxid skladuje ve tmě a chladu."
+    ],
+    "memory": "H₂O₂ = voda + kyslík navíc, který utíká."
+  },
+  {
+    "id": 206,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Síra",
+    "bookRef": "Vacík · Síra · str. 184",
+    "sourcePages": "184",
+    "sourceItem": "str. 184",
+    "question": "Z jakých molekul je složena běžná krystalická síra?",
+    "options": [
+      "Z dvouatomových molekul S₂",
+      "Z osmiatomových kruhů S₈",
+      "Ze čtyřatomových čtyřstěnů S₄",
+      "Z jednotlivých atomů"
+    ],
+    "answer": 1,
+    "title": "Z osmiatomových kruhů S₈",
+    "paragraphs": [
+      "Osm atomů síry se spojí do kruhu, který vypadá jako korunka. Kruhy k sobě drží jen slabými silami, proto je síra měkká, křehká a taje už kolem 115 °C.",
+      "Když taveninu zahříváš nad 160 °C, kruhy prasknou a spojí se do dlouhých řetězců. Síra pak zhoustne jako med, i když je teplejší."
+    ],
+    "memory": "Síra = osmičlenná korunka."
+  },
+  {
+    "id": 207,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Síra",
+    "bookRef": "Vacík · Síra · str. 185",
+    "sourcePages": "185",
+    "sourceItem": "str. 185",
+    "question": "Který jedovatý plyn páchne po zkažených vejcích?",
+    "options": [
+      "Oxid siřičitý SO₂",
+      "Oxid uhelnatý CO",
+      "Sulfan H₂S",
+      "Amoniak NH₃"
+    ],
+    "answer": 2,
+    "title": "Sulfan H₂S",
+    "paragraphs": [
+      "Sulfan vzniká rozkladem bílkovin, které obsahují síru, a vejce jich mají hodně. Je prudce jedovatý a zákeřný: ve vyšší koncentraci otupí čich, takže ho přestaneš cítit.",
+      "Oxid siřičitý štípe jako zapálená zápalka, amoniak je štiplavý a oxid uhelnatý necítíš vůbec."
+    ],
+    "memory": "SulFan = Fuj, vejce."
+  },
+  {
+    "id": 208,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Síra",
+    "bookRef": "Vacík · Síra · str. 187",
+    "sourcePages": "187",
+    "sourceItem": "str. 187",
+    "question": "K čemu slouží oxid vanadičný V₂O₅ při výrobě kyseliny sírové?",
+    "options": [
+      "Rozpouští vzniklý oxid sírový",
+      "Odstraňuje z kyseliny vodu",
+      "Dodává síru k hoření",
+      "Katalyzuje oxidaci SO₂ na SO₃"
+    ],
+    "answer": 3,
+    "title": "Katalyzuje oxidaci SO₂ na SO₃",
+    "paragraphs": [
+      "Oxid siřičitý se s kyslíkem spojuje neochotně. Vanadový katalyzátor reakci urychlí, aby nebylo třeba příliš vysoké teploty, která by rovnováhu posunula zpět.",
+      "SO₃ se pak pohlcuje v koncentrované kyselině sírové, ne přímo ve vodě, protože by se vytvořila obtížně zachytitelná mlha."
+    ],
+    "memory": "Sírovku urychlí Vanad."
+  },
+  {
+    "id": 209,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Síra",
+    "bookRef": "Vacík · Síra · str. 186",
+    "sourcePages": "186",
+    "sourceItem": "str. 186",
+    "question": "Proč cukr po polití koncentrovanou kyselinou sírovou zčerná?",
+    "options": [
+      "Kyselina mu odebere vodu a zbude uhlík",
+      "Kyselina ho obarví svou tmavou barvou",
+      "Cukr se změní na oxid železitý",
+      "Cukr shoří na oxid uhličitý"
+    ],
+    "answer": 0,
+    "title": "Kyselina mu odebere vodu a zbude uhlík",
+    "paragraphs": [
+      "Sacharidy obsahují vodík a kyslík v poměru jako voda. Kyselina sírová je po vodě tak žíznivá, že ji „vytrhne“ i z molekuly, a zbude černý pórovitý uhlík.",
+      "Stejně působí na papír, dřevo i kůži. Koncentrovaná kyselina sama je bezbarvá, olejovitá kapalina."
+    ],
+    "memory": "Sírová = žíznivá, nechá jen uhlí."
+  },
+  {
+    "id": 210,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Dusík",
+    "bookRef": "Vacík · Dusík · str. 188",
+    "sourcePages": "188",
+    "sourceItem": "str. 188",
+    "question": "Proč je plynný dusík tak málo reaktivní?",
+    "options": [
+      "Je složen z jednotlivých atomů s plnou slupkou",
+      "Má v molekule velmi pevnou trojnou vazbu",
+      "Má příliš malou hustotu",
+      "Je silně polární"
+    ],
+    "answer": 1,
+    "title": "Má v molekule velmi pevnou trojnou vazbu",
+    "paragraphs": [
+      "Trojnou vazbu N≡N je těžké rozbít, stojí to asi 945 kJ na mol. Dusík proto reaguje až za vysoké teploty nebo s pomocí katalyzátoru či enzymů.",
+      "Jednotlivé atomy s plnou slupkou tvoří vzácné plyny, to je jiný důvod netečnosti. Dusík se používá jako ochranná atmosféra, třeba v balení brambůrků."
+    ],
+    "memory": "N≡N: tři zámky na dveřích."
+  },
+  {
+    "id": 211,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Dusík",
+    "bookRef": "Vacík · Dusík · str. 189",
+    "sourcePages": "189",
+    "sourceItem": "str. 189",
+    "question": "Co vznikne, když se setkají páry amoniaku a chlorovodíku?",
+    "options": [
+      "Hnědý plyn oxid dusičitý",
+      "Žlutozelený chlor",
+      "Bílý dým chloridu amonného",
+      "Bezbarvý dusík a voda"
+    ],
+    "answer": 2,
+    "title": "Bílý dým chloridu amonného",
+    "paragraphs": [
+      "Amoniak je plynná zásada, chlorovodík plynná kyselina. Amoniak převezme proton a dva neviditelné plyny se okamžitě změní v drobounké pevné krystalky NH₄Cl.",
+      "Pokus slouží jako důkaz amoniaku. Chlorid amonný se pod názvem salmiak používá při pájení a v suchých článcích."
+    ],
+    "memory": "Dva plyny → bílý kouř salmiaku."
+  },
+  {
+    "id": 212,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Dusík",
+    "bookRef": "Vacík · Dusík · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Který kov se rozpustí v lučavce královské, ale ne v samotné kyselině dusičné?",
+    "options": [
+      "Měď",
+      "Zinek",
+      "Stříbro",
+      "Zlato"
+    ],
+    "answer": 3,
+    "title": "Zlato",
+    "paragraphs": [
+      "Lučavka královská je směs koncentrované HNO₃ a HCl v poměru 1 : 3. Kyselina dusičná zlato oxiduje a chloridy ho hned schovají do rozpustného komplexu.",
+      "Měď i stříbro rozpustí kyselina dusičná sama, zinek dokonce skoro každá kyselina. „Královská“ se jmenuje podle krále kovů, zlata."
+    ],
+    "memory": "Královská voda zdolá krále kovů."
+  },
+  {
+    "id": 213,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Dusík",
+    "bookRef": "Vacík · Dusík · str. 190",
+    "sourcePages": "190",
+    "sourceItem": "str. 190",
+    "question": "Proč lze koncentrovanou kyselinu dusičnou převážet v hliníkových nádobách?",
+    "options": [
+      "Na hliníku se vytvoří souvislá ochranná vrstva oxidu",
+      "Hliník s kyselinami zásadně nereaguje",
+      "Kyselina je v koncentrovaném stavu velmi slabá",
+      "Hliník se pokryje vrstvou dusíku"
+    ],
+    "answer": 0,
+    "title": "Na hliníku se vytvoří souvislá ochranná vrstva oxidu",
+    "paragraphs": [
+      "Silná kyselina povrch hliníku okamžitě zoxiduje a tenká kompaktní vrstvička Al₂O₃ zabrání dalšímu styku. Tomu se říká pasivace.",
+      "Zředěná kyselina hliník rozpustí, stejně tak kyselina chlorovodíková. Pasivují se také železo a chrom."
+    ],
+    "memory": "Pasivace = kov si oblékne pláštěnku."
+  },
+  {
+    "id": 214,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Fosfor",
+    "bookRef": "Vacík · Fosfor · str. 191",
+    "sourcePages": "191",
+    "sourceItem": "str. 191",
+    "question": "Která modifikace fosforu je samozápalná a prudce jedovatá?",
+    "options": [
+      "Červený fosfor",
+      "Bílý fosfor",
+      "Černý fosfor",
+      "Všechny tři"
+    ],
+    "answer": 1,
+    "title": "Bílý fosfor",
+    "paragraphs": [
+      "Bílý fosfor tvoří malé molekuly P₄ ve tvaru čtyřstěnu s velmi napjatými vazbami 60°. Je jako stlačená pružina, proto na vzduchu sám vzplane a uchovává se pod vodou.",
+      "Červený fosfor je polymer, je mnohem klidnější a je na škrtátku krabičky od zápalek. Černý je nejstálejší."
+    ],
+    "memory": "Bílý = zlý, červený = na sirky, černý = klid."
+  },
+  {
+    "id": 215,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Fosfor",
+    "bookRef": "Vacík · Fosfor · str. 194",
+    "sourcePages": "194",
+    "sourceItem": "str. 194",
+    "question": "Proč se přírodní fosforečnan vápenatý před použitím jako hnojivo zpracuje kyselinou sírovou?",
+    "options": [
+      "Zbaví se jedovatého fosforu",
+      "Změní se na dusičnan bohatý dusíkem",
+      "Změní se na rozpustnou formu, kterou rostliny přijmou",
+      "Ztratí veškerý vápník"
+    ],
+    "answer": 2,
+    "title": "Změní se na rozpustnou formu, kterou rostliny přijmou",
+    "paragraphs": [
+      "Rostlina kořeny pije jen to, co je rozpuštěné. Ca₃(PO₄)₂ se ve vodě téměř nerozpouští, ale dihydrogenfosforečnan Ca(H₂PO₄)₂ ano. Směs se sádrovou složkou se jmenuje superfosfát.",
+      "Fosfor v hnojivu zůstává, jen v jiné sloučenině. Dusík dodávají ledky."
+    ],
+    "memory": "Superfosfát = fosfor, který se dá vypít."
+  },
+  {
+    "id": 216,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Uhlík",
+    "bookRef": "Vacík · Uhlík · str. 195",
+    "sourcePages": "195",
+    "sourceItem": "str. 195",
+    "question": "K čemu se hodí aktivní uhlí?",
+    "options": [
+      "Katalyticky vyrábí kyslík pro dýchání",
+      "Vede proud v integrovaných obvodech",
+      "Rozpouští tuky podobně jako mýdlo",
+      "Na obrovském povrchu zachycuje jedy a plyny"
+    ],
+    "answer": 3,
+    "title": "Na obrovském povrchu zachycuje jedy a plyny",
+    "paragraphs": [
+      "Je plné pórů, jediný gram má plochu stovek metrů čtverečních. Molekuly jedů se na ni přilepí, čemuž se říká adsorpce. Proto pomáhá při některých otravách a v maskách.",
+      "Pozor na slova: adsorpce je zachycení na povrchu, absorpce pohlcení dovnitř jako u houby."
+    ],
+    "memory": "aDsorpce = Držím na povrchu."
+  },
+  {
+    "id": 217,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Uhlík",
+    "bookRef": "Vacík · Uhlík · str. 196",
+    "sourcePages": "196",
+    "sourceItem": "str. 196",
+    "question": "Kdy při topení uhlím vzniká nebezpečný oxid uhelnatý místo oxidu uhličitého?",
+    "options": [
+      "Když má oheň nedostatek vzduchu",
+      "Když je vzduchu velký nadbytek",
+      "Když je uhlí příliš suché",
+      "Když je kouřovod příliš dlouhý a chladný"
+    ],
+    "answer": 0,
+    "title": "Když má oheň nedostatek vzduchu",
+    "paragraphs": [
+      "Na CO₂ potřebuje uhlík dva atomy kyslíku. Když se jich nedostává, zbude mu jen jeden a vznikne CO. Podobně žhavý uhlík vezme jeden kyslík z hotového CO₂: C + CO₂ → 2 CO.",
+      "Proto se nesmí ucpat přívod vzduchu ke karmě ani kamnům. Oxid uhelnatý je bez barvy a zápachu a pozná ho jen hlásič."
+    ],
+    "memory": "Málo O = jen CO."
+  },
+  {
+    "id": 218,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Uhlík",
+    "bookRef": "Vacík · Uhlík · str. 196",
+    "sourcePages": "196",
+    "sourceItem": "str. 196",
+    "question": "Co je suchý led?",
+    "options": [
+      "Zmrzlá destilovaná voda",
+      "Pevný oxid uhličitý",
+      "Pevný dusík",
+      "Zmrzlý amoniak"
+    ],
+    "answer": 1,
+    "title": "Pevný oxid uhličitý",
+    "paragraphs": [
+      "Oxid uhličitý se při normálním tlaku nemění na kapalinu, ale při asi −78 °C přechází rovnou na plyn, tedy sublimuje. Nenechá po sobě louži, a proto „suchý“.",
+      "Hodí se k chlazení léků či potravin a k divadelní mlze. Holou rukou ho neber, způsobí omrzliny."
+    ],
+    "memory": "Suchý led = CO₂ bez louže."
+  },
+  {
+    "id": 219,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Uhlík",
+    "bookRef": "Vacík · Uhlík · str. 196",
+    "sourcePages": "196",
+    "sourceItem": "str. 196",
+    "question": "Co vzniká reakcí vápence s kyselinou chlorovodíkovou?",
+    "options": [
+      "Chlorid vápenatý a vodík",
+      "Hydroxid vápenatý a chlor",
+      "Chlorid vápenatý, voda a oxid uhličitý",
+      "Karbid vápenatý a voda"
+    ],
+    "answer": 2,
+    "title": "Chlorid vápenatý, voda a oxid uhličitý",
+    "paragraphs": [
+      "Silnější kyselina vytlačí slabší z její soli. Kyselina uhličitá se hned rozpadne na vodu a CO₂, a proto směs šumí: CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂.",
+      "Šumění po kapce kyseliny je geologická zkouška na vápenec. Vodík by vznikl reakcí kyseliny s kovem, ne s uhličitanem."
+    ],
+    "memory": "Uhličitan + kyselina = šumí CO₂."
+  },
+  {
+    "id": 220,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Křemík",
+    "bookRef": "Vacík · Křemík · str. 197",
+    "sourcePages": "197",
+    "sourceItem": "str. 197",
+    "question": "Proč je křemík základem elektroniky?",
+    "options": [
+      "Je to nejlepší vodič ze všech prvků",
+      "Je to dokonalý izolant za každé teploty",
+      "Je to supravodič při pokojové teplotě",
+      "Je to polovodič, jehož vodivost lze řídit"
+    ],
+    "answer": 3,
+    "title": "Je to polovodič, jehož vodivost lze řídit",
+    "paragraphs": [
+      "Polovodič je něco mezi drátem a gumou: vodivost lze ladit teplotou a nepatrnými příměsmi. Z toho se staví diody, tranzistory a čipy.",
+      "Se stoupající teplotou vodivost křemíku roste, u kovů naopak klesá. Musí být ale mimořádně čistý."
+    ],
+    "memory": "Křemík = kohoutek na proud."
+  },
+  {
+    "id": 221,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Křemík",
+    "bookRef": "Vacík · Křemík · str. 197",
+    "sourcePages": "197",
+    "sourceItem": "str. 197",
+    "question": "Jaká je základní stavební jednotka křemičitanů a křemene?",
+    "options": [
+      "Čtyřstěn SiO₄ s křemíkem uprostřed",
+      "Lineární molekula O=Si=O",
+      "Šestičlenný kruh ze samého křemíku",
+      "Krychle z iontů Si⁴⁺ a O²⁻"
+    ],
+    "answer": 0,
+    "title": "Čtyřstěn SiO₄ s křemíkem uprostřed",
+    "paragraphs": [
+      "Křemík se spojí se čtyřmi kyslíky do čtyřstěnu. Čtyřstěny sdílejí rohy a skládají se jako stavebnice do řetězců, vrstev i prostorových sítí.",
+      "V křemeni patří každý kyslík dvěma čtyřstěnům, proto vychází poměr SiO₂. Molekuly O=Si=O, podobné CO₂, v křemeni nejsou."
+    ],
+    "memory": "Silikáty = lego ze čtyřstěnů."
+  },
+  {
+    "id": 222,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Křemík",
+    "bookRef": "Vacík · Křemík · str. 199",
+    "sourcePages": "199",
+    "sourceItem": "str. 199",
+    "question": "Z čeho je sáček s kuličkami, který chrání nové boty před vlhkem?",
+    "options": [
+      "Vodní sklo",
+      "Silikagel",
+      "Kaolin",
+      "Sádrovec"
+    ],
+    "answer": 1,
+    "title": "Silikagel",
+    "paragraphs": [
+      "Silikagel je vysušený gel kyseliny křemičité. Je prošpikovaný póry, na které se zachytává vodní pára, a zahřátím ho lze znovu vysušit a použít.",
+      "Vodní sklo je roztok křemičitanů sodných či draselných, kaolin surovina na porcelán a sádrovec hydratovaný síran vápenatý."
+    ],
+    "memory": "SilikaGEL = vysušený gel, pije vlhkost."
+  },
+  {
+    "id": 223,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Křemík",
+    "bookRef": "Vacík · Křemík · str. 200",
+    "sourcePages": "200",
+    "sourceItem": "str. 200",
+    "question": "Z čeho se taví obyčejné okenní sklo?",
+    "options": [
+      "Z písku, sádry a síry",
+      "Z kaolinu, živce a křemene",
+      "Z písku, sody a vápence",
+      "Z jílu, vápna a železa"
+    ],
+    "answer": 2,
+    "title": "Z písku, sody a vápence",
+    "paragraphs": [
+      "Písek (SiO₂) sám taje až kolem 1 700 °C. Soda teplotu tavení sníží a vápenec dodá sklu odolnost proti vodě.",
+      "Kaolin, živec a křemen jsou recept na porcelán, vápenec s jílem na cement. Barvu sklu dávají stopy oxidů kovů."
+    ],
+    "memory": "Sklo = písek + soda + vápenec."
+  },
+  {
+    "id": 224,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Cín a olovo",
+    "bookRef": "Vacík · Cín a olovo · str. 201",
+    "sourcePages": "201",
+    "sourceItem": "str. 201",
+    "question": "Proč chrání před rentgenovým zářením právě olovo?",
+    "options": [
+      "Záření se od lesklého kovu odráží",
+      "Je radioaktivní a záření vyruší",
+      "Vede dobře teplo a záření zchladí",
+      "Jeho těžké atomy záření silně pohlcují"
+    ],
+    "answer": 3,
+    "title": "Jeho těžké atomy záření silně pohlcují",
+    "paragraphs": [
+      "Atomy olova mají 82 elektronů a kov je velmi hustý, takže rentgenové paprsky v něm mají do čeho narážet. Proto má rentgen olověné zástěry.",
+      "Není to odraz, ale pohlcení. Olovo i jeho sloučeniny jsou jedovaté, a proto zmizelo z benzinu a vodovodních trubek."
+    ],
+    "memory": "Těžké atomy = těžký průchod."
+  },
+  {
+    "id": 225,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Hliník",
+    "bookRef": "Vacík · Hliník · str. 203",
+    "sourcePages": "203",
+    "sourceItem": "str. 203",
+    "question": "Jak se vyrábí hliník z oxidu hlinitého?",
+    "options": [
+      "Elektrolýzou taveniny s kryolitem",
+      "Redukcí koksem ve vysoké peci",
+      "Reakcí s kyselinou chlorovodíkovou",
+      "Pražením na vzduchu"
+    ],
+    "answer": 0,
+    "title": "Elektrolýzou taveniny s kryolitem",
+    "paragraphs": [
+      "Hliník drží kyslík tak pevně, že ho uhlí v peci prakticky nevytrhne. Musí to udělat elektrický proud. Kryolit snižuje teplotu tavení z více než 2 000 °C asi na 950 °C.",
+      "Výroba spotřebuje obrovské množství elektřiny. Proto má velký smysl recyklovat plechovky, přetavení stojí jen malý zlomek energie."
+    ],
+    "memory": "Železo z pece, hliník ze zásuvky."
+  },
+  {
+    "id": 226,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Hliník",
+    "bookRef": "Vacík · Hliník · str. 203",
+    "sourcePages": "203",
+    "sourceItem": "str. 203",
+    "question": "Na čem je založena aluminotermie?",
+    "options": [
+      "Hliník se elektrolyticky vyloučí na povrchu jiného kovu",
+      "Hliník odebere kyslík oxidu jiného kovu a uvolní se hodně tepla",
+      "Hliník se chová jako katalyzátor při hoření uhlí",
+      "Hliník se zahřátím rozpadne na vodík"
+    ],
+    "answer": 1,
+    "title": "Hliník odebere kyslík oxidu jiného kovu a uvolní se hodně tepla",
+    "paragraphs": [
+      "Hliník má ke kyslíku větší chuť než železo nebo chrom, a tak jim ho sebere: Fe₂O₃ + 2 Al → Al₂O₃ + 2 Fe. Vzniklý kov je díky teplu roztavený.",
+      "Takto se svařují kolejnice a vyrábí se třeba chrom. Hliník je tu redukční činidlo a sám se oxiduje."
+    ],
+    "memory": "Hliník = zloděj kyslíku."
+  },
+  {
+    "id": 227,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Bor",
+    "bookRef": "Vacík · Bor · str. 202",
+    "sourcePages": "202",
+    "sourceItem": "str. 202",
+    "question": "Jaké má vlastnosti kyselina boritá H₃BO₃?",
+    "options": [
+      "Je velmi silná a leptá sklo",
+      "Je silně oxidační a výbušná",
+      "Je velmi slabá a mírně dezinfikuje",
+      "Je plynná a prudce jedovatá"
+    ],
+    "answer": 2,
+    "title": "Je velmi slabá a mírně dezinfikuje",
+    "paragraphs": [
+      "Kyselina boritá je tak slabá, že se její roztok, borová voda, dříve používal k výplachům a obkladům. Dnes se od toho kvůli možným nežádoucím účinkům spíše upouští.",
+      "Sklo leptá kyselina fluorovodíková. Z boru se vyrábí také borax a tepelně odolné varné sklo."
+    ],
+    "memory": "Bor = borová voda, slaboch mezi kyselinami."
+  },
+  {
+    "id": 228,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Alkalické kovy",
+    "bookRef": "Vacík · Alkalické kovy · str. 205",
+    "sourcePages": "205",
+    "sourceItem": "str. 205",
+    "question": "Proč se sodík uchovává v petroleji?",
+    "options": [
+      "Na světle se rozkládá na plyn",
+      "Při pokojové teplotě by roztál",
+      "Je radioaktivní a petrolej záření pohltí",
+      "Na vzduchu a s vodou prudce reaguje"
+    ],
+    "answer": 3,
+    "title": "Na vzduchu a s vodou prudce reaguje",
+    "paragraphs": [
+      "Sodík má jediný vnější elektron a hned ho odevzdá: kyslíku ze vzduchu i vodě, ze které vyžene vodík. Petrolej ho od obou oddělí jako pláštěnka.",
+      "Taje sice nízko, ale až při 98 °C. Draslík je ještě reaktivnější, protože jeho vnější elektron je dál od jádra."
+    ],
+    "memory": "Sodík nesnáší vodu, má rád petrolej."
+  },
+  {
+    "id": 229,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Alkalické kovy",
+    "bookRef": "Vacík · Alkalické kovy · str. 205",
+    "sourcePages": "205",
+    "sourceItem": "str. 205",
+    "question": "Jakou barvou zbarví plamen sodné soli?",
+    "options": [
+      "Žlutou",
+      "Karmínově červenou",
+      "Modrofialovou",
+      "Zelenou"
+    ],
+    "answer": 0,
+    "title": "Žlutou",
+    "paragraphs": [
+      "Teplo vyzvedne elektron sodíku výš, a když spadne zpět, vyzáří žluté světlo. Stejnou barvu znáš z překypělé osolené vody na plynovém sporáku.",
+      "Lithium barví plamen karmínově, draslík modrofialově a měď zeleně. Stejného principu využívají ohňostroje."
+    ],
+    "memory": "Na = žlutá jako pouliční lampa."
+  },
+  {
+    "id": 230,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Alkalické kovy",
+    "bookRef": "Vacík · Alkalické kovy · str. 205",
+    "sourcePages": "205",
+    "sourceItem": "str. 205",
+    "question": "Které tři produkty dává průmyslová elektrolýza solanky?",
+    "options": [
+      "Sodík, chlor a kyslík",
+      "Hydroxid sodný, chlor a vodík",
+      "Kyselinu chlorovodíkovou, sodík a vodík",
+      "Uhličitan sodný, chlor a vodu"
+    ],
+    "answer": 1,
+    "title": "Hydroxid sodný, chlor a vodík",
+    "paragraphs": [
+      "Na anodě se vylučuje chlor. Na katodě se místo sodíku vylučuje vodík z vody a v roztoku zbudou Na⁺ a OH⁻, tedy hydroxid sodný.",
+      "Kovový sodík by vznikl jen z taveniny bez vody. Elektrodové prostory musí oddělit přepážka, aby chlor nereagoval s hydroxidem."
+    ],
+    "memory": "Solanka + proud = louh, chlor, vodík."
+  },
+  {
+    "id": 231,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Alkalické kovy",
+    "bookRef": "Vacík · Alkalické kovy · str. 206",
+    "sourcePages": "206",
+    "sourceItem": "str. 206",
+    "question": "Na čem stojí Solvayův způsob výroby sody?",
+    "options": [
+      "Uhličitan sodný se odpaří a zkapalní",
+      "Chlorid sodný reaguje přímo s vápencem",
+      "Hydrogenuhličitan sodný je málo rozpustný a vysráží se",
+      "Sodík hoří v oxidu uhličitém"
+    ],
+    "answer": 2,
+    "title": "Hydrogenuhličitan sodný je málo rozpustný a vysráží se",
+    "paragraphs": [
+      "Do slané vody s amoniakem se vhání CO₂. V roztoku se setkají čtyři druhy iontů a nejméně rozpustná dvojice, NaHCO₃, padá ke dnu. Zahřátím se změní na sodu Na₂CO₃.",
+      "Sůl s vápencem přímo nereaguje. Amoniak se vrací zpět do výroby, a proto je proces levný."
+    ],
+    "memory": "Solvay: nejdřív jedlá soda, pak pražením soda."
+  },
+  {
+    "id": 232,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Alkalické kovy",
+    "bookRef": "Vacík · Alkalické kovy · str. 206",
+    "sourcePages": "206",
+    "sourceItem": "str. 206",
+    "question": "Čím se liší jedlá soda od pracích sody?",
+    "options": [
+      "Jedlá je NaCl, prací NaOH",
+      "Jedlá je Na₂CO₃, prací NaHCO₃",
+      "Jedlá je K₂CO₃, prací CaCO₃",
+      "Jedlá je NaHCO₃, prací Na₂CO₃"
+    ],
+    "answer": 3,
+    "title": "Jedlá je NaHCO₃, prací Na₂CO₃",
+    "paragraphs": [
+      "Jedlá soda je hydrogenuhličitan: má navíc jeden vodík a je mírnější. Teplem nebo kyselinou uvolní CO₂, a proto kypří těsto a pomáhá při pálení žáhy.",
+      "Prací soda je silněji zásaditá, změkčuje vodu a k jídlu se nehodí."
+    ],
+    "memory": "HYDROGEN = Hodná, do bábovky."
+  },
+  {
+    "id": 233,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Kovy alkalických zemin",
+    "bookRef": "Vacík · Kovy alkalických zemin · str. 207",
+    "sourcePages": "207",
+    "sourceItem": "str. 207",
+    "question": "Co se děje při hašení vápna?",
+    "options": [
+      "Oxid vápenatý reaguje s vodou a vzniká hydroxid",
+      "Uhličitan vápenatý se rozkládá teplem",
+      "Hydroxid vápenatý ztrácí vodu",
+      "Vápník hoří na vzduchu"
+    ],
+    "answer": 0,
+    "title": "Oxid vápenatý reaguje s vodou a vzniká hydroxid",
+    "paragraphs": [
+      "Pálené vápno CaO dychtivě přijme vodu, uvolní se mnoho tepla a vznikne hašené vápno Ca(OH)₂. Směs může i vařit a prskat, proto pozor na oči.",
+      "Rozklad vápence teplem je pálení vápna, tedy krok předtím. Správné pořadí je vápenec, pálené, hašené, malta."
+    ],
+    "memory": "Pálíme CO₂ pryč, hasíme vodou."
+  },
+  {
+    "id": 234,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Kovy alkalických zemin",
+    "bookRef": "Vacík · Kovy alkalických zemin · str. 207",
+    "sourcePages": "207",
+    "sourceItem": "str. 207",
+    "question": "Proč vápenná malta na zdi ztvrdne?",
+    "options": [
+      "Hydroxid vápenatý jen vyschne beze změny",
+      "Hydroxid vápenatý reaguje s CO₂ ze vzduchu na vápenec",
+      "Písek se roztaví a slije",
+      "Hydroxid vápenatý se změní na sádru"
+    ],
+    "answer": 1,
+    "title": "Hydroxid vápenatý reaguje s CO₂ ze vzduchu na vápenec",
+    "paragraphs": [
+      "Při tvrdnutí se kruh uzavře: ze vzduchu se vrátí oxid uhličitý, který z vápence odešel v peci. Vznikne CaCO₃ a ten slepí zrnka písku: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O.",
+      "Voda je tedy produktem, a proto novostavby „potí“ vlhkost. Sádra tvrdne jinak, vázáním vody."
+    ],
+    "memory": "Malta dýchá CO₂ a kamení."
+  },
+  {
+    "id": 235,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Kovy alkalických zemin",
+    "bookRef": "Vacík · Kovy alkalických zemin · str. 208",
+    "sourcePages": "208",
+    "sourceItem": "str. 208",
+    "question": "Jak tvrdne pálená sádra smíchaná s vodou?",
+    "options": [
+      "Reaguje s CO₂ na uhličitan",
+      "Voda se z ní jen odpaří",
+      "Váže vodu do krystalů a mění se na sádrovec",
+      "Rozloží se na vápno a síru"
+    ],
+    "answer": 2,
+    "title": "Váže vodu do krystalů a mění se na sádrovec",
+    "paragraphs": [
+      "Pálením sádrovce se část krystalové vody vyžene. Po smíchání s vodou si ji sádra vezme zpět a vyrostou propletené jehličky, které zkamení během několika minut.",
+      "Přitom se nepatrně zvětší, a proto dobře vyplní formu i sádrový obvaz. Tvrdne i bez vzduchu, na rozdíl od vápenné malty."
+    ],
+    "memory": "Sádra pije, malta dýchá."
+  },
+  {
+    "id": 236,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Kovy alkalických zemin",
+    "bookRef": "Vacík · Kovy alkalických zemin · str. 208",
+    "sourcePages": "208",
+    "sourceItem": "str. 208",
+    "question": "Jaká reakce stojí za rozpouštěním vápence a vznikem jeskyní?",
+    "options": [
+      "CaCO₃ → CaO + CO₂",
+      "CaO + H₂O → Ca(OH)₂",
+      "CaSO₄ + 2 H₂O ⇌ CaSO₄ · 2 H₂O",
+      "CaCO₃ + CO₂ + H₂O ⇌ Ca(HCO₃)₂"
+    ],
+    "answer": 3,
+    "title": "CaCO₃ + CO₂ + H₂O ⇌ Ca(HCO₃)₂",
+    "paragraphs": [
+      "Dešťová voda nabere v půdě CO₂ a stane se slaboučkou kyselinou. Nerozpustný vápenec změní na rozpustný hydrogenuhličitan a odnese ho.",
+      "V jeskyni CO₂ z kapky unikne, reakce běží zpět a vyloučí se krápník. Jde o tutéž rovnováhu, která dělá vodní kámen."
+    ],
+    "memory": "Tam díra, zpět krápník."
+  },
+  {
+    "id": 237,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Přechodné kovy",
+    "bookRef": "Vacík · Přechodné kovy · str. 210",
+    "sourcePages": "210",
+    "sourceItem": "str. 210",
+    "question": "Proč jsou sloučeniny přechodných kovů často barevné?",
+    "options": [
+      "Elektrony v orbitalech d pohlcují část viditelného světla",
+      "Obsahují rozpuštěný barevný plyn",
+      "Všechny přechodné kovy jsou samy barevné",
+      "Jejich jádra vyzařují světlo"
+    ],
+    "answer": 0,
+    "title": "Elektrony v orbitalech d pohlcují část viditelného světla",
+    "paragraphs": [
+      "Mezi hladinami d jsou malé energetické rozdíly, které přesně odpovídají viditelnému světlu. Látka část barev spolkne a zbytek vidíme, například modrou skalici.",
+      "Když jsou orbitaly d prázdné nebo úplně plné, jako u Zn²⁺, přeskoky chybějí a sloučeniny bývají bezbarvé."
+    ],
+    "memory": "Neúplné d = Duha."
+  },
+  {
+    "id": 238,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Přechodné kovy",
+    "bookRef": "Vacík · Přechodné kovy · str. 211",
+    "sourcePages": "211",
+    "sourceItem": "str. 211",
+    "question": "Co je ligand v koordinační sloučenině?",
+    "options": [
+      "Centrální kov, který přijímá elektronové páry",
+      "Částice, která centrálnímu atomu poskytuje elektronový pár",
+      "Anion stojící mimo hranatou závorku",
+      "Molekula vody uvolněná při reakci"
+    ],
+    "answer": 1,
+    "title": "Částice, která centrálnímu atomu poskytuje elektronový pár",
+    "paragraphs": [
+      "Centrální atom kovu má volná místa a ligandy, například NH₃, H₂O, CN⁻ nebo Cl⁻, mu nabídnou volný elektronový pár. Slovo pochází z latinského ligare, vázat.",
+      "V hemoglobinu je centrálním atomem železo a kyslík se váže jako jeden z ligandů."
+    ],
+    "memory": "LIGand = LIGuje, přivazuje se párem."
+  },
+  {
+    "id": 239,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Přechodné kovy",
+    "bookRef": "Vacík · Přechodné kovy · str. 212",
+    "sourcePages": "212",
+    "sourceItem": "str. 212",
+    "question": "Jaké je koordinační číslo a oxidační číslo železa v K₃[Fe(CN)₆]?",
+    "options": [
+      "6 a II",
+      "3 a VI",
+      "6 a III",
+      "4 a III"
+    ],
+    "answer": 2,
+    "title": "6 a III",
+    "paragraphs": [
+      "Koordinační číslo spočítáš snadno: šest skupin CN⁻ kolem železa. Oxidační číslo z nábojů: 3 · (+1) + x + 6 · (−1) = 0, tedy x = +3.",
+      "Se čtyřmi draslíky, K₄[Fe(CN)₆], by železo mělo číslo II. Je to dvojice červená a žlutá krevní sůl."
+    ],
+    "memory": "Kolik ligandů = koordinační, náboj dopočítej."
+  },
+  {
+    "id": 240,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Železo",
+    "bookRef": "Vacík · Železo · str. 215",
+    "sourcePages": "215",
+    "sourceItem": "str. 215",
+    "question": "Která látka redukuje většinu železné rudy ve vysoké peci při nepřímé redukci?",
+    "options": [
+      "Oxid uhličitý",
+      "Vápenec",
+      "Dusík ze vzduchu",
+      "Oxid uhelnatý"
+    ],
+    "answer": 3,
+    "title": "Oxid uhelnatý",
+    "paragraphs": [
+      "Koks nejdřív shoří na CO₂ a ten se s dalším žhavým uhlíkem změní na CO. Plyn CO stoupá vsázkou a bere rudě kyslík: Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂.",
+      "Přímá redukce je reakce s pevným uhlíkem dole v peci. Oxid uhličitý už další kyslík přijmout nemůže."
+    ],
+    "memory": "CO chce ještě jeden kyslík, sebere ho rudě."
+  },
+  {
+    "id": 241,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Železo",
+    "bookRef": "Vacík · Železo · str. 215",
+    "sourcePages": "215",
+    "sourceItem": "str. 215",
+    "question": "K čemu se do vysoké pece přidává vápenec?",
+    "options": [
+      "S hlušinou vytvoří strusku, která plave na železe",
+      "Zvyšuje obsah uhlíku v železe",
+      "Dodává kyslík ke spalování koksu",
+      "Snižuje teplotu v peci na bezpečnou mez"
+    ],
+    "answer": 0,
+    "title": "S hlušinou vytvoří strusku, která plave na železe",
+    "paragraphs": [
+      "Ruda obsahuje písek a další nečistoty. Vápenec se rozloží na CaO a ten je sváže do lehké, tekuté strusky. Struska plave nahoře jako olej na vodě.",
+      "Zároveň chrání železo před zpětnou oxidací a dá se využít do cementu. Teplo dodává koks."
+    ],
+    "memory": "Struska = popelnice, která plave."
+  },
+  {
+    "id": 242,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Železo",
+    "bookRef": "Vacík · Železo · str. 216",
+    "sourcePages": "216",
+    "sourceItem": "str. 216",
+    "question": "Čím se ocel liší od surového železa?",
+    "options": [
+      "Obsahuje více uhlíku a je křehčí",
+      "Obsahuje méně uhlíku a je kujná",
+      "Neobsahuje železo, ale jen chrom",
+      "Je to chemicky čisté železo"
+    ],
+    "answer": 1,
+    "title": "Obsahuje méně uhlíku a je kujná",
+    "paragraphs": [
+      "Surové železo má kolem 4 % uhlíku, je tvrdé, ale křehké. Při výrobě oceli se přebytečný uhlík spálí kyslíkem na zhruba 0,2 až 1,7 %, a materiál se dá kovat.",
+      "Úplně čisté železo je zase příliš měkké. Uhlík je tedy koření: správné množství pomůže, příliš mnoho pokazí."
+    ],
+    "memory": "Ocel = železo na uhlíkové dietě."
+  },
+  {
+    "id": 243,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Železo",
+    "bookRef": "Vacík · Železo · str. 216",
+    "sourcePages": "216",
+    "sourceItem": "str. 216",
+    "question": "Co se děje s ocelí při kalení?",
+    "options": [
+      "Pomalým ochlazením změkne",
+      "Pokryje se vrstvou zinku",
+      "Prudkým ochlazením ztvrdne, ale zkřehne",
+      "Ztratí všechen uhlík"
+    ],
+    "answer": 2,
+    "title": "Prudkým ochlazením ztvrdne, ale zkřehne",
+    "paragraphs": [
+      "Rozžhavená ocel se ponoří do vody nebo oleje. Atomy nestihnou zaujmout pohodlné uspořádání a zůstanou v napětí: ocel je velmi tvrdá, ale křehká.",
+      "Mírným ohřátím, popouštěním, se křehkost zmenší. Nanášení zinku je pozinkování."
+    ],
+    "memory": "Kalení = šok, popouštění = masáž."
+  },
+  {
+    "id": 244,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Slitiny",
+    "bookRef": "Vacík · Slitiny · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Ze kterých kovů je mosaz?",
+    "options": [
+      "Z mědi a cínu",
+      "Z olova a cínu",
+      "Z hliníku a hořčíku",
+      "Z mědi a zinku"
+    ],
+    "answer": 3,
+    "title": "Z mědi a zinku",
+    "paragraphs": [
+      "Mosaz je žlutá slitina mědi a zinku, vyrábějí se z ní kohoutky i dechové nástroje. Měď s cínem dává bronz, podle kterého se jmenuje doba bronzová.",
+      "Olovo s cínem byla klasická pájka a hliník s hořčíkem je součástí lehkých slitin pro letadla."
+    ],
+    "memory": "mosaZ = Zinek, broNz = cíN."
+  },
+  {
+    "id": 245,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Koroze",
+    "bookRef": "Vacík · Koroze · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Proč rez železo nechrání, zatímco oxid hliníku hliník ano?",
+    "options": [
+      "Rez je pórovitá a odlupuje se",
+      "Rez se rozpouští ve vodě",
+      "Rez je kov a vede proud",
+      "Rez s železem vytváří tvrdou slitinu"
+    ],
+    "answer": 0,
+    "title": "Rez je pórovitá a odlupuje se",
+    "paragraphs": [
+      "Oxid hlinitý drží na hliníku jako dokonalý lak. Rez je naopak drobivá houba, která odpadá a odkrývá čerstvý povrch, takže koroze pokračuje do hloubky.",
+      "Proto se železo natírá, zinkuje nebo se do oceli přidává chrom, který vytvoří podobný ochranný film jako hliník."
+    ],
+    "memory": "Hliník má lak, železo má drolenku."
+  },
+  {
+    "id": 246,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Koroze",
+    "bookRef": "Vacík · Koroze · str. 217",
+    "sourcePages": "217",
+    "sourceItem": "str. 217",
+    "question": "Proč auta v zimě na solených silnicích rychleji rezivějí?",
+    "options": [
+      "Sůl reaguje s lakem na výbušný chlor",
+      "Slaná voda je elektrolyt a urychluje elektrochemickou korozi",
+      "Sůl zvyšuje teplotu karoserie",
+      "Sůl pohlcuje z oceli uhlík"
+    ],
+    "answer": 1,
+    "title": "Slaná voda je elektrolyt a urychluje elektrochemickou korozi",
+    "paragraphs": [
+      "Na mokrém železe vznikají maličké galvanické články: v jednom místě železo odevzdává elektrony, na jiném je přijímá kyslík. Ionty soli obvod lépe propojí.",
+      "V suchém vzduchu rezivění téměř neběží, potřebuje vodu i kyslík. Proto pomáhá mytí podvozku."
+    ],
+    "memory": "Sůl + voda = baterie, která jí auto."
+  },
+  {
+    "id": 247,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Měď, stříbro, zlato",
+    "bookRef": "Vacík · Měď, stříbro, zlato · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Kolik procent zlata obsahuje čtrnáctikarátové zlato?",
+    "options": [
+      "14 %",
+      "Asi 75 %",
+      "Asi 58 %",
+      "100 %"
+    ],
+    "answer": 2,
+    "title": "Asi 58 %",
+    "paragraphs": [
+      "Ryzí zlato má 24 karátů, karát je tedy jedna čtyřiadvacetina: 14 : 24 = 0,583. Proto má šperk punc 585.",
+      "Osmnáctikarátové zlato má 75 %. Čisté zlato je na prsteny příliš měkké, a proto se přidává měď a stříbro. Karát u drahokamů je něco jiného, jednotka hmotnosti 0,2 g."
+    ],
+    "memory": "24 = celý, takže 14 z 24."
+  },
+  {
+    "id": 248,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Měď, stříbro, zlato",
+    "bookRef": "Vacík · Měď, stříbro, zlato · str. 218",
+    "sourcePages": "218",
+    "sourceItem": "str. 218",
+    "question": "Proč stříbrné příbory na vzduchu černají?",
+    "options": [
+      "Reagují s dusíkem na nitrid stříbrný",
+      "Pokrývají se uhlíkem z dechu",
+      "Oxidují se na bílý oxid stříbrný",
+      "Reagují se stopami sulfanu na sulfid stříbrný"
+    ],
+    "answer": 3,
+    "title": "Reagují se stopami sulfanu na sulfid stříbrný",
+    "paragraphs": [
+      "Ve vzduchu a v jídle, třeba ve vejcích, jsou stopy sloučenin síry. Na povrchu vznikne tenký černý film Ag₂S.",
+      "Měď na vzduchu naopak zezelená měděnkou. Zlato nečerná, protože je k síře i kyslíku lhostejné."
+    ],
+    "memory": "Stříbro + síra = černá."
+  },
+  {
+    "id": 249,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Měď, stříbro, zlato",
+    "bookRef": "Vacík · Měď, stříbro, zlato · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Na čem stojí klasická černobílá fotografie?",
+    "options": [
+      "Světlo rozkládá halogenidy stříbra na kovové stříbro",
+      "Světlo mění želatinu na černý uhlík",
+      "Světlo oxiduje stříbro na rez",
+      "Světlo rozpouští papír pod emulzí"
+    ],
+    "answer": 0,
+    "title": "Světlo rozkládá halogenidy stříbra na kovové stříbro",
+    "paragraphs": [
+      "Tam, kam dopadlo světlo, se v krystalcích AgBr vyloučí první atomy stříbra. Vývojka je dotáhne do viditelné černé, neosvětlený bromid pak ustalovač odstraní.",
+      "Kde bylo nejvíc světla, je nejčernější místo, vzniká tedy negativ."
+    ],
+    "memory": "Světlo → stříbro → černá."
+  },
+  {
+    "id": 250,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Rtuť",
+    "bookRef": "Vacík · Rtuť · str. 219",
+    "sourcePages": "219",
+    "sourceItem": "str. 219",
+    "question": "Který kov je za běžných podmínek kapalný?",
+    "options": [
+      "Cín",
+      "Rtuť",
+      "Olovo",
+      "Cesium"
+    ],
+    "answer": 1,
+    "title": "Rtuť",
+    "paragraphs": [
+      "Rtuť má teplotu tání −39 °C, protože její elektrony se kovové vazby účastní jen neochotně. Její slitiny se nazývají amalgámy a dříve sloužily jako zubní výplně.",
+      "Cesium taje až kolem 28 °C, cín a olovo mnohem výš. Páry rtuti jsou jedovaté, proto rozbitý teploměr nevysávej."
+    ],
+    "memory": "Rtuť = živé stříbro, teče."
+  }
+]

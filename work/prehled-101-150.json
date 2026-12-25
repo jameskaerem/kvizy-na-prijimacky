@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 101,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Polarita vazeb",
+    "bookRef": "Vacík · Polarita vazeb · str. 101",
+    "sourcePages": "101",
+    "sourceItem": "str. 101",
+    "question": "Která vazba je nejpolárnější (elektronegativity: F 4,1; O 3,5; Cl 2,8; C 2,5; H 2,2)?",
+    "options": [
+      "H–F",
+      "H–Cl",
+      "C–H",
+      "O–H"
+    ],
+    "answer": 0,
+    "title": "H–F",
+    "paragraphs": [
+      "Polarita roste s rozdílem elektronegativit. U H–F je rozdíl 1,9, u O–H 1,3, u H–Cl 0,6 a u C–H jen 0,3. Fluor je při přetahování o elektrony nejsilnější.",
+      "Elektronegativita prvku sama nestačí, rozhoduje rozdíl mezi oběma partnery. Vazba F–F je proto úplně nepolární, i když je fluor nejelektronegativnější."
+    ],
+    "memory": "Polarita = přetahovaná: počítá se rozdíl sil."
+  },
+  {
+    "id": 102,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Polarita vazeb",
+    "bookRef": "Vacík · Polarita vazeb · str. 103",
+    "sourcePages": "103",
+    "sourceItem": "str. 103",
+    "question": "Proč je molekula CO₂ nepolární, i když vazby C=O polární jsou?",
+    "options": [
+      "Uhlík a kyslík mají stejnou elektronegativitu",
+      "Je lineární a účinky obou vazeb se vzájemně vyruší",
+      "Obsahuje jen vazby mezi stejnými atomy",
+      "Oba kyslíky odevzdaly své elektrony uhlíku"
+    ],
+    "answer": 1,
+    "title": "Je lineární a účinky obou vazeb se vzájemně vyruší",
+    "paragraphs": [
+      "Představ si dva stejně silné lidi, kteří táhnou za provaz na opačné strany: nic se nepohne. V přímé molekule O=C=O se obě polární vazby přesně vyruší.",
+      "U vody by to platilo také, kdyby byla přímá. Je ale lomená, takže se účinky sečtou a voda je polární. O polaritě molekuly tedy rozhodují vazby i tvar."
+    ],
+    "memory": "Polární vazby + souměrný tvar = nepolární molekula."
+  },
+  {
+    "id": 103,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Iontové krystaly",
+    "bookRef": "Vacík · Iontové krystaly · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Co přesně vyjadřuje vzorec NaCl u kuchyňské soli?",
+    "options": [
+      "Jednu molekulu složenou ze dvou atomů",
+      "Počet atomů v nejmenším krystalku soli",
+      "Poměr iontů v krystalu, samostatné molekuly tam nejsou",
+      "Dvojici atomů spojených kovalentní vazbou"
+    ],
+    "answer": 2,
+    "title": "Poměr iontů v krystalu, samostatné molekuly tam nejsou",
+    "paragraphs": [
+      "V krystalu soli je každý sodík obklopen šesti chloridy a každý chlorid šesti sodíky, jako na trojrozměrné šachovnici. Nelze říct, který Na⁺ patří ke kterému Cl⁻.",
+      "Vzorec proto říká jen poměr 1 : 1. Skutečné molekuly mají například voda, methan nebo plynný chlorovodík."
+    ],
+    "memory": "Sůl = šachovnice, ne páry."
+  },
+  {
+    "id": 104,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Iontové krystaly",
+    "bookRef": "Vacík · Iontové krystaly · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Proč se krystal soli při úderu roztříští, zatímco kov se jen ohne?",
+    "options": [
+      "Ionty jsou v krystalu spojeny jen slabými van der Waalsovými silami",
+      "V krystalu soli jsou velké dutiny vyplněné vzduchem",
+      "Úder přemění ionty na molekuly plynu",
+      "Posunem vrstev se k sobě dostanou stejně nabité ionty a odpudí se"
+    ],
+    "answer": 3,
+    "title": "Posunem vrstev se k sobě dostanou stejně nabité ionty a odpudí se",
+    "paragraphs": [
+      "Stačí posunout vrstvu o jediné políčko a proti plusu stojí plus, proti minusu minus. Místo přitahování nastane prudké odpuzování a krystal praskne podél roviny.",
+      "V kovu jsou jen kladné ionty v „moři“ elektronů. Po posunu je to pořád stejné, proto se kov dá kovat a táhnout. Iontová vazba přitom slabá není."
+    ],
+    "memory": "Sůl: posun = plus proti plusu = prásk."
+  },
+  {
+    "id": 105,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Iontové krystaly",
+    "bookRef": "Vacík · Iontové krystaly · str. 108",
+    "sourcePages": "108",
+    "sourceItem": "str. 108",
+    "question": "Kdy chlorid sodný vede elektrický proud?",
+    "options": [
+      "V tavenině a ve vodném roztoku",
+      "Jen jako suchá pevná látka",
+      "Jen v pevném stavu a v roztoku",
+      "Nikdy, ionty nejsou volné"
+    ],
+    "answer": 0,
+    "title": "V tavenině a ve vodném roztoku",
+    "paragraphs": [
+      "K vedení proudu jsou potřeba volně pohyblivé náboje. V pevném krystalu ionty sice jsou, ale sedí na místě jako přišroubované. Roztavením nebo rozpuštěním se uvolní.",
+      "Kov vede i v pevném stavu, protože náboj v něm přenášejí elektrony, ne ionty."
+    ],
+    "memory": "Ionty musí „plavat“, aby vedly."
+  },
+  {
+    "id": 106,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Kovalentní krystaly",
+    "bookRef": "Vacík · Kovalentní krystaly · str. 109",
+    "sourcePages": "109",
+    "sourceItem": "str. 109",
+    "question": "Proč je diamant velmi tvrdý a taje až při extrémní teplotě?",
+    "options": [
+      "Drží ho silné iontové vazby mezi atomy uhlíku",
+      "Celý krystal je síť pevných kovalentních vazeb",
+      "Mezi molekulami C₆₀ působí vodíkové vazby",
+      "Volné elektrony pevně stlačují atomy uhlíku"
+    ],
+    "answer": 1,
+    "title": "Celý krystal je síť pevných kovalentních vazeb",
+    "paragraphs": [
+      "Každý uhlík je pevně spojen se čtyřmi dalšími, a tak je celý diamant vlastně jediná obrovská molekula. Aby roztál, musely by se trhat skutečné kovalentní vazby.",
+      "Podobně jsou stavěny křemen SiO₂ nebo karbid křemičitý SiC. Tyto látky se nerozpouštějí v běžných rozpouštědlech a diamant nevede proud."
+    ],
+    "memory": "Diamant = jedna obří molekula."
+  },
+  {
+    "id": 107,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Kovalentní krystaly",
+    "bookRef": "Vacík · Kovalentní krystaly · str. 112",
+    "sourcePages": "112",
+    "sourceItem": "str. 112",
+    "question": "Čím se vysvětluje, že tuhou píšeme, ale diamantem řežeme sklo?",
+    "options": [
+      "Grafit obsahuje kromě uhlíku měkké olovo",
+      "Grafit má mezi atomy ve vrstvě slabší vodíkové vazby",
+      "V grafitu drží vrstvy k sobě jen slabými silami, takže se odlupují",
+      "Atomy uhlíku v grafitu jsou větší než v diamantu"
+    ],
+    "answer": 2,
+    "title": "V grafitu drží vrstvy k sobě jen slabými silami, takže se odlupují",
+    "paragraphs": [
+      "Grafit je jako balíček papírů: každý list je pevný, ale listy po sobě snadno kloužou. Při psaní zůstávají vrstvičky uhlíku na papíru.",
+      "Uvnitř vrstvy jsou vazby naopak velmi pevné. Olovo v tužkách nebývá, název „olůvko“ je historický omyl."
+    ],
+    "memory": "Grafit = balíček papírů, diamant = lešení."
+  },
+  {
+    "id": 108,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Kovová vazba",
+    "bookRef": "Vacík · Kovová vazba · str. 110",
+    "sourcePages": "110",
+    "sourceItem": "str. 110",
+    "question": "Jak nejjednodušší model popisuje kovovou vazbu?",
+    "options": [
+      "Kationty a anionty kovu se pravidelně střídají",
+      "Atomy kovu jsou spojeny dvojicemi sdílených elektronů po dvou",
+      "Neutrální atomy drží pohromadě jen gravitace",
+      "Kationty v mřížce drží volně pohyblivé valenční elektrony"
+    ],
+    "answer": 3,
+    "title": "Kationty v mřížce drží volně pohyblivé valenční elektrony",
+    "paragraphs": [
+      "Atomy kovu dají valenční elektrony do společné kasy. Vznikne „elektronový plyn“, který obtéká kladné ionty a drží je pohromadě jako lepidlo.",
+      "Volné elektrony vysvětlují vodivost, lesk i kujnost kovů. Anionty v čistém kovu nejsou, ty patří do iontových krystalů."
+    ],
+    "memory": "Kov = kladné rozinky v těstě z elektronů."
+  },
+  {
+    "id": 109,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Mezimolekulové síly",
+    "bookRef": "Vacík · Mezimolekulové síly · str. 110",
+    "sourcePages": "110",
+    "sourceItem": "str. 110",
+    "question": "Jak mohou k sobě přilnout i zcela nepolární atomy helia nebo argonu?",
+    "options": [
+      "Nerovnoměrný pohyb elektronů vytváří krátkodobé dipóly",
+      "Vyměňují si protony a tvoří vodíkové vazby",
+      "Sdílejí elektronové páry a vytvářejí molekuly",
+      "Jejich jádra se přitahují jadernými silami"
+    ],
+    "answer": 0,
+    "title": "Nerovnoměrný pohyb elektronů vytváří krátkodobé dipóly",
+    "paragraphs": [
+      "Elektrony se v obalu stále pohybují a na okamžik jich může být víc na jedné straně. Vznikne maličký dočasný magnet, přesněji dipól, který podobně „naladí“ i sousedy.",
+      "Tyto van der Waalsovy síly jsou o dva až tři řády slabší než chemické vazby. Proto vzácné plyny zkapalní až při velmi nízké teplotě."
+    ],
+    "memory": "Dočasný dipól = krátké mrknutí elektronů."
+  },
+  {
+    "id": 110,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Mezimolekulové síly",
+    "bookRef": "Vacík · Mezimolekulové síly · str. 112",
+    "sourcePages": "112",
+    "sourceItem": "str. 112",
+    "question": "Proč je voda za běžných podmínek kapalina, zatímco těžší sulfan H₂S je plyn?",
+    "options": [
+      "Molekuly vody jsou těžší než molekuly sulfanu",
+      "Molekuly vody drží pohromadě vodíkové vazby",
+      "Vazby O–H se při varu trhají hůř než vazby H–S",
+      "Voda je iontová sloučenina a sulfan kovalentní"
+    ],
+    "answer": 1,
+    "title": "Molekuly vody drží pohromadě vodíkové vazby",
+    "paragraphs": [
+      "Mezi molekulami vody působí vodíkové vazby, jako by se molekuly držely za ruce. Kdo se drží, ten tak snadno neuteče do plynu. U sulfanu jsou tyto vazby zanedbatelné.",
+      "Pozor, při varu se netrhají vazby O–H uvnitř molekuly. Vodní pára je pořád H₂O, trhají se jen spoje mezi molekulami."
+    ],
+    "memory": "Voda se drží za ruce."
+  },
+  {
+    "id": 111,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Molekulové krystaly",
+    "bookRef": "Vacík · Molekulové krystaly · str. 112",
+    "sourcePages": "112",
+    "sourceItem": "str. 112",
+    "question": "Která vlastnost je typická pro látky s molekulovými krystaly, například jod nebo naftalen?",
+    "options": [
+      "Velká tvrdost a teplota tání nad 1 000 °C",
+      "Dobrá vodivost v pevném stavu",
+      "Nízká teplota tání a snadné vypařování",
+      "Kujnost a kovový lesk"
+    ],
+    "answer": 2,
+    "title": "Nízká teplota tání a snadné vypařování",
+    "paragraphs": [
+      "Uvnitř molekul jsou vazby pevné, ale mezi molekulami jen slabé síly. Stačí málo tepla a molekuly se rozejdou. Proto naftalen ve skříni postupně zmizí a jeho vůně je všude.",
+      "Velká tvrdost patří kovalentním krystalům, kujnost a vodivost kovům."
+    ],
+    "memory": "Molekuly drží slabě = snadno tají a voní."
+  },
+  {
+    "id": 112,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Modifikace látek",
+    "bookRef": "Vacík · Modifikace látek · str. 113",
+    "sourcePages": "113",
+    "sourceItem": "str. 113",
+    "question": "Jak se nazývá výskyt jednoho prvku ve více krystalových formách, třeba uhlíku jako diamantu a grafitu?",
+    "options": [
+      "Izotopie",
+      "Izomerie",
+      "Izomorfie",
+      "Alotropie"
+    ],
+    "answer": 3,
+    "title": "Alotropie",
+    "paragraphs": [
+      "Alotropie znamená „jiný způsob“: atomy jsou stejné, ale jinak poskládané, jako kostky, ze kterých postavíš věž, nebo most. Podobně existuje bílý, červený a černý fosfor.",
+      "Izotopy se liší neutrony v jádře, izomery jsou různé sloučeniny se stejným vzorcem a izomorfní látky jsou různé látky se stejným typem krystalu."
+    ],
+    "memory": "ALOtropie = tentýž prvek, ALe jinak poskládaný."
+  },
+  {
+    "id": 113,
+    "section": "ch-stavba",
+    "subject": "Stavba atomů a molekul",
+    "category": "Stavba atomů a molekul · Modifikace látek",
+    "bookRef": "Vacík · Modifikace látek · str. 113",
+    "sourcePages": "113",
+    "sourceItem": "str. 113",
+    "question": "Čím se liší amorfní látka, například sklo, od krystalické?",
+    "options": [
+      "Její částice nemají pravidelné uspořádání na velkou vzdálenost",
+      "Její částice se volně pohybují z místa na místo",
+      "Je vždy složena jen z jednoho prvku",
+      "Neobsahuje žádné chemické vazby"
+    ],
+    "answer": 0,
+    "title": "Její částice nemají pravidelné uspořádání na velkou vzdálenost",
+    "paragraphs": [
+      "Krystal je jako vojáci v řadách, sklo jako dav lidí, který náhle ztuhl. Kapalina tuhla tak rychle, že se částice nestihly seřadit.",
+      "Sklo proto nemá přesnou teplotu tání, ale postupně měkne. Vazby v něm jsou, chybí jen pravidelný řád."
+    ],
+    "memory": "Amorfní = beztvarý, zmrzlý nepořádek."
+  },
+  {
+    "id": 114,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Podstata chemické reakce",
+    "bookRef": "Vacík · Podstata chemické reakce · str. 113",
+    "sourcePages": "113",
+    "sourceItem": "str. 113",
+    "question": "Co se při chemické reakci zachovává?",
+    "options": [
+      "Druhy a počty molekul",
+      "Druhy a počty atomů",
+      "Rozložení elektronů",
+      "Počet chemických vazeb"
+    ],
+    "answer": 1,
+    "title": "Druhy a počty atomů",
+    "paragraphs": [
+      "Při reakci se atomy jen přeskupí, jako když rozebereš auto z kostek a postavíš dům. Kostky zůstanou tytéž, stavba je jiná. Jádra atomů se nemění.",
+      "Molekuly zanikají a vznikají nové, elektrony se přerozdělí a vazeb může být víc i méně. Přeměna jednoho prvku na jiný už je reakce jaderná."
+    ],
+    "memory": "Kostky stejné, stavba nová."
+  },
+  {
+    "id": 115,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Třídění reakcí",
+    "bookRef": "Vacík · Třídění reakcí · str. 115",
+    "sourcePages": "115",
+    "sourceItem": "str. 115",
+    "question": "Která z reakcí je heterogenní?",
+    "options": [
+      "N₂(g) + 3 H₂(g) → 2 NH₃(g)",
+      "NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)",
+      "Zn(s) + 2 HCl(aq) → ZnCl₂(aq) + H₂(g)",
+      "2 CO(g) + O₂(g) → 2 CO₂(g)"
+    ],
+    "answer": 2,
+    "title": "Zn(s) + 2 HCl(aq) → ZnCl₂(aq) + H₂(g)",
+    "paragraphs": [
+      "Heterogenní reakce probíhá na rozhraní dvou fází. Kyselina může zinek napadat jen na povrchu, tam, kde se kapalina dotýká kovu.",
+      "Ostatní reakce jsou homogenní: všechny látky jsou společně v plynu nebo v roztoku a potkávají se všude. Rozemletí pevné látky zvětší povrch, a heterogenní reakci tím zrychlí."
+    ],
+    "memory": "Hetero = různé fáze, bojuje se na hranici."
+  },
+  {
+    "id": 116,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Třídění reakcí",
+    "bookRef": "Vacík · Třídění reakcí · str. 116",
+    "sourcePages": "116",
+    "sourceItem": "str. 116",
+    "question": "K jakému typu patří reakce Fe + CuSO₄ → FeSO₄ + Cu podle vnějších změn?",
+    "options": [
+      "Skladná reakce (syntéza)",
+      "Rozkladná reakce",
+      "Podvojná přeměna",
+      "Substituce (záměna)"
+    ],
+    "answer": 3,
+    "title": "Substituce (záměna)",
+    "paragraphs": [
+      "Železo si vyměnilo místo s mědí, jako když na lavičce střídá jeden hráč druhého. Jeden prvek vystřídal jiný ve sloučenině, a to je substituce.",
+      "Při podvojné přeměně by si partnery vyměnily dvě sloučeniny. Tato reakce je zároveň redoxní, protože se dělí podle různých hledisek současně."
+    ],
+    "memory": "Substituce = střídání hráče."
+  },
+  {
+    "id": 117,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Třídění reakcí",
+    "bookRef": "Vacík · Třídění reakcí · str. 116",
+    "sourcePages": "116",
+    "sourceItem": "str. 116",
+    "question": "Jak se liší homolytické a heterolytické štěpení vazby?",
+    "options": [
+      "Homolýza dá dva radikály, heterolýza ionty",
+      "Homolýza dá ionty, heterolýza dva radikály",
+      "Homolýza štěpí jen vazby mezi různými prvky",
+      "Heterolýza štěpí dvojné vazby, homolýza jednoduché"
+    ],
+    "answer": 0,
+    "title": "Homolýza dá dva radikály, heterolýza ionty",
+    "paragraphs": [
+      "Vazbu tvoří dva elektrony. Při homolýze se rozdělí spravedlivě, každý atom dostane jeden, a vzniknou radikály. Při heterolýze si oba elektrony nechá silnější partner a vzniknou ionty.",
+      "Homo znamená stejný, hetero různý: slovo popisuje dělení elektronů."
+    ],
+    "memory": "HOMO = napůl (radikály), HETERO = jeden bere vše (ionty)."
+  },
+  {
+    "id": 118,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Třídění reakcí",
+    "bookRef": "Vacík · Třídění reakcí · str. 118",
+    "sourcePages": "118",
+    "sourceItem": "str. 118",
+    "question": "Jak zní zkrácený iontový zápis každé neutralizace silné kyseliny silným hydroxidem?",
+    "options": [
+      "Na⁺ + Cl⁻ → NaCl",
+      "H⁺ + OH⁻ → H₂O",
+      "2 H⁺ + O²⁻ → H₂O",
+      "H₂ + OH⁻ → H₃O⁻"
+    ],
+    "answer": 1,
+    "title": "H⁺ + OH⁻ → H₂O",
+    "paragraphs": [
+      "Sodné a chloridové ionty plavou v roztoku před reakcí i po ní, jsou to jen diváci. Skutečně se děje jediná věc: H⁺ a OH⁻ se spojí na vodu.",
+      "Proto se při neutralizaci zředěných silných kyselin a hydroxidů uvolňuje vždy skoro stejné teplo na jeden mol vody."
+    ],
+    "memory": "Škrtni diváky, zůstane voda."
+  },
+  {
+    "id": 119,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Třídění reakcí",
+    "bookRef": "Vacík · Třídění reakcí · str. 119",
+    "sourcePages": "119",
+    "sourceItem": "str. 119",
+    "question": "Který děj charakterizuje protolytickou reakci?",
+    "options": [
+      "Přenos elektronu mezi látkami",
+      "Přenos neutronu mezi jádry",
+      "Přenos protonu H⁺ mezi látkami",
+      "Vznik nerozpustné sraženiny"
+    ],
+    "answer": 2,
+    "title": "Přenos protonu H⁺ mezi látkami",
+    "paragraphs": [
+      "Protolytické reakce jsou reakce kyselin a zásad: jedna látka proton H⁺ dá, druhá ho vezme. Je to jako přihrávka míče.",
+      "Přenos elektronů je znakem redoxních reakcí. Vodíkový kation je opravdu jen holý proton, protože vodík o svůj jediný elektron přišel."
+    ],
+    "memory": "PROTOlytická = PROTOn, redoxní = elektron."
+  },
+  {
+    "id": 120,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kinetika",
+    "bookRef": "Vacík · Kinetika · str. 119",
+    "sourcePages": "119",
+    "sourceItem": "str. 119",
+    "question": "Čím se zabývá reakční kinetika?",
+    "options": [
+      "Tím, kolik tepla se při reakci uvolní",
+      "Tím, zda je reakce energeticky možná",
+      "Elektrickým proudem v galvanických článcích",
+      "Rychlostí reakcí a vlivy, které ji mění"
+    ],
+    "answer": 3,
+    "title": "Rychlostí reakcí a vlivy, které ji mění",
+    "paragraphs": [
+      "Termodynamika říká, zda reakce může běžet, kinetika jak rychle. Papír na vzduchu by podle energie hořet „mohl“, ale bez zápalky vydrží v knihovně staletí.",
+      "Teplo reakce studuje termochemie. Řecké kinesis znamená pohyb, stejně jako v kinu."
+    ],
+    "memory": "KINETIKA = jak rychle, jako KINO = pohyb."
+  },
+  {
+    "id": 121,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kinetika",
+    "bookRef": "Vacík · Kinetika · str. 120",
+    "sourcePages": "120",
+    "sourceItem": "str. 120",
+    "question": "Jak se nazývá krok řetězové reakce, který vytváří první radikály?",
+    "options": [
+      "Iniciace",
+      "Propagace",
+      "Terminace",
+      "Eliminace"
+    ],
+    "answer": 0,
+    "title": "Iniciace",
+    "paragraphs": [
+      "Iniciace je jiskra: světlo nebo teplo rozštípne molekulu, například Cl₂ na dva radikály Cl·. Při propagaci radikál zreaguje a vytvoří další radikál, jako padající řada domina.",
+      "Terminace řetěz ukončí, protože se dva radikály spojí. Eliminace je něco jiného, odštěpení malé molekuly."
+    ],
+    "memory": "Start (iniciace), běh (propagace), cíl (terminace)."
+  },
+  {
+    "id": 122,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kinetika",
+    "bookRef": "Vacík · Kinetika · str. 121",
+    "sourcePages": "121",
+    "sourceItem": "str. 121",
+    "question": "V reakci N₂ + 3 H₂ → 2 NH₃ ubývá dusík rychlostí 0,2 mol · dm⁻³ · s⁻¹. Jak rychle ubývá vodík?",
+    "options": [
+      "0,2 mol · dm⁻³ · s⁻¹",
+      "0,6 mol · dm⁻³ · s⁻¹",
+      "0,4 mol · dm⁻³ · s⁻¹",
+      "0,07 mol · dm⁻³ · s⁻¹"
+    ],
+    "answer": 1,
+    "title": "0,6 mol · dm⁻³ · s⁻¹",
+    "paragraphs": [
+      "Na každou molekulu dusíku se spotřebují tři molekuly vodíku. Vodík proto mizí třikrát rychleji: 3 · 0,2 = 0,6. Amoniak přitom vzniká rychlostí 0,4.",
+      "Aby měla celá reakce jen jednu rychlost, dělí se každá hodnota svým koeficientem. Vyjde vždy 0,2."
+    ],
+    "memory": "Rychlosti látek jsou v poměru koeficientů 1 : 3 : 2."
+  },
+  {
+    "id": 123,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kinetika",
+    "bookRef": "Vacík · Kinetika · str. 122",
+    "sourcePages": "122",
+    "sourceItem": "str. 122",
+    "question": "Rychlost jednoduché reakce je v = k·[A]·[B]. Co se stane, když zdvojnásobíme koncentraci A i B?",
+    "options": [
+      "Rychlost vzroste dvakrát",
+      "Rychlost vzroste osmkrát",
+      "Rychlost vzroste čtyřikrát",
+      "Rychlost se nezmění"
+    ],
+    "answer": 2,
+    "title": "Rychlost vzroste čtyřikrát",
+    "paragraphs": [
+      "Reakce potřebuje, aby se A srazilo s B. Dvakrát víc A i dvakrát víc B znamená 2 · 2 = 4krát víc srážek, jako když je na parketu dvakrát víc kluků i holek.",
+      "Rychlostní konstanta k se přitom nemění, ta závisí na teplotě, ne na koncentraci."
+    ],
+    "memory": "2 × 2 = 4: počítají se možné dvojice."
+  },
+  {
+    "id": 124,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kinetika",
+    "bookRef": "Vacík · Kinetika · str. 122",
+    "sourcePages": "122",
+    "sourceItem": "str. 122",
+    "question": "Co se zjišťuje jako řád reakce?",
+    "options": [
+      "Pořadí reakce v reakčním mechanismu",
+      "Počet všech vznikajících produktů",
+      "Součet hmotností reagujících látek",
+      "Součet exponentů u koncentrací v kinetické rovnici"
+    ],
+    "answer": 3,
+    "title": "Součet exponentů u koncentrací v kinetické rovnici",
+    "paragraphs": [
+      "Je-li v = k·[A]·[B]², jsou exponenty 1 a 2 a reakce je třetího řádu. Exponent říká, jak citlivě rychlost na danou látku reaguje.",
+      "Řád se zjišťuje pokusem. Z vyčíslené rovnice složené reakce ho obecně vyčíst nelze, protože celkovou rychlost určuje nejpomalejší krok."
+    ],
+    "memory": "Řád = sečti exponenty, a exponenty změř."
+  },
+  {
+    "id": 125,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kinetika",
+    "bookRef": "Vacík · Kinetika · str. 122",
+    "sourcePages": "122",
+    "sourceItem": "str. 122",
+    "question": "Proč zvýšení teploty většinou výrazně zrychlí reakci?",
+    "options": [
+      "Víc částic má energii alespoň rovnou aktivační energii",
+      "Aktivační energie s teplotou klesá na nulu",
+      "Částice se zvětší a snáze se trefí",
+      "Zvětší se počet molů výchozích látek"
+    ],
+    "answer": 0,
+    "title": "Víc částic má energii alespoň rovnou aktivační energii",
+    "paragraphs": [
+      "Aktivační energie je zeď, kterou musí částice přeskočit. Zahřátím se zeď nesníží, ale přibude silných skokanů. Proto jídlo v lednici vydrží déle než na lince.",
+      "Orientačně se při ohřátí o 10 °C zrychlí reakce dvakrát až čtyřikrát. Zeď samotnou snižuje až katalyzátor, který nabídne jinou cestu."
+    ],
+    "memory": "Teplo = lepší skokani, katalyzátor = nižší zeď."
+  },
+  {
+    "id": 126,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kinetika",
+    "bookRef": "Vacík · Kinetika · str. 123",
+    "sourcePages": "123",
+    "sourceItem": "str. 123",
+    "question": "Kdy je srážka dvou molekul podle srážkové teorie účinná?",
+    "options": [
+      "Mají stejnou hmotnost a stejnou rychlost",
+      "Mají dostatečnou energii a jsou vhodně natočené",
+      "Srazí se úplně libovolně, každá srážka vede k reakci",
+      "Mají opačný elektrický náboj"
+    ],
+    "answer": 1,
+    "title": "Mají dostatečnou energii a jsou vhodně natočené",
+    "paragraphs": [
+      "Zasunout klíč do zámku nestačí silou, musí být i správně otočený. Molekuly se srážejí neustále, ale naprostá většina srážek skončí jen odražením.",
+      "Náboj ani stejná hmotnost nejsou podmínkou, reagují i neutrální molekuly."
+    ],
+    "memory": "Účinná srážka = dost síly + správný úhel."
+  },
+  {
+    "id": 127,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kinetika",
+    "bookRef": "Vacík · Kinetika · str. 123",
+    "sourcePages": "123",
+    "sourceItem": "str. 123",
+    "question": "Co je aktivovaný komplex?",
+    "options": [
+      "Stálý konečný produkt reakce s nejnižší energií",
+      "Katalyzátor navázaný na stěnu nádoby",
+      "Nestálé seskupení, kde staré vazby slábnou a nové se tvoří",
+      "Komplexní sloučenina kovu s ligandy"
+    ],
+    "answer": 2,
+    "title": "Nestálé seskupení, kde staré vazby slábnou a nové se tvoří",
+    "paragraphs": [
+      "Je to okamžik uprostřed výměny: partneři se ještě úplně nepustili, a noví se už chytají. Energie je v tu chvíli nejvyšší, jako na vrcholu kopce.",
+      "Komplex se může rozpadnout na produkty, ale také zpět na výchozí látky. S komplexními sloučeninami kovů má společné jen slovo."
+    ],
+    "memory": "Vrchol kopce: jednou nohou tam, druhou tady."
+  },
+  {
+    "id": 128,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Katalýza",
+    "bookRef": "Vacík · Katalýza · str. 125",
+    "sourcePages": "125",
+    "sourceItem": "str. 125",
+    "question": "Co platí o katalyzátoru po skončení reakce?",
+    "options": [
+      "Spotřebuje se spolu s výchozími látkami",
+      "Stane se jedním z produktů reakce",
+      "Zvětší svou hmotnost o vzniklé teplo",
+      "Zůstává v původním množství"
+    ],
+    "answer": 3,
+    "title": "Zůstává v původním množství",
+    "paragraphs": [
+      "Katalyzátor je jako dohazovač: seznámí partnery, urychlí svatbu a jde pomáhat dál. Do reakce vstoupí, ale na konci se obnoví. V rovnici se proto píše nad šipku.",
+      "Právě proto stačí malé množství. V autě pracuje katalyzátor výfukových plynů s tenkou vrstvou platinových kovů mnoho let."
+    ],
+    "memory": "Katalyzátor = dohazovač, sám se nevdá."
+  },
+  {
+    "id": 129,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Katalýza",
+    "bookRef": "Vacík · Katalýza · str. 125",
+    "sourcePages": "125",
+    "sourceItem": "str. 125",
+    "question": "Jak se nazývá jev, kdy reakci urychluje její vlastní produkt?",
+    "options": [
+      "Autokatalýza",
+      "Heterogenní katalýza",
+      "Inhibice",
+      "Autoprotolýza"
+    ],
+    "answer": 0,
+    "title": "Autokatalýza",
+    "paragraphs": [
+      "Reakce si sama vyrábí pomocníka. Zpočátku běží pomalu, a jak produktu přibývá, zrychluje, podobně jako se šíří dobrá zpráva.",
+      "Heterogenní katalýza znamená, že katalyzátor je v jiné fázi, například pevné železo a plyny. Autoprotolýza je předávání protonu mezi stejnými molekulami, třeba u vody."
+    ],
+    "memory": "AUTO = sám sobě katalyzátorem."
+  },
+  {
+    "id": 130,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Katalýza",
+    "bookRef": "Vacík · Katalýza · str. 126",
+    "sourcePages": "126",
+    "sourceItem": "str. 126",
+    "question": "Který kov katalyzuje průmyslovou výrobu amoniaku z dusíku a vodíku?",
+    "options": [
+      "Hliník",
+      "Železo",
+      "Olovo",
+      "Sodík"
+    ],
+    "answer": 1,
+    "title": "Železo",
+    "paragraphs": [
+      "Molekula N₂ má pevnou trojnou vazbu. Na povrchu železa se rozštěpí na atomy, ty potom postupně přibírají vodík a vzniklý amoniak se z povrchu uvolní.",
+      "Železo je pevné a plyny kolem něj proudí, jde tedy o heterogenní katalýzu. Proto se používá v podobě s co největším povrchem."
+    ],
+    "memory": "Amoniak se rodí na železe."
+  },
+  {
+    "id": 131,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Katalýza",
+    "bookRef": "Vacík · Katalýza · str. 126",
+    "sourcePages": "126",
+    "sourceItem": "str. 126",
+    "question": "Jak působí katalytický jed?",
+    "options": [
+      "Zvýší teplotu reakční směsi nad bod varu",
+      "Přemění produkty zpět na výchozí látky",
+      "Obsadí povrch katalyzátoru a vyřadí ho z činnosti",
+      "Zvětší účinný povrch katalyzátoru"
+    ],
+    "answer": 2,
+    "title": "Obsadí povrch katalyzátoru a vyřadí ho z činnosti",
+    "paragraphs": [
+      "Katalyzátor pracuje jen na svých aktivních místech. Jed si na ně sedne a nechce odejít, jako auto zaparkované před garáží. Reakce se pak skoro zastaví.",
+      "Typickým jedem jsou sloučeniny síry nebo olovo. Proto se do aut s katalyzátorem nesmí olovnatý benzin."
+    ],
+    "memory": "Katalytický jed = ucpaný parkovací flek."
+  },
+  {
+    "id": 132,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kinetika",
+    "bookRef": "Vacík · Kinetika · str. 127",
+    "sourcePages": "127",
+    "sourceItem": "str. 127",
+    "question": "Která dílčí reakce určuje celkovou rychlost složené reakce?",
+    "options": [
+      "Nejrychlejší",
+      "Vždy první",
+      "Vždy poslední",
+      "Nejpomalejší"
+    ],
+    "answer": 3,
+    "title": "Nejpomalejší",
+    "paragraphs": [
+      "Na dálnici se třemi pruhy a jedním zúžením projede jen tolik aut, kolik jich pustí zúžení. Stejně tak je celá reakce tak rychlá jako její nejpomalejší krok.",
+      "Pomalý krok může být první, prostřední i poslední. Chceme-li reakci urychlit, má smysl zasáhnout právě tam."
+    ],
+    "memory": "Řetěz je tak rychlý jako jeho nejpomalejší článek."
+  },
+  {
+    "id": 133,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Energetika",
+    "bookRef": "Vacík · Energetika · str. 127",
+    "sourcePages": "127",
+    "sourceItem": "str. 127",
+    "question": "Která veličina je stavovou funkcí?",
+    "options": [
+      "Vnitřní energie",
+      "Teplo",
+      "Práce",
+      "Uražená dráha"
+    ],
+    "answer": 0,
+    "title": "Vnitřní energie",
+    "paragraphs": [
+      "Stavová funkce závisí jen na tom, kde soustava je, ne kudy tam došla. Nadmořská výška vrcholu je stejná, ať jdeš lanovkou, nebo pěšky.",
+      "Teplo a práce popisují cestu, tedy způsob předání energie. Těleso nemá v sobě „uložené teplo“, má vnitřní energii."
+    ],
+    "memory": "Stav = výška kopce, teplo a práce = cesta."
+  },
+  {
+    "id": 134,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Energetika",
+    "bookRef": "Vacík · Energetika · str. 128",
+    "sourcePages": "128",
+    "sourceItem": "str. 128",
+    "question": "Soustava přijala teplo 500 J a okolí na ní vykonalo práci 200 J. Jak se změnila její vnitřní energie?",
+    "options": [
+      "Vzrostla o 300 J",
+      "Vzrostla o 700 J",
+      "Klesla o 300 J",
+      "Klesla o 700 J"
+    ],
+    "answer": 1,
+    "title": "Vzrostla o 700 J",
+    "paragraphs": [
+      "Vnitřní energie je bankovní účet: teplo i práce jsou dva způsoby vkladu. Oba tu přicházejí dovnitř, takže 500 + 200 = 700 J.",
+      "Kdyby soustava práci sama vykonala, byl by to výběr z účtu a energie by vzrostla jen o 300 J. Vždy si ujasni, kdo na kom práci koná."
+    ],
+    "memory": "ΔU = Q + W: vklady na energetický účet."
+  },
+  {
+    "id": 135,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Energetika",
+    "bookRef": "Vacík · Energetika · str. 128",
+    "sourcePages": "128",
+    "sourceItem": "str. 128",
+    "question": "Proč se při reakcích v otevřené nádobě používá entalpie?",
+    "options": [
+      "Její hodnota je při stálém tlaku vždy nulová",
+      "Udává rychlost reakce na vzduchu",
+      "Její změna se rovná teplu při stálém tlaku",
+      "Nezávisí na množství reagujících látek"
+    ],
+    "answer": 2,
+    "title": "Její změna se rovná teplu při stálém tlaku",
+    "paragraphs": [
+      "V kádince je tlak stále stejný jako okolní vzduch. Teplo, které reakce vymění s okolím, je pak přesně rovno změně entalpie ΔH. Proto se tato veličina tak dobře hodí do tabulek.",
+      "Při stálém objemu, například v uzavřené bombě, odpovídá teplo změně vnitřní energie ΔU."
+    ],
+    "memory": "Stálý tlak → ΔH, stálý objem → ΔU."
+  },
+  {
+    "id": 136,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Termochemie",
+    "bookRef": "Vacík · Termochemie · str. 129",
+    "sourcePages": "129",
+    "sourceItem": "str. 129",
+    "question": "Co znamená, že má reakce ΔH = −92 kJ · mol⁻¹?",
+    "options": [
+      "Spotřebovává teplo z okolí",
+      "Probíhá velmi pomalu",
+      "Neproběhne bez katalyzátoru",
+      "Uvolňuje teplo do okolí"
+    ],
+    "answer": 3,
+    "title": "Uvolňuje teplo do okolí",
+    "paragraphs": [
+      "Znaménko se píše z pohledu soustavy. Minus znamená, že soustava energii ztratila, a tu dostalo okolí, takže se ohřeje. Takovou reakci nazýváme exotermická.",
+      "Kladné ΔH patří endotermické reakci, například tepelnému rozkladu vápence. O rychlosti hodnota ΔH nic neříká."
+    ],
+    "memory": "Minus = soustava zchudla, okolí hřeje."
+  },
+  {
+    "id": 137,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Termochemie",
+    "bookRef": "Vacík · Termochemie · str. 129",
+    "sourcePages": "129",
+    "sourceItem": "str. 129",
+    "question": "Vznik CO₂ a H₂ z CO a vodní páry má ΔH = −41 kJ · mol⁻¹. Jaké ΔH má opačná reakce?",
+    "options": [
+      "+41 kJ · mol⁻¹",
+      "−41 kJ · mol⁻¹",
+      "0 kJ · mol⁻¹",
+      "−82 kJ · mol⁻¹"
+    ],
+    "answer": 0,
+    "title": "+41 kJ · mol⁻¹",
+    "paragraphs": [
+      "Cesta dolů z kopce vrátí přesně tolik energie, kolik stojí cesta nahoru. Obrácená reakce má proto stejně velké teplo s opačným znaménkem. To je první termochemický zákon (Lavoisierův a Laplaceův).",
+      "Kdyby čísla neseděla, dala by se energie vyrábět pouhým opakováním reakce tam a zpět, a to není možné."
+    ],
+    "memory": "Otočíš reakci, otočíš znaménko."
+  },
+  {
+    "id": 138,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Termochemie",
+    "bookRef": "Vacík · Termochemie · str. 130",
+    "sourcePages": "130",
+    "sourceItem": "str. 130",
+    "question": "Hoření uhlíku na CO₂ má ΔH = −393 kJ · mol⁻¹, hoření CO na CO₂ má −283 kJ · mol⁻¹. Jaké ΔH má vznik CO z uhlíku a kyslíku?",
+    "options": [
+      "−676 kJ · mol⁻¹",
+      "−110 kJ · mol⁻¹",
+      "+110 kJ · mol⁻¹",
+      "−283 kJ · mol⁻¹"
+    ],
+    "answer": 1,
+    "title": "−110 kJ · mol⁻¹",
+    "paragraphs": [
+      "Podle Hessova zákona dá přímá cesta stejné teplo jako cesta přes mezistanici: −393 = x + (−283). Tedy x = −393 + 283 = −110.",
+      "Je to jako výlet s přestupem: součet úseků se rovná celé trase. Díky tomu lze spočítat i reakce, které se přímo měří špatně."
+    ],
+    "memory": "Hess: celek = součet úseků."
+  },
+  {
+    "id": 139,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Termochemie",
+    "bookRef": "Vacík · Termochemie · str. 130",
+    "sourcePages": "130",
+    "sourceItem": "str. 130",
+    "question": "Jaké je standardní slučovací teplo kyslíku O₂?",
+    "options": [
+      "Záporné, protože kyslík podporuje hoření",
+      "Kladné, protože se musí štěpit dvojná vazba",
+      "Nulové, protože jde o prvek v nejstálejší podobě",
+      "Nedá se určit, kyslík není sloučenina"
+    ],
+    "answer": 2,
+    "title": "Nulové, protože jde o prvek v nejstálejší podobě",
+    "paragraphs": [
+      "Slučovací teplo říká, kolik tepla se vymění při vzniku látky z prvků. Kyslík už prvek je, takže není co slučovat a hodnota je z definice nula.",
+      "Je to jako hladina moře pro výšky hor: dohodnuté nulové místo, od kterého se vše měří. Ozon O₃ už nulové teplo nemá."
+    ],
+    "memory": "Prvky = hladina moře = 0."
+  },
+  {
+    "id": 140,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Termochemie",
+    "bookRef": "Vacík · Termochemie · str. 131",
+    "sourcePages": "131",
+    "sourceItem": "str. 131",
+    "question": "Jak vypočítáme reakční teplo ze slučovacích tepel?",
+    "options": [
+      "Součet u výchozích látek minus součet u produktů",
+      "Součet u produktů plus součet u výchozích látek",
+      "Součin tepel produktů dělený součinem tepel výchozích látek",
+      "Součet u produktů minus součet u výchozích látek"
+    ],
+    "answer": 3,
+    "title": "Součet u produktů minus součet u výchozích látek",
+    "paragraphs": [
+      "Změna je vždy konec minus začátek, stejně jako u výšky: vrchol minus údolí. Nesmíš zapomenout vynásobit každé teplo jeho koeficientem.",
+      "U spalných tepel je to obráceně, výchozí látky minus produkty, protože spalování směřuje od látek k oxidům."
+    ],
+    "memory": "Slučovací: konec − začátek. Spalná: obráceně."
+  },
+  {
+    "id": 141,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Termochemie",
+    "bookRef": "Vacík · Termochemie · str. 132",
+    "sourcePages": "132",
+    "sourceItem": "str. 132",
+    "question": "Energie vazeb jsou H–H 435, I–I 150 a H–I 299 kJ · mol⁻¹. Jaké je ΔH reakce H₂ + I₂ → 2 HI?",
+    "options": [
+      "−13 kJ · mol⁻¹",
+      "+13 kJ · mol⁻¹",
+      "+286 kJ · mol⁻¹",
+      "−286 kJ · mol⁻¹"
+    ],
+    "answer": 0,
+    "title": "−13 kJ · mol⁻¹",
+    "paragraphs": [
+      "Roztrhnout staré vazby stojí 435 + 150 = 585 kJ. Vznikem dvou vazeb H–I se vrátí 2 · 299 = 598 kJ. Vrátí se tedy o 13 kJ víc, reakce teplo uvolní a znaménko je minus.",
+      "Hodnota +286 vyjde, když zapomeneš, že vznikají dvě vazby H–I."
+    ],
+    "memory": "Zaplať za trhání, inkasuj za lepení."
+  },
+  {
+    "id": 142,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Entropie a Gibbsova energie",
+    "bookRef": "Vacík · Entropie a Gibbsova energie · str. 133",
+    "sourcePages": "133",
+    "sourceItem": "str. 133",
+    "question": "Při kterém ději entropie (neuspořádanost) soustavy roste?",
+    "options": [
+      "Mrznutí vody na led",
+      "Rozpouštění krystalku soli ve vodě",
+      "Kondenzace vodní páry",
+      "Vznik amoniaku z dusíku a vodíku"
+    ],
+    "answer": 1,
+    "title": "Rozpouštění krystalku soli ve vodě",
+    "paragraphs": [
+      "Entropie je míra nepořádku. V krystalu mají ionty přesná místa, po rozpuštění se rozptýlí všude, jako když rozházíš srovnané kostky.",
+      "Při mrznutí a kondenzaci se částice naopak uspořádají. Při vzniku amoniaku se ze čtyř molekul plynu stanou dvě, takže nepořádku ubude."
+    ],
+    "memory": "Rozptýlit = víc entropie, srovnat = méně."
+  },
+  {
+    "id": 143,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Entropie a Gibbsova energie",
+    "bookRef": "Vacík · Entropie a Gibbsova energie · str. 134",
+    "sourcePages": "134",
+    "sourceItem": "str. 134",
+    "question": "Která podmínka platí pro samovolný děj při stálé teplotě a tlaku?",
+    "options": [
+      "Gibbsova energie roste (ΔG > 0)",
+      "Entalpie vždy klesá (ΔH < 0)",
+      "Gibbsova energie klesá (ΔG < 0)",
+      "Entropie soustavy vždy klesá (ΔS < 0)"
+    ],
+    "answer": 2,
+    "title": "Gibbsova energie klesá (ΔG < 0)",
+    "paragraphs": [
+      "Gibbsova energie je jako výška v krajině: míč se sám kutálí jen dolů. V nejnižším bodě se zastaví a nastane rovnováha, kde ΔG = 0.",
+      "Sám pokles entalpie nestačí. Led nad 0 °C taje sám od sebe, i když teplo spotřebovává, protože převáží růst nepořádku."
+    ],
+    "memory": "ΔG dolů = jde to samo."
+  },
+  {
+    "id": 144,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Entropie a Gibbsova energie",
+    "bookRef": "Vacík · Entropie a Gibbsova energie · str. 134",
+    "sourcePages": "134",
+    "sourceItem": "str. 134",
+    "question": "Proč se vápenec CaCO₃ rozkládá až při vysoké teplotě?",
+    "options": [
+      "Reakce teplo uvolňuje a růst teploty ji tím podporuje",
+      "Entropie při reakci klesá a teplo ji musí doplnit",
+      "Vápenec se nejdřív musí celý odpařit",
+      "Reakce teplo spotřebuje a růst entropie převáží až při velkém T"
+    ],
+    "answer": 3,
+    "title": "Reakce teplo spotřebuje a růst entropie převáží až při velkém T",
+    "paragraphs": [
+      "V rovnici ΔG = ΔH − T·ΔS jde ΔH proti reakci, ale vzniká plyn CO₂, takže ΔS je kladné. Čím vyšší T, tím větší váhu má člen T·ΔS, až nakonec vyhraje.",
+      "Je to jako přetahovaná, ve které teplota posiluje jedno družstvo. U vápence to nastane zhruba nad 800 °C, proto se vápno pálí v peci."
+    ],
+    "memory": "Velké T dává sílu entropii."
+  },
+  {
+    "id": 145,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Entropie a Gibbsova energie",
+    "bookRef": "Vacík · Entropie a Gibbsova energie · str. 134",
+    "sourcePages": "134",
+    "sourceItem": "str. 134",
+    "question": "Která reakce je samovolná při každé teplotě?",
+    "options": [
+      "Exotermická, při které entropie roste",
+      "Endotermická, při které entropie klesá",
+      "Exotermická, při které entropie klesá",
+      "Endotermická, při které entropie roste"
+    ],
+    "answer": 0,
+    "title": "Exotermická, při které entropie roste",
+    "paragraphs": [
+      "Když ΔH < 0 a ΔS > 0, oba členy rovnice ΔG = ΔH − T·ΔS táhnou dolů. Příkladem je rozklad peroxidu vodíku na vodu a kyslík.",
+      "Opačná kombinace neproběhne sama nikdy. U zbývajících dvou rozhoduje teplota: endotermické s růstem entropie potřebují teplo, exotermické s poklesem naopak chlad."
+    ],
+    "memory": "Hřeje a rozptyluje = jde vždycky."
+  },
+  {
+    "id": 146,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Entropie a Gibbsova energie",
+    "bookRef": "Vacík · Entropie a Gibbsova energie · str. 136",
+    "sourcePages": "136",
+    "sourceItem": "str. 136",
+    "question": "Směs vodíku a kyslíku má k reakci záporné ΔG, přesto při pokojové teplotě vydrží beze změny. Proč?",
+    "options": [
+      "Reakce je ve skutečnosti energeticky nevýhodná",
+      "Chybí jí energie k překonání aktivační bariéry",
+      "Vodík s kyslíkem nemůže reagovat bez vody",
+      "Plyny se navzájem nemísí"
+    ],
+    "answer": 1,
+    "title": "Chybí jí energie k překonání aktivační bariéry",
+    "paragraphs": [
+      "Záporné ΔG říká jen, že je reakce výhodná, ne že hned začne. Balvan nad údolím také nespadne, dokud ho někdo nepostrčí přes hranu.",
+      "Tím postrčením je jiskra nebo katalyzátor, třeba platina. Pak směs prudce vybuchne. Možnost a rychlost jsou dvě různé otázky."
+    ],
+    "memory": "ΔG = smí to? Aktivační energie = rozjede se to?"
+  },
+  {
+    "id": 147,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Rovnováha",
+    "bookRef": "Vacík · Rovnováha · str. 136",
+    "sourcePages": "136",
+    "sourceItem": "str. 136",
+    "question": "Co znamená, že je chemická rovnováha dynamická?",
+    "options": [
+      "Obě reakce se úplně zastavily",
+      "Koncentrace látek se stále střídavě mění",
+      "Přímá i zpětná reakce běží dál stejnou rychlostí",
+      "Množství výchozích látek a produktů je stejné"
+    ],
+    "answer": 2,
+    "title": "Přímá i zpětná reakce běží dál stejnou rychlostí",
+    "paragraphs": [
+      "Představ si eskalátor dolů a člověka, který po něm stejně rychle běží nahoru: pohyb je pořád, poloha se nemění. Kolik látky vznikne, tolik se jí zase rozloží.",
+      "Stejné rychlosti neznamenají stejná množství. V rovnováze může být 99 % produktů a jen 1 % výchozích látek."
+    ],
+    "memory": "Rovnováha = běh proti eskalátoru."
+  },
+  {
+    "id": 148,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Rovnováha",
+    "bookRef": "Vacík · Rovnováha · str. 137",
+    "sourcePages": "137",
+    "sourceItem": "str. 137",
+    "question": "Jak se zapíše rovnovážná konstanta reakce H₂ + I₂ ⇌ 2 HI?",
+    "options": [
+      "2·[HI] / ([H₂] + [I₂])",
+      "[H₂]·[I₂] / [HI]²",
+      "[HI] / ([H₂]·[I₂])",
+      "[HI]² / ([H₂]·[I₂])"
+    ],
+    "answer": 3,
+    "title": "[HI]² / ([H₂]·[I₂])",
+    "paragraphs": [
+      "Nahoru patří produkty, dolů výchozí látky, a koeficient z rovnice se stane mocninou. Dvě molekuly HI proto znamenají [HI] na druhou.",
+      "Koncentrace se násobí, nesčítají. Převrácený zlomek by patřil opačné reakci, tedy rozkladu jodovodíku."
+    ],
+    "memory": "Produkty nahoře, koeficient = mocnina."
+  },
+  {
+    "id": 149,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Rovnováha",
+    "bookRef": "Vacík · Rovnováha · str. 139",
+    "sourcePages": "139",
+    "sourceItem": "str. 139",
+    "question": "Jak zvýšíme výtěžek esteru při reakci kyseliny octové s ethanolem?",
+    "options": [
+      "Vznikající ester průběžně oddestilujeme",
+      "Přidáme do směsi více vody",
+      "Přidáme do směsi hotový ester",
+      "Zvětšíme tlak nad kapalnou směsí"
+    ],
+    "answer": 0,
+    "title": "Vznikající ester průběžně oddestilujeme",
+    "paragraphs": [
+      "Rovnováha se chová jako hospodář, který doplňuje, co z police zmizí. Odebíráš-li ester, soustava vyrábí další. Podobně pomůže nadbytek ethanolu nebo odstranění vody.",
+      "Přidání produktu, tedy vody či esteru, naopak posune reakci zpět. Tlak má význam jen tam, kde se mění množství plynů."
+    ],
+    "memory": "Le Chatelier: ber produkt, dostaneš další."
+  },
+  {
+    "id": 150,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Rovnováha",
+    "bookRef": "Vacík · Rovnováha · str. 140",
+    "sourcePages": "140",
+    "sourceItem": "str. 140",
+    "question": "Kterou rovnováhu v plynu neposune změna tlaku?",
+    "options": [
+      "N₂ + 3 H₂ ⇌ 2 NH₃",
+      "H₂ + I₂ ⇌ 2 HI",
+      "2 SO₂ + O₂ ⇌ 2 SO₃",
+      "NH₄Cl(s) ⇌ NH₃ + HCl"
+    ],
+    "answer": 1,
+    "title": "H₂ + I₂ ⇌ 2 HI",
+    "paragraphs": [
+      "Spočítej molekuly plynu: u jodovodíku jsou vlevo dvě a vpravo také dvě. Stlačení neulehčí žádné straně, takže se nic neposune.",
+      "U amoniaku ubývá plynu ze 4 na 2 a u SO₃ ze 3 na 2, proto vyšší tlak podporuje vznik produktu. U salmiaku plyn teprve vzniká, takže tlak jeho rozklad brzdí."
+    ],
+    "memory": "Tlak tlačí tam, kde je méně molekul plynu."
+  }
+]

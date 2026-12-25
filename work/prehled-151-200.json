@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 151,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Rovnováha",
+    "bookRef": "Vacík · Rovnováha · str. 140",
+    "sourcePages": "140",
+    "sourceItem": "str. 140",
+    "question": "Syntéza amoniaku je exotermická. Co udělá s jeho rovnovážným výtěžkem zvýšení teploty?",
+    "options": [
+      "Výtěžek vzroste",
+      "Výtěžek se nezmění",
+      "Výtěžek klesne",
+      "Všechen amoniak zkapalní"
+    ],
+    "answer": 2,
+    "title": "Výtěžek klesne",
+    "paragraphs": [
+      "Teplo je u exotermické reakce jako další produkt. Když ho přidáš, soustava se brání tím, že běží opačným směrem, a amoniak se rozkládá.",
+      "Proč se tedy vyrábí při asi 400 °C? Za chladu by byl výtěžek vysoký, ale reakce by trvala věčnost. Je to kompromis mezi množstvím a rychlostí."
+    ],
+    "memory": "Hřeje-li reakce, ohřev ji vrací zpět."
+  },
+  {
+    "id": 152,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Rovnováha",
+    "bookRef": "Vacík · Rovnováha · str. 124",
+    "sourcePages": "124",
+    "sourceItem": "str. 124",
+    "question": "Jak katalyzátor ovlivní rovnovážnou konstantu reakce?",
+    "options": [
+      "Zvýší ji, vznikne více produktu",
+      "Sníží ji, vznikne méně produktu",
+      "Zvýší ji jen u exotermických reakcí",
+      "Nijak, rovnováha se jen ustaví rychleji"
+    ],
+    "answer": 3,
+    "title": "Nijak, rovnováha se jen ustaví rychleji",
+    "paragraphs": [
+      "Katalyzátor zrychlí stejnou měrou cestu tam i zpět. Je to jako lepší silnice mezi dvěma městy: auta dojedou dřív, ale poloha měst se nezmění.",
+      "Konstantu mění jen teplota. Koncentrace a tlak mohou posunout složení směsi, ale samotná konstanta zůstává."
+    ],
+    "memory": "Katalyzátor mění KDY, ne KOLIK."
+  },
+  {
+    "id": 153,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Rovnováha",
+    "bookRef": "Vacík · Rovnováha · str. 139",
+    "sourcePages": "139",
+    "sourceItem": "str. 139",
+    "question": "Rovnovážná konstanta reakce je K = 10¹². Co to znamená?",
+    "options": [
+      "V rovnováze jsou prakticky jen produkty",
+      "V rovnováze jsou prakticky jen výchozí látky",
+      "Reakce proběhne velmi rychle",
+      "Reakce uvolní velmi mnoho tepla"
+    ],
+    "answer": 0,
+    "title": "V rovnováze jsou prakticky jen produkty",
+    "paragraphs": [
+      "V čitateli konstanty jsou produkty. Obrovské číslo tedy znamená, že produktů je nesrovnatelně víc, a reakci můžeme považovat za úplnou.",
+      "Velké K neříká nic o rychlosti. Velmi malé K naopak znamená, že směs zůstane skoro beze změny."
+    ],
+    "memory": "Velké K = Kopec produktů."
+  },
+  {
+    "id": 154,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Elektrolyty",
+    "bookRef": "Vacík · Elektrolyty · str. 141",
+    "sourcePages": "141",
+    "sourceItem": "str. 141",
+    "question": "Kdy označíme elektrolyt za silný?",
+    "options": [
+      "Má v roztoku velmi vysokou koncentraci",
+      "Je v roztoku prakticky úplně rozštěpený na ionty",
+      "Je žíravý a leptá kůži",
+      "Obsahuje ionty s velkým nábojem"
+    ],
+    "answer": 1,
+    "title": "Je v roztoku prakticky úplně rozštěpený na ionty",
+    "paragraphs": [
+      "Síla je o tom, jaký podíl se rozpadne, ne kolik látky jsme nasypali. Špetka soli ve velkém hrnci je zředěný, ale stále silný elektrolyt.",
+      "Kyselina octová zůstane i v koncentrovaném roztoku převážně v celých molekulách, a proto je slabá. Nezaměňuj „silný“ a „koncentrovaný“."
+    ],
+    "memory": "Silný = rozpadne se skoro celý."
+  },
+  {
+    "id": 155,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kyseliny a zásady",
+    "bookRef": "Vacík · Kyseliny a zásady · str. 142",
+    "sourcePages": "142",
+    "sourceItem": "str. 142",
+    "question": "Čím se liší kyselina a její konjugovaná zásada?",
+    "options": [
+      "Jedním elektronem",
+      "Jednou molekulou vody",
+      "Jedním protonem H⁺",
+      "Jednou skupinou OH⁻"
+    ],
+    "answer": 2,
+    "title": "Jedním protonem H⁺",
+    "paragraphs": [
+      "Kyselina, která odevzdala proton, se stane zásadou, protože by ho teď mohla vzít zpátky. Dvojice CH₃COOH a CH₃COO⁻ se liší právě o jedno H⁺.",
+      "Dvojice lišící se elektronem tvoří redoxní pár. Pozor: H₃PO₄ a HPO₄²⁻ konjugovaný pár netvoří, liší se dvěma protony."
+    ],
+    "memory": "Konjugovaný pár = s protonem a bez něj."
+  },
+  {
+    "id": 156,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kyseliny a zásady",
+    "bookRef": "Vacík · Kyseliny a zásady · str. 143",
+    "sourcePages": "143",
+    "sourceItem": "str. 143",
+    "question": "Jak se voda chová při reakci s plynným chlorovodíkem HCl?",
+    "options": [
+      "Jako kyselina, protože proton odevzdává",
+      "Jako oxidační činidlo, protože přijímá elektrony",
+      "Jen jako nečinné rozpouštědlo",
+      "Jako zásada, protože proton přijímá"
+    ],
+    "answer": 3,
+    "title": "Jako zásada, protože proton přijímá",
+    "paragraphs": [
+      "Voda vezme od HCl proton a vznikne H₃O⁺. Kdo proton bere, ten je zásada. Při setkání s amoniakem je to naopak: voda proton dá a vznikne OH⁻.",
+      "Voda je tedy jako brankář, který umí míč chytit i hodit. Označení kyselina nebo zásada závisí na partnerovi."
+    ],
+    "memory": "Voda: silnější kyselině dělá zásadu a obráceně."
+  },
+  {
+    "id": 157,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kyseliny a zásady",
+    "bookRef": "Vacík · Kyseliny a zásady · str. 143",
+    "sourcePages": "143",
+    "sourceItem": "str. 143",
+    "question": "Která částice je kyselinou podle Lewisovy teorie, i když nemá vodík?",
+    "options": [
+      "BCl₃",
+      "NH₃",
+      "Cl⁻",
+      "H₂O"
+    ],
+    "answer": 0,
+    "title": "BCl₃",
+    "paragraphs": [
+      "Lewisova kyselina přijímá elektronový pár. Bor v BCl₃ má kolem sebe jen šest elektronů a volné místo, takže cizí pár rád přijme.",
+      "Amoniak, chlorid i voda mají volné páry, které mohou nabídnout, a jsou to tedy Lewisovy zásady. Bez vodíku přitom Brønstedova teorie BCl₃ za kyselinu označit neumí."
+    ],
+    "memory": "Lewis: kyselina bere pár, zásada pár dává."
+  },
+  {
+    "id": 158,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Kyseliny a zásady",
+    "bookRef": "Vacík · Kyseliny a zásady · str. 144",
+    "sourcePages": "144",
+    "sourceItem": "str. 144",
+    "question": "Jak se změní disociační stupeň slabé kyseliny, když její roztok zředíme?",
+    "options": [
+      "Zmenší se",
+      "Zvětší se",
+      "Nezmění se",
+      "Klesne na nulu"
+    ],
+    "answer": 1,
+    "title": "Zvětší se",
+    "paragraphs": [
+      "Zředěním přibude vody a ionty se hůř potkávají, takže se zpět nespojí. Podíl rozštěpených molekul proto stoupne.",
+      "Pozor, celkově roztok kyselejší nebude, protože kyseliny je v každém litru méně. Roste podíl, ne koncentrace H₃O⁺. Konstanta KA se nemění."
+    ],
+    "memory": "Víc místa = víc rozvodů."
+  },
+  {
+    "id": 159,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · pH",
+    "bookRef": "Vacík · pH · str. 145",
+    "sourcePages": "145",
+    "sourceItem": "str. 145",
+    "question": "Jaká je koncentrace iontů OH⁻ v roztoku, kde je [H₃O⁺] = 10⁻⁴ mol · dm⁻³ (25 °C)?",
+    "options": [
+      "10⁻⁴ mol · dm⁻³",
+      "10⁻¹⁴ mol · dm⁻³",
+      "10⁻¹⁰ mol · dm⁻³",
+      "10⁻⁷ mol · dm⁻³"
+    ],
+    "answer": 2,
+    "title": "10⁻¹⁰ mol · dm⁻³",
+    "paragraphs": [
+      "Součin koncentrací H₃O⁺ a OH⁻ je ve vodných roztocích při 25 °C vždy 10⁻¹⁴. Exponenty se tedy musí doplnit do 14: 4 + 10.",
+      "Je to jako houpačka: jakmile jedna koncentrace stoupne, druhá klesne. Ani v kyselém roztoku ale OH⁻ úplně nezmizí."
+    ],
+    "memory": "pH + pOH = 14."
+  },
+  {
+    "id": 160,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · pH",
+    "bookRef": "Vacík · pH · str. 145",
+    "sourcePages": "145",
+    "sourceItem": "str. 145",
+    "question": "Kolikrát větší koncentraci H₃O⁺ má roztok s pH 3 než roztok s pH 5?",
+    "options": [
+      "2krát",
+      "10krát",
+      "20krát",
+      "100krát"
+    ],
+    "answer": 3,
+    "title": "100krát",
+    "paragraphs": [
+      "Stupnice pH je logaritmická: každý dílek znamená desetinásobek. Rozdíl dvou dílků je 10 · 10 = 100.",
+      "Funguje to podobně jako Richterova stupnice u zemětřesení. Nižší pH znamená víc H₃O⁺, tedy kyselejší roztok, což je pro mnoho lidí překvapivé."
+    ],
+    "memory": "1 dílek pH = 10×, 2 dílky = 100×."
+  },
+  {
+    "id": 161,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Galvanické články",
+    "bookRef": "Vacík · Galvanické články · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Která část obyčejného suchého zinkouhlíkového článku se při odběru proudu spotřebovává jako anoda?",
+    "options": [
+      "Zinková nádobka",
+      "Uhlíková tyčinka",
+      "Oxid manganičitý",
+      "Pasta s chloridem amonným"
+    ],
+    "answer": 0,
+    "title": "Zinková nádobka",
+    "paragraphs": [
+      "Zinek se oxiduje, odevzdává elektrony a rozpouští se. Obal baterie se tedy doslova ztrácí, a proto stará baterie může vytéct.",
+      "Uhlíková tyčinka jen vede proud ke katodě, oxid manganičitý se na ní redukuje a pasta je elektrolyt. V článku je anoda záporným pólem."
+    ],
+    "memory": "Baterie jí vlastní zinkový kabát."
+  },
+  {
+    "id": 162,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · pH",
+    "bookRef": "Vacík · pH · str. 146",
+    "sourcePages": "146",
+    "sourceItem": "str. 146",
+    "question": "Proč má 0,1mol roztok kyseliny octové pH asi 2,9, a ne 1?",
+    "options": [
+      "Kyselina octová se ve vodě vůbec nerozpouští",
+      "Jen malá část jejích molekul se rozštěpí na ionty",
+      "Kyselina octová se chová jako zásada",
+      "Kyselina octová předává dva protony najednou"
+    ],
+    "answer": 1,
+    "title": "Jen malá část jejích molekul se rozštěpí na ionty",
+    "paragraphs": [
+      "Kdyby se rozpadla úplně, bylo by pH 1. Ve skutečnosti ionty vytvoří jen asi 1 % molekul, proto je H₃O⁺ zhruba stokrát méně a pH o skoro dva dílky vyšší.",
+      "Ocet je díky tomu jedlý, zatímco stejně koncentrovaná kyselina chlorovodíková by byla mnohem kyselejší. Rozpouští se přitom výborně."
+    ],
+    "memory": "Slabá kyselina = většina molekul „spí“."
+  },
+  {
+    "id": 163,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Galvanické články",
+    "bookRef": "Vacík · Galvanické články · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Jaký produkt vzniká v kyslíkovodíkovém palivovém článku?",
+    "options": [
+      "Oxid uhličitý",
+      "Peroxid sodný",
+      "Voda",
+      "Amoniak"
+    ],
+    "answer": 2,
+    "title": "Voda",
+    "paragraphs": [
+      "Vodík se spojuje s kyslíkem stejně jako při hoření, jen bez plamene: elektrony jdou oklikou přes spotřebič a energie se odebere jako elektřina.",
+      "Od baterie se liší tím, že se palivo neustále přivádí zvenčí. V kosmických lodích posádka vzniklou vodu dokonce pila. Oxid uhličitý nevzniká, protože v palivu není uhlík."
+    ],
+    "memory": "Vodík + kyslík = proud a voda."
+  },
+  {
+    "id": 164,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Srážecí rovnováhy",
+    "bookRef": "Vacík · Srážecí rovnováhy · str. 148",
+    "sourcePages": "148",
+    "sourceItem": "str. 148",
+    "question": "Součin rozpustnosti BaSO₄ je asi 10⁻¹⁰ a CaSO₄ asi 10⁻⁵. Co se stane, když do směsi Ba²⁺ a Ca²⁺ stejné koncentrace kapeme síran?",
+    "options": [
+      "Nejdřív se vysráží CaSO₄",
+      "Vysrážejí se současně a ve stejném množství",
+      "Nevysráží se nic",
+      "Nejdřív se vysráží BaSO₄"
+    ],
+    "answer": 3,
+    "title": "Nejdřív se vysráží BaSO₄",
+    "paragraphs": [
+      "Součin rozpustnosti je limit, kolik iontů se do vody vejde. Síran barnatý má limit stotisíckrát menší, překročí se tedy první.",
+      "Chemici tak umějí ionty od sebe oddělit. Čím menší součin rozpustnosti u podobných solí, tím méně rozpustná sůl."
+    ],
+    "memory": "Malý součin = málo místa = padá první."
+  },
+  {
+    "id": 165,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Redoxní děje",
+    "bookRef": "Vacík · Redoxní děje · str. 150",
+    "sourcePages": "150",
+    "sourceItem": "str. 150",
+    "question": "Co se stane, ponoříme-li měděný plíšek do roztoku síranu zinečnatého?",
+    "options": [
+      "Nestane se nic",
+      "Na mědi se vyloučí zinek",
+      "Měď se rozpustí a roztok zmodrá",
+      "Začne se bouřlivě uvolňovat vodík"
+    ],
+    "answer": 0,
+    "title": "Nestane se nic",
+    "paragraphs": [
+      "Elektrony předává kov s nižším standardním potenciálem kovu s vyšším. Zinek (−0,76 V) je dává ochotně, měď (+0,34 V) nikoli. Měď tedy zinek z roztoku nevytlačí.",
+      "Opačný pokus funguje: na zinku v roztoku modré skalice se vylučuje měď. Platí tedy jen směr od méně ušlechtilého kovu k ušlechtilejšímu."
+    ],
+    "memory": "Vlevo v řadě kovů dává, vpravo bere."
+  },
+  {
+    "id": 166,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Galvanické články",
+    "bookRef": "Vacík · Galvanické články · str. 151",
+    "sourcePages": "151",
+    "sourceItem": "str. 151",
+    "question": "Co se děje na zinkové elektrodě Daniellova článku, který dodává proud?",
+    "options": [
+      "Na zinku se vylučuje kovová měď",
+      "Zinek se oxiduje a přechází do roztoku",
+      "Zinek se redukuje a jeho hmotnost roste",
+      "Zinek zůstává beze změny, reaguje jen roztok"
+    ],
+    "answer": 1,
+    "title": "Zinek se oxiduje a přechází do roztoku",
+    "paragraphs": [
+      "Zinek odevzdává elektrony, ty tečou drátem k mědi a tam je přijmou ionty Cu²⁺. Zinková elektroda proto pomalu mizí a měděná tloustne.",
+      "Oxidace a redukce jsou tu prostorově oddělené, a proto můžeme elektrony cestou využít k práci, třeba rozsvítit žárovku."
+    ],
+    "memory": "Daniell: zinek se obětuje, měď tloustne."
+  },
+  {
+    "id": 167,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Galvanické články",
+    "bookRef": "Vacík · Galvanické články · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Která poučka o elektrodách platí v galvanickém článku i při elektrolýze?",
+    "options": [
+      "Anoda je vždy kladný pól",
+      "Katoda je vždy záporný pól",
+      "Na anodě probíhá oxidace, na katodě redukce",
+      "Na anodě probíhá redukce, na katodě oxidace"
+    ],
+    "answer": 2,
+    "title": "Na anodě probíhá oxidace, na katodě redukce",
+    "paragraphs": [
+      "Znaménka pólů se liší: v článku je anoda záporná, při elektrolýze kladná. Co se nemění, je děj: anoda = oxidace, katoda = redukce.",
+      "Pomůže první písmeno: Anoda a Oxidace začínají samohláskou, Katoda a Redukce souhláskou."
+    ],
+    "memory": "Samohlásky k sobě: Anoda–Oxidace. Souhlásky k sobě: Katoda–Redukce."
+  },
+  {
+    "id": 168,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Galvanické články",
+    "bookRef": "Vacík · Galvanické články · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Čím se akumulátor liší od obyčejné suché baterie?",
+    "options": [
+      "Nepotřebuje žádný elektrolyt",
+      "Vyrábí střídavý proud",
+      "Neprobíhá v něm žádná chemická reakce",
+      "Jeho článková reakce je vratná a dá se znovu nabít"
+    ],
+    "answer": 3,
+    "title": "Jeho článková reakce je vratná a dá se znovu nabít",
+    "paragraphs": [
+      "Při nabíjení pouštíme proud opačně a chemická reakce se obrátí, jako když přetočíš přesýpací hodiny. V suchém článku se látky spotřebují nevratně.",
+      "Elektrolyt má obojí, v autobaterii je jím kyselina sírová. Obojí dává stejnosměrný proud."
+    ],
+    "memory": "AKUmulátor = AKUmuluje znovu."
+  },
+  {
+    "id": 169,
+    "section": "ch-deje",
+    "subject": "Skupenství, roztoky a reakce",
+    "category": "Skupenství, roztoky a reakce · Galvanické články",
+    "bookRef": "Vacík · Galvanické články · str. 152",
+    "sourcePages": "152",
+    "sourceItem": "str. 152",
+    "question": "Co vzniká na obou elektrodách olověného akumulátoru při vybíjení?",
+    "options": [
+      "Síran olovnatý PbSO₄",
+      "Oxid olovičitý PbO₂",
+      "Čisté olovo Pb",
+      "Sulfid olovnatý PbS"
+    ],
+    "answer": 0,
+    "title": "Síran olovnatý PbSO₄",
+    "paragraphs": [
+      "Nabitý akumulátor má jednu desku z olova a druhou z PbO₂. Při vybíjení se obě pokrývají stejnou látkou, síranem olovnatým, a z elektrolytu mizí kyselina sírová.",
+      "Proto lze stav autobaterie poznat podle hustoty kyseliny: vybitá má roztok řidší. Nabíjením se vše vrátí zpět."
+    ],
+    "memory": "Vybito = obě desky zbělají síranem."
+  },
+  {
+    "id": 170,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Prvky na Zemi",
+    "bookRef": "Vacík · Prvky na Zemi · str. 155",
+    "sourcePages": "155",
+    "sourceItem": "str. 155",
+    "question": "Které dva prvky tvoří největší část hmotnosti zemské kůry?",
+    "options": [
+      "Železo a hliník",
+      "Kyslík a křemík",
+      "Vodík a kyslík",
+      "Uhlík a dusík"
+    ],
+    "answer": 1,
+    "title": "Kyslík a křemík",
+    "paragraphs": [
+      "Kůra je hlavně z hornin a ty jsou z křemičitanů, tedy sloučenin křemíku s kyslíkem. Kyslík sám tvoří zhruba polovinu hmotnosti, křemík asi čtvrtinu.",
+      "Vodík převládá ve vesmíru, uhlík s kyslíkem v lidském těle a dusík ve vzduchu."
+    ],
+    "memory": "Kůra = písek = SiO₂."
+  },
+  {
+    "id": 171,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Prvky na Zemi",
+    "bookRef": "Vacík · Prvky na Zemi · str. 156",
+    "sourcePages": "156",
+    "sourceItem": "str. 156",
+    "question": "Který prvek je ve vesmíru nejrozšířenější?",
+    "options": [
+      "Kyslík",
+      "Helium",
+      "Vodík",
+      "Uhlík"
+    ],
+    "answer": 2,
+    "title": "Vodík",
+    "paragraphs": [
+      "Vodík je nejjednodušší prvek, jeden proton a jeden elektron, a byl tu první. Tvoří téměř devět desetin všech atomů. Hvězdy ho spalují na helium, které je druhé.",
+      "Ostatní prvky vznikly až uvnitř hvězd a při jejich výbuších. Těžší atomy v našem těle jsou tedy opravdu hvězdný prach."
+    ],
+    "memory": "Vesmír začíná jedničkou: H."
+  },
+  {
+    "id": 172,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 159",
+    "sourcePages": "159",
+    "sourceItem": "str. 159",
+    "question": "Které oxidační číslo má kov s koncovkou -ičitý?",
+    "options": [
+      "II",
+      "III",
+      "VI",
+      "IV"
+    ],
+    "answer": 3,
+    "title": "IV",
+    "paragraphs": [
+      "Koncovky jdou po řadě: -ný I, -natý II, -itý III, -ičitý IV, -ečný či -ičný V, -ový VI, -istý VII, -ičelý VIII. Příkladem je oxid uhličitý CO₂.",
+      "Nejčastěji se plete -itý (III) a -ičitý (IV). Delší koncovka patří většímu číslu."
+    ],
+    "memory": "Písnička 1 až 8: ný, natý, itý, ičitý, ičný, ový, istý, ičelý."
+  },
+  {
+    "id": 173,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 160",
+    "sourcePages": "160",
+    "sourceItem": "str. 160",
+    "question": "Jaký vzorec má oxid chloristý?",
+    "options": [
+      "Cl₂O₇",
+      "ClO₇",
+      "ClO₂",
+      "Cl₇O₂"
+    ],
+    "answer": 0,
+    "title": "Cl₂O₇",
+    "paragraphs": [
+      "Koncovka -istý znamená chlor s číslem VII, kyslík má −II. Křížovým pravidlem dá sedmička kyslíku sedm atomů a dvojka chloru dva atomy.",
+      "Kontrola součtem: 2 · 7 + 7 · (−2) = 0. Vzorec Cl₇O₂ má indexy prohozené."
+    ],
+    "memory": "Čísla se překříží a prohodí místa."
+  },
+  {
+    "id": 174,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 160",
+    "sourcePages": "160",
+    "sourceItem": "str. 160",
+    "question": "Jak se jmenuje oxid Cu₂O?",
+    "options": [
+      "Oxid měďnatý",
+      "Oxid měďný",
+      "Oxid měditý",
+      "Oxid dvojměďnatý"
+    ],
+    "answer": 1,
+    "title": "Oxid měďný",
+    "paragraphs": [
+      "Kyslík přináší náboj −2 a rozdělí se o něj dva atomy mědi, na každý tedy vychází +1. Číslu I patří koncovka -ný.",
+      "Oxid měďnatý je CuO, kde jediná měď vyrovnává celé −2. Je černý, zatímco Cu₂O je červený. Dvojka u mědi tedy neznamená oxidační číslo II."
+    ],
+    "memory": "Dva atomy na jeden kyslík = každý po I."
+  },
+  {
+    "id": 175,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Jak se jmenuje sůl Ca(HCO₃)₂?",
+    "options": [
+      "Uhličitan vápenatý",
+      "Hydroxid-uhličitan vápenatý",
+      "Hydrogenuhličitan vápenatý",
+      "Dihydrogenuhličitan vápenatý"
+    ],
+    "answer": 2,
+    "title": "Hydrogenuhličitan vápenatý",
+    "paragraphs": [
+      "Kyselina uhličitá H₂CO₃ odevzdala jen jeden ze dvou vodíků. Zbylý vodík se hlásí předponou hydrogen-. Dvojka za závorkou říká, že jsou tam dva takové anionty, ne dva vodíky v jednom.",
+      "Uhličitan vápenatý CaCO₃ je vápenec. Hydrogenuhličitan je rozpustný a najdeš ho v tvrdé vodě a minerálkách."
+    ],
+    "memory": "Zbylý vodík = předpona hydrogen-."
+  },
+  {
+    "id": 176,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 163",
+    "sourcePages": "163",
+    "sourceItem": "str. 163",
+    "question": "Který vzorec má dihydrogenfosforečnan amonný?",
+    "options": [
+      "(NH₄)₂HPO₄",
+      "(NH₄)₃PO₄",
+      "NH₃H₃PO₃",
+      "NH₄H₂PO₄"
+    ],
+    "answer": 3,
+    "title": "NH₄H₂PO₄",
+    "paragraphs": [
+      "Fosforečnanový ion má náboj 3−. Dva vodíky zaberou dva náboje a na poslední stačí jeden amonný kation NH₄⁺.",
+      "Hydrogenfosforečnan má vodík jeden a amonné ionty dva, fosforečnan amonný má tři amonné ionty. Součet vodíků navíc a amonných iontů je vždy tři."
+    ],
+    "memory": "di-hydrogen = zbyly 2 vodíky, chybí 1 kation."
+  },
+  {
+    "id": 177,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Kovy a nekovy",
+    "bookRef": "Vacík · Kovy a nekovy · str. 164",
+    "sourcePages": "164",
+    "sourceItem": "str. 164",
+    "question": "Která vlastnost je typická pro kovy?",
+    "options": [
+      "Snadno odevzdávají elektrony a tvoří kationty",
+      "Mají velkou elektronegativitu",
+      "Mají velkou ionizační energii",
+      "Jejich oxidy tvoří s vodou kyseliny"
+    ],
+    "answer": 0,
+    "title": "Snadno odevzdávají elektrony a tvoří kationty",
+    "paragraphs": [
+      "Kov se elektronů zbavuje snadno, proto má malou ionizační energii i elektronegativitu. Volné elektrony mu dávají lesk i vodivost.",
+      "Ostatní možnosti patří nekovům: ty elektrony naopak přitahují a jejich oxidy, třeba SO₃, dávají s vodou kyseliny."
+    ],
+    "memory": "Kov dává, nekov bere."
+  },
+  {
+    "id": 178,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Kovy a nekovy",
+    "bookRef": "Vacík · Kovy a nekovy · str. 164",
+    "sourcePages": "164",
+    "sourceItem": "str. 164",
+    "question": "Která trojice obsahuje jen polokovy?",
+    "options": [
+      "Hliník, zinek, cín",
+      "Bor, křemík, tellur",
+      "Síra, fosfor, chlor",
+      "Sodík, vápník, železo"
+    ],
+    "answer": 1,
+    "title": "Bor, křemík, tellur",
+    "paragraphs": [
+      "Polokovy leží na šikmém schodišti mezi kovy a nekovy a mají něco z obou stran. Lesknou se jako kov, ale jsou křehké a vedou proud jen trochu, jsou to polovodiče.",
+      "Hliník, zinek, cín, sodík, vápník i železo jsou kovy, síra, fosfor a chlor nekovy."
+    ],
+    "memory": "Schodiště B, Si, Ge, As, Sb, Te."
+  },
+  {
+    "id": 179,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Vodík",
+    "bookRef": "Vacík · Vodík · str. 166",
+    "sourcePages": "166",
+    "sourceItem": "str. 166",
+    "question": "Co mají společného protium, deuterium a tritium?",
+    "options": [
+      "Stejný počet neutronů",
+      "Stejnou hmotnost atomu",
+      "Jeden proton v jádře",
+      "Radioaktivitu"
+    ],
+    "answer": 2,
+    "title": "Jeden proton v jádře",
+    "paragraphs": [
+      "Všechny tři jsou vodík, protože prvek určuje počet protonů. Liší se neutrony: protium nemá žádný, deuterium jeden a tritium dva.",
+      "Radioaktivní je jen tritium. Voda z deuteria se nazývá těžká voda a používá se v některých jaderných reaktorech."
+    ],
+    "memory": "PROtium 1, DEUterium 2 (duo), TRItium 3 částice v jádře."
+  },
+  {
+    "id": 180,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Vodík",
+    "bookRef": "Vacík · Vodík · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Jak se nejsnáze pozná, že vodík ve sloučenině vystupuje jako anion H⁻?",
+    "options": [
+      "Je vázán s kyslíkem, například v H₂O",
+      "Je vázán s chlorem, například v HCl",
+      "Je vázán sám se sebou v H₂",
+      "Je vázán s velmi elektropozitivním kovem, například v NaH"
+    ],
+    "answer": 3,
+    "title": "Je vázán s velmi elektropozitivním kovem, například v NaH",
+    "paragraphs": [
+      "Elektron si bere ten silnější. Vodík je sice slabý přetahovač, ale nad sodíkem nebo vápníkem vyhraje, získá druhý elektron a vznikne hydridový anion.",
+      "S kyslíkem nebo chlorem naopak prohraje a má oxidační číslo I. V H₂ je síla stejná a číslo je nula."
+    ],
+    "memory": "Proti alkalickému kovu vyhraje i vodík."
+  },
+  {
+    "id": 181,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Vodík",
+    "bookRef": "Vacík · Vodík · str. 170",
+    "sourcePages": "170",
+    "sourceItem": "str. 170",
+    "question": "Co vzniká, když kov, například palladium či titan, pohltí plynný vodík do své struktury?",
+    "options": [
+      "Kovový hydrid s proměnlivým složením",
+      "Iontový hydrid s aniontem H⁻",
+      "Slitina kovu s héliem",
+      "Kovalentní plynný hydrid"
+    ],
+    "answer": 0,
+    "title": "Kovový hydrid s proměnlivým složením",
+    "paragraphs": [
+      "Malé atomy vodíku se vmáčknou do mezer mezi atomy kovu jako kuličky mezi pomeranče. Kolik se jich vejde, záleží na podmínkách, proto vzorec často nemá celá čísla.",
+      "Látka zůstává kovově lesklá a vodivá. Využívá se při hydrogenacích i ke skladování vodíku. Iontové hydridy tvoří hlavně alkalické kovy."
+    ],
+    "memory": "Palladium = houba na vodík."
+  },
+  {
+    "id": 182,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Vodík",
+    "bookRef": "Vacík · Vodík · str. 168",
+    "sourcePages": "168",
+    "sourceItem": "str. 168",
+    "question": "Jak se vodík dnes nejčastěji vyrábí v průmyslu?",
+    "options": [
+      "Reakcí zinku s kyselinou chlorovodíkovou",
+      "Reakcí uhlovodíků zemního plynu s vodní párou",
+      "Reakcí sodíku s vodou",
+      "Destilací kapalného vzduchu"
+    ],
+    "answer": 1,
+    "title": "Reakcí uhlovodíků zemního plynu s vodní párou",
+    "paragraphs": [
+      "Methan je levný zdroj vodíku. S vodní párou při vysoké teplotě dá oxid uhelnatý a vodík: CH₄ + H₂O → CO + 3 H₂.",
+      "Zinek s kyselinou je školní příprava v malém. Ve vzduchu volného vodíku skoro není, takže ho destilací nezískáš. Nevýhodou výroby z methanu je vznik CO₂."
+    ],
+    "memory": "Průmysl: zemní plyn + pára. Škola: zinek + kyselina."
+  },
+  {
+    "id": 183,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Voda",
+    "bookRef": "Vacík · Voda · str. 170",
+    "sourcePages": "170",
+    "sourceItem": "str. 170",
+    "question": "Proč led plave na vodě?",
+    "options": [
+      "Led obsahuje uzavřené bublinky vodíku",
+      "Molekuly vody jsou v ledu lehčí než v kapalině",
+      "Molekuly v ledu tvoří řídkou síť s dutinami",
+      "Povrchové napětí drží led nahoře"
+    ],
+    "answer": 2,
+    "title": "Molekuly v ledu tvoří řídkou síť s dutinami",
+    "paragraphs": [
+      "Vodíkové vazby v ledu drží každou molekulu ve vzdálenosti od čtyř sousedů. Vznikne vzdušná stavba podobná plástvi, která zabere asi o desetinu víc místa.",
+      "Díky tomu zamrzá rybník shora a ryby pod ledem přežijí. Zároveň led roztrhne láhev v mrazáku."
+    ],
+    "memory": "Led = plástev s dírami."
+  },
+  {
+    "id": 184,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Voda",
+    "bookRef": "Vacík · Voda · str. 172",
+    "sourcePages": "172",
+    "sourceItem": "str. 172",
+    "question": "Při které teplotě má kapalná voda největší hustotu?",
+    "options": [
+      "0 °C",
+      "20 °C",
+      "100 °C",
+      "Asi 4 °C"
+    ],
+    "answer": 3,
+    "title": "Asi 4 °C",
+    "paragraphs": [
+      "Nad 4 °C se voda chová normálně a teplem se rozpíná. Pod 4 °C už se začínají tvořit skupinky podobné ledu, které zabírají víc místa, a hustota zase klesá.",
+      "Proto má voda u dna hlubokého zamrzlého jezera kolem 4 °C: nejhustší klesne nejníž."
+    ],
+    "memory": "4 °C = nejtěžší voda, sedí na dně."
+  },
+  {
+    "id": 185,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Voda",
+    "bookRef": "Vacík · Voda · str. 174",
+    "sourcePages": "174",
+    "sourceItem": "str. 174",
+    "question": "Jak se nazývá látka, která pohlcuje vodu ze vzduchu, například CaCl₂?",
+    "options": [
+      "Hygroskopická",
+      "Hydrofobní",
+      "Amfoterní",
+      "Těkavá"
+    ],
+    "answer": 0,
+    "title": "Hygroskopická",
+    "paragraphs": [
+      "Hygroskopická látka funguje jako houba na vzdušnou vlhkost, proto se používá v sáčcích proti vlhkosti a k sušení plynů. Zvlhne i obyčejná sůl v solničce, hlavně kvůli příměsím.",
+      "Hydrofobní znamená pravý opak, odpuzuje vodu. Amfoterní látka reaguje s kyselinami i hydroxidy."
+    ],
+    "memory": "HYGRO = vlhkost (hygrometr)."
+  },
+  {
+    "id": 186,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Voda",
+    "bookRef": "Vacík · Voda · str. 174",
+    "sourcePages": "174",
+    "sourceItem": "str. 174",
+    "question": "K čemu slouží ionexy při úpravě vody?",
+    "options": [
+      "Usmrcují bakterie uvolněným ozonem",
+      "Vyměňují nežádoucí ionty z vody za jiné",
+      "Zachycují jen nerozpuštěný písek a kal",
+      "Zvyšují teplotu varu vody"
+    ],
+    "answer": 1,
+    "title": "Vyměňují nežádoucí ionty z vody za jiné",
+    "paragraphs": [
+      "Ionex je pryskyřice, která funguje jako směnárna: vezme si z vody třeba Ca²⁺ a vrátí za něj Na⁺ nebo H⁺. Katex vyměňuje kationty, anex anionty.",
+      "Takto pracuje změkčovač v myčce, a proto se do ní sype sůl: regeneruje ionex. Hrubé nečistoty zachytí obyčejný filtr."
+    ],
+    "memory": "IONEX = směnárna iontů."
+  },
+  {
+    "id": 187,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Voda",
+    "bookRef": "Vacík · Voda · str. 174",
+    "sourcePages": "174",
+    "sourceItem": "str. 174",
+    "question": "Proč se v rychlovarné konvici usazuje vodní kámen?",
+    "options": [
+      "Síran vápenatý se varem mění na čistý vápník",
+      "Kov konvice reaguje s chlorem z vody",
+      "Rozpustný Ca(HCO₃)₂ se varem mění na nerozpustný CaCO₃",
+      "Voda se varem rozkládá na vodík a kyslík"
+    ],
+    "answer": 2,
+    "title": "Rozpustný Ca(HCO₃)₂ se varem mění na nerozpustný CaCO₃",
+    "paragraphs": [
+      "Var vyžene z vody oxid uhličitý a hydrogenuhličitan se rozpadne na uhličitan, který se nerozpouští: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂.",
+      "Kámen rozpustíš octem nebo kyselinou citronovou, protože uhličitan reaguje s kyselinou a šumí. Trvalou tvrdost (sírany) varem neodstraníš."
+    ],
+    "memory": "Var vyžene CO₂, zbude vápenec."
+  },
+  {
+    "id": 188,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Vzácné plyny",
+    "bookRef": "Vacík · Vzácné plyny · str. 175",
+    "sourcePages": "175",
+    "sourceItem": "str. 175",
+    "question": "Čím je dána malá reaktivita vzácných plynů?",
+    "options": [
+      "Mají velmi těžká jádra",
+      "Mají molekuly s trojnou vazbou",
+      "Mají jediný valenční elektron",
+      "Mají úplně zaplněné valenční orbitaly"
+    ],
+    "answer": 3,
+    "title": "Mají úplně zaplněné valenční orbitaly",
+    "paragraphs": [
+      "Mají plnou vnější vrstvu, helium dva elektrony, ostatní osm. Nic jim nechybí ani nepřebývá, a tak nepotřebují partnera. Existují proto jako jednotlivé atomy.",
+      "Trojnou vazbu má dusík, který je také netečný, ale z jiného důvodu."
+    ],
+    "memory": "Plný dům = nikoho nepotřebuji."
+  },
+  {
+    "id": 189,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Vzácné plyny",
+    "bookRef": "Vacík · Vzácné plyny · str. 176",
+    "sourcePages": "176",
+    "sourceItem": "str. 176",
+    "question": "Který vzácný plyn tvoří nejvíce známých sloučenin, například s fluorem a kyslíkem?",
+    "options": [
+      "Xenon",
+      "Helium",
+      "Neon",
+      "Argon"
+    ],
+    "answer": 0,
+    "title": "Xenon",
+    "paragraphs": [
+      "Xenon je velký, jeho vnější elektrony jsou daleko od jádra a drží se slaběji. Silný fluor si je proto dokáže přitáhnout a vznikne třeba XeF₂.",
+      "Helium a neon drží elektrony nejpevněji ze všech prvků. Starší název „inertní plyny“ tak úplně neplatí."
+    ],
+    "memory": "XEnon = ten XEnofilní, přijme cizince fluor."
+  },
+  {
+    "id": 190,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Vzácné plyny",
+    "bookRef": "Vacík · Vzácné plyny · str. 176",
+    "sourcePages": "176",
+    "sourceItem": "str. 176",
+    "question": "Proč se titan svařuje v argonu, a ne na vzduchu?",
+    "options": [
+      "Argon zvyšuje teplotu plamene tím, že hoří",
+      "Argon s rozžhaveným kovem nereaguje",
+      "Argon kov rozpouští a čistí",
+      "Argon je lehčí než vzduch a svar nadnáší"
+    ],
+    "answer": 1,
+    "title": "Argon s rozžhaveným kovem nereaguje",
+    "paragraphs": [
+      "Horký titan by se vzdušným kyslíkem i dusíkem ihned reagoval a svar by zkřehl. Argon ho obalí jako ochranná deka, která se do ničeho neplete.",
+      "Argon nehoří a je těžší než vzduch, takže nad svarem dobře drží. Je také nejhojnější vzácný plyn v atmosféře, tedy levný."
+    ],
+    "memory": "Argon = líný, a proto dobrý strážce."
+  },
+  {
+    "id": 191,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Halogeny",
+    "bookRef": "Vacík · Halogeny · str. 177",
+    "sourcePages": "177",
+    "sourceItem": "str. 177",
+    "question": "Proč chlor vytěsní jod z jodidu draselného, ale jod chlor z chloridu ne?",
+    "options": [
+      "Jod je lehčí a z roztoku vyprchá",
+      "Chlor má větší atomy než jod",
+      "Chlor je silnější oxidační činidlo než jod",
+      "Jodid draselný se ve vodě nerozpouští"
+    ],
+    "answer": 2,
+    "title": "Chlor je silnější oxidační činidlo než jod",
+    "paragraphs": [
+      "Halogeny soutěží o elektron a vyhrává ten výš ve skupině. Chlor si elektron od I⁻ vezme a vznikne Cl⁻ a volný jod, roztok zhnědne.",
+      "Pořadí síly je F₂ > Cl₂ > Br₂ > I₂. Atom chloru je menší než jodu, a proto cizí elektron přitahuje silněji."
+    ],
+    "memory": "Horní halogen okrade spodní."
+  },
+  {
+    "id": 192,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Halogeny",
+    "bookRef": "Vacík · Halogeny · str. 177",
+    "sourcePages": "177",
+    "sourceItem": "str. 177",
+    "question": "Jak se mění skupenství halogenů od fluoru k jodu za běžných podmínek?",
+    "options": [
+      "Pevná látka, kapalina, plyn, plyn",
+      "Plyn, kapalina, kapalina, pevná látka",
+      "Všechny jsou plynné",
+      "Plyn, plyn, kapalina, pevná látka"
+    ],
+    "answer": 3,
+    "title": "Plyn, plyn, kapalina, pevná látka",
+    "paragraphs": [
+      "Fluor a chlor jsou plyny, brom kapalina, jod pevná látka. Směrem dolů rostou molekuly a s nimi i van der Waalsovy síly, takže molekuly drží víc pohromadě.",
+      "Je to pěkný příklad, že teplotu varu ovlivňují síly mezi molekulami, ne vazba uvnitř molekuly."
+    ],
+    "memory": "Čím níž v tabulce, tím „tužší“."
+  },
+  {
+    "id": 193,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Halogeny",
+    "bookRef": "Vacík · Halogeny · str. 177",
+    "sourcePages": "177",
+    "sourceItem": "str. 177",
+    "question": "Proč se kyselina fluorovodíková neuchovává ve skleněných lahvích?",
+    "options": [
+      "Leptá sklo, protože reaguje s oxidem křemičitým",
+      "Sklo ji katalyticky mění na výbušný fluor",
+      "Ve skle by na světle zkapalněla",
+      "Sklo propouští její páry"
+    ],
+    "answer": 0,
+    "title": "Leptá sklo, protože reaguje s oxidem křemičitým",
+    "paragraphs": [
+      "HF reaguje s SiO₂ a vzniká plynný fluorid křemičitý. Využívá se to k matování a zdobení skla. Přechovává se proto v plastových nádobách.",
+      "Zajímavé je, že HF patří mezi slabší kyseliny. „Slabá“ znamená málo rozštěpená na ionty, ne neškodná: HF způsobuje velmi vážná poleptání."
+    ],
+    "memory": "HF = Hladová po skle, patří do plastu."
+  },
+  {
+    "id": 194,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Halogeny",
+    "bookRef": "Vacík · Halogeny · str. 177",
+    "sourcePages": "177",
+    "sourceItem": "str. 177",
+    "question": "Co je jodová tinktura?",
+    "options": [
+      "Roztok jodidu sodného ve vodě",
+      "Roztok jodu v ethanolu",
+      "Pevný jod smíchaný s mastí",
+      "Kyselina jodovodíková zředěná vodou"
+    ],
+    "answer": 1,
+    "title": "Roztok jodu v ethanolu",
+    "paragraphs": [
+      "Jod se ve vodě rozpouští velmi málo, protože jeho molekuly I₂ jsou nepolární. V ethanolu se rozpustí dobře a vznikne hnědá tekutina, která oxiduje a hubí mikroby.",
+      "Slovo tinktura znamená právě lihový výtah nebo roztok. Jodidy bývají bezbarvé a samy o sobě takto nedezinfikují."
+    ],
+    "memory": "TINKtura = v lihu."
+  },
+  {
+    "id": 195,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Halogeny",
+    "bookRef": "Vacík · Halogeny · str. 178",
+    "sourcePages": "178",
+    "sourceItem": "str. 178",
+    "question": "Proč se omezila výroba freonů (chlorofluorouhlíků)?",
+    "options": [
+      "Ve vodě se mění na kyselinu sírovou",
+      "Na vzduchu samovolně vybuchují",
+      "Uvolňují ve stratosféře chlor, který rozkládá ozon",
+      "Jsou prudce žíravé při dotyku s kůží"
+    ],
+    "answer": 2,
+    "title": "Uvolňují ve stratosféře chlor, který rozkládá ozon",
+    "paragraphs": [
+      "Freony jsou velmi stálé, a právě proto doputují vysoko do atmosféry. Tam je ultrafialové záření rozbije a uvolněný chlor zničí mnoho molekul ozonu.",
+      "Ozon nás chrání před UV zářením. Freony dříve sloužily v ledničkách a sprejích právě proto, že jsou nehořlavé a málo jedovaté."
+    ],
+    "memory": "FREON = OZON pryč."
+  },
+  {
+    "id": 196,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Halogeny",
+    "bookRef": "Vacík · Halogeny · str. 179",
+    "sourcePages": "179",
+    "sourceItem": "str. 179",
+    "question": "Co ničí bakterie, když se do vody zavádí chlor?",
+    "options": [
+      "Chlorid sodný, který vodu osolí",
+      "Vodík, který se z vody uvolní",
+      "Kyselina chlorovodíková svým teplem",
+      "Kyselina chlorná, která má silné oxidační účinky"
+    ],
+    "answer": 3,
+    "title": "Kyselina chlorná, která má silné oxidační účinky",
+    "paragraphs": [
+      "Chlor s vodou částečně reaguje: Cl₂ + H₂O ⇌ HCl + HClO. Kyselina chlorná je nestálá, snadno oxiduje, a tím poškodí obaly i enzymy mikrobů.",
+      "Na stejném principu fungují bělicí a dezinfekční přípravky typu Savo. Nikdy se nesmí míchat s kyselými čističi, uvolnil by se jedovatý chlor."
+    ],
+    "memory": "Zabíjí HClO, ne samotné NaCl."
+  },
+  {
+    "id": 197,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Halogeny",
+    "bookRef": "Vacík · Halogeny · str. 179",
+    "sourcePages": "179",
+    "sourceItem": "str. 179",
+    "question": "Která z oxokyselin chloru je nejsilnější?",
+    "options": [
+      "Chloristá HClO₄",
+      "Chlorečná HClO₃",
+      "Chloritá HClO₂",
+      "Chlorná HClO"
+    ],
+    "answer": 0,
+    "title": "Chloristá HClO₄",
+    "paragraphs": [
+      "Čím víc kyslíků visí na chloru, tím víc odtahují elektrony od skupiny O–H a proton snáz odejde. Se čtyřmi kyslíky patří HClO₄ k nejsilnějším kyselinám vůbec.",
+      "Kyselina chlorná je naopak velmi slabá, je ale dobrým oxidačním činidlem. Síla kyseliny a oxidační schopnost jsou dvě různé věci."
+    ],
+    "memory": "Víc kyslíků = silnější kyselina."
+  },
+  {
+    "id": 198,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Halogeny",
+    "bookRef": "Vacík · Halogeny · str. 178",
+    "sourcePages": "178",
+    "sourceItem": "str. 178",
+    "question": "Který materiál vznikne, když se v polyethylenu nahradí všechny vodíky fluorem?",
+    "options": [
+      "Freon",
+      "Teflon",
+      "Nylon",
+      "Silikon"
+    ],
+    "answer": 1,
+    "title": "Teflon",
+    "paragraphs": [
+      "Vazba C–F je velmi pevná a fluory obalí řetězec jako brnění. Proto se na teflon nic nechytá a odolává kyselinám i teplu, hodí se na pánve i těsnění.",
+      "Freony jsou malé plynné molekuly s chlorem a fluorem. Silikony mají kostru z křemíku a kyslíku."
+    ],
+    "memory": "TeFLon = FLuor místo vodíku."
+  },
+  {
+    "id": 199,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Vodík",
+    "bookRef": "Vacík · Vodík · str. 167",
+    "sourcePages": "167",
+    "sourceItem": "str. 167",
+    "question": "Proč se směsi vodíku s kyslíkem říká třaskavý plyn?",
+    "options": [
+      "Při stlačení se samovolně zkapalní",
+      "Rozkládá se praskavým zvukem na ozon",
+      "Po zapálení reaguje výbuchem na vodu",
+      "Rozpíná se při ochlazení"
+    ],
+    "answer": 2,
+    "title": "Po zapálení reaguje výbuchem na vodu",
+    "paragraphs": [
+      "Molekuly obou plynů jsou dokonale promíchané, takže se po zapálení jiskrou reakce rozšíří téměř okamžitě. Vznikne vodní pára a velké množství tepla.",
+      "Čistý vodík na vzduchu hoří klidně, téměř neviditelným plamenem. Zkouška čistoty v laboratoři: štěkavý zvuk znamená, že je smíchaný se vzduchem."
+    ],
+    "memory": "Čistý vodík hoří, smíchaný bouchá."
+  },
+  {
+    "id": 200,
+    "section": "ch-anorganika",
+    "subject": "Anorganická chemie",
+    "category": "Anorganická chemie · Názvosloví",
+    "bookRef": "Vacík · Názvosloví · str. 159",
+    "sourcePages": "159",
+    "sourceItem": "str. 159",
+    "question": "Jak se podle názvosloví jmenuje sloučenina SiH₄?",
+    "options": [
+      "Silicid",
+      "Hydrid křemičitý",
+      "Křemičitan",
+      "Silan"
+    ],
+    "answer": 3,
+    "title": "Silan",
+    "paragraphs": [
+      "Kovalentní hydridy mají jednoslovný název s koncovkou -an: SiH₄ silan, PH₃ fosfan, H₂S sulfan, B₂H₆ diboran. Silan je tedy křemíkový bratranec methanu.",
+      "Silicid je sloučenina křemíku s kovem a křemičitan sůl s kyslíkem. Dvouslovné názvy mají iontové hydridy, například hydrid sodný NaH."
+    ],
+    "memory": "Nekov + vodík = krátké jméno na -an."
+  }
+]
